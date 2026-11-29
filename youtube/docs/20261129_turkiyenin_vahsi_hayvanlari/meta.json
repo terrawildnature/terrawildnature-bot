@@ -1,0 +1,63 @@
+{
+ "title": "Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar",
+ "description": "Edirne'den Kaçkar Dağları'na, Türkiye'nin yedi coğrafi bölgesini batıdan doğuya geçen bir kâşif haritası yolculuğunda yirmi dört vahşi hayvanla tanışıyoruz. İstanbul Boğazı'nda yaşayan afalinalar, Foça'nın Akdeniz fokları, İztuzu'nda yumurtlayan caretta carettalar, adını Türkçeden alan karakulak, dünyada doğal olarak yaşadığı son yerdeki alageyik, bozkırın dev toyları, Birecik'in kelaynakları, Van Gölü'nün şelalelerden sıçrayan inci kefalleri, Kars'ın kurtları ve Kaçkarların vaşakları bu belgeselde. Haritadaki kırmızı rotayı ve yol defterini takip edin.",
+ "sources": "İngilizce Wikipedia (tür sayfaları, Geographical regions of Turkey, Fauna of Turkey, Bosphorus, Gediz Delta, İztuzu Beach, Lake Tuz, Mount Erciyes, Euphrates, Lake Van, Mount Ararat, Kaçkar Mountains), IUCN Kırmızı Liste ve İstanbul Boğazı yunusları ile Düzlerçamı alageyikleri hakkındaki bilimsel yayınlar ve haberler.",
+ "hashtags": [
+  "#belgesel",
+  "#hayvanlar",
+  "#türkiye",
+  "#vahşiyaşam",
+  "#terrawildnature"
+ ],
+ "tags": [
+  "belgesel",
+  "hayvan belgeseli",
+  "türkiye'nin vahşi hayvanları",
+  "türkiye'de yaşayan hayvanlar",
+  "türkiye yaban hayatı",
+  "akdeniz foku",
+  "karakulak",
+  "kelaynak",
+  "alageyik",
+  "inci kefali",
+  "vaşak",
+  "kurt",
+  "caretta caretta",
+  "toy kuşu",
+  "vahşi yaşam",
+  "türkçe belgesel",
+  "doğa belgeseli"
+ ],
+ "thumb": {
+  "lines": [
+   "24 HAYVAN",
+   "HANGİSİNİ",
+   "GÖRDÜN?"
+  ],
+  "photo": "12_0",
+  "cx": 0.5,
+  "cy": 0.5,
+  "zoom": 1.0,
+  "bar_labels": [
+   "EDİRNE",
+   "KAÇKAR"
+  ]
+ },
+ "story": {
+  "lines": [
+   "TÜRKİYE'NİN",
+   "VAHŞİ",
+   "HAYVANLARI"
+  ],
+  "info": "3.020 km · 7 bölge · 24 hayvan"
+ },
+ "teaser": {
+  "seg": 29,
+  "title": "Bu Balık Somon Gibi Şelalelerden Sıçrıyor: İnci Kefali"
+ },
+ "en": {
+  "title": "Wild Animals You Didn't Know Live in Turkey",
+  "description": "On an explorer's map journey from Edirne to the Kaçkar Mountains, crossing Turkey's seven geographical regions from west to east, we meet 24 wild animals. Bottlenose dolphins living in the Bosphorus, the Mediterranean monk seals of Foça, loggerhead turtles nesting on İztuzu Beach, the caracal whose name comes from Turkish, the fallow deer in the last place where it lives naturally, giant great bustards of the steppe, the bald ibises of Birecik, the pearl mullets of Lake Van leaping up waterfalls, the wolves of Kars and the lynx of the Kaçkars all feature in this documentary. Follow the red route on the map and the travel log.",
+  "sources": "English Wikipedia (species pages, Geographical regions of Turkey, Fauna of Turkey, Bosphorus, Gediz Delta, İztuzu Beach, Lake Tuz, Mount Erciyes, Euphrates, Lake Van, Mount Ararat, Kaçkar Mountains), the IUCN Red List and scientific publications and news reports on the Bosphorus dolphins and the Düzlerçamı fallow deer."
+ }
+}
