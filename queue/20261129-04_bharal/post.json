@@ -1,0 +1,108 @@
+{
+  "name": "bharal",
+  "group": "memeli",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "ADI MAVİ KOYUN,",
+        "W"
+      ]
+    ],
+    [
+      [
+        "AMA GENETİĞİ",
+        "R"
+      ]
+    ],
+    [
+      [
+        "KEÇİYE YAKIN",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BHARAL (MAVİ KOYUN)",
+  "card_top": [
+    "Adı mavi koyun ama DNA'sı",
+    "keçilere daha yakın çıkıyor."
+  ],
+  "card_bottom": [
+    "Hem erkekte hem dişide boynuz",
+    "var. Erkeğinki 80 cm'ye dek",
+    "uzayıp geriye kıvrılıyor."
+  ],
+  "right": [
+    "Himalayalarda 2.200-5.500 m",
+    "yükseklikte, kayalık arazide",
+    "yaşar. Gri kürkü mavimsi",
+    "parlar; 35-75 kg gelir.",
+    "Kamuflajla yırtıcıdan korunur."
+  ],
+  "loc": "Himalayalar",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.5,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.6,
+      "cy": 0.55,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.6,
+      "cy": 0.4,
+      "zoom": 1.4
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "iNaturalist (Lihai Song)",
+      "author": "Lihai Song",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "iNaturalist (Aiken Lau)",
+      "author": "Aiken Lau",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "iNaturalist (Lihai Song)",
+      "author": "Lihai Song",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "quiz": {
+    "yt_title": "Bu Dağ Hayvanı Adında Koyun Geçse de Keçiye Yakın. Bildin mi?",
+    "facts": [
+      {
+        "title": "ADI YANILTIYOR",
+        "text": "Adında koyun geçse de genetik olarak keçilere daha yakın."
+      },
+      {
+        "title": "80 CM BOYNUZ",
+        "text": "Erkeklerin geriye kıvrılan boynuzları 80 santime kadar uzuyor."
+      },
+      {
+        "title": "5.500 METRE",
+        "text": "Himalayalarda deniz seviyesinden 5.500 metreye kadar yükseklerde yaşıyor."
+      }
+    ],
+    "en": {
+      "title": "This Mountain 'Sheep' Is Closer to Goats. Name It?",
+      "description": "The bharal, or blue sheep, is genetically closer to goats than to sheep. Males grow curved horns up to 80 cm long, and the species lives in the Himalayas at altitudes up to 5,500 m."
+    }
+  },
+  "caption": "Adında koyun geçse de genetik olarak keçilere daha yakın olan bharal, yani mavi koyun, Himalayaların 5.500 metreye varan yüksekliklerinde yaşıyor. 🐐🏔️\n\n#terrawildnature #ilginçbilgiler #bharal"
+}

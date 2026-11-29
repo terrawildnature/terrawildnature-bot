@@ -513,3 +513,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: rapor yeniden okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: üretim yapılmadı.
 - Sonra kontrol et: kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur.
+
+## 2026-11-29 (gece-2 çalıştırması)
+- Rapordan öğrenilen: Reels'te gizem kancası 1,55 (içerik 1,79) ve 10:00 saati 1,69 güçlü; gönderide balık/böcek/amfibi ve tuhaf yetenek zayıf, memeli 1,16.
+- Bugün uygulanan: Reels 7→9: imparator tamarin (memeli, benzetme: bıyık adı) ve eklektus papağanı (kuş, gizem: erkek/dişi ayrı tür sanıldı). Gönderiler 13→15: Burton ayaksız kertenkelesi (sürüngen, benzetme) ve bharal (memeli, gizem: koyun adı ama keçiye yakın). Elenenler: bambu lemuru ve ipek karıncayiyen (iNat fotoğrafları karanlık/uzak), misk geyiği (iNat'ta sadece dışkı), yeşil geniş gaga (foto kötü).
+- Sonra kontrol et: eklektus Reels'i (gizem) içerik ≥1,2 mi; tamarin (benzetme, veri az); bharal (memeli+gizem) içerik ≥1,0 mı.
