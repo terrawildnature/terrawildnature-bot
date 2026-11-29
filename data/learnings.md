@@ -508,3 +508,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9, biri `zz_` yeniden denemede).
 - Bugün uygulanan: üretim yapılmadı; kuyruk hedefi sağlandı.
 - Sonra kontrol et: `zz_20261123-01_pakarana` ve `zz_20261106-01_quokka` `*_failed/` altına düşerse içeriği incele; sağlıklı kuyruk 14/8'e inerse yenisini hazırla.
+
+## 2026-11-29 (akşam çalıştırması)
+- Rapordan öğrenilen: rapor yeniden okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: üretim yapılmadı.
+- Sonra kontrol et: kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur.
