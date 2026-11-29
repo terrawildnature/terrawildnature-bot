@@ -18,7 +18,7 @@ START = dt.date(2026, 11, 5)              # the 5 posts / 3 reels schedule start
 SCHEDULE = {
     "post": ("publish.yml", ["09:00", "12:00", "15:30", "18:00", "22:00"], 75),
     "reel": ("publish-reel.yml", ["10:30", "13:30", "20:00"], 60),
-    "short": ("youtube-shorts.yml", ["10:05", "13:05", "16:35", "19:05", "23:05"], 75),
+    # Shorts: youtube-shorts.yml runs hourly and catches up by itself (hours in youtube/data/plan.json)
 }
 
 
@@ -43,7 +43,7 @@ def has_work(kind):
     if kind == "reel":
         return any((d / "reel.json").exists() for d in (ROOT / "queue_reels").iterdir())
     import shorts
-    return bool(shorts.pick(backfill=True))
+    return bool(shorts.pick(force=True))
 
 
 def main():

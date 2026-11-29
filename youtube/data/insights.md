@@ -1,0 +1,118 @@
+# YouTube büyüme raporu — 2026-11-30 01:44 (TR)
+
+Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
+
+- Abone: **81**, toplam izlenme 92096, video 115
+- Abone değişimi: son 1 gün None, son 7 gün None (None = henüz yeterli ölçüm yok)
+
+Son 30 puanlanmış Short'un 48 saat medyanı: **866** (takılma eşiği 250).
+
+## Haftalık gidiş (48 saat medyanı)
+
+| Hafta | Short | Medyan | Toplam |
+|---|---|---|---|
+| 2026-11-16 | 4 | 496 | 1960 |
+| 2026-11-23 | 26 | 880 | 15901 |
+
+## Formatlar
+
+| Format | n | Medyan | Takılma | Durum |
+|---|---|---|---|---|
+| yakindan | 4 | 1034 | %25 | active |
+| top3 | 4 | 936 | %25 | active |
+| tahmin | 5 | 920 | %0 | active |
+| piksel | 4 | 904 | %25 | active |
+| kart | 4 | 662 | %25 | active |
+| yalan | 4 | 480 | %50 | active |
+| teaser | 1 | 52 | %100 |  |
+| ipucu | 4 | 44 | %100 | retired |
+
+## Yükleme saati (TR)
+
+| Saat | n | Medyan | Takılma | Durum |
+|---|---|---|---|---|
+| 4 | 1 | 985 | %0 |  |
+| 2 | 1 | 920 | %0 |  |
+| 21 | 5 | 886 | %40 |  |
+| 15 | 2 | 869 | %0 |  |
+| 1 | 4 | 866 | %25 |  |
+| 22 | 4 | 703 | %25 |  |
+| 20 | 11 | 315 | %45 |  |
+| 23 | 1 | 109 | %100 |  |
+| 18 | 1 | 49 | %100 |  |
+
+## Bir önceki Short'a uzaklık
+
+| Ara | n | Medyan | Takılma | Durum |
+|---|---|---|---|---|
+| >=60 dk | 18 | 866 | %44 |  |
+| <60 dk | 12 | 852 | %25 |  |
+
+## Canlı grubu
+
+| Grup | n | Medyan | Takılma | Durum |
+|---|---|---|---|---|
+| kuş | 1 | 1012 | %0 |  |
+| sürüngen | 3 | 991 | %0 |  |
+| memeli | 15 | 902 | %27 |  |
+| deniz omurgasızı | 10 | 144 | %60 |  |
+| ? | 1 | 52 | %100 |  |
+
+## Başlık tipi
+
+| Başlık | n | Medyan | Takılma | Durum |
+|---|---|---|---|---|
+| ünlem (!) | 4 | 936 | %25 |  |
+| soru (?) | 18 | 838 | %39 |  |
+| düz | 8 | 660 | %38 |  |
+
+## Plan (shorts.py bunu uyguluyor)
+
+- Yükleme saatleri: 10:05, 13:05, 16:05, 19:05, 23:05, en az 60 dk ara
+- Formatlar: tahmin (active, ağırlık 1.13), top3 (active, ağırlık 1.0), piksel (active, ağırlık 1.0), yakindan (active, ağırlık 1.0), kart (active, ağırlık 1.0), yalan (active, ağırlık 1.0)
+- Short'a çevrilmeyen canlı grupları: deniz omurgasızı
+- Kaldırılanlar: ipucu — 2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı
+
+## Az izlenenler ve olası sebep
+
+- 2026-11-22T15:14 ipucu 49 izl. — Kolları 30 Metreye Uzanıyor! Bu Canlıyı Tanıyor mu — **format ipucu zayıf (medyan 44); grup deniz omurgasızı zayıf (medyan 144); başlık uzun**
+- 2026-11-22T17:47 top3 173 izl. — Nomura Denizanası: 3 Süper Gücü Var! #shorts — **saat 20 zayıf (medyan 315); grup deniz omurgasızı zayıf (medyan 144)**
+- 2026-11-23T18:47 piksel 116 izl. — 5 cm'lik Bu Karides Deniz Yıldızını Deviriyor! Adı — **grup deniz omurgasızı zayıf (medyan 144); başlık uzun**
+- 2026-11-23T19:12 kart 421 izl. — Hayvan Kartı: Beyaz Elli Jibon #shorts — **bir önceki Short'tan 21 dk sonra yüklendi**
+- 2026-11-24T18:22 ipucu 41 izl. — Memeli Ama Yumurtluyor! Bu Hayvanı Tanıyor musun?  — **format ipucu zayıf (medyan 44); başlık uzun**
+- 2026-11-24T20:38 yakindan 109 izl. — Bu Masmavi Canlı 30 cm'ye Kadar Büyüyor! Adı Ne? # — **grup deniz omurgasızı zayıf (medyan 144); başlık uzun**
+- 2026-11-25T17:00 teaser 52 izl. — Gözleri Beyni Kadar Büyük Olan Küçük Primat: Tarsi — **saat 20 zayıf (medyan 315); başlık uzun**
+- 2026-11-25T17:41 yalan 83 izl. — Velella Hakkında 3 Bilgi: Hangisi Yalan? #shorts — **format yalan zayıf (medyan 480); saat 20 zayıf (medyan 315); grup deniz omurgasızı zayıf (medyan 144); bir önceki Short'tan 41 dk sonra yüklendi**
+- 2026-11-25T17:44 tahmin 315 izl. — 10 cm'lik Kırmızı Kalemleri Var! Bu Canlı Ne? #sho — **saat 20 zayıf (medyan 315); grup deniz omurgasızı zayıf (medyan 144); bir önceki Short'tan 3 dk sonra yüklendi**
+- 2026-11-25T17:57 ipucu 5 izl. — Bu Küçük Antilop Kayalarda Eşiyle Düet Yapıyor #sh — **format ipucu zayıf (medyan 44); saat 20 zayıf (medyan 315); bir önceki Short'tan 13 dk sonra yüklendi**
+- 2026-11-26T17:43 yalan 101 izl. — Kırmızı Muntjak Hakkında 3 Bilgi: Hangisi Yalan? # — **format yalan zayıf (medyan 480); saat 20 zayıf (medyan 315); bir önceki Short'tan 18 dk sonra yüklendi; başlık uzun**
+- 2026-11-26T22:31 ipucu 47 izl. — Bu Karides Dans Ederek Müşteri Çağırıyor. Adı Ne?  — **format ipucu zayıf (medyan 44); grup deniz omurgasızı zayıf (medyan 144); başlık uzun**
+- 2026-11-27T19:27 kart 240 izl. — Hayvan Kartı: Sunda Kolugosu #shorts — **belirgin bir dış sebep yok: içerik/kapak/ilk saniyeler zayıf (kurguya bak)**
+
+## En iyiler (ne ortak? kurgu, başlık, canlı)
+
+- 1067 izl. — yakindan — 20:00 — memeli — Bu Zebra Yabani Atların En Büyüğü. Adını Biliyor musun? #sho
+- 1057 izl. — yakindan — 21:00 — memeli — 600 Metreye Dalıp 1 Saat Kalıyor! Bu Hayvan Ne? #shorts
+- 1019 izl. — piksel — 20:00 — memeli — Bu Hayvan Pembe Salgı Çıkarıyor. Adını Biliyor musun? #short
+- 1012 izl. — yakindan — 20:00 — kuş — Bu Güvercinin Başında Dantel Gibi Bir Taç Var #shorts
+- 1006 izl. — top3 — 20:00 — sürüngen — Gergedan İguanası: 3 Süper Gücü Var! #shorts
+- 991 izl. — tahmin — 22:00 — sürüngen — Bu Deniz Yılanı Evine Geri Dönmeyi Biliyor. Adı Ne? #shorts
+- 985 izl. — tahmin — 4:00 — memeli — Kapısını Eşyalarla Kapatan Kemirgen! Bu Hayvan Ne? #shorts
+- 985 izl. — top3 — 22:00 — sürüngen — Zırhlı Kertenkele: 3 Süper Gücü Var! #shorts
+
+## Belgeseller
+
+| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Başlık |
+|---|---|---|---|---|---|
+| 2026-11-02 | 27 | 993 |  | 30 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
+| 2026-11-07 | 22 | 398 |  | 29 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
+| 2026-11-11 | 18 | 115 |  | 30 | Dünyanın En Hızlı Hayvanı Bir Çita Değil [LMAcVytcGq4] |
+| 2026-11-14 | 15 | 314 |  | 28 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
+| 2026-11-18 | 11 | 133 |  | 29 | Dünyanın En Küçük ve En Büyük Hayvanları Yan Yana [CZusJmHKDco] |
+| 2026-11-21 | 8 | 235 |  | 29 | En Soğuktan En Sıcağa: Uç Sıcaklıklarda Yaşayan Hayvanlar [IzTJpvAgPt8] |
+| 2026-11-25 | 4 | 149 |  | 31 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-28 | 1 | 72 |  | 29 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+
+## Geçmiş kararlar
+
+- 2026-11-30 01:44 grup Short'a çevrilmiyor: deniz omurgasızı (medyan 144, genel 866)

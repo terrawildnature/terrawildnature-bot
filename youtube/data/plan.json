@@ -1,0 +1,66 @@
+{
+ "hours_tr": [
+  10,
+  13,
+  16,
+  19,
+  23
+ ],
+ "min_gap_min": 60,
+ "formats": {
+  "tahmin": {
+   "status": "active",
+   "weight": 1.13
+  },
+  "top3": {
+   "status": "active",
+   "weight": 1.0
+  },
+  "piksel": {
+   "status": "active",
+   "weight": 1.0
+  },
+  "yakindan": {
+   "status": "active",
+   "weight": 1.0
+  },
+  "kart": {
+   "status": "active",
+   "weight": 1.0
+  },
+  "yalan": {
+   "status": "active",
+   "weight": 1.0
+  },
+  "ipucu": {
+   "status": "retired",
+   "weight": 0.0,
+   "reason": "2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı"
+  },
+  "haber": {
+   "status": "banned",
+   "weight": 0.0,
+   "reason": "sahibi beğenmedi (2026-11-22)"
+  },
+  "dosya": {
+   "status": "banned",
+   "weight": 0.0,
+   "reason": "sahibi beğenmedi (2026-11-22)"
+  },
+  "sohbet": {
+   "status": "banned",
+   "weight": 0.0,
+   "reason": "sahibi beğenmedi (2026-11-22)"
+  }
+ },
+ "history": [
+  "2026-11-30 01:44 grup Short'a çevrilmiyor: deniz omurgasızı (medyan 144, genel 866)",
+  "2026-11-30 01:50 belgesel tanıtım Short'ları durduruldu: 7 tanıtımın medyanı 87 (quiz Short medyanı 866); kota quiz Short'lara gidiyor"
+ ],
+ "updated": "2026-11-30 01:44",
+ "baseline_48h": 866.5,
+ "skip_groups": [
+  "deniz omurgasızı"
+ ],
+ "teasers": false
+}

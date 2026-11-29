@@ -39,6 +39,9 @@ SHORTS_PER_DAY = 3
 def pick():
     """Documentaries with a YouTube video but no teaser: upcoming ones first (soonest), then the newest published.
     Only if today's quota still covers this teaser and the Shorts still due today."""
+    if not shorts.plan().get("teasers", True):    # paused by the growth loop: 7 teasers got 18-234 views
+        print("teasers paused in youtube/data/plan.json", file=sys.stderr)
+        return None
     now = dt.datetime.now(dt.timezone.utc)
     todo = []
     for f in DOCS.glob("*/status.json"):

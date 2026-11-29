@@ -4,9 +4,9 @@ mystery animal, countdown, reveal, 3 facts, comment/subscribe card) uploaded as 
 as many Shorts as Instagram gets posts (5 a day) about animals that differ from the Reels.
 Older Reels recipes (posted_reels/<dir>/reel.json) can still be uploaded in the old format by passing their dir.
 
-  python youtube/tools/shorts.py --pick            prints the newest Instagram post not on YouTube yet
-  python youtube/tools/shorts.py --pick --backfill also the oldest one left over (evening run)
-                                                   (--pick keeps within the daily API quota, see budget())
+  python youtube/tools/shorts.py --pick            prints the newest Instagram post not on YouTube yet, if an upload
+                                                   hour of youtube/data/plan.json is due (quota and gap kept)
+  python youtube/tools/shorts.py --pick --force    the same, ignoring the hours (manual run)
   python youtube/tools/shorts.py --spares          the next posts to try when a picked one fails to render
   python youtube/tools/shorts.py <reel_dir> --dry  prints the title/description only
   python youtube/tools/shorts.py <post_dir>        renders (quiz_short.py), uploads, writes <post_dir>/youtube.json
@@ -27,6 +27,7 @@ POSTED = ROOT / "posted_reels"
 POSTS = ROOT / "posted"
 QUIZ_SINCE = dt.datetime(2026, 11, 22, tzinfo=dt.timezone.utc)   # posts published from here on become quiz Shorts
 DOCS = ROOT / "youtube" / "docs"
+TR = dt.timezone(dt.timedelta(hours=3))
 QUOTA = 10000            # YouTube Data API units per day, reset at midnight Pacific time
 MARGIN = 600
 SHORT_COST = 1750        # videos.insert 1600 + thumbnails.set 50 + English localization 50 + processing polls
@@ -100,17 +101,57 @@ def published_at(d):
         return None
 
 
-def pick(backfill=False):
-    """Newest Instagram post not on YouTube yet, plus (backfill) the oldest one left over, as many as the quota allows."""
+def plan():
+    """youtube/data/plan.json, rewritten by yt_analyze.py from the view counts: upload hours, gap, format weights."""
+    try:
+        return json.loads((ROOT / "youtube" / "data" / "plan.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"hours_tr": [10, 13, 16, 19, 23], "min_gap_min": 60, "formats": {}}
+
+
+def last_upload():
+    """Newest Short of any kind (quiz, old Reels, documentary teaser)."""
+    times = []
+    for f in [*POSTS.glob("*/youtube.json"), *POSTED.glob("*/youtube.json"), *DOCS.glob("*/teaser.json")]:
+        try:
+            t = dt.datetime.fromisoformat(json.loads(f.read_text(encoding="utf-8"))["uploaded_at"].replace("Z", "+00:00"))
+            times.append(t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc))
+        except (OSError, ValueError, KeyError):
+            pass
+    return max(times, default=None)
+
+
+def pick(force=False):
+    """The newest Instagram post not on YouTube yet, one per run, when an upload hour of the plan has come and has no
+    Short yet. Never within min_gap_min of the previous Short: Shorts uploaded minutes after another one stayed under
+    250 views (25-26 Nov). The workflow runs hourly, so a skipped GitHub cron is caught up the next hour."""
     todo = sorted((published_at(d), d) for d in POSTS.iterdir()
                   if d.is_dir() and (d / "post.json").exists() and not (d / "youtube.json").exists()
                   and (published_at(d) or QUIZ_SINCE - dt.timedelta(1)) >= QUIZ_SINCE)
-    todo = [d for _, d in todo]
-    want = list(dict.fromkeys(todo[-1:] + (todo[:1] if backfill else [])))
-    n = max(0, budget() // SHORT_COST)
-    if len(want) > n:
-        print(f"quota: {budget()} units left today, uploading {n} of {len(want)}", file=sys.stderr)
-    return want[:n]
+    p, now = plan(), dt.datetime.now(TR)
+    skip = set(p.get("skip_groups", []))       # groups that never get views on YouTube (yt_analyze.py)
+    todo = [x for x in todo if json.loads((x[1] / "post.json").read_text(encoding="utf-8")).get("group") not in skip]
+    if not todo:
+        return []
+    due = sum(1 for h in p["hours_tr"] if now.hour >= h)
+    done = 0
+    for f in POSTS.glob("*/youtube.json"):
+        try:
+            t = dt.datetime.fromisoformat(json.loads(f.read_text(encoding="utf-8"))["uploaded_at"])
+            done += t.astimezone(TR).date() == now.date()
+        except (OSError, ValueError, KeyError):
+            pass
+    last = last_upload()
+    if last and now - last < dt.timedelta(minutes=p.get("min_gap_min", 60)):
+        print(f"last Short {int((now - last).total_seconds() // 60)} min ago, waiting", file=sys.stderr)
+        return []
+    if done >= due and not force:
+        print(f"{done} Shorts today, {due} hours due ({p['hours_tr']})", file=sys.stderr)
+        return []
+    if budget() < SHORT_COST:
+        print(f"quota: {budget()} units left today", file=sys.stderr)
+        return []
+    return [todo[-1][1]]
 
 
 def spares(k=3):
@@ -203,14 +244,19 @@ def publish(work, body, record_dir, en_spec, extra=None):
 
 
 def next_format():
-    """The ten edits take turns (owner's request, 2026-11-22): the one after the last uploaded Short's."""
+    """The format whose share of the last 20 Shorts lags its target most (plan.json weights from yt_analyze.py: winners
+    get more slots, new formats a fair trial, retired/banned ones none), never the same as the last Short."""
     import short_formats
-    done = [json.loads(f.read_text(encoding="utf-8")) for f in POSTS.glob("*/youtube.json")]
-    if not done:
-        return short_formats.FORMATS[0]
-    last = max(done, key=lambda r: r.get("uploaded_at", "")).get("format", "tahmin")
-    i = short_formats.FORMATS.index(last) if last in short_formats.FORMATS else 0
-    return short_formats.FORMATS[(i + 1) % len(short_formats.FORMATS)]
+    fm = plan().get("formats", {})
+    live = {f: fm.get(f, {}).get("weight", 1.2) for f in short_formats.FORMATS
+            if fm.get(f, {}).get("status", "trial") in ("active", "trial")}
+    done = sorted((json.loads(f.read_text(encoding="utf-8")) for f in POSTS.glob("*/youtube.json")),
+                  key=lambda r: r.get("uploaded_at", ""))
+    recent = [r.get("format", "tahmin") for r in done[-20:]]
+    last = recent[-1] if recent else None
+    total = sum(live.values()) or 1
+    options = [f for f in live if f != last] or list(live) or short_formats.FORMATS[:1]
+    return max(options, key=lambda f: live.get(f, 1) / total - recent.count(f) / max(1, len(recent)))
 
 
 def main_quiz(post_dir):
@@ -265,7 +311,7 @@ def main(reel_dir):
 
 if __name__ == "__main__":
     if sys.argv[1] == "--pick":
-        print("\n".join(d.relative_to(ROOT).as_posix() for d in pick("--backfill" in sys.argv)))
+        print("\n".join(d.relative_to(ROOT).as_posix() for d in pick("--force" in sys.argv)))
     elif sys.argv[1] == "--spares":
         print("\n".join(d.relative_to(ROOT).as_posix() for d in spares()))
     else:

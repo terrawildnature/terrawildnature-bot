@@ -1,15 +1,12 @@
 name: YouTube Shorts paylaş
 
-# Five times a day, about an hour after each Instagram post (09:00, 12:00, 15:30, 18:00, 22:00), turn the newest
-# published post into a YouTube-only "Tahmin Et" quiz Short (youtube/tools/quiz_short.py) and upload it; the last run
-# also uploads one left over (a skipped run or a quota-short documentary day). Runs only while YT_AUTO_UPLOAD=true.
+# Hourly check; a Short goes up when an upload hour of youtube/data/plan.json has come (yt_analyze.py moves the hours
+# toward the ones that get views), at least min_gap_min after the previous Short, one per run. The newest published
+# Instagram post becomes a YouTube-only Short in the format plan.json favours (short_formats.py / quiz_short.py).
+# A missed hour is caught up the next hour. Runs only while YT_AUTO_UPLOAD=true. Manual run: uploads one now.
 on:
   schedule:
-    - cron: "5 7 * * *"     # 10:05 Turkey
-    - cron: "5 10 * * *"    # 13:05 Turkey
-    - cron: "35 13 * * *"   # 16:35 Turkey
-    - cron: "5 16 * * *"    # 19:05 Turkey
-    - cron: "5 20 * * *"    # 23:05 Turkey (+ backfill)
+    - cron: "5 * * * *"
   workflow_dispatch: {}
 
 concurrency:
@@ -32,7 +29,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Pick
+        id: pick
+        run: |
+          FORCE=""; [ "${{ github.event_name }}" = "workflow_dispatch" ] && FORCE="--force"
+          PICKED=$(python youtube/tools/shorts.py --pick $FORCE)
+          echo "picked=$(echo $PICKED)" >> "$GITHUB_OUTPUT"
+          echo "${PICKED:-nothing due}"
       - name: Install tools
+        if: ${{ steps.pick.outputs.picked != '' }}
         run: |
           pip install -q pillow numpy edge-tts
           if ! command -v ffmpeg >/dev/null; then
@@ -44,15 +49,14 @@ jobs:
             echo "/tmp/ffmpeg/bin" >> "$GITHUB_PATH"
           fi
       - name: Render and upload
+        if: ${{ steps.pick.outputs.picked != '' }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           FAIL=0
-          BACKFILL=""
-          case "${{ github.event.schedule }}" in "5 20 * * *"|"") BACKFILL="--backfill" ;; esac
-          PICKED=$(python youtube/tools/shorts.py --pick $BACKFILL)
+          PICKED="${{ steps.pick.outputs.picked }}"
           SPARES=$(python youtube/tools/shorts.py --spares)
           N=$(echo "$PICKED" | grep -c . || true)
           OK=0
@@ -63,7 +67,7 @@ jobs:
           done
           exit $FAIL
       - name: Commit
-        if: ${{ always() }}
+        if: ${{ always() && steps.pick.outputs.picked != '' }}
         run: |
           git config user.name "terrawildnature-bot"
           git config user.email "terrawildnature-bot@users.noreply.github.com"

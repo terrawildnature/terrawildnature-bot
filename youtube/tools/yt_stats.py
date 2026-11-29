@@ -1,0 +1,126 @@
+"""YouTube measurements for the growth loop (owner, 2026-11-30: "every day more views and subscribers; find out why a
+video is watched less and change the format until one works").
+
+Every run appends one snapshot of every video's views/likes/comments to youtube/data/snapshots.csv and the channel
+totals to youtube/data/channel.csv, and rewrites youtube/data/videos.json: what each video is (Short format, teaser,
+documentary), when it went up (Turkey time), its title and the post data behind it. yt_analyze.py reads these.
+
+  python youtube/tools/yt_stats.py
+Needs env YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (GitHub secrets).
+"""
+import csv
+import datetime as dt
+import json
+import re
+import sys
+import urllib.parse
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from yt_upload import access_token, request  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[2]
+DATA = ROOT / "youtube" / "data"
+TR = dt.timezone(dt.timedelta(hours=3))
+
+
+def api(path, tok, **params):
+    url = "https://www.googleapis.com/youtube/v3/" + path + "?" + urllib.parse.urlencode(params)
+    return json.load(request(url, tok, method="GET"))
+
+
+def seconds(d):
+    m = re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d)
+    h, mi, s = (int(x or 0) for x in m.groups())
+    return h * 3600 + mi * 60 + s
+
+
+def load(f):
+    try:
+        return json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def known():
+    """video id -> what the repo knows about it (kind, format, post data, upload time)."""
+    out = {}
+    for f in ROOT.glob("posted/*/youtube.json"):
+        j, post = load(f), load(f.parent / "post.json")
+        out[j.get("video_id")] = {"kind": "short", "format": j.get("format", "tahmin"), "music": j.get("music"),
+                                  "source": f.parent.name, "group": post.get("group"),
+                                  "hook_style": post.get("hook_style"), "uploaded_at": j.get("uploaded_at")}
+    for f in ROOT.glob("posted_reels/*/youtube.json"):
+        j, reel = load(f), load(f.parent / "reel.json")
+        out[j.get("video_id")] = {"kind": "short", "format": "reels", "source": f.parent.name,
+                                  "group": reel.get("group"), "hook_style": reel.get("hook_style"),
+                                  "uploaded_at": j.get("uploaded_at")}
+    for f in ROOT.glob("youtube/docs/*/status.json"):
+        j, meta = load(f), load(f.parent / "meta.json")
+        out[j.get("video_id")] = {"kind": "doc", "format": meta.get("format") or meta.get("journey", {}).get("mode")
+                                  or "doc", "source": f.parent.name, "uploaded_at": j.get("uploaded_at")}
+    for f in ROOT.glob("youtube/docs/*/teaser.json"):
+        j = load(f)
+        out[j.get("video_id")] = {"kind": "short", "format": "teaser", "source": f.parent.name,
+                                  "uploaded_at": j.get("uploaded_at")}
+    out.pop(None, None)
+    return out
+
+
+def main():
+    tok = access_token()
+    ch = api("channels", tok, part="statistics,contentDetails", mine="true")["items"][0]
+    uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, page = [], None
+    while True:
+        p = {"part": "contentDetails", "playlistId": uploads, "maxResults": 50, **({"pageToken": page} if page else {})}
+        r = api("playlistItems", tok, **p)
+        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        if not (page := r.get("nextPageToken")):
+            break
+    ids = list(dict.fromkeys(ids))
+    items = []
+    for i in range(0, len(ids), 50):
+        items += api("videos", tok, part="snippet,statistics,contentDetails,status", id=",".join(ids[i:i + 50]))["items"]
+
+    now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+    DATA.mkdir(parents=True, exist_ok=True)
+    meta, videos = known(), {}
+    for v in items:
+        st, sn = v["status"], v["snippet"]
+        public = st["privacyStatus"] == "public"
+        at = sn["publishedAt"] if public or not st.get("publishAt") else st["publishAt"]
+        sec = seconds(v["contentDetails"]["duration"])
+        k = meta.get(v["id"], {})
+        local = dt.datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(TR)
+        videos[v["id"]] = {"title": sn["title"], "public": public, "published_at": at, "hour_tr": local.hour,
+                           "weekday": local.weekday(), "sec": sec,
+                           "kind": k.get("kind") or ("doc" if sec > 180 else "short"), "format": k.get("format"),
+                           **{x: k[x] for x in ("source", "group", "hook_style", "music") if k.get(x)},
+                           "views": int(v["statistics"].get("viewCount", 0)),
+                           "likes": int(v["statistics"].get("likeCount", 0)),
+                           "comments": int(v["statistics"].get("commentCount", 0))}
+    (DATA / "videos.json").write_text(json.dumps(videos, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    snap = DATA / "snapshots.csv"
+    new = not snap.exists()
+    with open(snap, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["t", "video_id", "views", "likes", "comments"])
+        for vid, v in videos.items():
+            if v["public"]:
+                w.writerow([now.isoformat(), vid, v["views"], v["likes"], v["comments"]])
+    chf = DATA / "channel.csv"
+    new = not chf.exists()
+    with open(chf, "a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["t", "subscribers", "views", "videos"])
+        s = ch["statistics"]
+        w.writerow([now.isoformat(), s["subscriberCount"], s["viewCount"], s["videoCount"]])
+    print(f"{len(videos)} videos, {ch['statistics']['subscriberCount']} subscribers, {ch['statistics']['viewCount']} views")
+
+
+if __name__ == "__main__":
+    main()

@@ -45,6 +45,7 @@ görsel sistemi de farklı olmalı: sayaç, geri sayım, tablo, harita, turnuva,
   - **Yerin altında yaşayan hayvanlar:** topraktan mağaraların ve madenlerin derinliklerine (derinlik, `down`)
   - **Yağmur ormanının hayvanları:** orman tabanından ağaçların tepesine, her katta yaşayan canlılar (yükseklik, `up`)
   - **En soğuktan en sıcağa:** donan kurbağalardan kaynayan sulardaki canlılara (sıcaklık, `up`)
+- **Veriye bak (sahibinin hedefi: her gün daha çok izlenme ve abone):** konu seçmeden önce `youtube/data/insights.md` "Belgeseller" tablosunu ve `youtube/data/learnings.md`'yi oku. En çok izlenen belgesellerin konu/başlık tipine yakın, az izlenenlerinkinden uzak konu seç; learnings'te belgesel için yazılmış kurala (uzunluk, açılış, başlık) uy.
 - **Fotoğraf kontrolü önce:** Konuyu kesinleştirmeden önce her aday canlı için uygun fotoğraf olup olmadığına bak (bölüm 4). En az 22 canlının iyi fotoğrafı yoksa başka konu seç.
 
 ## 2. Senaryo (`script.json`)

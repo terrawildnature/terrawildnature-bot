@@ -32,7 +32,8 @@ from quiz_short import (W, H, FPS, YELLOW, RED, WHITE, BLACK, ANTON, ROBOTO, SAF
 
 # rotation order: guessing edits alternate with edits that name the animal up front. haber, dosya and sohbet were
 # taken out of the rotation by the owner (2026-11-22); their code stays for a --format run.
-FORMATS = ["tahmin", "ipucu", "top3", "piksel", "yakindan", "kart", "yalan"]
+FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan"]   # every format that can be picked; plan.json
+# (yt_analyze.py) decides how often. ipucu left on 2026-11-30: 4 of its 5 Shorts stayed under 50 views
 GUESS = {"tahmin", "ipucu", "piksel", "yakindan", "dosya"}
 GREEN, GOLD, NAVY = (40, 200, 110), (212, 175, 55), (14, 40, 100)
 MALE = "tr-TR-AhmetNeural"

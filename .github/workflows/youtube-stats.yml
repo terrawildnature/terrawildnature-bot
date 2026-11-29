@@ -1,0 +1,42 @@
+name: YouTube ölçüm ve plan
+
+# Every 6 hours: measure every video (yt_stats.py), apply the growth routine's title/thumbnail changes and keep the
+# documentary playlist (yt_refresh.py), then re-score formats and upload hours (yt_analyze.py -> plan.json, insights.md).
+on:
+  schedule:
+    - cron: "40 */6 * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: youtube-stats
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Measure, apply, analyze
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          pip install -q pillow
+          python youtube/tools/yt_stats.py
+          python youtube/tools/yt_refresh.py || echo "::warning::yt_refresh failed"
+          python youtube/tools/yt_analyze.py
+      - name: Commit
+        run: |
+          git config user.name "terrawildnature-bot"
+          git config user.email "terrawildnature-bot@users.noreply.github.com"
+          git add youtube/data
+          git commit -q -m "YouTube ölçüm ve plan güncellendi" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
