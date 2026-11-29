@@ -1,0 +1,108 @@
+{
+  "name": "kırmızı kuyruklu agouti",
+  "group": "memeli",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [
+      [
+        "BU KEMİRGEN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "BRAZİL FINDIĞINI",
+        "R"
+      ]
+    ],
+    [
+      [
+        "ALETSİZ AÇIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "KIRMIZI KUYRUKLU AGOUTİ",
+  "card_top": [
+    "Agutiler, ara papağanlarıyla",
+    "birlikte aletsiz Brazil fındığı açar."
+  ],
+  "card_bottom": [
+    "Güçlü çeneleri ve son derece",
+    "keskin dişleri sert kabukları",
+    "kırmaya yetiyor."
+  ],
+  "right": [
+    "Güney Amerika ormanlarında",
+    "yaşar; 3-6 kg gelir.",
+    "Tohum, meyve, kök yer.",
+    "Tohum yayarak ormanın",
+    "yenilenmesine yardım eder."
+  ],
+  "loc": "Güney Amerika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.35,
+      "cy": 0.55,
+      "zoom": 1.4
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.35,
+      "cy": 0.6,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.65,
+      "cy": 0.6,
+      "zoom": 1.6
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "iNaturalist photo",
+      "author": "Ricardo Mitidieri",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "iNaturalist photo",
+      "author": "Ricardo Mitidieri",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "iNaturalist photo",
+      "author": "Ricardo Mitidieri",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Güney Amerika ormanlarının kırmızı kuyruklu agoutisi, son derece keskin dişleri sayesinde Brazil fındığını aletsiz açabilen az sayıdaki hayvandan biri. 🌰🐾\n\n#terrawildnature #ilginçbilgiler #agouti",
+  "quiz": {
+    "yt_title": "Bu Kemirgen Aletsiz Brazil Fındığı Açabiliyor. Bilir misin?",
+    "facts": [
+      {
+        "title": "ALETSİZ KIRIYOR",
+        "text": "Keskin dişleriyle Brazil fındığını aletsiz açabilen az sayıda hayvandan biri."
+      },
+      {
+        "title": "TOHUM YAYICI",
+        "text": "Yediği tohumları etrafa yayarak ormanın yenilenmesine yardım ediyor."
+      },
+      {
+        "title": "3-6 KİLO",
+        "text": "Ağırlığı yaklaşık üç ila altı kilo arasında değişiyor."
+      }
+    ],
+    "en": {
+      "title": "This Rodent Cracks Brazil Nuts Without Tools",
+      "description": "The red-rumped agouti is one of the few animals that can open Brazil nuts without tools, thanks to its strength and exceptionally sharp teeth. It weighs about 3 to 6 kg and disperses seeds. This is the agouti."
+    }
+  }
+}

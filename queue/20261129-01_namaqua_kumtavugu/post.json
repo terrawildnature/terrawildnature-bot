@@ -1,0 +1,112 @@
+{
+  "name": "namaqua kumtavuğu",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU KUŞ KARNINDA",
+        "W"
+      ]
+    ],
+    [
+      [
+        "25 ML SU",
+        "R"
+      ],
+      [
+        " TAŞIYOR",
+        "W"
+      ]
+    ],
+    [
+      [
+        "YAVRULARI İÇİN",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "NAMAQUA KUMTAVUĞU",
+  "card_top": [
+    "Karın tüyleri suyu emip",
+    "tutacak şekilde özelleşmiş."
+  ],
+  "card_bottom": [
+    "Erkek yaklaşık 25 ml suyu",
+    "tüylerinde taşıyabilir; bu",
+    "vücut kütlesinin %15'i kadar."
+  ],
+  "right": [
+    "Namibya, Botsvana ve",
+    "Angola'nın çöllerinde yaşar.",
+    "Tohum ve biraz çakıl yer.",
+    "Yavrular suyu doğrudan",
+    "babanın tüylerinden içer."
+  ],
+  "loc": "Güney Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.75,
+      "cy": 0.3,
+      "zoom": 1.4
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.4,
+      "cy": 0.45,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.5
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "iNaturalist photo",
+      "author": "Nogga_Eugene",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "iNaturalist photo",
+      "author": "Nogga_Eugene",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "iNaturalist photo",
+      "author": "Nogga_Eugene",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Güney Afrika çöllerinin namaqua kumtavuğu, erkeğin karın tüylerinde yaklaşık 25 ml su taşıyıp kilometrelerce uzaktaki yavrularına içiriyor. 💧🐦\n\n#terrawildnature #ilginçbilgiler #kumtavuğu",
+  "quiz": {
+    "yt_title": "Bu Kuş Yavruları İçin Tüylerinde Su Taşıyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "TÜYLERDE SU TAŞIYOR",
+        "text": "Karın tüyleri suyu emip tutacak şekilde özelleşmiş durumda."
+      },
+      {
+        "title": "KÜTLESİNİN %15'İ",
+        "text": "Bir erkek, vücut kütlesinin yaklaşık yüzde on beşi kadar su taşıyabiliyor."
+      },
+      {
+        "title": "ÇÖL SAKİNİ",
+        "text": "Namibya'dan Angola'ya uzanan kurak çöllerde yaşıyor ve tohumla besleniyor."
+      }
+    ],
+    "en": {
+      "title": "This Bird Carries Water in Its Belly Feathers",
+      "description": "The Namaqua sandgrouse has belly feathers specially adapted to absorb water. A male can carry about 25 ml, roughly 15% of its body mass, back to the chicks, which drink straight from his feathers. It lives in the deserts of Namibia, Botswana and Angola. This is the Namaqua sandgrouse."
+    }
+  }
+}

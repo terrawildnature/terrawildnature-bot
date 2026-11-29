@@ -498,3 +498,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: memeli gönderi 1,18 güçlü; balık/böcek/amfibi ve tuhaf yetenek kancası (gönderi 0,70) zayıf; Reels'te 10:00 saati 1,71, gizem içerik 1,94, süperlatif zayıf.
 - Bugün uygulanan: Reels 7→9: ovalık vizkaça (memeli, sayı: 9 kilo) ve büyük bilbi (memeli, sayı: 12-14 gün gebelik). Gönderiler 12→15: dev potu (kuş, benzetme), yumurta yiyen yılan (sürüngen, tuhaf yetenek, keşif), benekli kuskus (memeli, benzetme: yılan gibi gözbebeği). Elenenler: Pireneler desmanı (Commons'ta sadece doldurulmuş hayvan fotoğrafı), şinşilla (iNat'ta bitki, Commons'ta evcil/kafe).
 - Sonra kontrol et: yumurta yiyen yılan (sürüngen+tuhaf yetenek) içerik ≥1,0 mı; vizkaça/bilbi Reels'lerinde sayı kancası ve izlenme süresi; kuskus (memeli+benzetme).
+
+## 2026-11-29 (gece çalıştırması)
+- Rapordan öğrenilen: memeli gönderi 1,18 güçlü; balık/böcek/amfibi ve tuhaf yetenek kancası (gönderi 0,70) zayıf; Reels'te 10:00 saati 1,71, gizem içerik 1,94, sayı 1,09.
+- Bugün uygulanan: Reels 8→9: panter bukalemun (sürüngen, sayı: yumurta 240 günde çatlıyor, CC0). Gönderiler 13→15: namaqua kumtavuğu (kuş, sayı: 25 ml su, tüyde taşıma) ve kırmızı kuyruklu agouti (memeli, tuhaf yetenek keşif: Brazil fındığını aletsiz açıyor). Elenenler: iNat'ta elle tutulan/etiketli/uzak fotoğraflar değiştirildi.
+- Sonra kontrol et: kumtavuğu (kuş+sayı) ve agouti (memeli+tuhaf yetenek) içerik ≥1,0 mı; panter bukalemun Reels izlenme süresi.

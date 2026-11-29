@@ -480,3 +480,5 @@ dev potu | Nyctibius grandis
 yumurta yiyen yılan | Dasypeltis scabra
 benekli kuskus | Spilocuscus maculatus
 panter bukalemun (Reels) | Furcifer pardalis
+namaqua kumtavuğu | Pterocles namaqua
+kırmızı kuyruklu agouti | Dasyprocta leporina
