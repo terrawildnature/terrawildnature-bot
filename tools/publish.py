@@ -54,6 +54,15 @@ def wait_ready(container_id):
     sys.exit(f"container {container_id} not ready after 5 minutes")
 
 
+def already_published(caption):
+    """Media id of a recent post with this exact caption: a second run that started from an older checkout
+    (watchdog dispatch + late cron, 16-29 Nov) must not post the same thing twice."""
+    for m in call("GET", "me/media", fields="id,caption", limit="15").get("data", []):
+        if (m.get("caption") or "").strip() == caption.strip():
+            return m["id"]
+    return None
+
+
 def publish_reel(me, reel_dir):
     """Publish a Reel. Instagram fetches the video from VIDEO_URL (a temporary public copy,
     see publish-reel.yml) and the custom cover from cover.jpg in the repo."""
@@ -61,27 +70,31 @@ def publish_reel(me, reel_dir):
     spec = json.loads((reel_dir / "reel.json").read_text(encoding="utf-8"))
     base = os.environ["RAW_BASE"].rstrip("/")
     cover_url = f"{base}/{reel_dir.relative_to(ROOT).as_posix()}/cover.jpg"
-    c = call("POST", f"{me['user_id']}/media", media_type="REELS", video_url=os.environ["VIDEO_URL"],
-             caption=spec["caption"], cover_url=cover_url,
-             share_to_feed="false", is_ai_generated="true")  # Reels tab only, not the profile grid
-    for _ in range(60):   # video processing can take several minutes
-        st = call("GET", c["id"], fields="status_code,status").get("status_code")
-        if st == "FINISHED":
-            break
-        if st in ("ERROR", "EXPIRED"):
-            sys.exit(f"reel container {c['id']} status {st}: {call('GET', c['id'], fields='status')}")
-        time.sleep(15)
+    if dup := already_published(spec["caption"]):
+        print(f"already on Instagram as {dup}, not posting again")
+        pub = {"id": dup}
     else:
-        sys.exit("reel not processed after 15 minutes")
-    pub = call("POST", f"{me['user_id']}/media_publish", creation_id=c["id"])
-    print(f"published reel media id {pub['id']}")
+        c = call("POST", f"{me['user_id']}/media", media_type="REELS", video_url=os.environ["VIDEO_URL"],
+                 caption=spec["caption"], cover_url=cover_url,
+                 share_to_feed="false", is_ai_generated="true")  # Reels tab only, not the profile grid
+        for _ in range(60):   # video processing can take several minutes
+            st = call("GET", c["id"], fields="status_code,status").get("status_code")
+            if st == "FINISHED":
+                break
+            if st in ("ERROR", "EXPIRED"):
+                sys.exit(f"reel container {c['id']} status {st}: {call('GET', c['id'], fields='status')}")
+            time.sleep(15)
+        else:
+            sys.exit("reel not processed after 15 minutes")
+        pub = call("POST", f"{me['user_id']}/media_publish", creation_id=c["id"])
+        print(f"published reel media id {pub['id']}")
+        threads.safe(threads.post_video, os.environ["VIDEO_URL"], spec["caption"])
     try:   # video length, for the analysis (does length change watch time / reach?)
         duration_s = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of",
                                                   "default=nw=1:nk=1", str(reel_dir / "reel.mp4")],
                                                  capture_output=True, text=True).stdout.strip()), 1)
     except Exception:
         duration_s = None
-    threads.safe(threads.post_video, os.environ["VIDEO_URL"], spec["caption"])
     dest = ROOT / "posted_reels" / reel_dir.name
     dest.parent.mkdir(exist_ok=True)
     shutil.move(str(reel_dir), str(dest))
@@ -181,19 +194,22 @@ def main():
     post = json.loads((post_dir / "post.json").read_text(encoding="utf-8"))
     base = os.environ["RAW_BASE"].rstrip("/") + f"/queue/{urllib.parse.quote(post_dir.name)}"
     print(f"publishing {post_dir.name} as @{me['username']}")
-
-    children = []
-    for name in ("a.jpg", "b.jpg"):
-        c = call("POST", f"{me['user_id']}/media", image_url=f"{base}/{name}", is_carousel_item="true")
-        children.append(c["id"])
-    for c in children:
-        wait_ready(c)
-    carousel = call("POST", f"{me['user_id']}/media", media_type="CAROUSEL",
-                    children=",".join(children), caption=post["caption"], is_ai_generated="true")
-    wait_ready(carousel["id"])
-    pub = call("POST", f"{me['user_id']}/media_publish", creation_id=carousel["id"])
-    print(f"published media id {pub['id']}")
-    threads.safe(threads.post_images, [f"{base}/a.jpg", f"{base}/b.jpg"], post["caption"])
+    if dup := already_published(post["caption"]):
+        print(f"already on Instagram as {dup}, not posting again")
+        pub = {"id": dup}
+    else:
+        children = []
+        for name in ("a.jpg", "b.jpg"):
+            c = call("POST", f"{me['user_id']}/media", image_url=f"{base}/{name}", is_carousel_item="true")
+            children.append(c["id"])
+        for c in children:
+            wait_ready(c)
+        carousel = call("POST", f"{me['user_id']}/media", media_type="CAROUSEL",
+                        children=",".join(children), caption=post["caption"], is_ai_generated="true")
+        wait_ready(carousel["id"])
+        pub = call("POST", f"{me['user_id']}/media_publish", creation_id=carousel["id"])
+        print(f"published media id {pub['id']}")
+        threads.safe(threads.post_images, [f"{base}/a.jpg", f"{base}/b.jpg"], post["caption"])
 
     dest = ROOT / "posted" / post_dir.name
     shutil.move(str(post_dir), str(dest))

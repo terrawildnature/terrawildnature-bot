@@ -26,6 +26,9 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # branch head when the job starts, not when it was queued: a
+                                        # run waiting behind another must see what that one posted
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
