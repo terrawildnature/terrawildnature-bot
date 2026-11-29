@@ -503,3 +503,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: memeli gönderi 1,18 güçlü; balık/böcek/amfibi ve tuhaf yetenek kancası (gönderi 0,70) zayıf; Reels'te 10:00 saati 1,71, gizem içerik 1,94, sayı 1,09.
 - Bugün uygulanan: Reels 8→9: panter bukalemun (sürüngen, sayı: yumurta 240 günde çatlıyor, CC0). Gönderiler 13→15: namaqua kumtavuğu (kuş, sayı: 25 ml su, tüyde taşıma) ve kırmızı kuyruklu agouti (memeli, tuhaf yetenek keşif: Brazil fındığını aletsiz açıyor). Elenenler: iNat'ta elle tutulan/etiketli/uzak fotoğraflar değiştirildi.
 - Sonra kontrol et: kumtavuğu (kuş+sayı) ve agouti (memeli+tuhaf yetenek) içerik ≥1,0 mı; panter bukalemun Reels izlenme süresi.
+
+## 2026-11-29 (sabah/öğle çalıştırması)
+- Rapordan öğrenilen: yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9, biri `zz_` yeniden denemede).
+- Bugün uygulanan: üretim yapılmadı; kuyruk hedefi sağlandı.
+- Sonra kontrol et: `zz_20261123-01_pakarana` ve `zz_20261106-01_quokka` `*_failed/` altına düşerse içeriği incele; sağlıklı kuyruk 14/8'e inerse yenisini hazırla.
