@@ -52,9 +52,14 @@ jobs:
           FAIL=0
           BACKFILL=""
           case "${{ github.event.schedule }}" in "5 20 * * *"|"") BACKFILL="--backfill" ;; esac
-          for d in $(python youtube/tools/shorts.py --pick $BACKFILL); do
+          PICKED=$(python youtube/tools/shorts.py --pick $BACKFILL)
+          SPARES=$(python youtube/tools/shorts.py --spares)
+          N=$(echo "$PICKED" | grep -c . || true)
+          OK=0
+          for d in $PICKED $SPARES; do   # a post that fails is replaced by the next one, so one bad post never blocks the rest
+            [ "$OK" -ge "$N" ] && break
             echo "== $d"
-            python youtube/tools/shorts.py "$d" || FAIL=1
+            if python youtube/tools/shorts.py "$d"; then OK=$((OK+1)); else FAIL=1; fi
           done
           exit $FAIL
       - name: Commit

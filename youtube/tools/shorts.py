@@ -7,6 +7,7 @@ Older Reels recipes (posted_reels/<dir>/reel.json) can still be uploaded in the 
   python youtube/tools/shorts.py --pick            prints the newest Instagram post not on YouTube yet
   python youtube/tools/shorts.py --pick --backfill also the oldest one left over (evening run)
                                                    (--pick keeps within the daily API quota, see budget())
+  python youtube/tools/shorts.py --spares          the next posts to try when a picked one fails to render
   python youtube/tools/shorts.py <reel_dir> --dry  prints the title/description only
   python youtube/tools/shorts.py <post_dir>        renders (quiz_short.py), uploads, writes <post_dir>/youtube.json
   python youtube/tools/shorts.py <reel_dir>        old format: renders reel.py with the Reels cover
@@ -110,6 +111,16 @@ def pick(backfill=False):
     if len(want) > n:
         print(f"quota: {budget()} units left today, uploading {n} of {len(want)}", file=sys.stderr)
     return want[:n]
+
+
+def spares(k=3):
+    """Newest leftover posts after the picked ones: a post that cannot be rendered (e.g. its photos cannot be
+    downloaded) must not block every later Short (29-30 Nov, 20261127-01_ciru)."""
+    todo = sorted((published_at(d), d) for d in POSTS.iterdir()
+                  if d.is_dir() and (d / "post.json").exists() and not (d / "youtube.json").exists()
+                  and (published_at(d) or QUIZ_SINCE - dt.timedelta(1)) >= QUIZ_SINCE)
+    picked = set(pick(True))
+    return [d for _, d in reversed(todo) if d not in picked][:k]
 
 
 def with_cover(work, sec=0.5):
@@ -255,5 +266,7 @@ def main(reel_dir):
 if __name__ == "__main__":
     if sys.argv[1] == "--pick":
         print("\n".join(d.relative_to(ROOT).as_posix() for d in pick("--backfill" in sys.argv)))
+    elif sys.argv[1] == "--spares":
+        print("\n".join(d.relative_to(ROOT).as_posix() for d in spares()))
     else:
         main(Path(sys.argv[1]).resolve())

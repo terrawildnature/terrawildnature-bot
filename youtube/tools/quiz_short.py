@@ -360,7 +360,7 @@ def from_post(post_dir, work, recent_music=()):
 
     def fetch(src, out):
         """Commons "File:..." title, a direct URL, or "iNaturalist <photo id>" (how most posts credit iNat)."""
-        if src and (m := re.fullmatch(r"iNaturalist (\d+)", src.strip())):
+        if src and (m := re.fullmatch(r"iNaturalist (?:photo )?(\d+)", src.strip())):
             base = f"https://inaturalist-open-data.s3.amazonaws.com/photos/{m[1]}/original."
             return any(commons.fetch(base + ext, out) for ext in ("jpg", "jpeg", "png", "JPG"))
         if src and (src.startswith("http") or src.startswith("File:")):

@@ -5,6 +5,7 @@ Reads <post_dir>/post.json, writes <post_dir>/a.jpg (cover) and <post_dir>/b.jpg
 Fails with a clear message if any text overflows its box.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -208,6 +209,10 @@ def render_info(post, out):
 def render(post_dir):
     post_dir = Path(post_dir)
     post = json.loads((post_dir / "post.json").read_text(encoding="utf-8"))
+    for c in post.get("credits", []):   # the YouTube Short re-downloads the photos from here after the post is published
+        t = (c.get("title") or "").strip()
+        check(t.startswith(("File:", "http")) or re.fullmatch(r"iNaturalist \d+", t),
+              f"credits title must be 'File:...', the photo URL or 'iNaturalist <photo id>', not {t!r}")
     for k in ("cover", "top", "inner"):
         p = Path(post["photos"][k]["file"])
         if not p.is_absolute():
