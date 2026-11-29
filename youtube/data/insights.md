@@ -1,4 +1,4 @@
-# YouTube büyüme raporu — 2026-11-30 01:44 (TR)
+# YouTube büyüme raporu — 2026-11-30 01:46 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
@@ -111,8 +111,9 @@ Son 30 puanlanmış Short'un 48 saat medyanı: **866** (takılma eşiği 250).
 | 2026-11-18 | 11 | 133 |  | 29 | Dünyanın En Küçük ve En Büyük Hayvanları Yan Yana [CZusJmHKDco] |
 | 2026-11-21 | 8 | 235 |  | 29 | En Soğuktan En Sıcağa: Uç Sıcaklıklarda Yaşayan Hayvanlar [IzTJpvAgPt8] |
 | 2026-11-25 | 4 | 149 |  | 31 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 1 | 72 |  | 29 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-11-28 | 1 | 76 |  | 29 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 
 ## Geçmiş kararlar
 
 - 2026-11-30 01:44 grup Short'a çevrilmiyor: deniz omurgasızı (medyan 144, genel 866)
+- 2026-11-30 01:50 belgesel tanıtım Short'ları durduruldu: 7 tanıtımın medyanı 87 (quiz Short medyanı 866); kota quiz Short'lara gidiyor

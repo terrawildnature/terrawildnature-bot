@@ -7,7 +7,11 @@
   "weekday": 0,
   "sec": 32,
   "kind": "short",
-  "format": null,
+  "format": "tahmin",
+  "source": "20261127-03_misir_dikenkuyrugu",
+  "group": "sürüngen",
+  "hook_style": "gizem",
+  "music": "assets/music/Frozen_Star.mp3",
   "views": 0,
   "likes": 0,
   "comments": 0
@@ -25,7 +29,7 @@
   "group": "memeli",
   "hook_style": "benzetme",
   "music": "assets/music/Comfortable_Mystery_2.mp3",
-  "views": 5,
+  "views": 6,
   "likes": 0,
   "comments": 0
  },
@@ -42,7 +46,7 @@
   "group": "kuş",
   "hook_style": "tuhaf yetenek",
   "music": "assets/music/Comfortable_Mystery_2.mp3",
-  "views": 7,
+  "views": 9,
   "likes": 0,
   "comments": 0
  },
@@ -73,7 +77,7 @@
   "group": "kuş",
   "hook_style": "gizem",
   "music": "assets/music/Call_to_Adventure.mp3",
-  "views": 963,
+  "views": 961,
   "likes": 2,
   "comments": 1
  },
@@ -104,7 +108,7 @@
   "group": "kuş",
   "hook_style": "benzetme",
   "music": "assets/music/Heroic_Age.mp3",
-  "views": 496,
+  "views": 502,
   "likes": 0,
   "comments": 1
  },
@@ -121,7 +125,7 @@
   "group": "sürüngen",
   "hook_style": "gizem",
   "music": "assets/music/Heroic_Age.mp3",
-  "views": 557,
+  "views": 526,
   "likes": 0,
   "comments": 0
  },
@@ -138,7 +142,7 @@
   "group": "memeli",
   "hook_style": "tuhaf görünüm",
   "music": "assets/music/Lone_Harvest.mp3",
-  "views": 681,
+  "views": 692,
   "likes": 2,
   "comments": 0
  },
@@ -180,7 +184,7 @@
   "kind": "doc",
   "format": "doc",
   "source": "20261122_yagmur_ormani_katmanlari",
-  "views": 72,
+  "views": 76,
   "likes": 0,
   "comments": 0
  },
@@ -197,7 +201,7 @@
   "group": "memeli",
   "hook_style": "sayı",
   "music": "assets/music/Feral_Chase.mp3",
-  "views": 949,
+  "views": 948,
   "likes": 4,
   "comments": 0
  },
@@ -415,7 +419,7 @@
   "group": "sürüngen",
   "hook_style": "sayı",
   "music": "assets/music/Lasting_Hope.mp3",
-  "views": 985,
+  "views": 986,
   "likes": 7,
   "comments": 0
  },
@@ -647,7 +651,7 @@
   "group": "memeli",
   "hook_style": "sayı",
   "music": "assets/music/Dreamlike.mp3",
-  "views": 1057,
+  "views": 1058,
   "likes": 10,
   "comments": 0
  },
@@ -980,7 +984,7 @@
   "source": "20261114-01_bongo",
   "group": "memeli",
   "hook_style": "sayı",
-  "views": 2022,
+  "views": 2019,
   "likes": 37,
   "comments": 0
  },
@@ -1228,7 +1232,7 @@
   "source": "20261110-01_tembel_ayi",
   "group": "memeli",
   "hook_style": "sayı",
-  "views": 721,
+  "views": 720,
   "likes": 13,
   "comments": 0
  },
