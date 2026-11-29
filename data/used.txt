@@ -484,3 +484,4 @@ namaqua kumtavuğu | Pterocles namaqua
 kırmızı kuyruklu agouti | Dasyprocta leporina
 imparator tamarin (Reels) | Saguinus imperator
 eklektus papağanı (Reels) | Eclectus roratus
+ayaksız kertenkele (Burton) | Lialis burtonis

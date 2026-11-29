@@ -1,0 +1,108 @@
+{
+  "name": "ayaksız kertenkele",
+  "group": "sürüngen",
+  "hook_style": "benzetme",
+  "title": [
+    [
+      [
+        "YILAN SANMAYIN,",
+        "W"
+      ]
+    ],
+    [
+      [
+        "BU AYAKSIZ",
+        "R"
+      ]
+    ],
+    [
+      [
+        "BİR GEKO",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "AYAKSIZ KERTENKELE",
+  "card_top": [
+    "Yılan gibi ama zehri yok,",
+    "kulak delikleri görünüyor."
+  ],
+  "card_bottom": [
+    "Neredeyse sadece kertenkele",
+    "yiyor ve iri avı bütün",
+    "yutabiliyor."
+  ],
+  "right": [
+    "Avustralya'nın en yaygın",
+    "sürüngeni; çölden yağmur",
+    "ormanı kıyısına kadar yaşar.",
+    "Arka bacakları minik kalıntı.",
+    "Tehdit altında ses çıkarır."
+  ],
+  "loc": "Avustralya, Yeni Gine",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.6,
+      "cy": 0.5,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.6,
+      "cy": 0.5,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.6,
+      "cy": 0.45,
+      "zoom": 1.7
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "iNaturalist 301143264",
+      "author": "Joshua S. Martin",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "iNaturalist 691353410",
+      "author": "Max Tibby",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "iNaturalist 460005493",
+      "author": "Joshua S. Martin",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "quiz": {
+    "yt_title": "Bu Yılan Gibi Hayvan Gerçekte Ne? Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "YILAN DEĞİL",
+        "text": "Yılana benzese de aslında gekoların akrabası olan bir kertenkele."
+      },
+      {
+        "title": "KERTENKELE AVCISI",
+        "text": "Neredeyse yalnızca diğer kertenkeleleri yiyor ve iri avı bütün yutuyor."
+      },
+      {
+        "title": "GÖZLERİNİ ÇEKİYOR",
+        "text": "Av ile mücadelede gözlerini geri çekerek koruyabiliyor."
+      }
+    ],
+    "en": {
+      "title": "This Snake-Like Animal Isn't a Snake. Can You Name It?",
+      "description": "Burton's legless lizard looks like a snake but is essentially a legless gecko. It feeds almost exclusively on other lizards, swallows large prey whole, and can retract its eyes to protect them in a struggle."
+    }
+  },
+  "caption": "Yılana benzese de aslında gekoların akrabası olan Burton ayaksız kertenkelesi, neredeyse yalnızca diğer kertenkelelerle besleniyor ve iri avlarını bütün yutabiliyor. 🦎🌏\n\n#terrawildnature #ilginçbilgiler #ayaksızkertenkele"
+}
