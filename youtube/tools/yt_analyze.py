@@ -98,9 +98,19 @@ def main():
     def table(key):
         g = defaultdict(list)
         for vid, v, s in recent:
-            g[key(v)].append(s)
-        return {k: {"n": len(x), "median": median(x), "stuck": sum(s < STUCK for s in x) / len(x)} for k, x in g.items()}
+            g[key(v)].append((s, v))
+        out = {}
+        for k, x in g.items():
+            sc = [s for s, _ in x]
+            an = [v for _, v in x if "a_views" in v]       # YouTube Analytics, 2-3 days behind
+            av = sum(v["a_views"] for v in an)
+            out[k] = {"n": len(x), "median": median(sc), "stuck": sum(s < STUCK for s in sc) / len(x),
+                      "watch": median([v["a_averageViewPercentage"] for v in an]) if an else None,
+                      "subs_k": 1000 * sum(v["a_subscribersGained"] for v in an) / av if av else None}
+        return out
 
+    an_all = [v for _, v, _ in recent if "a_views" in v]
+    base_subs_k = 1000 * sum(v["a_subscribersGained"] for v in an_all) / max(1, sum(v["a_views"] for v in an_all))         if an_all else None
     by_format = table(lambda v: v.get("format") or "?")
     by_hour = table(lambda v: v["hour_tr"])
     by_gap = table(lambda v: "<60 dk" if (v["gap_min"] or 999) < 60 else ">=60 dk")
@@ -111,12 +121,15 @@ def main():
     now_s = dt.datetime.now(TR).strftime("%Y-%m-%d %H:%M")
     fm = plan["formats"]
     for f, st in by_format.items():
-        if f in ("reels", "teaser", "?") or fm.get(f, {}).get("status") in ("banned", "retired"):
+        if f in ("teaser", "?") or fm.get(f, {}).get("status") in ("banned", "retired"):
             continue
         e = fm.setdefault(f, {"status": "trial", "weight": 1.0})
         if st["n"] >= MIN_N:
             e["status"] = "active"
-            e["weight"] = round(max(0.3, min(3.0, (st["median"] / base) ** 2 if base else 1.0)), 2)
+            w = (st["median"] / base) ** 2 if base else 1.0
+            if st["subs_k"] is not None and base_subs_k:     # the goal is subscribers too: reward formats that convert
+                w *= max(0.5, min(2.0, st["subs_k"] / base_subs_k))
+            e["weight"] = round(max(0.3, min(3.0, w)), 2)
     active = [f for f, e in fm.items() if e["status"] == "active"]
     for f in sorted(active, key=lambda f: by_format.get(f, {}).get("median", base)):
         st = by_format.get(f)
@@ -186,7 +199,9 @@ def main():
     if chan:
         L += [f"- Abone: **{chan[-1]['subscribers']}**, toplam izlenme {chan[-1]['views']}, video {chan[-1]['videos']}",
               f"- Abone değişimi: son 1 gün {subs_delta(1)}, son 7 gün {subs_delta(7)} (None = henüz yeterli ölçüm yok)", ""]
-    L += [f"Son {len(recent)} puanlanmış Short'un 48 saat medyanı: **{base:.0f}** (takılma eşiği {STUCK}).", ""]
+    L += [f"Son {len(recent)} puanlanmış Short'un 48 saat medyanı: **{base:.0f}** (takılma eşiği {STUCK}).",
+          "İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone "
+          f"(Short ortalaması {'' if base_subs_k is None else f'{base_subs_k:.2f}'}). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.", ""]
     weekly = defaultdict(list)
     for vid, v, s in scored:
         d = dt.date.fromisoformat(v["published_at"][:10])
@@ -195,10 +210,13 @@ def main():
     L += [f"| {k} | {len(x)} | {median(x):.0f} | {sum(x)} |" for k, x in sorted(weekly.items())]
 
     def dump(title, tab, label):
-        out = ["", f"## {title}", "", f"| {label} | n | Medyan | Takılma | Durum |", "|---|---|---|---|---|"]
+        out = ["", f"## {title}", "", f"| {label} | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |",
+               "|---|---|---|---|---|---|---|"]
         for k, st in sorted(tab.items(), key=lambda kv: -kv[1]["median"]):
             state = fm.get(k, {}).get("status", "") if label == "Format" else ""
-            out.append(f"| {k} | {st['n']} | {st['median']:.0f} | %{st['stuck'] * 100:.0f} | {state} |")
+            w = "" if st["watch"] is None else f"%{st['watch']:.0f}"
+            sk = "" if st["subs_k"] is None else f"{st['subs_k']:.2f}"
+            out.append(f"| {k} | {st['n']} | {st['median']:.0f} | %{st['stuck'] * 100:.0f} | {w} | {sk} | {state} |")
         return out
     L += dump("Formatlar", by_format, "Format")
     L += dump("Yükleme saati (TR)", by_hour, "Saat")
@@ -227,15 +245,19 @@ def main():
         for r in csv.DictReader(f):
             if r["video_id"] in dict(docs):
                 series[r["video_id"]].append((ts(r["t"]), int(r["views"])))
-    L += ["", "## Belgeseller", "", "| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Başlık |", "|---|---|---|---|---|---|"]
+    L += ["", "## Belgeseller", "", "| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |",
+          "|---|---|---|---|---|---|---|---|"]
     for vid, v in docs:
         age = (dt.datetime.now(dt.timezone.utc) - ts(v["published_at"])).days
         s = sorted(series.get(vid, []))
         week = [p for p in s if p[0] >= s[-1][0] - dt.timedelta(days=7)] if s else []
         rate = (week[-1][1] - week[0][1]) / max(1, (week[-1][0] - week[0][0]).days) if len(week) > 1 and \
             (week[-1][0] - week[0][0]).days >= 1 else None
+        watched = (f"{v['a_averageViewDuration'] / 60:.1f} dk (%{v['a_averageViewPercentage']:.0f})"
+                   if "a_averageViewDuration" in v else "")
         L.append(f"| {v['published_at'][:10]} | {age} | {v['views']} | {'' if rate is None else f'{rate:.1f}'} | "
-                 f"{v['sec'] // 60} | {v['title']} [{vid}] |")
+                 f"{v['sec'] // 60} | {watched} | "
+                 f"{v.get('a_subscribersGained', '')} | {v['title']} [{vid}] |")
     L += ["", "## Geçmiş kararlar", ""] + [f"- {h}" for h in plan["history"][-20:]]
     (DATA / "insights.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print(f"baseline {base:.0f}, hours {plan['hours_tr']}, active "

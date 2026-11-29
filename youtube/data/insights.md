@@ -1,4 +1,4 @@
-# YouTube büyüme raporu — 2026-11-30 01:46 (TR)
+# YouTube büyüme raporu — 2026-11-30 02:00 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
@@ -6,6 +6,7 @@ Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatt
 - Abone değişimi: son 1 gün None, son 7 gün None (None = henüz yeterli ölçüm yok)
 
 Son 30 puanlanmış Short'un 48 saat medyanı: **866** (takılma eşiği 250).
+İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.12). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
 
 ## Haftalık gidiş (48 saat medyanı)
 
@@ -16,60 +17,60 @@ Son 30 puanlanmış Short'un 48 saat medyanı: **866** (takılma eşiği 250).
 
 ## Formatlar
 
-| Format | n | Medyan | Takılma | Durum |
-|---|---|---|---|---|
-| yakindan | 4 | 1034 | %25 | active |
-| top3 | 4 | 936 | %25 | active |
-| tahmin | 5 | 920 | %0 | active |
-| piksel | 4 | 904 | %25 | active |
-| kart | 4 | 662 | %25 | active |
-| yalan | 4 | 480 | %50 | active |
-| teaser | 1 | 52 | %100 |  |
-| ipucu | 4 | 44 | %100 | retired |
+| Format | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
+|---|---|---|---|---|---|---|
+| yakindan | 4 | 1034 | %25 | %38 | 0.00 | active |
+| top3 | 4 | 936 | %25 | %48 | 0.00 | active |
+| tahmin | 5 | 920 | %0 | %43 | 0.25 | active |
+| piksel | 4 | 904 | %25 | %37 | 0.00 | active |
+| kart | 4 | 662 | %25 | %32 | 0.00 | active |
+| yalan | 4 | 480 | %50 | %27 | 0.80 | active |
+| teaser | 1 | 52 | %100 | %9 | 0.00 |  |
+| ipucu | 4 | 44 | %100 | %47 | 0.00 | retired |
 
 ## Yükleme saati (TR)
 
-| Saat | n | Medyan | Takılma | Durum |
-|---|---|---|---|---|
-| 4 | 1 | 985 | %0 |  |
-| 2 | 1 | 920 | %0 |  |
-| 21 | 5 | 886 | %40 |  |
-| 15 | 2 | 869 | %0 |  |
-| 1 | 4 | 866 | %25 |  |
-| 22 | 4 | 703 | %25 |  |
-| 20 | 11 | 315 | %45 |  |
-| 23 | 1 | 109 | %100 |  |
-| 18 | 1 | 49 | %100 |  |
+| Saat | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
+|---|---|---|---|---|---|---|
+| 4 | 1 | 985 | %0 | %69 | 0.00 |  |
+| 2 | 1 | 920 | %0 | %37 | 0.00 |  |
+| 21 | 5 | 886 | %40 | %38 | 0.00 |  |
+| 15 | 2 | 869 | %0 | %43 | 0.00 |  |
+| 1 | 4 | 866 | %25 | %38 | 0.50 |  |
+| 22 | 4 | 703 | %25 | %45 | 0.38 |  |
+| 20 | 11 | 315 | %45 | %34 | 0.00 |  |
+| 23 | 1 | 109 | %100 | %37 | 0.00 |  |
+| 18 | 1 | 49 | %100 | %72 | 0.00 |  |
 
 ## Bir önceki Short'a uzaklık
 
-| Ara | n | Medyan | Takılma | Durum |
-|---|---|---|---|---|
-| >=60 dk | 18 | 866 | %44 |  |
-| <60 dk | 12 | 852 | %25 |  |
+| Ara | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
+|---|---|---|---|---|---|---|
+| >=60 dk | 18 | 866 | %44 | %41 | 0.21 |  |
+| <60 dk | 12 | 852 | %25 | %35 | 0.00 |  |
 
 ## Canlı grubu
 
-| Grup | n | Medyan | Takılma | Durum |
-|---|---|---|---|---|
-| kuş | 1 | 1012 | %0 |  |
-| sürüngen | 3 | 991 | %0 |  |
-| memeli | 15 | 902 | %27 |  |
-| deniz omurgasızı | 10 | 144 | %60 |  |
-| ? | 1 | 52 | %100 |  |
+| Grup | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
+|---|---|---|---|---|---|---|
+| kuş | 1 | 1012 | %0 | %34 | 0.00 |  |
+| sürüngen | 3 | 991 | %0 | %60 | 0.33 |  |
+| memeli | 15 | 902 | %27 | %37 | 0.10 |  |
+| deniz omurgasızı | 10 | 144 | %60 | %41 | 0.00 |  |
+| ? | 1 | 52 | %100 | %9 | 0.00 |  |
 
 ## Başlık tipi
 
-| Başlık | n | Medyan | Takılma | Durum |
-|---|---|---|---|---|
-| ünlem (!) | 4 | 936 | %25 |  |
-| soru (?) | 18 | 838 | %39 |  |
-| düz | 8 | 660 | %38 |  |
+| Başlık | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
+|---|---|---|---|---|---|---|
+| ünlem (!) | 4 | 936 | %25 | %48 | 0.00 |  |
+| soru (?) | 18 | 838 | %39 | %39 | 0.21 |  |
+| düz | 8 | 660 | %38 | %32 | 0.00 |  |
 
 ## Plan (shorts.py bunu uyguluyor)
 
 - Yükleme saatleri: 10:05, 13:05, 16:05, 19:05, 23:05, en az 60 dk ara
-- Formatlar: tahmin (active, ağırlık 1.13), top3 (active, ağırlık 1.0), piksel (active, ağırlık 1.0), yakindan (active, ağırlık 1.0), kart (active, ağırlık 1.0), yalan (active, ağırlık 1.0)
+- Formatlar: tahmin (active, ağırlık 2.25), top3 (active, ağırlık 1.0), piksel (active, ağırlık 1.0), yakindan (active, ağırlık 1.0), kart (active, ağırlık 1.0), yalan (active, ağırlık 1.0), reels (active, ağırlık 2.0)
 - Short'a çevrilmeyen canlı grupları: deniz omurgasızı
 - Kaldırılanlar: ipucu — 2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı
 
@@ -102,18 +103,19 @@ Son 30 puanlanmış Short'un 48 saat medyanı: **866** (takılma eşiği 250).
 
 ## Belgeseller
 
-| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Başlık |
-|---|---|---|---|---|---|
-| 2026-11-02 | 27 | 993 |  | 30 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
-| 2026-11-07 | 22 | 398 |  | 29 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
-| 2026-11-11 | 18 | 115 |  | 30 | Dünyanın En Hızlı Hayvanı Bir Çita Değil [LMAcVytcGq4] |
-| 2026-11-14 | 15 | 314 |  | 28 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
-| 2026-11-18 | 11 | 133 |  | 29 | Dünyanın En Küçük ve En Büyük Hayvanları Yan Yana [CZusJmHKDco] |
-| 2026-11-21 | 8 | 235 |  | 29 | En Soğuktan En Sıcağa: Uç Sıcaklıklarda Yaşayan Hayvanlar [IzTJpvAgPt8] |
-| 2026-11-25 | 4 | 149 |  | 31 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 1 | 76 |  | 29 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |
+|---|---|---|---|---|---|---|---|
+| 2026-11-02 | 27 | 993 |  | 30 | 4.3 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
+| 2026-11-07 | 22 | 398 |  | 29 | 6.4 dk (%22) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
+| 2026-11-11 | 18 | 115 |  | 30 | 4.8 dk (%16) | 0 | Dünyanın En Hızlı Hayvanı Bir Çita Değil [LMAcVytcGq4] |
+| 2026-11-14 | 15 | 316 |  | 28 | 4.9 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
+| 2026-11-18 | 11 | 133 |  | 29 | 3.5 dk (%12) | 0 | Dünyanın En Küçük ve En Büyük Hayvanları Yan Yana [CZusJmHKDco] |
+| 2026-11-21 | 8 | 235 |  | 29 | 5.5 dk (%18) | 0 | En Soğuktan En Sıcağa: Uç Sıcaklıklarda Yaşayan Hayvanlar [IzTJpvAgPt8] |
+| 2026-11-25 | 4 | 149 |  | 31 | 4.1 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-28 | 1 | 84 |  | 29 |  |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 
 ## Geçmiş kararlar
 
 - 2026-11-30 01:44 grup Short'a çevrilmiyor: deniz omurgasızı (medyan 144, genel 866)
 - 2026-11-30 01:50 belgesel tanıtım Short'ları durduruldu: 7 tanıtımın medyanı 87 (quiz Short medyanı 866); kota quiz Short'lara gidiyor
+- 2026-11-30 02:10 belgesel tarzı Reels Short'ları geri geldi (format reels, ağırlık 2.0): abone/1000 1.20 vs kurgular 0.12

@@ -19,6 +19,8 @@ Kullanıcı bu çalıştırmayı izlemiyor. Soru sorma, kararını kendin ver.
   - En kötü yükleme saatini (3 günde en fazla bir kez) denenmemiş bir saate kaydırır.
   - YouTube'da sürekli takılan canlı gruplarını Short'a çevirmez (`skip_groups`).
 
+**Abone ölçüsü:** YouTube Analytics bağlı (`videos.json` içinde `a_` ile başlayan alanlar: `a_averageViewPercentage`, `a_subscribersGained`, `a_averageViewDuration`...). Raporun tablolarında "İzlenme oranı" ve "Abone/1000" sütunları var. Sadece izlenmeye değil **abone/1000 izlenmeye** de bak: sahibinin asıl hedefi abone. Instagram Reels'in belgesel anlatımlı videosu `reels` formatı olarak Shorts'a da gidiyor (2026-11-30: abone/1000 1.20, quiz kurguları 0.12).
+
 `youtube-shorts.yml` saatte bir bakar ve `plan.json`'a göre bir Short yükler. Senin işin bu döngünün **yaratıcı** tarafı: yeni format, daha iyi başlık, kapak ve belgesel stratejisi.
 
 ## 0. Başlamadan

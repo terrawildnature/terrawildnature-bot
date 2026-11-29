@@ -67,6 +67,22 @@ def known():
     return out
 
 
+def analytics(tok):
+    """Lifetime YouTube Analytics per video (needs the yt-analytics.readonly scope, granted 2026-11-30): how much of
+    the video people watch and how many subscribed from it. Lags 2-3 days. {} if the API is not reachable."""
+    end = dt.date.today().isoformat()
+    try:
+        r = json.load(request("https://youtubeanalytics.googleapis.com/v2/reports?" + urllib.parse.urlencode({
+            "ids": "channel==MINE", "startDate": "2026-11-01", "endDate": end, "dimensions": "video",
+            "metrics": "views,averageViewPercentage,averageViewDuration,subscribersGained,subscribersLost,shares",
+            "sort": "-views", "maxResults": 200}), tok, method="GET"))
+    except Exception as e:
+        print(f"analytics not available: {e}")
+        return {}
+    names = [c["name"] for c in r["columnHeaders"]]
+    return {row[0]: {"a_" + n: row[i] for i, n in enumerate(names) if n != "video"} for row in r.get("rows", [])}
+
+
 def main():
     tok = access_token()
     ch = api("channels", tok, part="statistics,contentDetails", mine="true")["items"][0]
@@ -85,7 +101,7 @@ def main():
 
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     DATA.mkdir(parents=True, exist_ok=True)
-    meta, videos = known(), {}
+    meta, videos, an = known(), {}, analytics(tok)
     for v in items:
         st, sn = v["status"], v["snippet"]
         public = st["privacyStatus"] == "public"
@@ -99,7 +115,7 @@ def main():
                            **{x: k[x] for x in ("source", "group", "hook_style", "music") if k.get(x)},
                            "views": int(v["statistics"].get("viewCount", 0)),
                            "likes": int(v["statistics"].get("likeCount", 0)),
-                           "comments": int(v["statistics"].get("commentCount", 0))}
+                           "comments": int(v["statistics"].get("commentCount", 0)), **an.get(v["id"], {})}
     (DATA / "videos.json").write_text(json.dumps(videos, ensure_ascii=False, indent=1), encoding="utf-8")
 
     snap = DATA / "snapshots.csv"

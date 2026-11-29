@@ -131,11 +131,11 @@ def pick(force=False):
     p, now = plan(), dt.datetime.now(TR)
     skip = set(p.get("skip_groups", []))       # groups that never get views on YouTube (yt_analyze.py)
     todo = [x for x in todo if json.loads((x[1] / "post.json").read_text(encoding="utf-8")).get("group") not in skip]
-    if not todo:
+    if not todo and not reel_todo():
         return []
     due = sum(1 for h in p["hours_tr"] if now.hour >= h)
     done = 0
-    for f in POSTS.glob("*/youtube.json"):
+    for f in [*POSTS.glob("*/youtube.json"), *POSTED.glob("*/youtube.json")]:
         try:
             t = dt.datetime.fromisoformat(json.loads(f.read_text(encoding="utf-8"))["uploaded_at"])
             done += t.astimezone(TR).date() == now.date()
@@ -151,7 +151,9 @@ def pick(force=False):
     if budget() < SHORT_COST:
         print(f"quota: {budget()} units left today", file=sys.stderr)
         return []
-    return [todo[-1][1]]
+    if next_format(allow_reels=True) == "reels":
+        return reel_todo()[:1]
+    return [todo[-1][1]] if todo else reel_todo()[:1]
 
 
 def spares(k=3):
@@ -243,16 +245,33 @@ def publish(work, body, record_dir, en_spec, extra=None):
     print(f"https://youtube.com/shorts/{vid}")
 
 
-def next_format():
+def reel_todo():
+    """Instagram Reels published since QUIZ_SINCE that are not on YouTube yet, newest first. YouTube Analytics
+    (2026-11-30): the Reels-copy Shorts brought 1.20 subscribers per 1000 views, the quiz edits 0.12, so the documentary
+    Reels are back as one of the formats ("reels") and plan.json decides how often."""
+    skip = set(plan().get("skip_groups", []))
+    out = []
+    for d in POSTED.iterdir():
+        if not (d / "reel.json").exists() or (d / "youtube.json").exists():
+            continue
+        t = published_at(d)
+        if t and t >= QUIZ_SINCE and json.loads((d / "reel.json").read_text(encoding="utf-8")).get("group") not in skip:
+            out.append((t, d))
+    return [d for _, d in sorted(out, reverse=True)]
+
+
+def next_format(allow_reels=False):
     """The format whose share of the last 20 Shorts lags its target most (plan.json weights from yt_analyze.py: winners
     get more slots, new formats a fair trial, retired/banned ones none), never the same as the last Short."""
     import short_formats
     fm = plan().get("formats", {})
-    live = {f: fm.get(f, {}).get("weight", 1.2) for f in short_formats.FORMATS
-            if fm.get(f, {}).get("status", "trial") in ("active", "trial")}
-    done = sorted((json.loads(f.read_text(encoding="utf-8")) for f in POSTS.glob("*/youtube.json")),
+    names = short_formats.FORMATS + (["reels"] if allow_reels and reel_todo() else [])
+    live = {f: fm.get(f, {}).get("weight", 1.2) for f in names
+            if fm.get(f, {}).get("status", "trial" if f != "reels" else "retired") in ("active", "trial")}
+    done = sorted((json.loads(f.read_text(encoding="utf-8")) for f in [*POSTS.glob("*/youtube.json"),
+                                                                        *POSTED.glob("*/youtube.json")]),
                   key=lambda r: r.get("uploaded_at", ""))
-    recent = [r.get("format", "tahmin") for r in done[-20:]]
+    recent = [r.get("format", "reels" if "music" not in r else "tahmin") for r in done[-20:]]
     last = recent[-1] if recent else None
     total = sum(live.values()) or 1
     options = [f for f in live if f != last] or list(live) or short_formats.FORMATS[:1]
@@ -306,7 +325,7 @@ def main(reel_dir):
     shutil.copy(reel_dir / "reel.json", work / "reel.json")
     subprocess.run([sys.executable, str(ROOT / "tools" / "reel.py"), str(work)], check=True)
     with_cover(work)
-    publish(work, body, reel_dir, spec)
+    publish(work, body, reel_dir, spec, {"format": "reels"})
 
 
 if __name__ == "__main__":
