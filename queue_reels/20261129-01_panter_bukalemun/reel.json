@@ -1,0 +1,125 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "panter bukalemun",
+ "group": "sürüngen",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Magic_Forest.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/188585705/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/184653760/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/185945770/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104264579/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104264577/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/188585670/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/184653768/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104264581/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu bukalemunun yumurtaları yaklaşık 240 günde çatlıyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Panter bukalemunu Madagaskar'ın doğusundaki ve kuzeyindeki tropik ormanlarda yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Boyu 51 santimetreyi buluyor ve erkekleri dişilerden daha renkli.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Dili bazen kendi vücut uzunluğundan bile uzun olabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bu dili çok hızlı fırlatıp avını yakalıyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Dişi bir seferde 10 ila 40 yumurta bırakıyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yumurtalı dişi, erkeğe ilgisi olmadığını koyu renk ve turuncu çizgilerle gösteriyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  }
+ ],
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.62,
+  "cy": 0.35,
+  "title": [
+   [
+    [
+     "PANTER",
+     "R"
+    ]
+   ],
+   [
+    [
+     "BUKALEMUNUN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YUMURTASI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "240 GÜNDE",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Panter Bukalemun: Yumurtası 240 Günde Çatlıyor",
+ "en": {
+  "title": "Panther Chameleon: Eggs That Take 240 Days",
+  "description": "The panther chameleon of Madagascar can have a tongue longer than its own body, and its eggs take about 240 days to hatch."
+ },
+ "caption": "Madagaskar'ın renkli panter bukalemununun yumurtaları yaklaşık 240 günde çatlıyor, dili ise bazen vücudundan bile uzun olabiliyor. 🦎🌿\n\n#terrawildnature #panterbukalemun\n\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "iNaturalist photos",
+   "author": "Marius Burger, Daniel Estabrooks, bat (Maria Vorontsova) (CC0)",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
