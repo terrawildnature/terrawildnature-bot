@@ -533,3 +533,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı.
 - Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur; `zz_` klasörleri paylaşıldı mı.
+
+## 2026-11-30 (akşam çalıştırması)
+- Rapordan öğrenilen: memeli gönderi 1,18 güçlü; gönderide gizem kancası 1,22 güçlü, tuhaf yetenek 0,70 / balık / böcek / amfibi zayıf; Reels'te 10:00 saati 1,69 ve gizem içerik 1,68 güçlü, süperlatif zayıf.
+- Bugün uygulanan: Gönderiler 12→15: Kirk dik-diki (memeli, sayı), mavi morfo (böcek, gizem; keşif), kırmızı ibis (kuş, gizem). Reels 7→9: Atlantik deniz papağanı (kuş, gizem), cüce marmoset (memeli, sayı). Elenenler: selakant (müze/model fotoğrafları), solenodon (yetersiz foto), Ganj yunusu (yetersiz), sarı karınlı deniz yılanı (kıyıya vurmuş/ölü foto), mavi ejder (kullanılmış).
+- Sonra kontrol et: mavi morfo (böcek+gizem) ve ibis (kuş+gizem) içerik ≥1,0 mı; puffin Reels'i (gizem) içerik ≥1,2 mi. Not: Reels kapağında yatay fotoğrafta cy etkisiz; hayvanın başı fotoğrafta yüksekteyse rozet gözü kapatabilir, dikey/baş üstte kadraj seç.

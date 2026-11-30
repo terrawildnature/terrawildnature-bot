@@ -1,0 +1,150 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "cüce marmoset",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Enchanted_Valley.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "File:Cebuella pygmaea - Karlsruhe Zoo 01.jpg",
+  "p2.jpg": "File:Cebuella pygmaea - Karlsruhe Zoo 03.jpg",
+  "p3.jpg": "File:Cebuella pygmaea - Karlsruhe Zoo 05.jpg",
+  "p4.jpg": "File:Cebuella pygmaea - Karlsruhe Zoo 04.jpg",
+  "p5.jpg": "File:Pygmy Marmoset (1).jpg",
+  "p6.jpg": "File:Cebuella pygmaea - Karlsruhe Zoo 02.jpg",
+  "p7.jpg": "File:Callithrix pygmaea.jpg",
+  "p8.jpg": "File:Cebuella pygmaea at zoo Salzburg-01.jpg"
+ },
+ "segments": [
+  {
+   "text": "Dünyanın en küçük maymununun ağırlığı sadece 100 gram civarında.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı cüce marmoset, gövdesi yaklaşık 12 ila 15 santim.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Başını tam 180 derece çevirebiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Ağaçlar arasında beş metreye kadar sıçrayabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Kesici dişleriyle kabuğu oyup ağaç zamkı akıtıyor ve onunla besleniyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Batı Amazon ormanlarında iki ila dokuz bireylik gruplar halinde yaşıyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Dişiler yılda bir ya da iki kez, çoğunlukla ikiz yavru doğuruyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yavruları sırtında erkekler taşıyor.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  }
+ ],
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.65,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "DÜNYANIN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "EN KÜÇÜK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "MAYMUNU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "100 GRAM",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Dünyanın En Küçük Maymunu: Cüce Marmoset",
+ "en": {
+  "title": "The World's Smallest Monkey: Pygmy Marmoset",
+  "description": "The pygmy marmoset weighs only about 100 grams, can turn its head 180 degrees, leaps up to 5 meters and feeds on tree gum it releases by gouging bark."
+ },
+ "caption": "Dünyanın en küçük maymunu cüce marmoset, ortalama sadece 100 gram ağırlığında ve başını 180 derece çevirebiliyor. 🐒🌳\n\n#terrawildnature #cücemarmoset\n\n📷 H. Zell (CC BY-SA 3.0), Przemek P (CC BY-SA 3.0), Brian Gratwicke (CC BY 2.5), MatthiasKabel (CC BY-SA 3.0) / Wikimedia Commons\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "File:Cebuella pygmaea - Karlsruhe Zoo 01.jpg",
+   "author": "H. Zell",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Pygmy Marmoset (1).jpg",
+   "author": "Przemek P",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Callithrix pygmaea.jpg",
+   "author": "Brian Gratwicke",
+   "license": "CC BY 2.5",
+   "public_domain": false
+  },
+  {
+   "title": "File:Cebuella pygmaea at zoo Salzburg-01.jpg",
+   "author": "MatthiasKabel",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  }
+ ]
+}
