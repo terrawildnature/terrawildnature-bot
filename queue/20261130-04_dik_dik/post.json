@@ -1,0 +1,36 @@
+{
+  "name": "kirk dik-diki",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [["BU ANTİLOP", "W"]],
+    [["EN FAZLA", "W"], ["45 CM", "R"]],
+    [["BOYUNDA", "R"]]
+  ],
+  "card_title": "KIRK DİK-DİKİ",
+  "card_top": ["Adını tehlikede çıkardığı", "\"zik-zik\" çığlığından alır."],
+  "card_bottom": ["Burnundaki boşlukta kan", "soğuyor, böylece kurak yerde", "az su kaybederek yaşıyor."],
+  "right": ["Doğu ve Güney Afrika'nın", "savanlarında yaşar. Ağırlığı", "yaklaşık 4-7 kg'dır. Tehlikede", "zikzak çizerek saatte 42 km", "hıza kadar koşabilir."],
+  "loc": "Doğu Afrika",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.52, "cy": 0.4, "zoom": 1.15},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.62, "cy": 0.5, "zoom": 1.1},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.5, "cy": 0.4, "zoom": 1.5}
+  },
+  "credits": [
+    {"use": "cover", "title": "File:047 Kirk's dik-dik in the Serengeti National Park Photo by Giles Laurent.jpg", "author": "Giles Laurent", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "top", "title": "File:025 Kirk's dik-dik in the Serengeti National Park Photo by Giles Laurent.jpg", "author": "Giles Laurent", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "inner", "title": "File:026 Kirk's dik-dik mother and juvenile in the Serengeti National Park Photo by Giles Laurent.jpg", "author": "Giles Laurent", "license": "CC BY-SA 4.0", "public_domain": false}
+  ],
+  "caption": "Dünyanın en küçük antiloplarından Kirk dik-diki, burnundaki özel boşlukta kanını soğutarak susuz savanlarda az su kaybedip hayatta kalıyor. 🦌🌾\n\n#terrawildnature #ilginçbilgiler #dikdik\n\n📷 Giles Laurent (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Minik Antilop Kanını Burnuyla Soğutuyor. Tanıdın mı?",
+    "facts": [
+      {"title": "BURNU KLİMA GİBİ", "text": "Burnundaki geniş boşlukta kanını soğutup değerli suyu koruyor."},
+      {"title": "ADI ÇIĞLIĞINDAN", "text": "Adı, tehlikede çıkardığı zik-zik alarm sesinden geliyor."},
+      {"title": "ZİKZAK KOŞU", "text": "Tehlikede zikzak çizerek saatte 42 kilometreye kadar koşabiliyor."}
+    ],
+    "en": {"title": "This Tiny Antelope Cools Its Blood Through Its Nose",
+           "description": "A tiny antelope of East Africa that cools its blood in a special nasal chamber to save water, is named after its \"zik-zik\" alarm call, and can zigzag away at up to 42 km/h. Can you name it?"}
+  }
+}
