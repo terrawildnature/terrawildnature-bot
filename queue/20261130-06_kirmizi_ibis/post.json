@@ -1,0 +1,36 @@
+{
+  "name": "kırmızı ibis",
+  "group": "kuş",
+  "hook_style": "gizem",
+  "title": [
+    [["BU KUŞUN KIZIL", "W"]],
+    [["RENGİ ", "W"], ["YEMEKTEN", "R"]],
+    [["GELİYOR", "R"]]
+  ],
+  "card_title": "KIRMIZI İBİS",
+  "card_top": ["Yavruyken gri-kahverengi;", "rengini yediklerinden alır."],
+  "card_bottom": ["Kırmızı kabuklularla beslenir.", "Renk, yaklaşık iki yılda", "sırttan başlayıp yayılır."],
+  "right": ["Tropikal Güney Amerika ve", "Karayipler'de yaşar. Boyu", "55-63 cm'dir. Sürüler halinde", "V şeklinde uçar. Trinidad ve", "Tobago'nun ulusal kuşudur."],
+  "loc": "Güney Amerika",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.5, "cy": 0.45, "zoom": 1.5},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.55, "cy": 0.4, "zoom": 1.0},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.55, "cy": 0.4, "zoom": 1.6}
+  },
+  "credits": [
+    {"use": "cover", "title": "File:Eudocimus ruber no Brasil.jpg", "author": "Jaime Spaniol", "license": "CC0", "public_domain": true},
+    {"use": "top", "title": "File:Scarlet ibis (Eudocimus ruber) roosting.jpg", "author": "Charles J. Sharp", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "inner", "title": "File:Ibis rouge (Eudocimus ruber) (1).jpg", "author": "Gzen92", "license": "CC BY-SA 4.0", "public_domain": false}
+  ],
+  "caption": "Kırmızı ibisin yavruları gri-kahverengi doğar; parlak kızıl renk, yaklaşık iki yıl boyunca yedikleri kırmızı kabuklulardan gelir. 🦩🔴\n\n#terrawildnature #ilginçbilgiler #kırmızıibis\n\n📷 Charles J. Sharp (CC BY-SA 4.0), Gzen92 (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Kuşun Kızıl Rengi Yemekten Geliyor. Adını Biliyor musun?",
+    "facts": [
+      {"title": "GRİ DOĞUYOR", "text": "Yavruyken gri, kahverengi ve beyaz tüylerle kaplı oluyor."},
+      {"title": "YEDİĞİ RENGİ ALIYOR", "text": "Bol miktarda yediği kırmızı kabuklular tüylerini kızıla boyuyor."},
+      {"title": "İKİ YILLIK DÖNÜŞÜM", "text": "Renk değişimi sırttan başlayıp yaklaşık iki yılda tüm vücuda yayılıyor."}
+    ],
+    "en": {"title": "This Bird Turns Red From Its Food. Can You Name It?",
+           "description": "A South American wading bird hatches grey-brown and turns brilliant scarlet over about two years thanks to a diet rich in red crustaceans. Can you name it?"}
+  }
+}
