@@ -1,0 +1,36 @@
+{
+  "name": "mavi morfo",
+  "group": "böcek/örümcek",
+  "hook_style": "gizem",
+  "title": [
+    [["BU KELEBEĞİN", "W"]],
+    [["MAVİ RENGİ", "W"], ["BOYA", "R"]],
+    [["DEĞİL", "R"]]
+  ],
+  "card_title": "MAVİ MORFO",
+  "card_top": ["Mavisi pigment değil; kanat", "pullarındaki ışık yansıması."],
+  "card_bottom": ["Kanat altı kahverengi, göz", "benekli. Kanat yapısı suyu", "neredeyse tamamen iter."],
+  "right": ["Orta Amerika ve Meksika'nın", "nemli ormanlarında yaşar.", "Kanat açıklığı 13-20 cm'dir.", "Tırtılı 9 cm'ye kadar büyür.", "Doğunca yumurta kabuğunu yer."],
+  "loc": "Orta Amerika",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.45, "cy": 0.42, "zoom": 1.1},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.55, "cy": 0.6, "zoom": 1.1},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.55, "cy": 0.5, "zoom": 1.4}
+  },
+  "credits": [
+    {"use": "cover", "title": "File:Common morpho (Morpho helenor peleides).jpg", "author": "Charles J. Sharp", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "top", "title": "File:Blue morpho butterfly morpho peleides IMG 0897.jpg", "author": "Don McCulley", "license": "CC0", "public_domain": true},
+    {"use": "inner", "title": "File:Common morpho (Morpho helenor peleides) underside.jpg", "author": "Charles J. Sharp", "license": "CC BY-SA 4.0", "public_domain": false}
+  ],
+  "caption": "Mavi morfo kelebeğinin göz kamaştıran mavisi bir boya değil, kanat pullarındaki mikroskobik katmanların ışığı yansıtıp girişim yaratmasının eseri. 🦋💙\n\n#terrawildnature #ilginçbilgiler #mavimorfo\n\n📷 Charles J. Sharp (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Kelebeğin Mavisi Boya Değil. Adını Biliyor musun?",
+    "facts": [
+      {"title": "BOYA DEĞİL, IŞIK", "text": "Parlak mavisi pigmentten değil, kanat pullarındaki ışık yansımasından geliyor."},
+      {"title": "SU İTEN KANAT", "text": "Kanat yapısı sayesinde kanatları neredeyse tamamen su itici."},
+      {"title": "YUMURTA KABUĞU", "text": "Tırtıl yumurtadan çıkınca ilk iş olarak kabuğunu yiyor."}
+    ],
+    "en": {"title": "This Butterfly's Blue Isn't Paint. Can You Name It?",
+           "description": "A rainforest butterfly whose brilliant blue comes from light interference in its wing scales, not pigment, with wings that are almost completely water-repellent. Can you name it?"}
+  }
+}
