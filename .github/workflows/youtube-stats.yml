@@ -3,8 +3,7 @@ name: YouTube ölçüm ve plan
 # Every 6 hours: measure every video (yt_stats.py), apply the growth routine's title/thumbnail changes and keep the
 # documentary playlist (yt_refresh.py), then re-score formats and upload hours (yt_analyze.py -> plan.json, insights.md).
 on:
-  schedule:
-    - cron: "40 */6 * * *"
+  # started by the scheduler (watchdog.yml / tools/watchdog.py), not by GitHub cron
   workflow_dispatch: {}
 
 concurrency:

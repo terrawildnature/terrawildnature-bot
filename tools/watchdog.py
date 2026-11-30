@@ -1,5 +1,7 @@
-"""Hourly safety net: compares what went out today (Turkey time) with the schedule and prints the workflows that have
-to run again to catch up (a skipped GitHub cron, a failed run, a cancelled one). watchdog.yml dispatches them.
+"""The scheduler: compares what went out today (Turkey time) with the schedule and prints the workflows that have to
+run now. watchdog.yml runs this every 5 minutes in a job that lasts ~5.5 hours and then starts its own next run,
+because GitHub's own cron skipped most runs (30 Nov: the hourly Shorts cron ran twice, no post went out 09:00-18:00).
+Posts, Reels and Shorts have no cron of their own any more, so a late cron can never add an extra post.
 
   python tools/watchdog.py          prints one workflow file per line (publish.yml, publish-reel.yml, ...)
   python tools/watchdog.py --show   also explains the counts
@@ -14,10 +16,10 @@ sys.path.insert(0, str(ROOT / "youtube" / "tools"))
 TR = dt.timezone(dt.timedelta(hours=3))
 START = dt.date(2026, 11, 5)              # the 5 posts / 3 reels schedule starts here (5 quiz Shorts from 2026-11-22)
 
-# (workflow, slot times in Turkey, minutes after a slot before it counts as missed)
+# (workflow, start times in Turkey, minutes after a start time before it is dispatched)
 SCHEDULE = {
-    "post": ("publish.yml", ["09:00", "12:00", "15:30", "18:00", "22:00"], 75),
-    "reel": ("publish-reel.yml", ["10:30", "13:30", "20:00"], 60),
+    "post": ("publish.yml", ["09:00", "12:00", "15:30", "18:00", "22:00"], 0),
+    "reel": ("publish-reel.yml", ["10:15", "13:15", "19:45"], 0),   # the video takes ~10 min: up at 10:30, 13:30, 20:00
     # Shorts: youtube-shorts.yml runs hourly and catches up by itself (hours in youtube/data/plan.json)
 }
 
@@ -59,6 +61,16 @@ def main():
                 print(f"{kind}: due {due}, done {done}, work {work}", file=sys.stderr)
             if done < due and work:
                 out.append(wf)
+        import shorts
+        if shorts.pick():                          # hours, gap and quota from youtube/data/plan.json
+            out.append("youtube-shorts.yml")
+    try:                                           # YouTube measurements every 6 hours
+        last = (ROOT / "youtube" / "data" / "channel.csv").read_text(encoding="utf-8").strip().splitlines()[-1]
+        age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(last.split(",")[0])
+    except (OSError, ValueError, IndexError):
+        age = dt.timedelta(days=1)
+    if age > dt.timedelta(hours=6):
+        out.append("youtube-stats.yml")
     print("\n".join(out))
 
 

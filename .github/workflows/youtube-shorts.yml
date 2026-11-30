@@ -1,12 +1,11 @@
 name: YouTube Shorts paylaş
 
-# Hourly check; a Short goes up when an upload hour of youtube/data/plan.json has come (yt_analyze.py moves the hours
+# Started by the scheduler (watchdog.yml); a Short goes up when an upload hour of youtube/data/plan.json has come (yt_analyze.py moves the hours
 # toward the ones that get views), at least min_gap_min after the previous Short, one per run. The newest published
 # Instagram post becomes a YouTube-only Short in the format plan.json favours (short_formats.py / quiz_short.py).
 # A missed hour is caught up the next hour. Runs only while YT_AUTO_UPLOAD=true. Manual run: uploads one now.
 on:
-  schedule:
-    - cron: "5 * * * *"
+  # started by the scheduler (watchdog.yml / tools/watchdog.py), not by GitHub cron
   workflow_dispatch: {}
 
 concurrency:
@@ -32,6 +31,7 @@ jobs:
       - name: Pick
         id: pick
         run: |
+          pip install -q pillow numpy
           FORCE=""; [ "${{ github.event_name }}" = "workflow_dispatch" ] && FORCE="--force"
           PICKED=$(python youtube/tools/shorts.py --pick $FORCE)
           echo "picked=$(echo $PICKED)" >> "$GITHUB_OUTPUT"

@@ -1,12 +1,7 @@
 name: Reels paylaş
 
 on:
-  schedule:
-    # Her gün 10:30, 13:30 ve 20:00 (Türkiye). GitHub zamanlayıcısı 20-30 dk gecikebildiği ve video ~10 dk
-    # sürdüğü için 40 dk erken başlar
-    - cron: "50 6 * * *"
-    - cron: "50 9 * * *"
-    - cron: "20 16 * * *"
+  # started by the scheduler (watchdog.yml / tools/watchdog.py), not by GitHub cron
   workflow_dispatch:
     inputs:
       test:
