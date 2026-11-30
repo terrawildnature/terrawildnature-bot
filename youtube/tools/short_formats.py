@@ -11,6 +11,7 @@ data (name, headline, the three quiz facts with titles, three photos, region, gr
   kart      HAYVAN KARTI: collectible game card whose abilities light up one by one
   sohbet    MESAJLAŞMA: a chat between two friends (two voices) about the animal
   yalan     HANGİSİ YALAN?: three claims, countdown, twist: all three are true
+  mini      MİNİ BELGESEL: close-up pulls out under the post headline, then a male narrator tells the post's card texts
 
   python youtube/tools/short_formats.py --from-post posted/<post_dir> <work_dir> <format>
   python youtube/tools/short_formats.py <work_dir>          re-render from <work_dir>/format.json
@@ -32,7 +33,7 @@ from quiz_short import (W, H, FPS, YELLOW, RED, WHITE, BLACK, ANTON, ROBOTO, SAF
 
 # rotation order: guessing edits alternate with edits that name the animal up front. haber, dosya and sohbet were
 # taken out of the rotation by the owner (2026-11-22); their code stays for a --format run.
-FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan"]   # every format that can be picked; plan.json
+FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan", "mini"]   # every format that can be picked; plan.json
 # (yt_analyze.py) decides how often. ipucu left on 2026-11-30: 4 of its 5 Shorts stayed under 50 views
 GUESS = {"tahmin", "ipucu", "piksel", "yakindan", "dosya"}
 GREEN, GOLD, NAVY = (40, 200, 110), (212, 175, 55), (14, 40, 100)
@@ -804,8 +805,85 @@ def f_yalan(sp, P):
     return segs, paint, 2.0, True
 
 
+def f_mini(sp, P):
+    """MİNİ BELGESEL: the Reels-style documentary narration (the only Shorts that bring subscribers, 1.2/1000 vs 0.1)
+    opened like yakindan (the most-watched edit): extreme close-up pulling out under the post's own red/white headline,
+    then three narrated chapters from the post's verified card texts, a male narrator and a name lower third."""
+    name, k = sp["name"], sp["k"]
+    lines = sp.get("title_lines") or [[[reel.tr_upper(sp["headline"]), "W"]]]
+    tops, bots, rights = (q.sentences(sp.get(x) or []) for x in ("card_top", "card_bottom", "right"))
+    chapters = [(" ".join(tops), "TANIŞALIM", "top", "zoom_in"),
+                (" ".join(bots), "YAKINDAN", "inner", "zoom_out"),
+                (" ".join(rights), "NASIL YAŞIYOR?", "cover", "pan_right")]
+    chapters = [c for c in chapters if c[0]]
+    sp["rate"] = "-2%"                         # documentary pace (build() reads the rate after this call)
+    hook = sp["headline"].rstrip(".!?") + "."
+    segs = [Seg("hook", hook, voice=MALE, pre=0.35, dur=3.0, sfx=[("whoosh", 0), ("thud", 0.3)])]
+    segs += [Seg("ch", text, voice=MALE, i=i, label=label, key=key, mo=mo, pad=0.9, sfx=[("pop", 0)])
+             for i, (text, label, key, mo) in enumerate(chapters)]
+    segs += [Seg("end", pick(k, ["Her gün yeni bir hayvanın hikâyesi için abone ol!",
+                                 "Doğanın bir sonraki sırrı için abone ol!"]), voice=MALE, pad=1.4)]
+    cx, cy, z0 = P.at("cover")
+    z0 = max(1.0, z0)
+    img = P.img("cover")
+    z_hi = z0 * 2.6
+    texts = ["".join(t for t, _ in line).strip() for line in lines[:3]]
+    tsize = min(fit(t, ANTON, 150, SAFE_R - 80).size for t in texts)
+    shade = Image.new("L", (1, H))
+    for y in range(H):
+        shade.putpixel((0, y), int(215 * max(0.0, (y - H * 0.5) / (H * 0.5)) ** 1.3))
+    shade = shade.resize((W, H))
+    black = Image.new("RGB", (W, H), BLACK)
+
+    def darken(im):
+        return Image.composite(black, im, shade)
+
+    def paint(s, now):
+        lt = now - s.start
+        if s.kind == "hook":
+            e = reel.ease(min(lt / 2.6, 1))
+            im = darken(crop(img, cx, cy, z_hi * (1.0 / z_hi) ** e))
+            dr = ImageDraw.Draw(im)
+            pill(dr, W / 2, 250, "MİNİ BELGESEL", font(ANTON, 64), YELLOW, BLACK)
+            y = 1180
+            for li, line in enumerate(lines[:3]):
+                pop = ease_out((lt - 0.1 - li * 0.22) / 0.25)
+                if pop <= 0:
+                    break
+                txt = texts[li]
+                f = font(ANTON, tsize)
+                x = (W - f.getlength(txt)) / 2 - 300 * (1 - pop) * (1 if li % 2 else -1)
+                for t, c in line:
+                    dr.text((x, y), t, font=f, fill=RED if c == "R" else WHITE, stroke_width=10, stroke_fill=BLACK)
+                    x += f.getlength(t)
+                y += f.size * 1.18
+            return im
+        if s.kind == "ch":
+            im = darken(P.move(s.key, s, now, s.mo))
+            dr = ImageDraw.Draw(im)
+            slide = ease_out(lt / 0.35)
+            lf = font(ROBOTO, 46)
+            lab = f"{s.i + 1} · {s.label}"
+            x0 = 70 - 600 * (1 - slide)
+            dr.rounded_rectangle([x0, 1180, x0 + lf.getlength(lab) + 50, 1250], radius=14, fill=YELLOW)
+            dr.text((x0 + 25, 1187), lab, font=lf, fill=BLACK)
+            if s.i == 0:
+                nf = fit(name, ANTON, 110, SAFE_R - 160)
+                nx = 70 - 900 * (1 - ease_out((lt - 0.2) / 0.4))
+                dr.rectangle([nx, 230, nx + 14, 230 + nf.size * 1.25 + 60], fill=YELLOW)
+                dr.text((nx + 40, 220), name, font=nf, fill=WHITE, stroke_width=7, stroke_fill=BLACK)
+                if sp.get("loc"):
+                    dr.text((nx + 42, 230 + nf.size * 1.25), reel.tr_upper(sp["loc"]), font=font(ROBOTO, 48),
+                            fill=YELLOW, stroke_width=4, stroke_fill=BLACK)
+            karaoke(dr, now, s.words, 1330, size=104)
+            return im
+        return end_card(P.move("top", s, now, "zoom_out"), lt, ["BİR SONRAKİ", "HİKÂYE YARIN"], ["TAKİPTE KAL"])
+    return segs, paint, 2.7, True
+
+
 EDITS = {"ipucu": f_ipucu, "piksel": f_piksel, "yakindan": f_yakindan, "top3": f_top3, "haber": f_haber,
-         "dosya": f_dosya, "kart": f_kart, "sohbet": f_sohbet, "yalan": f_yalan}
+         "dosya": f_dosya, "kart": f_kart, "sohbet": f_sohbet, "yalan": f_yalan,
+         "mini": f_mini}
 
 
 # ---------------- timeline, audio, encode ----------------
@@ -912,7 +990,9 @@ def from_post(post_dir, work, fmt, recent_music=()):
         return {k: x[k] for k in ("image", "cx", "cy", "zoom")}
     spec = {"format": fmt, "voice": base["voice"], "rate": base["rate"], "music": base["music"],
             "name": post["card_title"], "headline": headline(post), "loc": post.get("loc", ""),
-            "group": post.get("group", ""), "facts": facts,
+            "group": post.get("group", ""), "facts": facts, "title_lines": post.get("title"),
+            "card_top": post.get("card_top", []), "card_bottom": post.get("card_bottom", []),
+            "right": post.get("right", []),
             "img": {"cover": at(base["hook"]), "top": at(base["facts"][0]), "inner": at(base["facts"][1])},
             "k": int(hashlib.sha1(post_dir.name.encode()).hexdigest(), 16) % 1000}
     (work / "format.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -932,6 +1012,10 @@ def yt_title(fmt, post):
          "kart": f"Hayvan Kartı: {nm}",
          "sohbet": f"Arkadaşım Bunu Gönderdi: {nm}!",
          "yalan": f"{nm} Hakkında 3 Bilgi: Hangisi Yalan?"}.get(fmt)
+    if fmt == "mini":                           # the post headline as a statement, the name if it fits
+        hl = " ".join(hl.split())
+        t = f"{nm}: {hl}!" if len(f"{nm}: {hl}!") <= 60 else f"{hl}!"
+        return t if len(t) <= 60 else trim(hl)
     if fmt == "haber" and len(t) > 60:          # a cut headline reads badly
         t = f"Son Dakika: {nm} Hakkında Şaşırtıcı Gerçek!"
     return trim(t) if t else None
@@ -941,7 +1025,8 @@ EN_TITLES = {"top3": "This Animal Has 3 Real Superpowers!",
              "haber": "Breaking Nature News: This Animal Is Real!",
              "kart": "Animal Card: A Real Creature You Never Knew",
              "sohbet": "My Friend Sent Me This Animal...",
-             "yalan": "3 Facts About This Animal: Which One Is a Lie?"}
+             "yalan": "3 Facts About This Animal: Which One Is a Lie?",
+             "mini": "A Mini Documentary About an Animal You Never Knew"}
 
 
 def en_spec(fmt, post):

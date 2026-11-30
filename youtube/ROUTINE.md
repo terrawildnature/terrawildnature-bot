@@ -101,6 +101,7 @@ Aşağıdaki örnek sayaçlı bir yolculuktur (yalnız alanları göstermek içi
 - Sıra: `intro` → (zone, creature, landmark karışık) → `outro`. `depth` = yolculuktaki konum (metre). **Sadece aynı yöne ilerler** (0'dan `max`'a doğru, hiç geri gitmez).
 - **Uzunluk:** toplam metin **18.000-21.000 karakter** (≈30 dakika). 40-50 segment: 4-6 zone, **24-30 creature**, 6-9 landmark.
   - intro ~700 karakter: kanca, bugün nereye gideceğimiz, "ekranın solundaki göstergeyi takip edin".
+  - **Açılış kuralı (GROWTH 2026-11-30, ölçülüyor):** intro'nun **ilk iki cümlesi** belgeseldeki en çarpıcı, doğrulanmış tek bilgiyi rakamla versin (genel giriş cümlesi yok), üçüncü cümle sonu vaat etsin ama vermesin ("Listenin zirvesindeki canlıyı görünce şaşıracaksınız" gibi). `intro_photos`'un ilk fotoğrafı o çarpıcı bilginin canlısı olsun. Hedef: ortalama izlenen süre 4,8 dk'dan (son 7 belgeselin ortalaması, %16) 6 dk üstüne.
   - zone 300-450: bölgenin koşulları (sıcaklık, ışık, oksijen, basınç…).
   - creature 400-650: en şaşırtıcı bilgiyle başla, sonra yaşam alanı, beslenme, rekorlar. `range`: canlının yaşadığı aralık ("0 – 3.000 m") ya da kısa bir yer adı.
   - landmark 150-250: ölçek karşılaştırması ("Burj Halife'nin tepesi tam burada"). En önemli 1-2 tanesine `"chapter": true` (bölüm listesine girer).
