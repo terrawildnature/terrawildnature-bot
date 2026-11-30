@@ -1,0 +1,150 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "atlantik deniz papağanı",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Frozen_Star.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "File:Puffin (Fratercula arctica) head 2.jpg",
+  "p2.jpg": "File:02 Atlantic puffin on Treshnish Isles by Romaniviatores.jpg",
+  "p3.jpg": "File:Puffin (Fratercula arctica) eating eel.jpg",
+  "p4.jpg": "File:Puffin (Fratercula arctica) with lesser sand eels (Ammodytes tobianus).jpg",
+  "p5.jpg": "File:Atlantic puffin (Fratercula arctica arctica) in flight Flatey.jpg",
+  "p6.jpg": "File:Puffin (Fratercula arctica) in burrow.jpg",
+  "p7.jpg": "File:Fratercula arctica, Borgarfjörður eystri, Iceland, 20240717 0958 1363.jpg",
+  "p8.jpg": "File:Puffin Latrabjarg Iceland.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuşun rengarenk gagası her yıl üreme mevsiminden sonra dökülüyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı Atlantik deniz papağanı, boyu sadece 28 ila 30 santim.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Kanatlarıyla su altında kürek çekip bir dakikaya kadar dalabiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.72,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Gagasında birkaç küçük balığı sıra halinde tutabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.7,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Havada saatte 80 kilometre hıza çıkıyor ama inişi pek beceriksiz.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yuvasını kayalıktaki bir oyuğa yapıp tek yumurta bırakıyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yavru yaklaşık altı haftada denize iniyor, yıllarca karaya dönmüyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Dünyadaki popülasyonun yüzde altmışı İzlanda'da yaşıyor.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  }
+ ],
+ "cover": {
+  "image": "p4.jpg",
+  "cx": 0.68,
+  "cy": 0.6,
+  "title": [
+   [
+    [
+     "BU KUŞUN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "GAGASI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "HER YIL",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DÖKÜLÜYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Atlantik Deniz Papağanı: Gagası Her Yıl Dökülüyor",
+ "en": {
+  "title": "Atlantic Puffin: Its Colorful Beak Sheds Every Year",
+  "description": "The Atlantic puffin loses the bright coverings of its beak after breeding season, dives for up to a minute, and flies at up to 80 km/h."
+ },
+ "caption": "Atlantik deniz papağanı, rengarenk gagasındaki parlak kaplamaları her üreme mevsiminden sonra döküp denizde bir dakikaya kadar dalabiliyor. 🐧🌊\n\n#terrawildnature #denizpapağanı\n\n📷 Charles J. Sharp (CC BY-SA 4.0), Romaniviatores (CC BY-SA 4.0), Jakub Hałun (CC BY 4.0), Boaworm (CC BY 3.0) / Wikimedia Commons\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "File:Puffin (Fratercula arctica) head 2.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:02 Atlantic puffin on Treshnish Isles by Romaniviatores.jpg",
+   "author": "Romaniviatores",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Fratercula arctica, Borgarfjörður eystri, Iceland, 20240717 0958 1363.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Puffin Latrabjarg Iceland.jpg",
+   "author": "Boaworm",
+   "license": "CC BY 3.0",
+   "public_domain": false
+  }
+ ]
+}
