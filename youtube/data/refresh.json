@@ -4,13 +4,19 @@
   "title": "En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor",
   "thumbnail": "youtube/data/thumbs/LMAcVytcGq4_20261130.jpg",
   "reason": "18 günde 115 izlenme (~6/gün), en düşük belgesel; kapak gökdoğan + soru yerine tanıdık çita + tezat (104 km/sa yetmedi)",
-  "requested_at": "2026-11-30"
+  "requested_at": "2026-11-30",
+  "old_title": "Dünyanın En Hızlı Hayvanı Bir Çita Değil",
+  "applied_at": "2026-11-30T08:59:28.326774+00:00",
+  "views_before": 116
  },
  {
   "video_id": "CZusJmHKDco",
   "title": "Basketbol Sahasından Uzun Bir Hayvan Var mı?",
   "thumbnail": "youtube/data/thumbs/CZusJmHKDco_20261130.jpg",
   "reason": "11 günde 133 izlenme (~12/gün); kapak mavi balinadan 18 mm'lik gekoya, başlık en büyüğü soruyor (kapak en küçüğü)",
-  "requested_at": "2026-11-30"
+  "requested_at": "2026-11-30",
+  "old_title": "Dünyanın En Küçük ve En Büyük Hayvanları Yan Yana",
+  "applied_at": "2026-11-30T08:59:31.607944+00:00",
+  "views_before": 134
  }
 ]
