@@ -486,3 +486,6 @@ imparator tamarin (Reels) | Saguinus imperator
 eklektus papağanı (Reels) | Eclectus roratus
 ayaksız kertenkele (Burton) | Lialis burtonis
 bharal (mavi koyun) | Pseudois nayaur
+kori toyu | Ardeotis kori
+çil gagalı kılıfgaga | Chionis albus
+örümcek maymunu | Ateles geoffroyi

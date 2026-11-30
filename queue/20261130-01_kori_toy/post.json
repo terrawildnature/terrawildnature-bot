@@ -1,0 +1,108 @@
+{
+ "name": "kori toy",
+ "group": "kuş",
+ "hook_style": "süperlatif",
+ "title": [
+  [
+   [
+    "AFRİKA'NIN EN BÜYÜK",
+    "W"
+   ]
+  ],
+  [
+   [
+    "UÇAN KUŞU",
+    "R"
+   ]
+  ],
+  [
+   [
+    "18 KİLOYA KADAR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KORİ TOYU",
+ "card_top": [
+  "Afrika'nın en büyük uçan kuşu;",
+  "kanat açıklığı 230-275 cm."
+ ],
+ "card_bottom": [
+  "Erkekler dişilerden iki kattan",
+  "fazla ağır olabilir. Uçabilen en",
+  "ağır hayvanlardan biri sayılır."
+ ],
+ "right": [
+  "Güney ve Doğu Afrika'nın",
+  "açık otlaklarında yaşar.",
+  "Çoğu zaman yerde dolaşır,",
+  "her şeyi yiyen bir kuştur.",
+  "Yuvası yerde bir çukurdur."
+ ],
+ "loc": "Güney ve Doğu Afrika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.4,
+   "cy": 0.35,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.78,
+   "cy": 0.5,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Kori bustard (Ardeotis kori).jpg",
+   "author": "Hobbyfotowiki",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "File:Avutarda kori (Ardeotis kori), zona de conservación de Ngorongoro, Tanzania, 2024-05-27, DD 38.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/318149683/original.jpeg",
+   "author": "Henggang Cui",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Afrika'nın en büyük uçan kuşu olan kori toyunun erkekleri 18 kiloya kadar çıkabiliyor ve uçabilen en ağır hayvanlar arasında sayılıyor. 🦤🌍\n\n#terrawildnature #ilginçbilgiler #koritoyu\n\n📷 Diego Delso (CC BY-SA 4.0) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu Dev Kuş Uçabiliyor Ama Çoğu Zaman Yürüyor. Adı Ne?",
+  "facts": [
+   {
+    "title": "AFRİKA'NIN DEVİ",
+    "text": "Afrika'da yaşayan en büyük uçan kuş olarak kabul ediliyor."
+   },
+   {
+    "title": "270 CM KANAT",
+    "text": "Erkeklerin kanat açıklığı iki buçuk metreyi aşabiliyor."
+   },
+   {
+    "title": "İKİ KAT AĞIR",
+    "text": "Erkekler dişilerden iki kattan daha ağır olabiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Giant Bird Flies but Mostly Walks. Name It?",
+   "description": "The kori bustard is the largest flying bird native to Africa. Males have a wingspan of 230 to 275 cm and can be more than twice as heavy as females."
+  }
+ }
+}

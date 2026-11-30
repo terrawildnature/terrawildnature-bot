@@ -1,0 +1,108 @@
+{
+ "name": "örümcek maymunu",
+ "group": "memeli",
+ "hook_style": "tuhaf görünüm",
+ "title": [
+  [
+   [
+    "BU MAYMUNUN KUYRUĞU",
+    "W"
+   ]
+  ],
+  [
+   [
+    "TÜM AĞIRLIĞINI",
+    "R"
+   ]
+  ],
+  [
+   [
+    "TAŞIYABİLİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "ÖRÜMCEK MAYMUNU",
+ "card_top": [
+  "Kuyruğu 63-85 cm; vücudundan",
+  "uzun ve tutunmaya elverişli."
+ ],
+ "card_bottom": [
+  "Ucundaki avuç içi gibi pedle",
+  "dalları kavrar. Başparmağı",
+  "köreldiği için kollarıyla sallanır."
+ ],
+ "right": [
+  "Meksika ve Orta Amerika'da",
+  "yaşar, 6-9 kg ağırlığındadır.",
+  "20-42 kişilik gruplar kurar,",
+  "gruplar yemek için bölünür.",
+  "Beslenmesinin çoğu meyvedir."
+ ],
+ "loc": "Orta Amerika, Meksika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.27,
+   "cy": 0.3,
+   "zoom": 1.4
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.45,
+   "cy": 0.55,
+   "zoom": 1.6
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/210986461/original.jpeg",
+   "author": "relet",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/523724437/original.jpg",
+   "author": "Steph Brulot-Sawchyn",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/128286250/original.jpg",
+   "author": "Dan Fitzgerald (Fitz)",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Meksika ve Orta Amerika'da yaşayan Geoffroy örümcek maymununun 63-85 cm'lik kuyruğu o kadar güçlü ki hayvanın tüm ağırlığını taşıyabiliyor. 🐒🌿\n\n#terrawildnature #ilginçbilgiler #örümcekmaymunu",
+ "quiz": {
+  "yt_title": "Bu Maymunun Kuyruğu Beşinci Bir El Gibi. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "UZUN KUYRUK",
+    "text": "Kuyruğu 63 ile 85 santim arasında, vücudundan daha uzun."
+   },
+   {
+    "title": "KUYRUKLA ASILMA",
+    "text": "Kuyruğu hayvanın tüm vücut ağırlığını taşıyabiliyor."
+   },
+   {
+    "title": "KÖREL BAŞPARMAK",
+    "text": "Başparmağı köreldiği için dallarda kollarıyla sallanarak ilerliyor."
+   }
+  ],
+  "en": {
+   "title": "This Monkey's Tail Works Like a Fifth Hand. Name It?",
+   "description": "Geoffroy's spider monkey has a 63 to 85 cm tail that is longer than its body and strong enough to support its whole weight. Its thumb is only vestigial, so it swings by its arms."
+  }
+ }
+}

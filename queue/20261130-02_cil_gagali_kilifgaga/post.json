@@ -1,0 +1,108 @@
+{
+ "name": "çil gagalı kılıfgaga",
+ "group": "kuş",
+ "hook_style": "süperlatif",
+ "title": [
+  [
+   [
+    "ANTARKTİKA'NIN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "TEK KARA KUŞU",
+    "R"
+   ]
+  ],
+  [
+   [
+    "PENGUEN'DEN ÇALIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KILIFGAGA",
+ "card_top": [
+  "Antarktika kıtasının yerli tek",
+  "kara kuşu; tüyleri bembeyaz."
+ ],
+ "card_bottom": [
+  "Penguenlerin kustuğu krili ve",
+  "balığı çalar, yumurtalarını da",
+  "yer. Leş ve dışkı da yiyor."
+ ],
+ "right": [
+  "Antarktika, Güney Orkney ve",
+  "Güney Georgia'da yaşar.",
+  "Boyu 38-41 cm, kanat",
+  "açıklığı 76-80 cm kadardır.",
+  "Günün %86'sını yiyecek arar."
+ ],
+ "loc": "Antarktika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.7,
+   "cy": 0.4,
+   "zoom": 1.1
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.55,
+   "cy": 0.6,
+   "zoom": 1.5
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.75,
+   "cy": 0.4,
+   "zoom": 1.1
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/450668439/original.jpeg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/641655982/original.jpg",
+   "author": "Federico Muñoz",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/604063976/original.jpg",
+   "author": "Kyle Bowman",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Antarktika kıtasında yaşayan tek yerli kara kuşu olan beyaz kılıfgaga, penguenlerin kustuğu krili ve balığı çalarak beslenebiliyor. 🐧❄️\n\n#terrawildnature #ilginçbilgiler #kılıfgaga",
+ "quiz": {
+  "yt_title": "Bu Beyaz Kuş Penguenlerden Yemek Çalıyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "TEK KARA KUŞU",
+    "text": "Antarktika kıtasına özgü tek kara kuşu olarak biliniyor."
+   },
+   {
+    "title": "YEM HIRSIZI",
+    "text": "Penguenlerin kustuğu krili ve balığı çalıyor."
+   },
+   {
+    "title": "GÜNÜN %86'SI",
+    "text": "Günün yüzde seksenaltısını yiyecek aramakla geçiriyor."
+   }
+  ],
+  "en": {
+   "title": "This White Bird Steals Food From Penguins. Name It?",
+   "description": "The snowy sheathbill is the only land bird native to the Antarctic continent. It steals regurgitated krill and fish from penguins and spends 86% of its day hunting for food."
+  }
+ }
+}
