@@ -1,0 +1,133 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "kırmızı kuyruklu tropik kuşu",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Floating_Cities.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/609355618/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/664256126/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/673755152/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/673755038/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/477695595/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/485705231/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/673755105/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/477695574/original.jpeg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/673755075/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu deniz kuşu okyanusa 50 metreye varan yükseklikten dalıyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı kırmızı kuyruklu tropik kuşu.",
+   "image": "p2.jpg",
+   "cx": 0.4,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Kuyruk telleriyle birlikte uzunluğu 95 ila 104 santim.",
+   "image": "p3.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Avı uçan balık ve kalamar.",
+   "image": "p4.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kuluçka döneminde tek bir avlanma yolculuğu ortalama 153 saat sürüyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yuvası kumda, kaya çatlağında ya da çalı altında küçük bir çukur.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkekler dişileri etkilemek için havada geniş daireler çiziyor.",
+   "image": "p7.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Güney Hint Okyanusu'ndan Pasifik'e uzanan sularda yaşıyor.",
+   "image": "p8.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  }
+ ],
+ "cover": {
+  "image": "p6.jpg",
+  "cx": 0.62,
+  "cy": 0.2,
+  "title": [
+   [
+    [
+     "50 METREDEN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "OKYANUSA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DALAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUŞ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Kırmızı Kuyruklu Tropik Kuşu: 50 Metreden Dalıyor",
+ "en": {
+  "title": "Red-Tailed Tropicbird: Diving From 50 Meters",
+  "description": "The red-tailed tropicbird plunge-dives into the ocean from up to 50 meters above the water to catch flying fish and squid."
+ },
+ "caption": "Kırmızı kuyruklu tropik kuşu okyanusa 50 metreye varan yükseklikten dalarak uçan balık ve kalamar avlıyor. 🐦🌊\n\n#terrawildnature #tropikkuşu\n\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "iNaturalist photos (Damien Wallace)",
+   "author": "Damien Wallace",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
