@@ -523,3 +523,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te gizem kancası 1,55 ve 10:00 saati 1,69 güçlü; gönderide balık/böcek/amfibi ve tuhaf yetenek zayıf, memeli 1,16, Cumartesi 1,41.
 - Bugün uygulanan: Gönderiler 12→15: kori toyu (kuş, süperlatif), kılıfgaga (kuş, süperlatif), örümcek maymunu (memeli, tuhaf görünüm; tuhaf yetenekten kaçındım). Reels 8→9: kırmızı kuyruklu tropik kuşu (kuş, sayı; Floating_Cities). Elenenler: Rus desmanı ve Filipin kartalı (iNat fotoğrafları ölü/uzak), Sunda porsuğu (ölü görünümlü), bettong ve sıçrayan tavşan (gece/flaş), balıkçı kedi (gece), yünlü maymun (tepe örtüsü).
 - Sonra kontrol et: kılıfgaga/kori (süperlatif, kuş) içerik ≥1,0 mı; tropik kuşu Reels'i (sayı kancası) gizem Reels'lerine göre nasıl; Reels kapağında yatay fotoğrafta cx yalnız yatay kaydırır, baş yazının altında kalmasın diye fotoğrafın kendi dikey konumuna bak.
+
+## 2026-11-30 (akşam çalıştırması)
+- Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), üretim gerekmedi.
+- Bugün uygulanan: Yok; sabahki seçimler geçerli.
+- Sonra kontrol et: Sabahki notlar aynen geçerli.
