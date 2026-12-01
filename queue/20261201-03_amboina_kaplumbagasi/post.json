@@ -1,0 +1,36 @@
+{
+  "name": "Amboina kutu kaplumbağası",
+  "group": "sürüngen",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [["BU KAPLUMBAĞA", "W"]],
+    [["İNCİR TOHUMUNU", "R"]],
+    [["TAŞIYOR", "R"]]
+  ],
+  "card_title": "AMBOİNA KAPLUMBAĞASI",
+  "card_top": ["Yediği meyvelerle incir ve", "başka bitkilerin tohumunu yayar."],
+  "card_bottom": ["Başında üç sarı çizgi var.", "Kabuğu 20-25 cm uzunluğunda;", "ömrü 25-30 yıl kadardır."],
+  "right": ["Güneydoğu Asya'da gölet,", "çeltik tarlası ve bataklıkta", "yaşar. Geceleri karada daha", "çok vakit geçirir. Bitki,", "böcek ve solucan yer."],
+  "loc": "Güneydoğu Asya",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.4, "cy": 0.5, "zoom": 1.1},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.5, "cy": 0.45, "zoom": 1.6},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.5, "cy": 0.6, "zoom": 1.4}
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/663776666/original.jpg", "author": "Peter Uetz", "license": "CC BY", "public_domain": false},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/56274435/original.jpeg", "author": "Jody Shugart", "license": "CC BY", "public_domain": false},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/81155953/original.jpeg", "author": "ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ", "license": "CC BY", "public_domain": false}
+  ],
+  "caption": "Güneydoğu Asya'nın sulak alanlarında yaşayan Amboina kutu kaplumbağası, yediği meyvelerle incir ağaçları gibi bitkilerin tohumlarının yayılmasına yardım ediyor. 🐢🌿\n\n#terrawildnature #ilginçbilgiler #amboinakaplumbağası\n\n📷 Peter Uetz (CC BY), Jody Shugart (CC BY), ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Kaplumbağa Tohum Taşıyıp Ormanı Büyütüyor. Adı Ne?",
+    "facts": [
+      {"title": "TOHUM TAŞIYICI", "text": "Yediği meyvelerle incir ve başka tropik bitkilerin tohumunu yayıyor."},
+      {"title": "ÜÇ SARI ÇİZGİ", "text": "Koyu renkli başının yanlarında üç sarı çizgi uzanıyor."},
+      {"title": "YARI SUCUL", "text": "Göletlerde ve çeltik tarlalarında yaşıyor, geceleri karada daha çok vakit geçiriyor."}
+    ],
+    "en": {"title": "This Turtle Plants Forests by Eating Fruit. Name It?",
+           "description": "This semi-aquatic Southeast Asian turtle spreads the seeds of fig trees and other tropical plants, has three yellow stripes on each side of its dark head, and lives in ponds, marshes and rice paddies."}
+  }
+}
