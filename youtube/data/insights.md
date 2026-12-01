@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2026-12-01 05:11 (TR)
+# YouTube büyüme raporu — 2026-12-01 11:12 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **82**, toplam izlenme 94498, video 116
+- Abone: **82**, toplam izlenme 95583, video 117
 - Abone değişimi: son 1 gün 1, son 7 gün None (None = henüz yeterli ölçüm yok)
 
 Son 35 puanlanmış Short'un 48 saat medyanı: **818** (takılma eşiği 250).
@@ -113,7 +113,7 @@ Son 35 puanlanmış Short'un 48 saat medyanı: **818** (takılma eşiği 250).
 | 2026-11-18 | 12 | 134 | 1.0 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
 | 2026-11-21 | 9 | 236 | 1.0 | 29 | 5.5 dk (%18) | 0 | En Soğuktan En Sıcağa: Uç Sıcaklıklarda Yaşayan Hayvanlar [IzTJpvAgPt8] |
 | 2026-11-25 | 5 | 152 | 3.0 | 31 | 4.1 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 2 | 136 | 64.0 | 29 | 5.9 dk (%20) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-11-28 | 2 | 145 | 73.0 | 29 | 5.9 dk (%20) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 
 ## Geçmiş kararlar
 
