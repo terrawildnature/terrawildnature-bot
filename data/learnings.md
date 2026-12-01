@@ -548,3 +548,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: gönderide memeli 1,18 ve gizem 1,22 güçlü, tuhaf yetenek 0,70 zayıf; Reels'te 10:00 saati 1,69, gizem içerik 1,68 güçlü, süperlatif zayıf.
 - Bugün uygulanan: Gönderi 14→15: beyaz yüzlü saki (memeli, sayı: %70 sıçrama). Reels 8→9: Wallace'ın uçan kurbağası (amfibi, sayı; Reels'te amfibi veri yok, keşif). Elenenler: boynuzlu kurbağa (yatay/otlarla örtülü fotoğraflar, kapak okunmadı), tembel hayvan (kullanılmış).
 - Sonra kontrol et: uçan kurbağa Reels'i (amfibi) içerik ≥1,0 mı; Reels kapağı için hayvanın büyük göründüğü yakın plan fotoğraf seç (cx hayvanın başına, uzak/küçük hayvan kapakta kaybolur).
+
+## 2026-12-01 (akşam çalıştırması)
+- Rapordan öğrenilen: gönderide memeli 1,18 ve gizem 1,22 güçlü; sürüngen/kuş ortalama, balık/böcek/amfibi zayıf. Reels'te 10:00 saati 1,69 ve gizem içerik 1,68 güçlü, süperlatif zayıf.
+- Bugün uygulanan: Gönderi 13→15: peri pittası (kuş, sayı) ve Amboina kutu kaplumbağası (sürüngen, tuhaf yetenek; keşif). Reels 8→9: balıkçı kedi (memeli, tuhaf yetenek). Elenenler: solenodon (tek foto ölü hayvan), Çin timsahı Reels (çoğu foto çöplü/bulanık), selakant (müze örnekleri).
+- Sonra kontrol et: balıkçı kedi Reels'i (memeli, tuhaf yetenek) içeriği ≥1,0 mı; kutu kaplumbağası (sürüngen, tohum yayıcı kancası) gönderisi ortalamanın altında kalırsa sürüngenlerde daha çarpıcı kanca seç.

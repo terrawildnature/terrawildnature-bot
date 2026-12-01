@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "balıkçı kedi",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Lost_Frontier.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "File:Prionailurus viverrinus drinking.jpg",
+  "p3.jpg": "File:Prionailurus viverrinus 07.jpg",
+  "p5.jpg": "File:Prionailurus viverrinus 09.jpg",
+  "p6.jpg": "File:Fishing Cat , Prionailurus viverrinus.jpg",
+  "p7.jpg": "File:Prionailurus viverrinus, ZOO Praha 187.jpg",
+  "p8.jpg": "File:Prionailurus viverrinus, ZOO Praha 189.jpg",
+  "p9.jpg": "File:Fishing cat male and female.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kedi balık tutmak için suya dalıyor.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı balıkçı kedi ve Güney ile Güneydoğu Asya'nın sulak alanlarında yaşıyor.",
+   "image": "p5.jpg",
+   "cx": 0.3,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Boyu evcil kedinin yaklaşık iki katı.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Pençeleri kısmen perdeli; uzun mesafeler, hatta su altında bile yüzebiliyor.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Beslenmesinin yaklaşık dörtte üçünü balık oluşturuyor.",
+   "image": "p6.jpg",
+   "cx": 0.7,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Avı için bazen kıyıdan suya dalıyor.",
+   "image": "p9.jpg",
+   "cx": 0.4,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Kısa ve sık tüyleri onu sudan koruyor.",
+   "image": "p8.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Sulak alanlar yok olduğu için hassas durumda.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p5.jpg",
+   "cx": 0.3,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  }
+ ],
+ "cover": {
+  "image": "p5.jpg",
+  "cx": 0.3,
+  "cy": 0.5,
+  "title": [
+   [
+    [
+     "SUYA DALIP",
+     "R"
+    ]
+   ],
+   [
+    [
+     "BALIK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YAKALAYAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KEDİ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Suya Dalıp Balık Yakalayan Kedi: Balıkçı Kedi",
+ "en": {
+  "title": "The Cat That Dives for Fish: The Fishing Cat",
+  "description": "The fishing cat of South and Southeast Asia has partly webbed paws, swims long distances, sometimes dives to catch prey, and gets about three quarters of its diet from fish."
+ },
+ "caption": "Güney ve Güneydoğu Asya'nın sulak alanlarında yaşayan balıkçı kedi, kısmen perdeli pençeleriyle iyi yüzüyor ve beslenmesinin yaklaşık dörtte üçünü balıktan sağlıyor. 🐟🐈\n\n#terrawildnature #balıkçıkedi\n\n📷 Michael Bentley (CC BY), Kieran Palmer (CC BY), Anirnoy (CC BY-SA), Matěj Baťha (CC BY-SA), Sanjay Tha Shrestha (CC BY-SA) / Wikimedia Commons\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "File:Prionailurus viverrinus drinking.jpg",
+   "author": "Dinkum",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Prionailurus viverrinus 07.jpg",
+   "author": "Michael Bentley",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Prionailurus viverrinus 09.jpg",
+   "author": "Kieran Palmer",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Fishing Cat , Prionailurus viverrinus.jpg",
+   "author": "Anirnoy",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Prionailurus viverrinus, ZOO Praha 187.jpg",
+   "author": "Matěj Baťha",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Prionailurus viverrinus, ZOO Praha 189.jpg",
+   "author": "Matěj Baťha",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Fishing cat male and female.jpg",
+   "author": "Sanjay Tha Shrestha",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ]
+}
