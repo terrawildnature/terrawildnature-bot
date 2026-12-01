@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "uçan kurbağa",
+ "group": "amfibi",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Majestic_Hills.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/473064796/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/422092760/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/473064814/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/460645085/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/422092787/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/617138943/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/422092805/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/422092872/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kurbağa ağaçtan ağaca havada süzülerek geçiyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı Wallace'ın uçan kurbağası ve ağaç tepelerinde yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Parmaklarının arası uçlarına kadar perdeli.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bacakları arasındaki deri zarlar ve yanlardaki kıvrımlar paraşüt görevi görüyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Böylece on beş metre ya da daha fazla süzülebiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Boyu sekiz ila on santim ve sırtı parlak yeşil renkte.",
+   "image": "p6.jpg",
+   "cx": 0.45,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Dişisi suyun üstündeki dallara köpükten yuva yapıyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Malezya, Sumatra ve Borneo ormanlarında yaşıyor.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  }
+ ],
+ "cover": {
+  "image": "p6.jpg",
+  "cx": 0.62,
+  "cy": 0.45,
+  "title": [
+   [
+    [
+     "HAVADA",
+     "R"
+    ]
+   ],
+   [
+    [
+     "15 METRE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "SÜZÜLEN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KURBAĞA",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Havada 15 Metre Süzülen Kurbağa: Wallace'ın Uçan Kurbağası",
+ "en": {
+  "title": "The Frog That Glides 15 Meters: Wallace's Flying Frog",
+  "description": "Wallace's flying frog parachutes between treetops using webbed feet and skin flaps, gliding 15 meters or more, and builds foam nests on branches above water."
+ },
+ "caption": "Ağaç tepelerinde yaşayan Wallace'ın uçan kurbağası, bacakları arasındaki deri zarlarla 15 metre ya da daha fazla süzülebiliyor. 🐸🌴\n\n#terrawildnature #uçankurbağa\n\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "iNaturalist 473064796",
+   "author": "CC0 (iNaturalist)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "iNaturalist 422092760",
+   "author": "CC0 (iNaturalist)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "iNaturalist 473064814",
+   "author": "CC0 (iNaturalist)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "iNaturalist 460645085",
+   "author": "CC0 (iNaturalist)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "iNaturalist 422092787",
+   "author": "CC0 (iNaturalist)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "iNaturalist 617138943",
+   "author": "CC0 (iNaturalist)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "iNaturalist 422092805",
+   "author": "CC0 (iNaturalist)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "iNaturalist 422092872",
+   "author": "CC0 (iNaturalist)",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

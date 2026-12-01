@@ -543,3 +543,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı.
 - Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur; `zz_` klasörleri paylaşıldı mı.
+
+## 2026-12-01 (öğle çalıştırması)
+- Rapordan öğrenilen: gönderide memeli 1,18 ve gizem 1,22 güçlü, tuhaf yetenek 0,70 zayıf; Reels'te 10:00 saati 1,69, gizem içerik 1,68 güçlü, süperlatif zayıf.
+- Bugün uygulanan: Gönderi 14→15: beyaz yüzlü saki (memeli, sayı: %70 sıçrama). Reels 8→9: Wallace'ın uçan kurbağası (amfibi, sayı; Reels'te amfibi veri yok, keşif). Elenenler: boynuzlu kurbağa (yatay/otlarla örtülü fotoğraflar, kapak okunmadı), tembel hayvan (kullanılmış).
+- Sonra kontrol et: uçan kurbağa Reels'i (amfibi) içerik ≥1,0 mı; Reels kapağı için hayvanın büyük göründüğü yakın plan fotoğraf seç (cx hayvanın başına, uzak/küçük hayvan kapakta kaybolur).
