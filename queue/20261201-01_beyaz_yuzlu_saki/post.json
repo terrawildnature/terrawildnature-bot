@@ -1,0 +1,112 @@
+{
+  "name": "beyaz yuzlu saki",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU MAYMUN YOLUNUN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "%70'İNDEN",
+        "R"
+      ],
+      [
+        " FAZLASINI",
+        "W"
+      ]
+    ],
+    [
+      [
+        "SIÇRAYARAK GİDER",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BEYAZ YÜZLÜ SAKİ",
+  "card_top": [
+    "Hareketinin %70'ten fazlası",
+    "sıçramadan oluşuyor."
+  ],
+  "card_bottom": [
+    "Erkeklerin yüzü beyazımsı,",
+    "tüyleri siyah. Dişiler ise",
+    "kahverengimsi gri renkte."
+  ],
+  "right": [
+    "Brezilya, Guyana, Surinam,",
+    "Fransız Guyanası ve Venezuela",
+    "ormanlarında yaşar. Besininin",
+    "%60'ından fazlası tohumdur.",
+    "Küçük ailelerle yaşar."
+  ],
+  "loc": "Kuzey Amazon",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.49,
+      "cy": 0.4,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.47,
+      "zoom": 2.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.45,
+      "cy": 0.5,
+      "zoom": 1.4
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Pithecia pithecia.jpg",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:2020-07-04 - Blasskopfsaki (Pithecia pithecia) - Tierpark Gettorf (1).jpg",
+      "author": "Fabian Horst",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Pithecia pithecia - Karlsruhe Zoo 02.jpg",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Güney Amerika ormanlarının beyaz yüzlü sakisi hareketinin %70'inden fazlasını sıçrayarak yapıyor ve bu yüzden \"uçan maymun\" lakabıyla anılıyor. 🐒🌳\n\n#terrawildnature #ilginçbilgiler #beyazyüzlüsaki\n\n📷 Hans Hillewaert (CC BY-SA 3.0), Fabian Horst (CC BY-SA 4.0), H. Zell (CC BY-SA 3.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Maymunun Yüzü Maske Gibi. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "SIÇRAYAN MAYMUN",
+        "text": "Hareketinin yüzde yetmişinden fazlasını ağaçtan ağaca sıçrayarak yapıyor."
+      },
+      {
+        "title": "FARKLI YÜZLER",
+        "text": "Erkeğin yüzü beyazımsı, dişinin yüzü ise kahverengimsi ve çizgili."
+      },
+      {
+        "title": "TOHUM AVCISI",
+        "text": "Besininin yüzde altmışından fazlasını olgunlaşmamış meyvelerin tohumları oluşturuyor."
+      }
+    ],
+    "en": {
+      "title": "This Monkey Has a Mask-Like Face. Can You Name It?",
+      "description": "A South American rainforest monkey that makes over 70% of its movements by leaping, whose males and females look strikingly different, and that gets most of its food from seeds. Can you name it?"
+    }
+  }
+}

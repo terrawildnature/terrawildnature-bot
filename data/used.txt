@@ -495,3 +495,4 @@ mavi morfo | Morpho peleides
 kırmızı ibis | Eudocimus ruber
 atlantik deniz papağanı (Reels) | Fratercula arctica
 cüce marmoset (Reels) | Cebuella pygmaea
+beyaz yüzlü saki | Pithecia pithecia
