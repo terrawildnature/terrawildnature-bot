@@ -10,19 +10,19 @@
  "formats": {
   "tahmin": {
    "status": "active",
-   "weight": 1.34
+   "weight": 1.23
   },
   "top3": {
    "status": "active",
-   "weight": 1.74
+   "weight": 1.1
   },
   "piksel": {
    "status": "active",
-   "weight": 0.6
+   "weight": 2.39
   },
   "yakindan": {
    "status": "active",
-   "weight": 1.0
+   "weight": 0.77
   },
   "kart": {
    "status": "active",
@@ -69,7 +69,7 @@
   "2026-11-30 02:10 belgesel tarzı Reels Short'ları geri geldi (format reels, ağırlık 2.0): abone/1000 1.20 vs kurgular 0.12",
   "2026-11-30 GROWTH: yeni format mini (MİNİ BELGESEL) trial 1.2: belgesel anlatımı kurgularda abone getiriyor mu?"
  ],
- "updated": "2026-12-01 17:13",
+ "updated": "2026-12-01 23:14",
  "baseline_48h": 818,
  "skip_groups": [
   "deniz omurgasızı"
