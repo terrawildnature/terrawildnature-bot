@@ -1,9 +1,9 @@
-# YouTube büyüme raporu — 2026-12-01 11:12 (TR)
+# YouTube büyüme raporu — 2026-12-01 17:13 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **82**, toplam izlenme 95583, video 117
-- Abone değişimi: son 1 gün 1, son 7 gün None (None = henüz yeterli ölçüm yok)
+- Abone: **82**, toplam izlenme 95583, video 119
+- Abone değişimi: son 1 gün 0, son 7 gün None (None = henüz yeterli ölçüm yok)
 
 Son 35 puanlanmış Short'un 48 saat medyanı: **818** (takılma eşiği 250).
 İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.20). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
@@ -106,14 +106,14 @@ Son 35 puanlanmış Short'un 48 saat medyanı: **818** (takılma eşiği 250).
 
 | Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |
 |---|---|---|---|---|---|---|---|
-| 2026-11-02 | 28 | 994 | 1.0 | 30 | 4.3 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
+| 2026-11-02 | 29 | 994 | 1.0 | 30 | 4.3 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
 | 2026-11-07 | 23 | 403 | 5.0 | 29 | 6.4 dk (%22) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
 | 2026-11-11 | 19 | 117 | 2.0 | 30 | 4.8 dk (%16) | 0 | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
 | 2026-11-14 | 16 | 318 | 4.0 | 28 | 4.9 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 12 | 134 | 1.0 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
 | 2026-11-21 | 9 | 236 | 1.0 | 29 | 5.5 dk (%18) | 0 | En Soğuktan En Sıcağa: Uç Sıcaklıklarda Yaşayan Hayvanlar [IzTJpvAgPt8] |
 | 2026-11-25 | 5 | 152 | 3.0 | 31 | 4.1 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 2 | 145 | 73.0 | 29 | 5.9 dk (%20) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-11-28 | 2 | 146 | 74.0 | 29 | 5.9 dk (%20) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 
 ## Geçmiş kararlar
 
