@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "lirkuşu",
+ "group": "kuş",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Tempting_Secrets.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "File:The elusive Superb Lyrebird - 004 Male singing (25842991551).jpg",
+  "p2.jpg": "File:Superb Lyrebird (12947687595).jpg",
+  "p3.jpg": "File:CSIRO ScienceImage 10356 Superb Lyrebird.jpg",
+  "p4.jpg": "File:The elusive Superb Lyrebird - 001 First glimpse of the male through the trees (25912076986).jpg",
+  "p5.jpg": "File:Menura novaehollandiae novaehollandiae - Flickr - Lip Kee.jpg",
+  "p6.jpg": "File:The elusive Superb Lyrebird - 003 Male and female together (25817180832).jpg",
+  "p7.jpg": "File:Menura novaehollandiae - Greg Tasney - 600843215.jpeg",
+  "p8.jpg": "File:Superb Lyrebird (Menura novaehollandiae) (30571971863).jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuş motorlu testere sesini taklit edebiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.7,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı lirkuşu ve Avustralya'nın güneydoğusundaki yağmur ormanlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Dünyanın en büyük ötücü kuşlarından biri.",
+   "image": "p3.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Erkeğinin kuyruğu on altı tüyden oluşuyor ve 70 santimetreye ulaşıyor.",
+   "image": "p7.jpg",
+   "cx": 0.65,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Erkeğin seslerinin yüzde 70 ila 80'i başka canlıları taklit etmekten oluşuyor.",
+   "image": "p1.jpg",
+   "cx": 0.85,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Belgesellerde araba alarmı ve fotoğraf makinesi sesini de taklit ederken kaydedildi.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkek, ötüş sahnesi olarak çıplak toprak yığınlarında dans ediyor.",
+   "image": "p8.jpg",
+   "cx": 0.7,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkekler olgunluğa ancak yedi ila dokuz yılda ulaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p5.jpg",
+   "cx": 0.7,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  }
+ ],
+ "cover": {
+  "image": "p7.jpg",
+  "cx": 0.65,
+  "cy": 0.28,
+  "title": [
+   [
+    [
+     "MOTORLU",
+     "R"
+    ]
+   ],
+   [
+    [
+     "TESTEREYİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TAKLİT EDEN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUŞ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Motorlu Testereyi Taklit Eden Kuş: Lirkuşu",
+ "en": {
+  "title": "The Bird That Mimics a Chainsaw: Superb Lyrebird",
+  "description": "The superb lyrebird of southeastern Australia has a tail of sixteen feathers, and 70 to 80 percent of the male's song is imitation of other species."
+ },
+ "caption": "Avustralya yağmur ormanlarında yaşayan lirkuşu, erkeğinin seslerinin yüzde 70-80'ini başka canlıları taklit ederek çıkarıyor. 🐦🎶\n\n#terrawildnature #lirkuşu\n\n📷 Rexness (CC BY 2.0), John Tann (CC BY 2.0), John Manger, CSIRO (CC BY 3.0), Lip Kee (CC BY-SA 2.0), Greg Tasney (CC BY-SA 4.0), Dominic Sherony (CC BY-SA 2.0) / Wikimedia Commons\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "File:The elusive Superb Lyrebird - 004 Male singing (25842991551).jpg",
+   "author": "Rexness",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:The elusive Superb Lyrebird - 001 First glimpse of the male through the trees (25912076986).jpg",
+   "author": "Rexness",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:The elusive Superb Lyrebird - 003 Male and female together (25817180832).jpg",
+   "author": "Rexness",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Superb Lyrebird (12947687595).jpg",
+   "author": "John Tann",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:CSIRO ScienceImage 10356 Superb Lyrebird.jpg",
+   "author": "John Manger, CSIRO",
+   "license": "CC BY 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Menura novaehollandiae novaehollandiae - Flickr - Lip Kee.jpg",
+   "author": "Lip Kee",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Menura novaehollandiae - Greg Tasney - 600843215.jpeg",
+   "author": "Greg Tasney",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Superb Lyrebird (Menura novaehollandiae) (30571971863).jpg",
+   "author": "Dominic Sherony",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  }
+ ]
+}
