@@ -1,0 +1,36 @@
+{
+  "name": "peri pittası",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [["BU KUŞUN TÜYÜNDE", "W"]],
+    [["7 FARKLI", "R"], [" RENK", "R"]],
+    [["VAR", "R"]]
+  ],
+  "card_title": "PERİ PİTTASI",
+  "card_top": ["Tüyünde yedi farklı renk", "gökkuşağını andırır."],
+  "card_bottom": ["Yazın Doğu Asya'da ürer,", "kışı Güneydoğu Asya'ya göç", "ederek geçirir."],
+  "right": ["Kuzeydoğu Asya'nın nemli", "ormanlarında ve adalarında", "yaşar. Solucan, örümcek ve", "sümüklüböcek yer. Nesli", "tehlike altında."],
+  "loc": "Doğu Asya",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.62, "cy": 0.5, "zoom": 1.2},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.5, "cy": 0.45, "zoom": 1.5},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.6, "cy": 0.4, "zoom": 2.0}
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/483805599/original.jpg", "author": "James M. Maley", "license": "CC BY", "public_domain": false},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/546727716/original.jpg", "author": "Ian Dugdale", "license": "CC BY", "public_domain": false},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/483805599/original.jpg", "author": "James M. Maley", "license": "CC BY", "public_domain": false}
+  ],
+  "caption": "Tüylerinde yedi farklı renk taşıyan peri pittası, yazı Doğu Asya'da geçirip kışın Güneydoğu Asya'ya göç eden, gökkuşağını andıran küçük bir orman kuşu. 🌈🐦\n\n#terrawildnature #ilginçbilgiler #peripittası\n\n📷 James M. Maley (CC BY), Ian Dugdale (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Gökkuşağı Renkli Kuş Asya'yı Aşıyor. Adını Biliyor musun?",
+    "facts": [
+      {"title": "YEDİ RENKLİ TÜY", "text": "Tüylerinde yeşil, kobalt mavisi, kırmızı ve krem rengi bir arada bulunuyor."},
+      {"title": "KIŞ GÖÇÜ", "text": "Yazı Doğu Asya'da, kışı Güneydoğu Asya'da geçirmek için uzun yol gidiyor."},
+      {"title": "ORMAN MELEĞİ", "text": "Bazı yerlerde ona küçük orman meleği ve sekiz renkli kuş deniyor."}
+    ],
+    "en": {"title": "This Rainbow-Colored Bird Migrates Across Asia. Name It?",
+           "description": "Its plumage shows seven different colors like a rainbow. It breeds in East Asia in summer and migrates to Southeast Asia for the winter. Some call it the little forest angel or the eight-coloured bird."}
+  }
+}
