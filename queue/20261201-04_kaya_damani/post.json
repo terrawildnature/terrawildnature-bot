@@ -1,0 +1,108 @@
+{
+ "name": "kaya damanı",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU 4 KİLOLUK HAYVAN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "FİLLERLE UZAKTAN",
+    "R"
+   ]
+  ],
+  [
+   [
+    "AKRABA",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KAYA DAMANI",
+ "card_top": [
+  "Fillerle uzaktan akraba.",
+  "Üst kesicileri uzun bir diş gibi."
+ ],
+ "card_bottom": [
+  "Ayak tabanları, ter benzeri",
+  "salgıyla nemli kalan yumuşak",
+  "yastıklarla kaplı."
+ ],
+ "right": [
+  "Afrika ve Orta Doğu'nun",
+  "kayalıklarında 10-80 kişilik",
+  "gruplarla yaşar. Nöbetçiler",
+  "tehlikede alarm sesi verir.",
+  "Yavrular gözleri açık doğar."
+ ],
+ "loc": "Afrika, Orta Doğu",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.72,
+   "cy": 0.3,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.6
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Rock Hyrax (Procavia capensis) (32932737915).jpg",
+   "author": "Bernard DUPONT",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Damán de El Cabo (Procavia capensis), Simon's Town, Sudáfrica, 2018-07-23, DD 48.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "File:188 Rock hyrax in Damaraland Photo by Giles Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ],
+ "caption": "Afrika ve Orta Doğu kayalıklarında yaşayan kaya damanı, sadece birkaç kilo olmasına rağmen fillerle uzaktan akraba bir hayvan. 🪨🐾\n\n#terrawildnature #ilginçbilgiler #kayadamanı\n\n📷 Bernard DUPONT (CC BY-SA), Diego Delso (CC BY-SA), Giles Laurent (CC BY-SA) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu Minik Hayvan Fillerle Akraba. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "FİLLERLE AKRABA",
+    "text": "Yaklaşık dört kilo ağırlığında ama fillerle uzaktan akraba."
+   },
+   {
+    "title": "UZUN DİŞLER",
+    "text": "Üst kesici dişleri uzun ve sivri, bir dişe benziyor."
+   },
+   {
+    "title": "NÖBETÇİ SİSTEMİ",
+    "text": "Grup yiyecek ararken nöbetçiler tehlikede alarm sesi veriyor."
+   }
+  ],
+  "en": {
+   "title": "This Tiny Animal Is Related to Elephants. Name It?",
+   "description": "This roughly 4 kg animal is distantly related to elephants, has long tusk-like upper incisors, and lives in groups of 10 to 80 with sentries that sound an alarm when danger approaches."
+  }
+ }
+}

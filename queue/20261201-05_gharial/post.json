@@ -1,0 +1,101 @@
+{
+ "name": "gavyal",
+ "group": "sürüngen",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU İNCE BURUNLU",
+    "W"
+   ]
+  ],
+  [
+   [
+    "TİMSAH 6 METREYE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "KADAR UZUYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "GAVYAL",
+ "card_top": [
+  "Erkekleri 3-6 metre uzar;",
+  "en ağır erkek 977 kiloydu."
+ ],
+ "card_bottom": [
+  "Uzun, ince burnu balık",
+  "avlamaya çok uygun. Erkeklerde",
+  "çömlek benzeri çıkıntı çıkar."
+ ],
+ "right": [
+  "Hint alt kıtasının nehirlerinde",
+  "yaşar. Yaşam alanı 1976'ya",
+  "kadar yüzde 2'ye düştü.",
+  "2019'da en fazla 900 birey",
+  "kaldığı tahmin ediliyor."
+ ],
+ "loc": "Güney Asya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.3,
+   "cy": 0.35,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "zoom": 1.8
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.2,
+   "cy": 0.3,
+   "zoom": 2.4
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Gharial (Gavialis gangeticus) female head.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Gharial (Gavialis gangeticus) female.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ],
+ "caption": "Hint alt kıtasının nehirlerinde yaşayan, balık avlamaya uyum sağlamış ince burunlu gavyal, 2007'den beri IUCN'nin kritik derecede tehlikede listesinde. 🐊🐟\n\n#terrawildnature #ilginçbilgiler #gavyal\n\n📷 Charles J. Sharp (CC BY-SA) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu İnce Burunlu Timsah Neredeyse Yok Oldu. Adı Ne?",
+  "facts": [
+   {
+    "title": "6 METRELİK DEV",
+    "text": "Erkekleri üç ile altı metre arasında uzayabiliyor."
+   },
+   {
+    "title": "BALIK AVCISI",
+    "text": "Uzun ve ince burnu özellikle balık yakalamaya uyum sağlamış."
+   },
+   {
+    "title": "YOK OLMAK ÜZERE",
+    "text": "2019'da dünyada en fazla 900 birey kaldığı tahmin ediliyor."
+   }
+  ],
+  "en": {
+   "title": "This Slim-Snouted Crocodilian Is Nearly Gone. Name It?",
+   "description": "Males of this fish-eating river reptile reach 3 to 6 metres, and in 2019 no more than about 900 individuals were estimated to remain; it is Critically Endangered."
+  }
+ }
+}

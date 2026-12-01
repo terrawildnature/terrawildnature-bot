@@ -553,3 +553,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: gönderide memeli 1,18 ve gizem 1,22 güçlü; sürüngen/kuş ortalama, balık/böcek/amfibi zayıf. Reels'te 10:00 saati 1,69 ve gizem içerik 1,68 güçlü, süperlatif zayıf.
 - Bugün uygulanan: Gönderi 13→15: peri pittası (kuş, sayı) ve Amboina kutu kaplumbağası (sürüngen, tuhaf yetenek; keşif). Reels 8→9: balıkçı kedi (memeli, tuhaf yetenek). Elenenler: solenodon (tek foto ölü hayvan), Çin timsahı Reels (çoğu foto çöplü/bulanık), selakant (müze örnekleri).
 - Sonra kontrol et: balıkçı kedi Reels'i (memeli, tuhaf yetenek) içeriği ≥1,0 mı; kutu kaplumbağası (sürüngen, tohum yayıcı kancası) gönderisi ortalamanın altında kalırsa sürüngenlerde daha çarpıcı kanca seç.
+
+## 2026-12-01 (gece çalıştırması)
+- Rapordan öğrenilen: gönderide memeli 1,16 ve benzetme/gizem kancaları güçlü; sürüngen/kuş ortalama; Reels'te 10:00 saati ve benzetme/gizem içerik güçlü, süperlatif zayıf.
+- Bugün uygulanan: Gönderi 13→15: kaya damanı (memeli, gizem) ve gavyal (sürüngen, sayı). Reels 8→9: lirkuşu (kuş, tuhaf yetenek). Elenenler: kertenkele Smaug (fotoğrafların çoğu müze/doldurulmuş), kaya damanı için ilk kapak (çok uzak).
+- Sonra kontrol et: lirkuşu Reels'i ve kaya damanı gönderisinin içerik değeri ≥1,0 mı; sürüngen gönderilerde (gavyal) sayı kancası işe yarıyor mu.
