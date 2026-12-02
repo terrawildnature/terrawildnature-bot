@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "tuzlu su timsahı",
+ "group": "sürüngen",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Feral_Chase.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "File:Saltwater Crocodile (Crocodylus porosus) (8851846180).jpg",
+  "p2.jpg": "File:Saltwater crocodile in Sundarbans National Park September 2024 by Tisha Mukherjee 02.jpg",
+  "p3.jpg": "File:Saltwater Crocodile (Crocodylus porosus) (10106331165).jpg",
+  "p4.jpg": "File:Saltwater Crocodile (Crocodylus porosus) (9733988760).jpg",
+  "p5.jpg": "File:Saltwater Crocodile (Crocodylus porosus) (9999031144).jpg",
+  "p6.jpg": "File:Saltwater Crocodile (Crocodylus porosus) (8067323629).jpg",
+  "p7.jpg": "File:Saltwater crocodile by Tisha Mukherjee 19.jpg",
+  "p8.jpg": "File:Saltwater crocodile by Tisha Mukherjee 21.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu timsahın ısırık kuvveti laboratuvarda on altı bin newtonu aştı.",
+   "image": "p1.jpg",
+   "cx": 0.45,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı tuzlu su timsahı ve yaşayan en büyük sürüngen.",
+   "image": "p2.jpg",
+   "cx": 0.6,
+   "cy": 0.6,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Erkekleri altı metreye ve bin ila bin beş yüz kiloya ulaşabiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.2,
+   "cy": 0.65,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Hindistan'dan kuzey Avustralya'ya kadar kıyı bataklıklarında ve nehir ağızlarında yaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.8,
+   "cy": 0.6,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Okyanus akıntılarını kullanarak çok uzun mesafeler kat edebiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Uydu takibinde biri yirmi beş günde beş yüz doksan kilometre yüzdü.",
+   "image": "p6.jpg",
+   "cx": 0.15,
+   "cy": 0.6,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Tuz bezleri sayesinde denizde bile hayatta kalabiliyor.",
+   "image": "p7.jpg",
+   "cx": 0.7,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Dişi, yavrularını ağzında taşıyarak suya götürüyor.",
+   "image": "p8.jpg",
+   "cx": 0.25,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.45,
+   "cy": 0.35,
+   "motion": "zoom_out"
+  }
+ ],
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.45,
+  "cy": 0.25,
+  "title": [
+   [
+    [
+     "16 BİN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "NEWTON",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ISIRIK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUVVETİ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "16 Bin Newton Isırık Kuvveti: Tuzlu Su Timsahı",
+ "en": {
+  "title": "A Bite Over 16,000 Newtons: Saltwater Crocodile",
+  "description": "The saltwater crocodile, the largest living reptile, set a lab record with a bite force above 16,000 newtons, and one tagged individual swam 590 km along the coast in 25 days."
+ },
+ "caption": "Yaşayan en büyük sürüngen tuzlu su timsahı, laboratuvarda 16 bin newtonu aşan ısırık kuvvetiyle rekor kırdı. 🐊💥\n\n#terrawildnature #tuzlusutimsahı\n\n📷 Matt from Melbourne (CC BY 2.0), Tisha Mukherjee (CC BY-SA 4.0), Bernard DUPONT (CC BY-SA 2.0) / Wikimedia Commons\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "File:Saltwater Crocodile (Crocodylus porosus) (8851846180).jpg",
+   "author": "Matt from Melbourne",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Saltwater crocodile in Sundarbans National Park September 2024 by Tisha Mukherjee 02.jpg",
+   "author": "Tisha Mukherjee",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Saltwater crocodile by Tisha Mukherjee 19.jpg",
+   "author": "Tisha Mukherjee",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Saltwater crocodile by Tisha Mukherjee 21.jpg",
+   "author": "Tisha Mukherjee",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Saltwater Crocodile (Crocodylus porosus) (10106331165).jpg",
+   "author": "Bernard DUPONT",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Saltwater Crocodile (Crocodylus porosus) (9733988760).jpg",
+   "author": "Bernard DUPONT",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Saltwater Crocodile (Crocodylus porosus) (9999031144).jpg",
+   "author": "Bernard DUPONT",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Saltwater Crocodile (Crocodylus porosus) (8067323629).jpg",
+   "author": "Bernard DUPONT",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  }
+ ]
+}

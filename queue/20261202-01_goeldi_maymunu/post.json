@@ -1,0 +1,105 @@
+{
+ "name": "Goeldi maymunu",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU MAYMUN KURAK",
+    "W"
+   ]
+  ],
+  [
+   [
+    "MEVSİMDE ",
+    "W"
+   ],
+   [
+    "MANTAR",
+    "R"
+   ]
+  ],
+  [
+   [
+    "YİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "GOELDİ MAYMUNU",
+ "card_top": [
+  "Kurak mevsimde mantarla beslenen",
+  "tek tropik primat."
+ ],
+ "card_bottom": [
+  "Her gebelikte tek yavru doğurur,",
+  "oysa akrabaları çoğunlukla",
+  "ikiz doğurur."
+ ],
+ "right": [
+  "Yukarı Amazon'da yaşar:",
+  "Kolombiya, Peru, Brezilya",
+  "ve Bolivya. Sık çalılıkları sever.",
+  "Yaklaşık altı bireylik gruplar",
+  "halinde yakın durarak gezer."
+ ],
+ "loc": "Yukarı Amazon",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.62,
+   "cy": 0.4,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.62,
+   "cy": 0.4,
+   "zoom": 2.4
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Goeldi's Marmoset.jpg",
+   "author": "Cam McMahon",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "File:Callimico goeldii.JPG",
+   "author": "Secundum naturam",
+   "license": "Public domain",
+   "public_domain": true
+  }
+ ],
+ "caption": "Amazon'un küçük siyah maymunu Goeldi maymunu, kurak mevsimde mantarla besleniyor ve bunu yapan tek tropik primat olarak biliniyor. 🍄🐒\n\n#terrawildnature #ilginçbilgiler #goeldimaymunu",
+ "quiz": {
+  "yt_title": "Bu Küçük Maymun Mantar Yiyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "MANTAR YİYOR",
+    "text": "Kurak mevsimde mantarla besleniyor; bunu yapan tek tropik primat olarak biliniyor."
+   },
+   {
+    "title": "TEK YAVRU",
+    "text": "Akrabalarının çoğu ikiz doğururken o her gebelikte tek yavru dünyaya getiriyor."
+   },
+   {
+    "title": "YILDA İKİ DOĞUM",
+    "text": "Diğer Yeni Dünya maymunlarının aksine yılda iki kez yavru doğurabiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Tiny Monkey Eats Mushrooms. Can You Name It?",
+   "description": "Goeldi's marmoset of the upper Amazon feeds on fungi in the dry season, the only tropical primate known to do so. Females give birth to a single baby, unlike most relatives, and can give birth twice a year."
+  }
+ }
+}

@@ -563,3 +563,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı.
 - Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur; `zz_` klasörleri paylaşıldı mı.
+
+## 2026-12-02 (öğle çalıştırması)
+- Rapordan öğrenilen: gönderide memeli 1,16 / benzetme-gizem kancaları güçlü, amfibi-böcek-balık zayıf; Reels'te 10:00 saati ve benzetme/gizem içerik güçlü, süperlatif zayıf.
+- Bugün uygulanan: Gönderi 14→15: Goeldi maymunu (memeli, gizem; mantar yiyen tek tropik primat). Reels 8→9: tuzlu su timsahı (sürüngen, sayı: 16 bin newton ısırık; süperlatif yerine sayı kancası). Elenenler: yok; Commons indirmeleri çok yavaştı (429).
+- Sonra kontrol et: Goeldi gönderisi (memeli+gizem) içerik ≥1,0 mı; timsah Reels'i (sürüngen+sayı) içerik ≥1,0 mı. Not: Goeldi için yalnızca 2 hayvanlı foto bulundu, iç kutuda aynı foto yakın kırpımla kullanıldı.
