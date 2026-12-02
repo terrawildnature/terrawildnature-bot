@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kar leoparı",
+ "group": "memeli",
+ "hook_style": "benzetme",
+ "music": {
+  "file": "assets/music/Reawakening.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "File:Uncia uncia (lying).jpg",
+  "p2.jpg": "File:Doué 21 06 2010 02 Uncia uncia 1.jpg",
+  "p3.jpg": "File:Snow leopard portrait.jpg",
+  "p4.jpg": "File:Panthera uncia - Zoo Karlsruhe 03.jpg",
+  "p5.jpg": "File:Uncia uncia Ähtäri.jpg",
+  "p6.jpg": "File:Snow Leopard (uncia uncia).jpg",
+  "p7.jpg": "File:Uncia uncia beauval 1.JPG",
+  "p8.jpg": "File:Snow leopard(Panthera uncia).jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu büyük kedi, kuyruğunu battaniye gibi kullanıyor.",
+   "image": "p2.jpg",
+   "cx": 0.35,
+   "cy": 0.25,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı kar leoparı ve Asya'nın karlı, yüksek dağlarında yaşıyor.",
+   "image": "p6.jpg",
+   "cx": 0.35,
+   "cy": 0.2,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Uyurken kalın, tüylü kuyruğuyla yüzünü örtüp ısınıyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.3,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Kuyruğu yağ depoladığı için oldukça kalın ve tüylü.",
+   "image": "p8.jpg",
+   "cx": 0.65,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Geniş patileri onu karda batmaktan koruyor.",
+   "image": "p4.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Avının peşinden dik yamaçlardan atlayıp 300 metreye kadar kovalayabiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.85,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Büyük kedi olmasına rağmen kükreyemiyor.",
+   "image": "p3.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Tek bir Himalaya mavi koyunuyla iki hafta idare edebiliyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.65,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p3.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  }
+ ],
+ "cover": {
+  "image": "p3.jpg",
+  "cx": 0.6,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "KUYRUĞUNU",
+     "R"
+    ]
+   ],
+   [
+    [
+     "BATTANİYE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GİBİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KULLANIYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Kuyruğunu Battaniye Gibi Kullanan Kedi: Kar Leoparı",
+ "en": {
+  "title": "The Big Cat That Uses Its Tail as a Blanket",
+  "description": "The snow leopard sleeps with its thick, furry tail wrapped over its face to keep warm. Its broad paws work like snowshoes, it can chase prey for up to 300 meters, and despite being a big cat it cannot roar."
+ },
+ "caption": "Asya'nın yüksek dağlarındaki kar leoparı, uyurken kalın ve tüylü kuyruğunu battaniye gibi yüzüne örterek ısınıyor. 🐆❄️\n\n#terrawildnature #karleoparı\n\n📷 Tambako The Jaguar (CC BY-SA 2.0), H. Zell (CC BY-SA 3.0), kallerna (CC BY-SA 3.0), Gregory Moine (CC BY 2.0), Chatsam (CC BY-SA 3.0), PeCeT_full (CC BY-SA 2.0) / Wikimedia Commons\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "File:Uncia uncia (lying).jpg",
+   "author": "Uusijani",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Doué 21 06 2010 02 Uncia uncia 1.jpg",
+   "author": "Vassil",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Snow leopard portrait.jpg",
+   "author": "Tambako The Jaguar",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Panthera uncia - Zoo Karlsruhe 03.jpg",
+   "author": "H. Zell",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Uncia uncia Ähtäri.jpg",
+   "author": "kallerna",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Snow Leopard (uncia uncia).jpg",
+   "author": "Gregory Moine",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Uncia uncia beauval 1.JPG",
+   "author": "Chatsam",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Snow leopard(Panthera uncia).jpg",
+   "author": "PeCeT_full",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  }
+ ]
+}

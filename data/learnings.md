@@ -573,3 +573,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: gönderide memeli 1,16 ve benzetme/gizem güçlü, balık/böcek/amfibi/tuhaf yetenek zayıf; Reels'te gizem içerik 1,53 ve 10:00 saati güçlü, süperlatif zayıf.
 - Bugün uygulanan: Gönderi 13→15: motmot (kuş, tuhaf yetenek; keşif) ve ağaç oklukirpisi (memeli, sayı). Reels 8→9: Azara gece maymunu (memeli, gizem). Elenenler: ipek karıncayiyen (fotoğraflar gizli/bulanık), kral cennet kuşu (uzak/küçük), dev armadillo (yalnızca bir iyi foto).
 - Sonra kontrol et: gece maymunu Reels'i (memeli+gizem) içerik ≥1,0 mı; motmot (kuş+tuhaf yetenek) zayıf çıkarsa tuhaf yetenek kancasını azalt.
+
+## 2026-12-02 (gece çalıştırması)
+- Rapordan öğrenilen: Reels'te benzetme kancası içerik 1,94 (4 paylaşım) güçlü; gönderide memeli 1,16, benzetme güçlü; balık/böcek/amfibi ve tuhaf yetenek zayıf.
+- Bugün uygulanan: Gönderi 13→15: kızıl panda (memeli, gizem: dev pandayla akraba değil) ve timsah varanı (sürüngen, sayı). Reels 8→9: kar leoparı (memeli, benzetme: kuyruğu battaniye gibi). Elenenler: Filipin kartalı (kafes arkası/uzak fotoğraf), monito del monte (fotoğrafların çoğu kamera tuzağı), tepeli geyik/Parson bukalemunu vb. kullanılmış.
+- Sonra kontrol et: kar leoparı Reels'i (benzetme) içerik ≥1,2 mi; kızıl panda gönderisi (gizem) ≥1,0 mı. Not: aday ararken Latince adla birlikte Türkçe adı da used/instagram_posts'ta grep'le.
