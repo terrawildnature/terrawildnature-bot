@@ -1,18 +1,17 @@
-# YouTube büyüme raporu — 2026-12-02 11:16 (TR)
+# YouTube büyüme raporu — 2026-12-02 17:17 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **84**, toplam izlenme 99348, video 122
+- Abone: **84**, toplam izlenme 99348, video 124
 - Abone değişimi: son 1 gün 2, son 7 gün None (None = henüz yeterli ölçüm yok)
 
-Son 37 puanlanmış Short'un 48 saat medyanı: **736** (takılma eşiği 250).
+Son 35 puanlanmış Short'un 48 saat medyanı: **859** (takılma eşiği 250).
 İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.30). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
 
 ## Haftalık gidiş (48 saat medyanı)
 
 | Hafta | Short | Medyan | Toplam |
 |---|---|---|---|
-| 2026-11-16 | 2 | 111 | 222 |
 | 2026-11-23 | 35 | 859 | 21240 |
 
 ## Formatlar
@@ -21,24 +20,24 @@ Son 37 puanlanmış Short'un 48 saat medyanı: **736** (takılma eşiği 250).
 |---|---|---|---|---|---|---|
 | yakindan | 5 | 1012 | %20 | %37 | 0.00 | active |
 | tahmin | 5 | 977 | %0 | %42 | 0.30 | active |
+| top3 | 4 | 936 | %0 | %42 | 0.28 | active |
 | piksel | 5 | 899 | %20 | %37 | 0.57 | active |
-| top3 | 5 | 886 | %20 | %47 | 0.27 | active |
-| kart | 5 | 421 | %40 | %34 | 0.00 | active |
+| kart | 5 | 421 | %40 | %34 | 0.00 | retired |
 | yalan | 5 | 103 | %60 | %24 | 0.51 | retired |
 | teaser | 2 | 54 | %100 | %12 | 0.00 |  |
-| ipucu | 5 | 47 | %80 | %48 | 1.14 | retired |
+| ipucu | 4 | 44 | %75 | %38 | 1.21 | retired |
 
 ## Yükleme saati (TR)
 
 | Saat | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
+| 18 | 2 | 988 | %0 | %39 | 0.00 |  |
 | 4 | 1 | 985 | %0 | %69 | 0.00 |  |
-| 18 | 3 | 977 | %33 | %42 | 0.00 |  |
 | 2 | 1 | 920 | %0 | %37 | 0.00 |  |
 | 1 | 6 | 866 | %17 | %37 | 0.90 |  |
 | 21 | 6 | 811 | %33 | %39 | 0.27 |  |
 | 22 | 4 | 703 | %25 | %45 | 0.38 |  |
-| 20 | 12 | 244 | %50 | %34 | 0.00 |  |
+| 20 | 11 | 315 | %45 | %34 | 0.00 |  |
 | 0 | 3 | 235 | %67 | %36 | 1.32 |  |
 | 23 | 1 | 109 | %100 | %37 | 0.00 |  |
 
@@ -46,7 +45,7 @@ Son 37 puanlanmış Short'un 48 saat medyanı: **736** (takılma eşiği 250).
 
 | Ara | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| >=60 dk | 25 | 736 | %40 | %37 | 0.45 |  |
+| >=60 dk | 23 | 859 | %35 | %37 | 0.45 |  |
 | <60 dk | 12 | 654 | %33 | %33 | 0.00 |  |
 
 ## Canlı grubu
@@ -56,39 +55,38 @@ Son 37 puanlanmış Short'un 48 saat medyanı: **736** (takılma eşiği 250).
 | sürüngen | 5 | 985 | %0 | %47 | 0.54 |  |
 | memeli | 17 | 874 | %29 | %37 | 0.18 |  |
 | kuş | 4 | 823 | %25 | %36 | 0.77 |  |
-| deniz omurgasızı | 9 | 116 | %67 | %38 | 0.00 |  |
+| deniz omurgasızı | 7 | 116 | %57 | %37 | 0.00 |  |
 | ? | 2 | 54 | %100 | %12 | 0.00 |  |
 
 ## Başlık tipi
 
 | Başlık | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| ünlem (!) | 5 | 886 | %20 | %47 | 0.27 |  |
-| soru (?) | 22 | 798 | %36 | %38 | 0.42 |  |
+| ünlem (!) | 4 | 936 | %0 | %42 | 0.28 |  |
+| soru (?) | 21 | 859 | %33 | %38 | 0.42 |  |
 | düz | 10 | 330 | %50 | %32 | 0.00 |  |
 
 ## Plan (shorts.py bunu uyguluyor)
 
 - Yükleme saatleri: 10:05, 13:05, 16:05, 19:05, 23:05, en az 60 dk ara
-- Formatlar: tahmin (active, ağırlık 1.79), top3 (active, ağırlık 1.32), piksel (active, ağırlık 2.86), yakindan (active, ağırlık 0.95), kart (active, ağırlık 0.3), reels (active, ağırlık 2.0), mini (trial, ağırlık 1.2)
+- Formatlar: tahmin (active, ağırlık 1.3), top3 (active, ağırlık 1.32), piksel (active, ağırlık 2.08), yakindan (active, ağırlık 0.69), reels (active, ağırlık 2.0), mini (trial, ağırlık 1.2)
 - Short'a çevrilmeyen canlı grupları: deniz omurgasızı
-- Kaldırılanlar: yalan — 2026-12-02 05:15: medyan 103 (genel 777), takılma %60, ipucu — 2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı
+- Kaldırılanlar: kart — 2026-12-02 17:17: medyan 421 (genel 859), takılma %40, yalan — 2026-12-02 05:15: medyan 103 (genel 777), takılma %60, ipucu — 2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı
 
 ## Az izlenenler ve olası sebep
 
-- 2026-11-22T15:14 ipucu 49 izl. — Kolları 30 Metreye Uzanıyor! Bu Canlıyı Tanıyor mu — **format ipucu zayıf (medyan 47); grup deniz omurgasızı zayıf (medyan 116); başlık uzun**
-- 2026-11-22T17:47 top3 173 izl. — Nomura Denizanası: 3 Süper Gücü Var! #shorts — **saat 20 zayıf (medyan 244); grup deniz omurgasızı zayıf (medyan 116)**
 - 2026-11-23T18:47 piksel 116 izl. — 5 cm'lik Bu Karides Deniz Yıldızını Deviriyor! Adı — **grup deniz omurgasızı zayıf (medyan 116); başlık uzun**
-- 2026-11-24T18:22 ipucu 41 izl. — Memeli Ama Yumurtluyor! Bu Hayvanı Tanıyor musun?  — **format ipucu zayıf (medyan 47); başlık uzun**
+- 2026-11-23T19:12 kart 421 izl. — Hayvan Kartı: Beyaz Elli Jibon #shorts — **format kart zayıf (medyan 421); bir önceki Short'tan 21 dk sonra yüklendi**
+- 2026-11-24T18:22 ipucu 41 izl. — Memeli Ama Yumurtluyor! Bu Hayvanı Tanıyor musun?  — **format ipucu zayıf (medyan 44); başlık uzun**
 - 2026-11-24T20:38 yakindan 109 izl. — Bu Masmavi Canlı 30 cm'ye Kadar Büyüyor! Adı Ne? # — **grup deniz omurgasızı zayıf (medyan 116); başlık uzun**
-- 2026-11-25T17:00 teaser 52 izl. — Gözleri Beyni Kadar Büyük Olan Küçük Primat: Tarsi — **saat 20 zayıf (medyan 244); başlık uzun**
-- 2026-11-25T17:41 yalan 83 izl. — Velella Hakkında 3 Bilgi: Hangisi Yalan? #shorts — **format yalan zayıf (medyan 103); saat 20 zayıf (medyan 244); grup deniz omurgasızı zayıf (medyan 116); bir önceki Short'tan 41 dk sonra yüklendi**
-- 2026-11-25T17:44 tahmin 315 izl. — 10 cm'lik Kırmızı Kalemleri Var! Bu Canlı Ne? #sho — **saat 20 zayıf (medyan 244); grup deniz omurgasızı zayıf (medyan 116); bir önceki Short'tan 3 dk sonra yüklendi**
-- 2026-11-25T17:57 ipucu 5 izl. — Bu Küçük Antilop Kayalarda Eşiyle Düet Yapıyor #sh — **format ipucu zayıf (medyan 47); saat 20 zayıf (medyan 244); bir önceki Short'tan 13 dk sonra yüklendi**
-- 2026-11-26T17:43 yalan 101 izl. — Kırmızı Muntjak Hakkında 3 Bilgi: Hangisi Yalan? # — **format yalan zayıf (medyan 103); saat 20 zayıf (medyan 244); bir önceki Short'tan 18 dk sonra yüklendi; başlık uzun**
-- 2026-11-26T22:31 ipucu 47 izl. — Bu Karides Dans Ederek Müşteri Çağırıyor. Adı Ne?  — **format ipucu zayıf (medyan 47); grup deniz omurgasızı zayıf (medyan 116); başlık uzun**
+- 2026-11-25T17:00 teaser 52 izl. — Gözleri Beyni Kadar Büyük Olan Küçük Primat: Tarsi — **saat 20 zayıf (medyan 315); başlık uzun**
+- 2026-11-25T17:41 yalan 83 izl. — Velella Hakkında 3 Bilgi: Hangisi Yalan? #shorts — **format yalan zayıf (medyan 103); saat 20 zayıf (medyan 315); grup deniz omurgasızı zayıf (medyan 116); bir önceki Short'tan 41 dk sonra yüklendi**
+- 2026-11-25T17:44 tahmin 315 izl. — 10 cm'lik Kırmızı Kalemleri Var! Bu Canlı Ne? #sho — **saat 20 zayıf (medyan 315); grup deniz omurgasızı zayıf (medyan 116); bir önceki Short'tan 3 dk sonra yüklendi**
+- 2026-11-25T17:57 ipucu 5 izl. — Bu Küçük Antilop Kayalarda Eşiyle Düet Yapıyor #sh — **format ipucu zayıf (medyan 44); saat 20 zayıf (medyan 315); bir önceki Short'tan 13 dk sonra yüklendi**
+- 2026-11-26T17:43 yalan 101 izl. — Kırmızı Muntjak Hakkında 3 Bilgi: Hangisi Yalan? # — **format yalan zayıf (medyan 103); saat 20 zayıf (medyan 315); bir önceki Short'tan 18 dk sonra yüklendi; başlık uzun**
+- 2026-11-26T22:31 ipucu 47 izl. — Bu Karides Dans Ederek Müşteri Çağırıyor. Adı Ne?  — **format ipucu zayıf (medyan 44); grup deniz omurgasızı zayıf (medyan 116); başlık uzun**
 - 2026-11-27T19:27 kart 240 izl. — Hayvan Kartı: Sunda Kolugosu #shorts — **format kart zayıf (medyan 421)**
-- 2026-11-28T17:00 teaser 56 izl. — Bacakları Zebra Gibi Ama Zürafanın Akrabası: Okapi — **saat 20 zayıf (medyan 244); başlık uzun**
+- 2026-11-28T17:00 teaser 56 izl. — Bacakları Zebra Gibi Ama Zürafanın Akrabası: Okapi — **saat 20 zayıf (medyan 315); başlık uzun**
 - 2026-11-29T21:30 kart 235 izl. — Hayvan Kartı: Gökkuşağı Arıkuşu #shorts — **format kart zayıf (medyan 421); saat 0 zayıf (medyan 235)**
 - 2026-11-29T21:34 yalan 103 izl. — Kaya Hiraksı Hakkında 3 Bilgi: Hangisi Yalan? #sho — **format yalan zayıf (medyan 103); saat 0 zayıf (medyan 235); bir önceki Short'tan 4 dk sonra yüklendi**
 
@@ -107,14 +105,14 @@ Son 37 puanlanmış Short'un 48 saat medyanı: **736** (takılma eşiği 250).
 
 | Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |
 |---|---|---|---|---|---|---|---|
-| 2026-11-02 | 29 | 994 | 0.5 | 30 | 4.2 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
+| 2026-11-02 | 30 | 994 | 0.5 | 30 | 4.2 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
 | 2026-11-07 | 24 | 404 | 3.0 | 29 | 6.4 dk (%22) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
 | 2026-11-11 | 20 | 119 | 2.0 | 30 | 4.8 dk (%16) | 0 | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
-| 2026-11-14 | 17 | 318 | 2.0 | 28 | 4.8 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
+| 2026-11-14 | 17 | 319 | 2.5 | 28 | 4.8 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 13 | 134 | 0.5 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
 | 2026-11-21 | 10 | 237 | 1.0 | 29 | 5.5 dk (%18) | 0 | En Soğuktan En Sıcağa: Uç Sıcaklıklarda Yaşayan Hayvanlar [IzTJpvAgPt8] |
 | 2026-11-25 | 6 | 152 | 1.5 | 31 | 4.1 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 3 | 158 | 43.0 | 29 | 5.0 dk (%17) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-11-28 | 3 | 159 | 43.5 | 29 | 5.0 dk (%17) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 
 ## Geçmiş kararlar
 
@@ -123,3 +121,4 @@ Son 37 puanlanmış Short'un 48 saat medyanı: **736** (takılma eşiği 250).
 - 2026-11-30 02:10 belgesel tarzı Reels Short'ları geri geldi (format reels, ağırlık 2.0): abone/1000 1.20 vs kurgular 0.12
 - 2026-11-30 GROWTH: yeni format mini (MİNİ BELGESEL) trial 1.2: belgesel anlatımı kurgularda abone getiriyor mu?
 - 2026-12-02 05:15 format kaldırıldı: yalan (2026-12-02 05:15: medyan 103 (genel 777), takılma %60)
+- 2026-12-02 17:17 format kaldırıldı: kart (2026-12-02 17:17: medyan 421 (genel 859), takılma %40)

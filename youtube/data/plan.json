@@ -10,7 +10,7 @@
  "formats": {
   "tahmin": {
    "status": "active",
-   "weight": 1.79
+   "weight": 1.3
   },
   "top3": {
    "status": "active",
@@ -18,15 +18,16 @@
   },
   "piksel": {
    "status": "active",
-   "weight": 2.86
+   "weight": 2.08
   },
   "yakindan": {
    "status": "active",
-   "weight": 0.95
+   "weight": 0.69
   },
   "kart": {
-   "status": "active",
-   "weight": 0.3
+   "status": "retired",
+   "weight": 0.0,
+   "reason": "2026-12-02 17:17: medyan 421 (genel 859), takılma %40"
   },
   "yalan": {
    "status": "retired",
@@ -69,10 +70,11 @@
   "2026-11-30 01:50 belgesel tanıtım Short'ları durduruldu: 7 tanıtımın medyanı 87 (quiz Short medyanı 866); kota quiz Short'lara gidiyor",
   "2026-11-30 02:10 belgesel tarzı Reels Short'ları geri geldi (format reels, ağırlık 2.0): abone/1000 1.20 vs kurgular 0.12",
   "2026-11-30 GROWTH: yeni format mini (MİNİ BELGESEL) trial 1.2: belgesel anlatımı kurgularda abone getiriyor mu?",
-  "2026-12-02 05:15 format kaldırıldı: yalan (2026-12-02 05:15: medyan 103 (genel 777), takılma %60)"
+  "2026-12-02 05:15 format kaldırıldı: yalan (2026-12-02 05:15: medyan 103 (genel 777), takılma %60)",
+  "2026-12-02 17:17 format kaldırıldı: kart (2026-12-02 17:17: medyan 421 (genel 859), takılma %40)"
  ],
- "updated": "2026-12-02 11:16",
- "baseline_48h": 736,
+ "updated": "2026-12-02 17:17",
+ "baseline_48h": 859,
  "skip_groups": [
   "deniz omurgasızı"
  ],
