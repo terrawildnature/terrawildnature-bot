@@ -505,3 +505,4 @@ kaya damanı | Procavia capensis
 gavyal | Gavialis gangeticus
 Goeldi maymunu | Callimico goeldii
 tuzlu su timsahı (Reels) | Crocodylus porosus
+motmot | Momotus momota

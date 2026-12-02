@@ -1,0 +1,105 @@
+{
+ "name": "motmot",
+ "group": "kuş",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU KUŞ KUYRUĞUYLA",
+    "W"
+   ]
+  ],
+  [
+   [
+    "YIRTICIYA ",
+    "W"
+   ],
+   [
+    "MESAJ",
+    "R"
+   ]
+  ],
+  [
+   [
+    "GÖNDERİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "MOTMOT",
+ "card_top": [
+  "Kuyruğunun ucu kaşık gibi,",
+  "tüylü bir raket biçiminde."
+ ],
+ "card_bottom": [
+  "Yırtıcıyı fark edince kuyruğunu",
+  "sallar; bu, \"seni gördüm\" demenin",
+  "bir yolu sayılır."
+ ],
+ "right": [
+  "Orta ve Güney Amerika'nın",
+  "nemli ormanlarında yaşar.",
+  "Böcek, kertenkele ve meyve yer.",
+  "Zehirli kurbağaları bile yer.",
+  "Yuvasını toprak tünele yapar."
+ ],
+ "loc": "Neotropikler",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.55,
+   "cy": 0.3,
+   "zoom": 1.4
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.52,
+   "cy": 0.3,
+   "zoom": 1.6
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.6,
+   "cy": 0.2,
+   "zoom": 2.4
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Momotus momota Barranquero Popayan Cauca 4.jpg",
+   "author": "Gregor Garcia",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Momotus momota Barranquero Popayan Cauca.jpg",
+   "author": "Gregor Garcia",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ],
+ "caption": "Orta ve Güney Amerika ormanlarının renkli motmotu, yırtıcıyı fark edince kaşık uçlu kuyruğunu sallayarak onu gördüğünü belli ediyor. 🐦🌿\n\n#terrawildnature #ilginçbilgiler #motmot\n\n📷 Gregor Garcia (CC BY-SA 4.0) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu Kuş Kuyruğuyla Mesaj Gönderiyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "RAKET KUYRUK",
+    "text": "Kuyruğunun ucu kaşık gibi tüylü bir raket biçiminde."
+   },
+   {
+    "title": "KUYRUK SALLAMA",
+    "text": "Yırtıcıyı fark edince kuyruğunu sallayıp onu gördüğünü belli ediyor."
+   },
+   {
+    "title": "ZEHİRLİ KURBAĞA",
+    "text": "Nikaragua ve Kosta Rika'da zehirli ok kurbağalarını yerken görülmüş."
+   }
+  ],
+  "en": {
+   "title": "This Bird Sends Messages With Its Tail. Name It?",
+   "description": "Motmots have racket-tipped tails that they wag when they spot a predator, signalling they have been seen. They nest in earth tunnels and have even been seen eating poison dart frogs."
+  }
+ }
+}
