@@ -1,18 +1,18 @@
-# YouTube büyüme raporu — 2026-12-02 05:15 (TR)
+# YouTube büyüme raporu — 2026-12-02 11:16 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **83**, toplam izlenme 96211, video 121
-- Abone değişimi: son 1 gün 1, son 7 gün None (None = henüz yeterli ölçüm yok)
+- Abone: **84**, toplam izlenme 99348, video 122
+- Abone değişimi: son 1 gün 2, son 7 gün None (None = henüz yeterli ölçüm yok)
 
-Son 38 puanlanmış Short'un 48 saat medyanı: **777** (takılma eşiği 250).
-İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.28). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
+Son 37 puanlanmış Short'un 48 saat medyanı: **736** (takılma eşiği 250).
+İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.30). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
 
 ## Haftalık gidiş (48 saat medyanı)
 
 | Hafta | Short | Medyan | Toplam |
 |---|---|---|---|
-| 2026-11-16 | 3 | 173 | 1040 |
+| 2026-11-16 | 2 | 111 | 222 |
 | 2026-11-23 | 35 | 859 | 21240 |
 
 ## Formatlar
@@ -20,7 +20,7 @@ Son 38 puanlanmış Short'un 48 saat medyanı: **777** (takılma eşiği 250).
 | Format | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
 | yakindan | 5 | 1012 | %20 | %37 | 0.00 | active |
-| tahmin | 6 | 938 | %0 | %43 | 0.24 | active |
+| tahmin | 5 | 977 | %0 | %42 | 0.30 | active |
 | piksel | 5 | 899 | %20 | %37 | 0.57 | active |
 | top3 | 5 | 886 | %20 | %47 | 0.27 | active |
 | kart | 5 | 421 | %40 | %34 | 0.00 | active |
@@ -36,7 +36,6 @@ Son 38 puanlanmış Short'un 48 saat medyanı: **777** (takılma eşiği 250).
 | 18 | 3 | 977 | %33 | %42 | 0.00 |  |
 | 2 | 1 | 920 | %0 | %37 | 0.00 |  |
 | 1 | 6 | 866 | %17 | %37 | 0.90 |  |
-| 15 | 1 | 818 | %0 | %43 | 0.00 |  |
 | 21 | 6 | 811 | %33 | %39 | 0.27 |  |
 | 22 | 4 | 703 | %25 | %45 | 0.38 |  |
 | 20 | 12 | 244 | %50 | %34 | 0.00 |  |
@@ -47,7 +46,7 @@ Son 38 puanlanmış Short'un 48 saat medyanı: **777** (takılma eşiği 250).
 
 | Ara | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| >=60 dk | 26 | 777 | %38 | %38 | 0.42 |  |
+| >=60 dk | 25 | 736 | %40 | %37 | 0.45 |  |
 | <60 dk | 12 | 654 | %33 | %33 | 0.00 |  |
 
 ## Canlı grubu
@@ -57,7 +56,7 @@ Son 38 puanlanmış Short'un 48 saat medyanı: **777** (takılma eşiği 250).
 | sürüngen | 5 | 985 | %0 | %47 | 0.54 |  |
 | memeli | 17 | 874 | %29 | %37 | 0.18 |  |
 | kuş | 4 | 823 | %25 | %36 | 0.77 |  |
-| deniz omurgasızı | 10 | 144 | %60 | %41 | 0.00 |  |
+| deniz omurgasızı | 9 | 116 | %67 | %38 | 0.00 |  |
 | ? | 2 | 54 | %100 | %12 | 0.00 |  |
 
 ## Başlık tipi
@@ -65,29 +64,29 @@ Son 38 puanlanmış Short'un 48 saat medyanı: **777** (takılma eşiği 250).
 | Başlık | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
 | ünlem (!) | 5 | 886 | %20 | %47 | 0.27 |  |
-| soru (?) | 23 | 818 | %35 | %38 | 0.39 |  |
+| soru (?) | 22 | 798 | %36 | %38 | 0.42 |  |
 | düz | 10 | 330 | %50 | %32 | 0.00 |  |
 
 ## Plan (shorts.py bunu uyguluyor)
 
 - Yükleme saatleri: 10:05, 13:05, 16:05, 19:05, 23:05, en az 60 dk ara
-- Formatlar: tahmin (active, ağırlık 1.24), top3 (active, ağırlık 1.23), piksel (active, ağırlık 2.67), yakindan (active, ağırlık 0.85), kart (active, ağırlık 0.3), reels (active, ağırlık 2.0), mini (trial, ağırlık 1.2)
+- Formatlar: tahmin (active, ağırlık 1.79), top3 (active, ağırlık 1.32), piksel (active, ağırlık 2.86), yakindan (active, ağırlık 0.95), kart (active, ağırlık 0.3), reels (active, ağırlık 2.0), mini (trial, ağırlık 1.2)
 - Short'a çevrilmeyen canlı grupları: deniz omurgasızı
 - Kaldırılanlar: yalan — 2026-12-02 05:15: medyan 103 (genel 777), takılma %60, ipucu — 2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı
 
 ## Az izlenenler ve olası sebep
 
-- 2026-11-22T15:14 ipucu 49 izl. — Kolları 30 Metreye Uzanıyor! Bu Canlıyı Tanıyor mu — **format ipucu zayıf (medyan 47); grup deniz omurgasızı zayıf (medyan 144); başlık uzun**
-- 2026-11-22T17:47 top3 173 izl. — Nomura Denizanası: 3 Süper Gücü Var! #shorts — **saat 20 zayıf (medyan 244); grup deniz omurgasızı zayıf (medyan 144)**
-- 2026-11-23T18:47 piksel 116 izl. — 5 cm'lik Bu Karides Deniz Yıldızını Deviriyor! Adı — **grup deniz omurgasızı zayıf (medyan 144); başlık uzun**
+- 2026-11-22T15:14 ipucu 49 izl. — Kolları 30 Metreye Uzanıyor! Bu Canlıyı Tanıyor mu — **format ipucu zayıf (medyan 47); grup deniz omurgasızı zayıf (medyan 116); başlık uzun**
+- 2026-11-22T17:47 top3 173 izl. — Nomura Denizanası: 3 Süper Gücü Var! #shorts — **saat 20 zayıf (medyan 244); grup deniz omurgasızı zayıf (medyan 116)**
+- 2026-11-23T18:47 piksel 116 izl. — 5 cm'lik Bu Karides Deniz Yıldızını Deviriyor! Adı — **grup deniz omurgasızı zayıf (medyan 116); başlık uzun**
 - 2026-11-24T18:22 ipucu 41 izl. — Memeli Ama Yumurtluyor! Bu Hayvanı Tanıyor musun?  — **format ipucu zayıf (medyan 47); başlık uzun**
-- 2026-11-24T20:38 yakindan 109 izl. — Bu Masmavi Canlı 30 cm'ye Kadar Büyüyor! Adı Ne? # — **grup deniz omurgasızı zayıf (medyan 144); başlık uzun**
+- 2026-11-24T20:38 yakindan 109 izl. — Bu Masmavi Canlı 30 cm'ye Kadar Büyüyor! Adı Ne? # — **grup deniz omurgasızı zayıf (medyan 116); başlık uzun**
 - 2026-11-25T17:00 teaser 52 izl. — Gözleri Beyni Kadar Büyük Olan Küçük Primat: Tarsi — **saat 20 zayıf (medyan 244); başlık uzun**
-- 2026-11-25T17:41 yalan 83 izl. — Velella Hakkında 3 Bilgi: Hangisi Yalan? #shorts — **format yalan zayıf (medyan 103); saat 20 zayıf (medyan 244); grup deniz omurgasızı zayıf (medyan 144); bir önceki Short'tan 41 dk sonra yüklendi**
-- 2026-11-25T17:44 tahmin 315 izl. — 10 cm'lik Kırmızı Kalemleri Var! Bu Canlı Ne? #sho — **saat 20 zayıf (medyan 244); grup deniz omurgasızı zayıf (medyan 144); bir önceki Short'tan 3 dk sonra yüklendi**
+- 2026-11-25T17:41 yalan 83 izl. — Velella Hakkında 3 Bilgi: Hangisi Yalan? #shorts — **format yalan zayıf (medyan 103); saat 20 zayıf (medyan 244); grup deniz omurgasızı zayıf (medyan 116); bir önceki Short'tan 41 dk sonra yüklendi**
+- 2026-11-25T17:44 tahmin 315 izl. — 10 cm'lik Kırmızı Kalemleri Var! Bu Canlı Ne? #sho — **saat 20 zayıf (medyan 244); grup deniz omurgasızı zayıf (medyan 116); bir önceki Short'tan 3 dk sonra yüklendi**
 - 2026-11-25T17:57 ipucu 5 izl. — Bu Küçük Antilop Kayalarda Eşiyle Düet Yapıyor #sh — **format ipucu zayıf (medyan 47); saat 20 zayıf (medyan 244); bir önceki Short'tan 13 dk sonra yüklendi**
 - 2026-11-26T17:43 yalan 101 izl. — Kırmızı Muntjak Hakkında 3 Bilgi: Hangisi Yalan? # — **format yalan zayıf (medyan 103); saat 20 zayıf (medyan 244); bir önceki Short'tan 18 dk sonra yüklendi; başlık uzun**
-- 2026-11-26T22:31 ipucu 47 izl. — Bu Karides Dans Ederek Müşteri Çağırıyor. Adı Ne?  — **format ipucu zayıf (medyan 47); grup deniz omurgasızı zayıf (medyan 144); başlık uzun**
+- 2026-11-26T22:31 ipucu 47 izl. — Bu Karides Dans Ederek Müşteri Çağırıyor. Adı Ne?  — **format ipucu zayıf (medyan 47); grup deniz omurgasızı zayıf (medyan 116); başlık uzun**
 - 2026-11-27T19:27 kart 240 izl. — Hayvan Kartı: Sunda Kolugosu #shorts — **format kart zayıf (medyan 421)**
 - 2026-11-28T17:00 teaser 56 izl. — Bacakları Zebra Gibi Ama Zürafanın Akrabası: Okapi — **saat 20 zayıf (medyan 244); başlık uzun**
 - 2026-11-29T21:30 kart 235 izl. — Hayvan Kartı: Gökkuşağı Arıkuşu #shorts — **format kart zayıf (medyan 421); saat 0 zayıf (medyan 235)**
