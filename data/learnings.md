@@ -568,3 +568,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: gönderide memeli 1,16 / benzetme-gizem kancaları güçlü, amfibi-böcek-balık zayıf; Reels'te 10:00 saati ve benzetme/gizem içerik güçlü, süperlatif zayıf.
 - Bugün uygulanan: Gönderi 14→15: Goeldi maymunu (memeli, gizem; mantar yiyen tek tropik primat). Reels 8→9: tuzlu su timsahı (sürüngen, sayı: 16 bin newton ısırık; süperlatif yerine sayı kancası). Elenenler: yok; Commons indirmeleri çok yavaştı (429).
 - Sonra kontrol et: Goeldi gönderisi (memeli+gizem) içerik ≥1,0 mı; timsah Reels'i (sürüngen+sayı) içerik ≥1,0 mı. Not: Goeldi için yalnızca 2 hayvanlı foto bulundu, iç kutuda aynı foto yakın kırpımla kullanıldı.
+
+## 2026-12-02 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: gönderide memeli 1,16 ve benzetme/gizem güçlü, balık/böcek/amfibi/tuhaf yetenek zayıf; Reels'te gizem içerik 1,53 ve 10:00 saati güçlü, süperlatif zayıf.
+- Bugün uygulanan: Gönderi 13→15: motmot (kuş, tuhaf yetenek; keşif) ve ağaç oklukirpisi (memeli, sayı). Reels 8→9: Azara gece maymunu (memeli, gizem). Elenenler: ipek karıncayiyen (fotoğraflar gizli/bulanık), kral cennet kuşu (uzak/küçük), dev armadillo (yalnızca bir iyi foto).
+- Sonra kontrol et: gece maymunu Reels'i (memeli+gizem) içerik ≥1,0 mı; motmot (kuş+tuhaf yetenek) zayıf çıkarsa tuhaf yetenek kancasını azalt.

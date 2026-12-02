@@ -1,0 +1,138 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Azara gece maymunu",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Fireflies_and_Stardust.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/224628892/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/581250160/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/226896342/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/436687563/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/224629171/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/99693574/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/224629208/original.jpg",
+  "p8.jpg": "File:Aotus azarae infulatus.jpg"
+ },
+ "segments": [
+  {
+   "text": "Maymunlar arasında gerçekten gece yaşayan tek cins bu.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.32,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı Azara gece maymunu ve Güney Amerika'da yaşıyor.",
+   "image": "p5.jpg",
+   "cx": 0.38,
+   "cy": 0.28,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Büyük gözleri karanlıkta görmesini kolaylaştırıyor.",
+   "image": "p4.jpg",
+   "cx": 0.7,
+   "cy": 0.22,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kulakları o kadar gizli ki cins adı Latince kulaksız anlamına geliyor.",
+   "image": "p2.jpg",
+   "cx": 0.7,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Eşiyle ortalama dokuz yıl birlikte kalıyor.",
+   "image": "p6.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yavruyu anneden daha sık baba taşıyor ve iki haftalıktan itibaren onunla ilgileniyor.",
+   "image": "p3.jpg",
+   "cx": 0.75,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Çiftler yiyecek bile paylaşıyor; primatlarda bu nadir bir davranış.",
+   "image": "p7.jpg",
+   "cx": 0.28,
+   "cy": 0.15,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Meyveyle besleniyor ama böcekleri havada kapabiliyor.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.32,
+   "motion": "zoom_out"
+  }
+ ],
+ "cover": {
+  "image": "p5.jpg",
+  "cx": 0.4,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "GECE",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YAŞAYAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TEK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "MAYMUN",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Gece Yaşayan Tek Maymun: Azara Gece Maymunu",
+ "en": {
+  "title": "The Only Truly Nocturnal Monkey: Night Monkey",
+  "description": "Night monkeys are the only truly nocturnal monkeys. Azara's night monkey pairs stay together for about nine years, and the father carries the infant more often than the mother does."
+ },
+ "caption": "Gerçekten gece yaşayan tek maymun cinsinden Azara gece maymunu, eşiyle ortalama dokuz yıl birlikte kalıyor ve yavruyu anneden daha sık babası taşıyor. 🌙🐒\n\n#terrawildnature #gecemaymunu\n\n📷 Rich Hoyer (CC BY 2.0) / Wikimedia Commons\n🎵 Kevin MacLeod (CC BY)",
+ "credits": [
+  {
+   "title": "File:Aotus azarae 224628892.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Aotus azarae infulatus.jpg",
+   "author": "Rich Hoyer",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  }
+ ]
+}
