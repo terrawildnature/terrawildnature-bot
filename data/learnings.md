@@ -558,3 +558,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: gönderide memeli 1,16 ve benzetme/gizem kancaları güçlü; sürüngen/kuş ortalama; Reels'te 10:00 saati ve benzetme/gizem içerik güçlü, süperlatif zayıf.
 - Bugün uygulanan: Gönderi 13→15: kaya damanı (memeli, gizem) ve gavyal (sürüngen, sayı). Reels 8→9: lirkuşu (kuş, tuhaf yetenek). Elenenler: kertenkele Smaug (fotoğrafların çoğu müze/doldurulmuş), kaya damanı için ilk kapak (çok uzak).
 - Sonra kontrol et: lirkuşu Reels'i ve kaya damanı gönderisinin içerik değeri ≥1,0 mı; sürüngen gönderilerde (gavyal) sayı kancası işe yarıyor mu.
+
+## 2026-12-02 (sabah çalıştırması)
+- Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı.
+- Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur; `zz_` klasörleri paylaşıldı mı.
