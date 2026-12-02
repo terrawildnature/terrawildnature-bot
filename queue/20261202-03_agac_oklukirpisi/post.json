@@ -1,0 +1,112 @@
+{
+ "name": "ağaç oklukirpisi",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU DİKENLİ HAYVANIN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "BOYUNUN ",
+    "W"
+   ],
+   [
+    "YARISI",
+    "R"
+   ]
+  ],
+  [
+   [
+    "KUYRUK",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "BREZİLYA OKLUKİRPİSİ",
+ "card_top": [
+  "Yaklaşık 1 metreye ulaşır;",
+  "bunun yarısı kuyruktur."
+ ],
+ "card_bottom": [
+  "Kuyruğunda diken yok ve ucu",
+  "yukarı kıvrılarak dalları",
+  "sıkıca kavrar."
+ ],
+ "right": [
+  "Güney Amerika'nın tropik",
+  "ormanlarında yaşar.",
+  "Çekingen, gececi bir hayvandır.",
+  "Gündüz ağaç kovuğunda uyur,",
+  "yere nadiren iner."
+ ],
+ "loc": "Güney Amerika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.65,
+   "cy": 0.55,
+   "zoom": 1.0
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.8,
+   "cy": 0.65,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Prehensile Tail Porcupine Climbing Down Quills Out (18145785541).jpg",
+   "author": "Eric Kilby",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Coendou prehensilis - Buffalo Zoo.jpg",
+   "author": "Dave Pape",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "File:Prehensile Tail Porcupine Closeup Quills Out (18141169862).jpg",
+   "author": "Eric Kilby",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  }
+ ],
+ "caption": "Güney Amerika ormanlarının gececi ağaç sakini Brezilya oklukirpisi, yaklaşık bir metre olan boyunun yarısını dikensiz ve dalları kavrayabilen kuyruğuyla oluşturuyor. 🦔🌳\n\n#terrawildnature #ilginçbilgiler #oklukirpi\n\n📷 Eric Kilby (CC BY-SA 2.0) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu Dikenli Hayvanın Yarısı Kuyruk. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "YARISI KUYRUK",
+    "text": "Yaklaşık bir metre uzunluğunda; bunun yarısı kuyruktan oluşuyor."
+   },
+   {
+    "title": "TUTUNAN KUYRUK",
+    "text": "Kuyruğu dikensiz ve ucu yukarı kıvrılarak dalları sıkıca kavrıyor."
+   },
+   {
+    "title": "AĞAÇ SAKİNİ",
+    "text": "Gündüzleri yerden altı ila on metre yükseklikte uyuyor, yere nadiren iniyor."
+   }
+  ],
+  "en": {
+   "title": "This Spiky Animal Is Half Tail. Can You Name It?",
+   "description": "The Brazilian porcupine grows to about one metre, half of which is a spineless prehensile tail that curls around branches. It sleeps six to ten metres up in the trees and rarely comes down."
+  }
+ }
+}
