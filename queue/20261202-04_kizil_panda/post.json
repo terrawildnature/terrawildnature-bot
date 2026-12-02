@@ -1,0 +1,112 @@
+{
+ "name": "kızıl panda",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU PANDA",
+    "W"
+   ]
+  ],
+  [
+   [
+    "DEV PANDAYLA ",
+    "W"
+   ],
+   [
+    "AKRABA",
+    "R"
+   ]
+  ],
+  [
+   [
+    "DEĞİL!",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KIZIL PANDA",
+ "card_top": [
+  "Rakunlara, gelinciklere ve",
+  "kokarcalara daha yakın."
+ ],
+ "card_bottom": [
+  "Bileğindeki uzamış kemik",
+  "sahte başparmak gibi çalışır",
+  "ve bambu tutmasını sağlar."
+ ],
+ "right": [
+  "Doğu Himalayalar ve Çin'in",
+  "güneybatısında yaşar.",
+  "Ağaçlarda yaşayan, tek başına",
+  "gezen bir hayvandır.",
+  "2015'ten beri nesli tehlikede."
+ ],
+ "loc": "Himalayalar",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.38,
+   "zoom": 1.15
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 1.7
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Red panda(Ailurus fulgens).jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "File:The red panda (Ailurus fulgens) 1.jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "File:Ailurus fulgens (red panda).jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Dev pandayla değil rakunlar ve gelincikler gibi hayvanlarla akraba olan kızıl panda, bileğindeki uzamış kemiği sahte bir başparmak gibi kullanarak bambu tutuyor. 🐼🌿\n\n#terrawildnature #ilginçbilgiler #kızılpanda",
+ "quiz": {
+  "yt_title": "Bu Hayvanın Sahte Bir Başparmağı Var. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "SAHTE BAŞPARMAK",
+    "text": "Bileğindeki uzamış kemik, bambu dallarını kavramasına yardım ediyor."
+   },
+   {
+    "title": "AYI DEĞİL",
+    "text": "Görünüşü yanıltıyor: ayılarla değil, rakun ve gelincik soyuyla akraba."
+   },
+   {
+    "title": "HALKALI KUYRUK",
+    "text": "Tüylü kuyruğu kızıl ve kırçıl halkalı, ucu koyu kahverengi."
+   }
+  ],
+  "en": {
+   "title": "This Animal Has a Fake Thumb. Can You Name It?",
+   "description": "The red panda uses an elongated wrist bone like a false thumb to grip bamboo. It is not closely related to the giant panda, but to raccoons, weasels and skunks, and its bushy tail is ringed in red and buff."
+  }
+ }
+}

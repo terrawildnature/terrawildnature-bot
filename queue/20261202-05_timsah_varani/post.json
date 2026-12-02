@@ -1,0 +1,112 @@
+{
+ "name": "timsah varanı",
+ "group": "sürüngen",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU KERTENKELENİN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KUYRUĞU ",
+    "W"
+   ],
+   [
+    "GÖVDESİNİN",
+    "R"
+   ]
+  ],
+  [
+   [
+    "2-2,7 KATI",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "TİMSAH VARANI",
+ "card_top": [
+  "Yeni Gine'nin en büyük",
+  "varanı: 255 cm'ye ulaşıyor."
+ ],
+ "card_bottom": [
+  "Uzun, geriye kıvrık dişleri",
+  "kuş ve yarasa gibi hızlı",
+  "avları tutmaya uygun."
+ ],
+ "right": [
+  "Yeni Gine'de yağmur ormanı",
+  "ve mangrovlarda yaşar.",
+  "Ağaçlarda dal dal atlayıp",
+  "çevik hareket eder.",
+  "Yavruları yaklaşık 45 cm doğar."
+ ],
+ "loc": "Yeni Gine",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.78,
+   "cy": 0.25,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.4,
+   "cy": 0.35,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.3,
+   "cy": 0.35,
+   "zoom": 1.7
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Varanus salvadorii Zoo Amneville 28092014 1.jpg",
+   "author": "Vassil",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "File:Varanus Salvadorii Köln Zoo 31122014 2.jpg",
+   "author": "Vassil",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "File:Amneville Varanus salvadorii 27082010 1.jpg",
+   "author": "Vassil",
+   "license": "Public domain",
+   "public_domain": true
+  }
+ ],
+ "caption": "Yeni Gine'nin ağaç sakini timsah varanı, gövdesinin 2 ila 2,7 katı uzunluğundaki kuyruğuyla dallar arasında zıplarken dengesini koruyor. 🦎🌴\n\n#terrawildnature #ilginçbilgiler #timsahvaranı",
+ "quiz": {
+  "yt_title": "Bu Kertenkelenin Kuyruğu Aşırı Uzun. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "UZUN KUYRUK",
+    "text": "Kuyruğu, gövde uzunluğunun iki ila 2,7 katı kadar."
+   },
+   {
+    "title": "AĞAÇ USTASI",
+    "text": "Neredeyse tüm zamanını ağaçlarda geçirir ve dallar arasında atlar."
+   },
+   {
+    "title": "KANCALI DİŞLER",
+    "text": "Geriye kıvrık uzun dişleri, hızlı kuş ve yarasaları tutmaya uygun."
+   }
+  ],
+  "en": {
+   "title": "This Lizard's Tail Is Absurdly Long. Name It?",
+   "description": "The crocodile monitor's tail is two to 2.7 times as long as its body, it lives almost entirely in the trees of New Guinea, and its long backward-curving teeth are built for catching fast prey like birds and bats."
+  }
+ }
+}
