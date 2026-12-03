@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Boynuzlu çığırtkan",
+ "group": "kuş",
+ "hook_style": "tuhaf görünüm",
+ "music": {
+  "file": "assets/music/Dreamlike.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.55,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "ALNINDA",
+     "R"
+    ]
+   ],
+   [
+    [
+     "BOYNUZ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TAŞIYAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TEK KUŞ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Alnında Boynuz Taşıyan Tek Kuş: Boynuzlu Çığırtkan",
+ "en": {
+  "title": "The Only Bird With a Horn: Horned Screamer",
+  "description": "The horned screamer has a horn-like spike on its forehead that is unique among birds. It is not a feather but a cornified structure that keeps growing, and the bird also carries two sharp spurs on its wings. It builds its nest on floating vegetation in South American wetlands."
+ },
+ "caption": "Güney Amerika bataklıklarının boynuzlu çığırtkanı, kuşlar arasında benzeri olmayan, sürekli uzayan sert bir boynuzu alnında taşıyor. 🦜🌿\n\n#terrawildnature #boynuzluçığırtkan\n\n📷 Vincent Vos (CC BY-SA 4.0), Alejandro Bayer Tamayo (CC BY-SA 2.0), Len Worthington (CC BY-SA 2.0), Gilmar R. Ferreira (CC BY-SA 4.0) / Wikimedia Commons\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Anhima cornuta (Vincent Vos).jpg",
+  "p2.jpg": "File:Anhima cornuta (Buitre de ciénaga) (16391031504).jpg",
+  "p3.jpg": "File:Anhima cornuta (Buitre de ciénaga) (16806054987).jpg",
+  "p4.jpg": "File:Anhima cornuta (Buitre de ciénaga) (16825949150).jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/562887664/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/43232603/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/43232605/original.jpeg",
+  "p8.jpg": "File:Horned Screamer Anhima cornuta (27324529099).jpg",
+  "p9.jpg": "File:Anhima cornuta - Parque Estadual da Serra do Mar - iNaturalist 245064939 (1).jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuşun alnındaki boynuz, bütün kuşlar arasında tek örnek.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı boynuzlu çığırtkan ve Güney Amerika'nın bataklıklarında yaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.35,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Alnındaki boynuz tüyden değil, sertleşmiş bir yapıdan oluşuyor.",
+   "image": "p8.jpg",
+   "cx": 0.4,
+   "cy": 0.25,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bu yapı kafatasına gevşekçe bağlı ve sürekli uzuyor.",
+   "image": "p7.jpg",
+   "cx": 0.55,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Kanatlarında ve ayaklarında iki sivri mahmuz taşıyor.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Üç kiloluk bu kuş nadiren uçuyor ve her seferinde yalnızca beş saniye havada kalıyor.",
+   "image": "p5.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Yuvasını suyun üzerinde yüzen bitkilerden yapıyor.",
+   "image": "p2.jpg",
+   "cx": 0.35,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yavrular, ebeveynleriyle en az bir yıl birlikte kalıyor.",
+   "image": "p3.jpg",
+   "cx": 0.65,
+   "cy": 0.65,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p6.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Anhima cornuta (Vincent Vos).jpg",
+   "author": "Vincent Vos",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Anhima cornuta (Buitre de ciénaga) (16391031504).jpg",
+   "author": "Alejandro Bayer Tamayo",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Anhima cornuta (Buitre de ciénaga) (16806054987).jpg",
+   "author": "Alejandro Bayer Tamayo",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Anhima cornuta (Buitre de ciénaga) (16825949150).jpg",
+   "author": "Alejandro Bayer Tamayo",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Horned Screamer Anhima cornuta (27324529099).jpg",
+   "author": "Len Worthington",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Anhima cornuta - Parque Estadual da Serra do Mar - iNaturalist 245064939 (1).jpeg",
+   "author": "Gilmar R. Ferreira",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/562887664/original.jpg",
+   "author": "Russ Namitz",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/43232603/original.jpeg",
+   "author": "Charlie Farrell",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/43232605/original.jpeg",
+   "author": "Charlie Farrell",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
