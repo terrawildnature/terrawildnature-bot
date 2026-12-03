@@ -1,0 +1,36 @@
+{
+ "name": "kral akbaba",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "title": [
+  [["BU AKBABANIN", "W"]],
+  [["BAŞINDA", "W"], ["5 RENK", "R"]],
+  [["VAR", "R"]]
+ ],
+ "card_title": "KRAL AKBABA",
+ "card_top": ["Başındaki çıplak deri sarı,", "turuncu, mavi, mor, kırmızı."],
+ "card_bottom": ["Diğer akbabaların açamadığı", "sert deriyi önce o yırtar; onlar", "sonra sofraya oturur."],
+ "right": ["Meksika'dan Arjantin'e kadar", "tropik ormanlarda yaşar.", "Kanat açıklığı 2 metreye", "varır. Ömür boyu tek eşle", "yaşar, tek yumurta bırakır."],
+ "loc": "Orta ve Güney Amerika",
+ "photos": {
+  "cover": {"file": "photo_cover.jpg", "cx": 0.8, "cy": 0.5, "zoom": 1.0},
+  "top": {"file": "photo_top.jpg", "cx": 0.5, "cy": 0.3, "zoom": 1.5},
+  "inner": {"file": "photo_inner.jpg", "cx": 0.65, "cy": 0.22, "zoom": 1.1}
+ },
+ "credits": [
+  {"use": "cover", "title": "File:Urubu rei - Sarcoramphus papa.jpg", "author": "Renato Augusto Martins", "license": "CC BY-SA 4.0", "public_domain": false},
+  {"use": "top", "title": "File:Sarcoramphus papa in Jardim Zoológico de Curitiba 2.jpg", "author": "Wilfredo Rodríguez (Wilfredor)", "license": "CC0", "public_domain": true},
+  {"use": "inner", "title": "File:Sarcoramphus papa in Panama.jpg", "author": "Brian Gratwicke", "license": "CC BY 2.0", "public_domain": false}
+ ],
+ "quiz": {
+  "yt_title": "Başı 5 Renkli Bu Dev Akbabanın Adını Biliyor musun?",
+  "facts": [
+   {"title": "5 RENKLİ BAŞ", "text": "Çıplak başında sarı, turuncu, mavi, mor ve kırmızı deri var."},
+   {"title": "İLK YIRTAN O", "text": "Diğer akbabaların açamadığı sert deriyi önce o yırtıp leşi açıyor."},
+   {"title": "İKİ METRE KANAT", "text": "Kanat açıklığı iki metreye kadar ulaşabiliyor."}
+  ],
+  "en": {"title": "This Giant Vulture Has a 5-Color Head. Name It?",
+         "description": "The king vulture has bare skin on its head in yellow, orange, blue, purple and red. It often makes the first cut into a carcass, opening hide that other vultures cannot, and its wingspan can reach two metres."}
+ },
+ "caption": "Orta ve Güney Amerika ormanlarının kral akbabası, başındaki çıplak derinin sarı, turuncu, mavi, mor ve kırmızı renklerini taşırken diğer akbabaların açamadığı sert deriyi de ilk o yırtıyor. 🦅🌎\n\n#terrawildnature #ilginçbilgiler #kralakbaba\n\n📷 Renato Augusto Martins (CC BY-SA 4.0), Brian Gratwicke (CC BY 2.0) / Wikimedia Commons"
+}
