@@ -1,9 +1,9 @@
-# YouTube büyüme raporu — 2026-12-02 23:18 (TR)
+# YouTube büyüme raporu — 2026-12-03 05:19 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **84**, toplam izlenme 99348, video 128
-- Abone değişimi: son 1 gün 2, son 7 gün None (None = henüz yeterli ölçüm yok)
+- Abone: **84**, toplam izlenme 100969, video 128
+- Abone değişimi: son 1 gün 1, son 7 gün None (None = henüz yeterli ölçüm yok)
 
 Son 36 puanlanmış Short'un 48 saat medyanı: **866** (takılma eşiği 250).
 İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.27). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
@@ -26,9 +26,9 @@ Son 36 puanlanmış Short'un 48 saat medyanı: **866** (takılma eşiği 250).
 | piksel | 4 | 904 | %0 | %37 | 0.57 | active |
 | reels | 1 | 892 | %0 | %37 | 0.00 | active |
 | kart | 5 | 421 | %40 | %34 | 0.00 | retired |
-| yalan | 5 | 103 | %60 | %24 | 0.49 | retired |
+| yalan | 5 | 103 | %60 | %24 | 0.50 | retired |
 | teaser | 2 | 54 | %100 | %12 | 0.00 |  |
-| ipucu | 4 | 44 | %75 | %36 | 1.19 | retired |
+| ipucu | 4 | 44 | %75 | %36 | 1.20 | retired |
 
 ## Yükleme saati (TR)
 
@@ -38,12 +38,12 @@ Son 36 puanlanmış Short'un 48 saat medyanı: **866** (takılma eşiği 250).
 | 4 | 1 | 985 | %0 | %69 | 0.00 |  |
 | 2 | 1 | 920 | %0 | %37 | 0.00 |  |
 | 15 | 2 | 869 | %0 | %43 | 0.00 |  |
-| 1 | 6 | 866 | %17 | %39 | 0.70 |  |
+| 1 | 6 | 866 | %17 | %39 | 0.71 |  |
 | 21 | 4 | 811 | %25 | %35 | 0.39 |  |
 | 22 | 4 | 703 | %25 | %45 | 0.38 |  |
 | 23 | 2 | 500 | %50 | %37 | 0.00 |  |
 | 20 | 11 | 315 | %45 | %34 | 0.00 |  |
-| 0 | 3 | 235 | %67 | %38 | 1.00 |  |
+| 0 | 3 | 235 | %67 | %38 | 1.01 |  |
 
 ## Bir önceki Short'a uzaklık
 
@@ -108,14 +108,14 @@ Son 36 puanlanmış Short'un 48 saat medyanı: **866** (takılma eşiği 250).
 
 | Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |
 |---|---|---|---|---|---|---|---|
-| 2026-11-02 | 30 | 994 | 0.5 | 30 | 4.2 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
-| 2026-11-07 | 25 | 404 | 3.0 | 29 | 6.4 dk (%22) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
-| 2026-11-11 | 21 | 121 | 3.0 | 30 | 4.8 dk (%16) | 0 | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
-| 2026-11-14 | 18 | 319 | 2.5 | 28 | 4.8 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
-| 2026-11-18 | 14 | 134 | 0.5 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
-| 2026-11-21 | 11 | 237 | 1.0 | 29 | 5.5 dk (%18) | 0 | En Soğuktan En Sıcağa: Uç Sıcaklıklarda Yaşayan Hayvanlar [IzTJpvAgPt8] |
-| 2026-11-25 | 7 | 152 | 1.5 | 31 | 4.0 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 4 | 159 | 43.5 | 29 | 4.3 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-11-02 | 30 | 994 | 0.3 | 30 | 4.2 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
+| 2026-11-07 | 25 | 404 | 2.0 | 29 | 6.4 dk (%22) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
+| 2026-11-11 | 21 | 122 | 2.3 | 30 | 4.8 dk (%16) | 0 | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
+| 2026-11-14 | 18 | 319 | 1.7 | 28 | 4.8 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
+| 2026-11-18 | 14 | 134 | 0.3 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
+| 2026-11-21 | 11 | 237 | 0.7 | 29 | 5.5 dk (%18) | 0 | En Soğuktan En Sıcağa: Uç Sıcaklıklarda Yaşayan Hayvanlar [IzTJpvAgPt8] |
+| 2026-11-25 | 7 | 152 | 1.0 | 31 | 4.0 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-28 | 4 | 159 | 29.0 | 29 | 4.3 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 | 2026-12-02 | 0 | 1 |  | 27 | 0.0 dk (%0) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
 
 ## Geçmiş kararlar
