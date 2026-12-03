@@ -1,0 +1,112 @@
+{
+ "name": "Cape kobrası",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "title": [
+  [
+   [
+    "BU KOBRANIN ISIRIĞI",
+    "W"
+   ]
+  ],
+  [
+   [
+    "TEDAVİSİZ",
+    "W"
+   ],
+   [
+    "%50",
+    "R"
+   ]
+  ],
+  [
+   [
+    "ÖLDÜRÜYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "CAPE KOBRASI",
+ "card_top": [
+  "Tedavi edilmeyen ısırıklarda",
+  "ölüm oranı yaklaşık %50."
+ ],
+ "card_bottom": [
+  "Zehri sinir ve solunum",
+  "sistemini etkiler. Ağır vakada",
+  "panzehir gerekir."
+ ],
+ "right": [
+  "Güney Afrika'nın kurak",
+  "bölgelerinde yaşar. Ağaçlara",
+  "tırmanır; dokumacı kuşların",
+  "yuvalarını basar. Başlıca",
+  "düşmanı mangust ve surikat."
+ ],
+ "loc": "Güney Afrika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.7,
+   "cy": 0.3,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.75,
+   "cy": 0.3,
+   "zoom": 1.5
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Cape Cobra (Naja nivea) (32208300508).jpg",
+   "author": "Bernard DUPONT from FRANCE",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Cape Cobra (Naja nivea) (32208300508).jpg",
+   "author": "Bernard DUPONT from FRANCE",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "File:Cape cobra.jpg",
+   "author": "Hp.Baumeler",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ],
+ "quiz": {
+  "yt_title": "Güney Afrika'nın Bu Zehirli Yılanının Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "ZEHRİ SİNİR VURUR",
+    "text": "Zehri sinir ve solunum sistemini etkileyen güçlü nörotoksinler içeriyor."
+   },
+   {
+    "title": "TEDAVİSİZ ÖLÜMCÜL",
+    "text": "Tedavi edilmeyen ısırıklarda ölüm oranının yaklaşık yüzde elli olduğu düşünülüyor."
+   },
+   {
+    "title": "YUVA BASAN",
+    "text": "Ağaçlara tırmanıp dokumacı kuşların yuvalarını sistemli biçimde basıyor."
+   }
+  ],
+  "en": {
+   "title": "Can You Name This Deadly Southern African Snake?",
+   "description": "The Cape cobra's venom contains potent neurotoxins that affect the nervous and respiratory systems. Untreated bites are thought to be fatal in around half of cases, and the snake climbs trees to raid sociable weaver nests."
+  }
+ },
+ "caption": "Güney Afrika'nın kurak bölgelerinde yaşayan Cape kobrasının zehri sinir ve solunum sistemini etkiliyor ve tedavi edilmeyen ısırıklarda ölüm oranının yaklaşık yüzde elli olduğu düşünülüyor. 🐍⚠️\n\n#terrawildnature #ilginçbilgiler #capekobrası\n\n📷 Bernard DUPONT (CC BY-SA 2.0), Hp.Baumeler (CC BY-SA 4.0) / Wikimedia Commons"
+}
