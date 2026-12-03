@@ -12,6 +12,7 @@ data (name, headline, the three quiz facts with titles, three photos, region, gr
   sohbet    MESAJLAŞMA: a chat between two friends (two voices) about the animal
   yalan     HANGİSİ YALAN?: three claims, countdown, twist: all three are true
   mini      MİNİ BELGESEL: close-up pulls out under the post headline, then a male narrator tells the post's card texts
+  gercek    GERÇEK Mİ?: the post headline as a claim, 3 s GERÇEK/YALAN vote, GERÇEK! stamp, three facts as proof
 
   python youtube/tools/short_formats.py --from-post posted/<post_dir> <work_dir> <format>
   python youtube/tools/short_formats.py <work_dir>          re-render from <work_dir>/format.json
@@ -33,7 +34,7 @@ from quiz_short import (W, H, FPS, YELLOW, RED, WHITE, BLACK, ANTON, ROBOTO, SAF
 
 # rotation order: guessing edits alternate with edits that name the animal up front. haber, dosya and sohbet were
 # taken out of the rotation by the owner (2026-11-22); their code stays for a --format run.
-FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan", "mini"]   # every format that can be picked; plan.json
+FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan", "mini", "gercek"]   # every format that can be picked; plan.json
 # (yt_analyze.py) decides how often. ipucu left on 2026-11-30: 4 of its 5 Shorts stayed under 50 views
 GUESS = {"tahmin", "ipucu", "piksel", "yakindan", "dosya"}
 GREEN, GOLD, NAVY = (40, 200, 110), (212, 175, 55), (14, 40, 100)
@@ -805,12 +806,17 @@ def f_yalan(sp, P):
     return segs, paint, 2.0, True
 
 
+def spaced(lines):
+    """The post title's coloured parts with the gap render.py leaves between them ("SAATTE" + "26 KM")."""
+    return [[(t.strip() + (" " if i < len(line) - 1 else ""), c) for i, (t, c) in enumerate(line)] for line in lines]
+
+
 def f_mini(sp, P):
     """MİNİ BELGESEL: the Reels-style documentary narration (the only Shorts that bring subscribers, 1.2/1000 vs 0.1)
     opened like yakindan (the most-watched edit): extreme close-up pulling out under the post's own red/white headline,
     then three narrated chapters from the post's verified card texts, a male narrator and a name lower third."""
     name, k = sp["name"], sp["k"]
-    lines = sp.get("title_lines") or [[[reel.tr_upper(sp["headline"]), "W"]]]
+    lines = spaced(sp.get("title_lines") or [[[reel.tr_upper(sp["headline"]), "W"]]])
     tops, bots, rights = (q.sentences(sp.get(x) or []) for x in ("card_top", "card_bottom", "right"))
     chapters = [(" ".join(tops), "TANIŞALIM", "top", "zoom_in"),
                 (" ".join(bots), "YAKINDAN", "inner", "zoom_out"),
@@ -881,9 +887,113 @@ def f_mini(sp, P):
     return segs, paint, 2.7, True
 
 
+def f_gercek(sp, P):
+    """GERÇEK Mİ?: the post's own verified red/white headline (the Instagram cover hook) lands in the first second
+    over the animal with GERÇEK / YALAN buttons, a 3 s vote, a green GERÇEK! stamp with the name, then the three quiz
+    facts as proof. One true claim, no lie to find (yalan was retired); the vote asks for a comment."""
+    name, facts, k = sp["name"], sp["facts"], sp["k"]
+    lines = spaced(sp.get("title_lines") or [[[reel.tr_upper(sp["headline"]), "W"]]])
+    texts = ["".join(t for t, _ in line).strip() for line in lines[:3]]
+    tsize = min(fit(t, ANTON, 140, SAFE_R - 80).size for t in texts)
+    hook = sp["headline"].rstrip(".!?") + ". " + pick(k, ["Sence bu gerçek mi?", "Gerçek mi, yalan mı?"])
+    segs = [Seg("hook", hook, pre=0.3, dur=3.0, sfx=[("whoosh", 0), ("thud", 0.25)]),
+            Seg("vote", pick(k, ["Üç saniyen var!", "Hemen karar ver!"]), pre=0.1, dur=3.2,
+                sfx=[("tick", 0.2), ("tick", 1.2), ("tick", 2.2)]),
+            Seg("reveal", f"Evet, gerçek! Bu bir {tr_lower(name)}.", pre=0.25, pad=0.6,
+                sfx=[("thud", 0), ("ding", 0.15)])]
+    segs += [Seg("proof", f"{NUM[i]}: {f['text']}", i=i, sfx=[("pop", 0)]) for i, f in enumerate(facts)]
+    segs += [Seg("end", "Sen ne demiştin, gerçek mi yalan mı? Yorumlara yaz ve abone ol!", pad=1.3)]
+    cx, cy, z0 = P.at("cover")
+    z0 = max(1.0, z0)
+    img = P.img("cover")
+    shade = Image.new("L", (1, H))
+    for y in range(H):
+        shade.putpixel((0, y), int(225 * max(0.0, (y - H * 0.45) / (H * 0.55)) ** 1.2))
+    shade = shade.resize((W, H))
+    black = Image.new("RGB", (W, H), BLACK)
+    true_st = stamp("GERÇEK!", GREEN, size=150, angle=-8)
+
+    def headline_block(dr, lt, y=1060, animate=True):
+        for li, line in enumerate(lines[:3]):
+            pop = ease_out((lt - li * 0.18) / 0.22) if animate else 1.0
+            if pop <= 0:
+                break
+            f = font(ANTON, tsize)
+            x = (W - f.getlength(texts[li])) / 2 - 260 * (1 - pop) * (1 if li % 2 else -1)
+            for t, c in line:
+                dr.text((x, y), t, font=f, fill=RED if c == "R" else WHITE, stroke_width=10, stroke_fill=BLACK)
+                x += f.getlength(t)
+            y += f.size * 1.16
+        return y
+
+    def buttons(dr, y, pulse=0.0, win=False):
+        for j, (lab, col) in enumerate((("GERÇEK", GREEN), ("YALAN", RED))):
+            s = 1 + (0.05 * math.sin(pulse * 8 + j * math.pi) if pulse and not win else 0)
+            bw, bh = 400 * s, 140 * s
+            bx = (W / 2 - 230 if j == 0 else W / 2 + 230) - bw / 2
+            fill = col if not win or j == 0 else (90, 90, 90)
+            dr.rounded_rectangle([bx, y, bx + bw, y + bh], radius=int(bh / 2), fill=fill, outline=WHITE, width=6)
+            f = font(ANTON, int(84 * s))
+            dr.text((bx + (bw - f.getlength(lab)) / 2, y + bh * 0.13), lab, font=f, fill=WHITE)
+
+    def paint(s, now):
+        lt = now - s.start
+        if s.kind in ("hook", "vote"):
+            z = 1.15 - 0.15 * reel.ease(min((now - segs[0].start) / 6.0, 1))   # widest: the whole animal
+            im = Image.composite(black, crop(img, cx, cy, z), shade)
+            dr = ImageDraw.Draw(im)
+            pop = ease_out(lt / 0.25) if s.kind == "hook" else 1.0
+            f = font(ANTON, int(150 * (0.6 + 0.4 * pop)))
+            centred(dr, 240, "GERÇEK Mİ?", f, YELLOW, 11)
+            y = headline_block(dr, lt if s.kind == "hook" else 9, animate=s.kind == "hook")
+            if s.kind == "hook":
+                if lt > 1.0:
+                    buttons(dr, y + 50, pulse=lt)
+                return im
+            buttons(dr, y + 50, pulse=now)
+            n = max(1, 3 - int(lt))
+            frac = lt - int(lt)
+            r, ccx, ccy = 100, W // 2, 610
+            dr.ellipse([ccx - r, ccy - r, ccx + r, ccy + r], fill=BLACK, outline=WHITE, width=8)
+            dr.arc([ccx - r, ccy - r, ccx + r, ccy + r], -90, -90 + 360 * (1 - min(frac, 1)), fill=RED, width=14)
+            nf = font(ANTON, 130)
+            dr.text((ccx - nf.getlength(str(n)) / 2, ccy - nf.size * 0.62), str(n), font=nf, fill=WHITE)
+            centred(dr, y + 230, "YORUMA YAZ!", font(ANTON, 80), WHITE, 7)
+            return im
+        if s.kind == "reveal":
+            im = reveal_flash(Image.composite(black, P.move("cover", s, now, "zoom_out", 1 / z0), shade), lt)
+            dr = ImageDraw.Draw(im)
+            y = headline_block(dr, 9, animate=False)
+            buttons(dr, y + 50, win=True)
+            slam(im, true_st, W / 2, 470, lt - 0.05)
+            up = ease_out((lt - 0.3) / 0.35)
+            if up > 0:
+                f = fit(name, ANTON, 120, SAFE_R - 120)
+                by = 640 + 120 * (1 - up)
+                dr.rectangle([0, by - 10, W, by + f.size * 1.3], fill=(10, 60, 30))
+                centred(dr, by, name, f, WHITE, 0)
+            return im
+        if s.kind == "proof":
+            key, mo = FACT_SHOTS[s.i]
+            im = P.move(key, s, now, mo)
+            slide = ease_out(lt / 0.3)
+            y0 = 1150 + 300 * (1 - slide)
+            im = glass(im, [([50, y0, SAFE_R + 40, y0 + 420], (255, 255, 255, 235), 36)])
+            dr = ImageDraw.Draw(im)
+            check(dr, 120, y0 + 75, r=38)
+            dr.text((180, y0 + 45), f"KANIT {s.i + 1}/3", font=font(ROBOTO, 44), fill=(20, 140, 70))
+            dr.text((90, y0 + 120), facts[s.i]["title"], font=fit(facts[s.i]["title"], ANTON, 80, SAFE_R - 80),
+                    fill=RED)
+            karaoke(dr, now, s.words, y0 + 250, size=80, max_w=SAFE_R - 100, base=BLACK, hi=RED, stroke=0,
+                    cx=(50 + SAFE_R + 40) // 2)
+            return im
+        return end_card(P.move("top", s, now, "zoom_out"), lt, ["SEN NE", "DEMİŞTİN?"])
+    return segs, paint, 2.0, True
+
+
 EDITS = {"ipucu": f_ipucu, "piksel": f_piksel, "yakindan": f_yakindan, "top3": f_top3, "haber": f_haber,
          "dosya": f_dosya, "kart": f_kart, "sohbet": f_sohbet, "yalan": f_yalan,
-         "mini": f_mini}
+         "mini": f_mini, "gercek": f_gercek}
 
 
 # ---------------- timeline, audio, encode ----------------
@@ -1004,6 +1114,9 @@ def trim(t, n=60):
     return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",:;—-")
 
 
+UNITS = {"cm", "mm", "km", "kg", "ml", "m", "g", "sn", "dk"}
+
+
 def yt_title(fmt, post):
     """Titles for the edits that name the animal; None = the guessing title (quiz.yt_title)."""
     nm, hl = name_title(post["card_title"]), headline(post)
@@ -1016,6 +1129,10 @@ def yt_title(fmt, post):
         hl = " ".join(hl.split())
         t = f"{nm}: {hl}!" if len(f"{nm}: {hl}!") <= 60 else f"{hl}!"
         return t if len(t) <= 60 else trim(hl)
+    if fmt == "gercek":                         # the claim in title case + the question (question titles: 859 vs 421)
+        claim = " ".join(w if w in UNITS else reel.tr_upper(w[:1]) + w[1:] for w in hl.split())
+        t = f"{claim}. Gerçek mi?"
+        return t if len(t) <= 60 else trim(claim, 48) + ". Gerçek mi?"
     if fmt == "haber" and len(t) > 60:          # a cut headline reads badly
         t = f"Son Dakika: {nm} Hakkında Şaşırtıcı Gerçek!"
     return trim(t) if t else None
@@ -1026,7 +1143,8 @@ EN_TITLES = {"top3": "This Animal Has 3 Real Superpowers!",
              "kart": "Animal Card: A Real Creature You Never Knew",
              "sohbet": "My Friend Sent Me This Animal...",
              "yalan": "3 Facts About This Animal: Which One Is a Lie?",
-             "mini": "A Mini Documentary About an Animal You Never Knew"}
+             "mini": "A Mini Documentary About an Animal You Never Knew",
+             "gercek": "This Animal Fact Sounds Fake. Is It Real?"}
 
 
 def en_spec(fmt, post):

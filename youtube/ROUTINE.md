@@ -46,6 +46,7 @@ görsel sistemi de farklı olmalı: sayaç, geri sayım, tablo, harita, turnuva,
   - **Yağmur ormanının hayvanları:** orman tabanından ağaçların tepesine, her katta yaşayan canlılar (yükseklik, `up`)
   - **En soğuktan en sıcağa:** donan kurbağalardan kaynayan sulardaki canlılara (sıcaklık, `up`)
 - **Veriye bak (sahibinin hedefi: her gün daha çok izlenme ve abone):** konu seçmeden önce `youtube/data/insights.md` "Belgeseller" tablosunu ve `youtube/data/learnings.md`'yi oku. En çok izlenen belgesellerin konu/başlık tipine yakın, az izlenenlerinkinden uzak konu seç; learnings'te belgesel için yazılmış kurala (uzunluk, açılış, başlık) uy.
+- **Konu kuralı (GROWTH 2026-12-03, ölçülüyor):** sıradaki **2 belgeselin** konusu bir "dünyanın en …" rekor sorusu olsun (en zehirli, en büyük, en güçlü ısırık, en tuhaf görünümlü… gibi arama hacmi yüksek bir süperlatif) ve başlık "Dünyanın En …" ile başlasın. Sebep: süperlatif konulu belgeseller 994 (en derin) ve 404 (en tehlikeli) izlenme aldı; tarif eden konular (gece, yağmur ormanı katmanları, uç sıcaklıklar, en küçükten en büyüğe) 134-237'de kaldı. Hedef: ilk 7 günde 300+ izlenme (tarif eden konuların 7. gün ortalaması ~150).
 - **Fotoğraf kontrolü önce:** Konuyu kesinleştirmeden önce her aday canlı için uygun fotoğraf olup olmadığına bak (bölüm 4). En az 22 canlının iyi fotoğrafı yoksa başka konu seç.
 
 ## 2. Senaryo (`script.json`)
