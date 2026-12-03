@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kutup tilkisi",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Peaceful_Desolation.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.33,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "BİR BUÇUK",
+     "R"
+    ]
+   ],
+   [
+    [
+     "METRE KARIN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ALTINI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KOKLUYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Karın Altındaki Fok Yuvasını Koklayan Tilki",
+ "en": {
+  "title": "The Fox That Smells Seal Dens Under Snow",
+  "description": "The Arctic fox can detect a seal lair under 150 cm of snow, has the best fur insulation of any mammal, and a female can give birth to as many as 25 pups in one litter."
+ },
+ "caption": "Arktik'in kutup tilkisi 150 santim karın altındaki fok yuvasını bile koklayarak bulabiliyor ve kürkü memeliler arasında en iyi yalıtımı sağlıyor. 🦊❄️\n\n#terrawildnature #kutuptilkisi\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Vulpes lagopus in Iceland (cropped).jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/426094084/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/296196885/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/296197536/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/296197566/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/78667253/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/301268530/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/250845394/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/301268434/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu tilki bir buçuk metre karın altındaki fok yuvasını bile koklayarak bulabiliyor.",
+   "image": "p1.jpg",
+   "cx": 0.33,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı kutup tilkisi ve Arktik bölgelerde yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.6,
+   "cy": 0.62,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Kürkü, bütün memeliler arasında en iyi yalıtımı sağlıyor.",
+   "image": "p3.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Dışarıyla vücut sıcaklığı arasındaki fark doksan, yüz dereceyi buluyor.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Karın altında kemiren lemmingleri duyup üstüne atlayarak yakalıyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Ayak tabanlarını donma noktasının üstünde tutabiliyor.",
+   "image": "p6.jpg",
+   "cx": 0.42,
+   "cy": 0.62,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bir dişi tek batında üç ila yirmi beş yavru doğurabiliyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yuvaları bin metrekareye varan tünellerden oluşuyor.",
+   "image": "p8.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.6,
+   "cy": 0.65,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Vulpes lagopus in Iceland (cropped).jpg",
+   "author": "Jonatan Pie",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/426094084/original.jpeg",
+   "author": "miked2000",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/296196885/original.jpeg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/296197536/original.jpeg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/296197566/original.jpeg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/78667253/original.jpeg",
+   "author": "Yehor Yatsiuk",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/301268530/original.jpeg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/250845394/original.jpg",
+   "author": "sunny tyson",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/301268434/original.jpeg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
