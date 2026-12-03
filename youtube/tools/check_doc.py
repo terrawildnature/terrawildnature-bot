@@ -52,11 +52,11 @@ def main(doc):
         if any(c in s["text"] for c in "()[]<>/") and s["type"] != "landmark":
             errs.append(f"{key}: metinde parantez/özel işaret var (seslendirme bozulur)")
     chars = sum(len(s["text"]) for s in segs)
-    if not 17000 <= chars <= 23000:
-        errs.append(f"toplam metin {chars} karakter; 30 dakika için 18.000-21.000 olmalı")
+    if not 6000 <= chars <= 8500:   # 10-12 minutes since 2026-12-04: viewers left 30-minute films after 3.5-6 minutes
+        errs.append(f"toplam metin {chars} karakter; 10-12 dakika için 6.500-7.800 olmalı")
     n_cr = sum(s["type"] == "creature" for s in segs)
-    if n_cr < 20:
-        errs.append(f"sadece {n_cr} canlı var (en az 20)")
+    if n_cr < 9:
+        errs.append(f"sadece {n_cr} canlı var (en az 9)")
     mech = spec.get("mechanic")   # owner's rule: every documentary has a new mechanic, never reused
     root = Path(__file__).resolve().parents[1]
     used = {m: f for m, f in re.findall(r"^Mekanik:\s*(\S+)\s*\(([^)]*)\)", (root / "published.md").read_text(encoding="utf-8"), re.M)}

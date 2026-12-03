@@ -63,11 +63,24 @@ def already_published(caption):
     return None
 
 
+DOC_NOTE = "🎬 Tam belgeseller YouTube'da: @terrawildnature-tr"
+
+
+def with_doc_note(caption):
+    """Reels caption + a pointer to the YouTube documentaries (owner, 2026-12-04: bring Instagram viewers to the long
+    videos), right after the first paragraph so it is visible before "more"."""
+    if DOC_NOTE in caption:
+        return caption
+    head, sep, rest = caption.partition("\n\n")
+    return f"{head}\n\n{DOC_NOTE}" + (f"\n\n{rest}" if sep else "")
+
+
 def publish_reel(me, reel_dir):
     """Publish a Reel. Instagram fetches the video from VIDEO_URL (a temporary public copy,
     see publish-reel.yml) and the custom cover from cover.jpg in the repo."""
     reel_dir = Path(reel_dir).resolve()
     spec = json.loads((reel_dir / "reel.json").read_text(encoding="utf-8"))
+    spec["caption"] = with_doc_note(spec["caption"])
     base = os.environ["RAW_BASE"].rstrip("/")
     cover_url = f"{base}/{reel_dir.relative_to(ROOT).as_posix()}/cover.jpg"
     if dup := already_published(spec["caption"]):

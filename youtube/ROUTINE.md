@@ -2,7 +2,7 @@
 
 Kanal: **Terra Wild Nature Belgesel** (youtube.com/@terrawildnature-tr). Haftada **2 belgesel**, yayın **Çarşamba 20:00** ve **Cumartesi 20:00** (Türkiye). Bu rutin Pazar, Salı ve Perşembe sabahı çalışır; her video otomatik olarak sıradaki boş yayın gününe planlanır. Böylece her zaman 2 belgesel yedekte hazır bekler.
 
-- **Sen (Claude, rutin):** Konuyu seçer, ~30 dakikalık senaryoyu yazar, bilgileri doğrular, telifsiz fotoğrafları seçer ve `youtube/docs/<klasör>/` altına üç dosya commit'lersin: `script.json`, `photos.json`, `meta.json`.
+- **Sen (Claude, rutin):** Konuyu seçer, **10-12 dakikalık** senaryoyu yazar, bilgileri doğrular, telifsiz fotoğrafları seçer ve `youtube/docs/<klasör>/` altına üç dosya commit'lersin: `script.json`, `photos.json`, `meta.json`; ayrıca belgeselin mini Short'u için `youtube/doc_shorts/<klasör>/post.json` (bkz. 5.1).
 - **GitHub Actions (`.github/workflows/youtube-doc.yml`):** Push gelince fotoğrafları indirir, seslendirir, videoyu 16 parçada paralel üretir, kapak/açıklama/hikâye görselini hazırlar, paketi yayımlar ve sahibine bildirim açar.
 
 Bu görevde **Instagram işi yapma** (`CLAUDE.md`'deki gönderi/Reels adımları bu rutine ait değil). Videoyu sen üretmiyorsun, YouTube'a da sen yüklemiyorsun.
@@ -100,13 +100,13 @@ Aşağıdaki örnek sayaçlı bir yolculuktur (yalnız alanları göstermek içi
 
 **segments:**
 - Sıra: `intro` → (zone, creature, landmark karışık) → `outro`. `depth` = yolculuktaki konum (metre). **Sadece aynı yöne ilerler** (0'dan `max`'a doğru, hiç geri gitmez).
-- **Uzunluk:** toplam metin **18.000-21.000 karakter** (≈30 dakika). 40-50 segment: 4-6 zone, **24-30 creature**, 6-9 landmark.
-  - intro ~700 karakter: kanca, bugün nereye gideceğimiz, "ekranın solundaki göstergeyi takip edin".
+- **Uzunluk (sahibinin onayı, 2026-12-04):** toplam metin **6.500-7.800 karakter** (≈10-12 dakika). 16-20 segment: 2-3 zone, **9-12 creature**, 2-4 landmark. Neden: 30 dakikalık belgesellerin ortalama 3,5-6 dakikası izleniyordu (%12-22); YouTube düşük izlenme oranlı videoyu önermiyor. Sadece en çarpıcı canlıları al, dolgu yok.
+  - intro ~500 karakter: kanca, bugün nereye gideceğimiz, "ekranın solundaki göstergeyi takip edin".
   - **Açılış kuralı (GROWTH 2026-11-30, ölçülüyor):** intro'nun **ilk iki cümlesi** belgeseldeki en çarpıcı, doğrulanmış tek bilgiyi rakamla versin (genel giriş cümlesi yok), üçüncü cümle sonu vaat etsin ama vermesin ("Listenin zirvesindeki canlıyı görünce şaşıracaksınız" gibi). `intro_photos`'un ilk fotoğrafı o çarpıcı bilginin canlısı olsun. Hedef: ortalama izlenen süre 4,8 dk'dan (son 7 belgeselin ortalaması, %16) 6 dk üstüne.
   - zone 300-450: bölgenin koşulları (sıcaklık, ışık, oksijen, basınç…).
   - creature 400-650: en şaşırtıcı bilgiyle başla, sonra yaşam alanı, beslenme, rekorlar. `range`: canlının yaşadığı aralık ("0 – 3.000 m") ya da kısa bir yer adı.
   - landmark 150-250: ölçek karşılaştırması ("Burj Halife'nin tepesi tam burada"). En önemli 1-2 tanesine `"chapter": true` (bölüm listesine girer).
-  - outro ~550: kısa özet, en şaşırtıcı son bilgi, "Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere." **"Terra Wild Nature'ı izlediğiniz için teşekkürler" deme** (sahibi bunu istemedi).
+  - outro ~400: kısa özet, en şaşırtıcı son bilgi, "Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere." **"Terra Wild Nature'ı izlediğiniz için teşekkürler" deme** (sahibi bunu istemedi).
 - **Seslendirme kuralları** (metni yapay ses okuyacak): Sayıları yazıyla yaz ("sekiz bin sekiz yüz kırk dokuz metre", "üç yüz milyon"). Kısaltma, parantez, eğik çizgi, madde işareti kullanma. Kısa ve akıcı cümleler, belgesel anlatıcısı tonu, "biz" dili ("şimdi biraz daha yükseliyoruz").
 - `name`: Türkçe adı (Türkçe yaygın adı yoksa anlaşılır bir Türkçe ad + `latin`). `latin`: bilimsel ad.
 - `intro_photos` (isteğe bağlı): açılışta ilk 4'ü tam ekran gösterilir, en çarpıcı fotoğrafları seç. Verilmezse otomatik seçilir.
@@ -157,6 +157,13 @@ Instagram'daki kuralların aynısı (`CLAUDE.md` bölüm 2): önce kamu malı / 
   dikey bir tanıtım Shorts'u da yayınlanır ve belgesele bağlantı verir (`youtube/tools/teaser.py`, otomatik). En merak uyandıran
   canlıyı seç ama sonu (1. sıra, en derin nokta, kazanan) verme. Başlık ≤60 karakter, merak uyandıran, metindeki doğrulanmış bir bilgiye dayanır.
 - Açıklamanın geri kalanı (bölümler, görsel kaynakları, müzik) otomatik eklenir.
+
+### 5.1 Belgeselin mini Short'u (`youtube/doc_shorts/<klasör>/post.json`, zorunlu, 2026-12-04)
+Eski tanıtım Short'ları (belgeselden kesilen yatay bölüm) ortalama 87 izlenmede kaldı; "mini belgesel" Short'ları ~1.000. Bu yüzden her belgeselin en çarpıcı canlısı için **Instagram gönderisiyle aynı şemada** (`CLAUDE.md` 4. bölüm: `name`, `group`, `title` 3 satır, `card_title`, `card_top` 2, `card_bottom` 3, `right` 5 satır, `loc`, `photos` cover/top/inner, `credits`, `caption`) bir `post.json` yaz ve ek olarak `"doc": "<belgesel klasörü>"` alanını koy. Klasör adı belgesel klasörüyle aynı.
+- Belgesel yayına girdiği gün Shorts sistemi bunu "mini" formatında (erkek anlatıcı, başlık ilk saniyede) üretir, açıklamanın ilk satırına belgesel bağlantısını koyar (`youtube/tools/shorts.py`, otomatik). Sen video üretmiyorsun.
+- Bilgiler belgeseldeki doğrulanmış metinden; sonu (1. sıra, kazanan) verme. `title` kırmızı/beyaz kalıbı ve rakamlı kanca (CLAUDE.md). `caption`'ın ilk paragrafı 1-2 cümlelik özet, sonra 📷 satırları (her fotoğraf: yazar, lisans) ve `#hayvanlar #<canlı>` etiketleri.
+- `credits` başlıkları `File:...`, doğrudan indirme URL'si ya da `iNaturalist <foto numarası>` olmalı (fotoğraflar oradan yeniden indirilir). Fotoğraflar belgeselin `photos.json`'undakilerden seçilebilir; lisans kuralları aynı. 3 farklı fotoğraf tercih et (cover, top, inner); yoksa aynı fotoğraf farklı kırpma ile.
+- Kontrol: `python -c "import json;p=json.load(open('youtube/doc_shorts/<klasör>/post.json',encoding='utf-8'));assert p['doc'] and len(p['title'])==3 and len(p['card_top'])==2 and len(p['card_bottom'])==3 and len(p['right'])==5"`
 - **İngilizce (zorunlu):** Aynı video İngilizce başlık, açıklama ve altyazıyla da sunuluyor (ses Türkçe kalır). `meta.json`'a
   `"en": {"title": "...", "description": "...", "sources": "English Wikipedia, ..."}` ekle: başlık Türkçenin doğal, merak uyandıran
   İngilizce karşılığı (≤60 karakter, birebir çeviri şart değil), açıklama 2-4 cümle. `script.json`'da **her segmente** `"text_en"`
@@ -170,7 +177,7 @@ Instagram'daki kuralların aynısı (`CLAUDE.md` bölüm 2): önce kamu malı / 
 3. `python youtube/tools/doc_render.py youtube/docs/<klasör> --preview` çalıştır ve `out/preview.jpg`'yi Read ile aç (gerekirse `--stills <saniye>,…` ile tek tek kareler). Mekanik doğru çalışıyor mu, yazılar taşıyor mu, hayvanlar görünüyor mu, video bir öncekinden gerçekten farklı görünüyor mu? Sorun varsa mekaniği/senaryoyu düzelt ve tekrar bak. Hata (traceback) varsa düzeltmeden commit'leme: render bulutta 16 parçada aynı kodla çalışacak.
 4. `python youtube/tools/kapak.py youtube/docs/<klasör>` çalıştır ve `out/kapak.jpg`'yi Read ile aç. Yazı okunaklı mı, hayvan görünüyor mu? Değilse `thumb` ayarlarını değiştir.
 5. `youtube/published.md` sonuna yeni bölüm ekle: `## <tarih> · <başlık>`, `Mekanik: <ad> (<klasör>) — <bir cümle: ekranda ne oluyor>` ve `Canlılar: Ad (bilimsel ad), ...`.
-6. `git add youtube/docs/<klasör>/script.json youtube/docs/<klasör>/photos.json youtube/docs/<klasör>/meta.json youtube/published.md youtube/mechanics/ && git commit -m "Belgesel: <başlık>" && git push` (çakışmada `git pull --rebase` ve tekrar push).
+6. `git add youtube/docs/<klasör>/script.json youtube/docs/<klasör>/photos.json youtube/docs/<klasör>/meta.json youtube/doc_shorts/<klasör>/post.json youtube/published.md youtube/mechanics/ && git commit -m "Belgesel: <başlık>" && git push` (çakışmada `git pull --rebase` ve tekrar push).
 7. Son mesajında konuyu, mekaniği, başlığı, canlı sayısını, toplam karakteri ve fotoğraf sorunlarını kısaca yaz.
 
 ## Asla yapma

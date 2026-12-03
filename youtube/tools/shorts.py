@@ -27,6 +27,7 @@ POSTED = ROOT / "posted_reels"
 POSTS = ROOT / "posted"
 QUIZ_SINCE = dt.datetime(2026, 11, 22, tzinfo=dt.timezone.utc)   # posts published from here on become quiz Shorts
 DOCS = ROOT / "youtube" / "docs"
+DOC_SHORTS = ROOT / "youtube" / "doc_shorts"   # one mini Short per documentary, linked to it (2026-12-04)
 TR = dt.timezone(dt.timedelta(hours=3))
 QUOTA = 10000            # YouTube Data API units per day, reset at midnight Pacific time
 MARGIN = 600
@@ -87,6 +88,7 @@ def budget():
             return False
     used = SHORT_COST * sum(today(f) for f in POSTED.glob("*/youtube.json"))
     used += SHORT_COST * sum(today(f) for f in POSTS.glob("*/youtube.json"))
+    used += SHORT_COST * sum(today(f) for f in DOC_SHORTS.glob("*/youtube.json"))
     used += DOC_COST * sum(today(f) for f in DOCS.glob("*/status.json"))
     used += SHORT_COST * sum(today(f) for f in DOCS.glob("*/teaser.json"))   # documentary teaser Shorts
     pending = sum(1 for d in DOCS.glob("*/meta.json") if not (d.parent / "status.json").exists())
@@ -112,13 +114,35 @@ def plan():
 def last_upload():
     """Newest Short of any kind (quiz, old Reels, documentary teaser)."""
     times = []
-    for f in [*POSTS.glob("*/youtube.json"), *POSTED.glob("*/youtube.json"), *DOCS.glob("*/teaser.json")]:
+    for f in [*POSTS.glob("*/youtube.json"), *POSTED.glob("*/youtube.json"), *DOCS.glob("*/teaser.json"),
+              *DOC_SHORTS.glob("*/youtube.json")]:
         try:
             t = dt.datetime.fromisoformat(json.loads(f.read_text(encoding="utf-8"))["uploaded_at"].replace("Z", "+00:00"))
             times.append(t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc))
         except (OSError, ValueError, KeyError):
             pass
     return max(times, default=None)
+
+
+def doc_video(post_dir):
+    """The YouTube id of the documentary a doc_shorts post belongs to, once it is public; else None."""
+    try:
+        post = json.loads((post_dir / "post.json").read_text(encoding="utf-8"))
+        st = json.loads((DOCS / post["doc"] / "status.json").read_text(encoding="utf-8"))
+        live = dt.datetime.fromisoformat(st["publish_at"].replace("Z", "+00:00")) <= dt.datetime.now(dt.timezone.utc)
+        return st["video_id"] if live else None
+    except (OSError, ValueError, KeyError):
+        return None
+
+
+def doc_todo():
+    """Mini Shorts made from a documentary's most striking creature (youtube/doc_shorts/<name>/post.json, written by
+    the documentary routine), due once their documentary is public. The old teasers (a 16:9 chapter cut) stayed at a
+    median of 87 views while mini Shorts reach ~1000, so the documentary now gets a mini Short with a link to it."""
+    if not DOC_SHORTS.exists():
+        return []
+    return [d for d in sorted(DOC_SHORTS.iterdir()) if (d / "post.json").exists() and not (d / "youtube.json").exists()
+            and doc_video(d)]
 
 
 def pick(force=False):
@@ -131,11 +155,11 @@ def pick(force=False):
     p, now = plan(), dt.datetime.now(TR)
     skip = set(p.get("skip_groups", []))       # groups that never get views on YouTube (yt_analyze.py)
     todo = [x for x in todo if json.loads((x[1] / "post.json").read_text(encoding="utf-8")).get("group") not in skip]
-    if not todo and not reel_todo():
+    if not todo and not reel_todo() and not doc_todo():
         return []
     due = sum(1 for h in p["hours_tr"] if now.hour >= h)
     done = 0
-    for f in [*POSTS.glob("*/youtube.json"), *POSTED.glob("*/youtube.json")]:
+    for f in [*POSTS.glob("*/youtube.json"), *POSTED.glob("*/youtube.json"), *DOC_SHORTS.glob("*/youtube.json")]:
         try:
             t = dt.datetime.fromisoformat(json.loads(f.read_text(encoding="utf-8"))["uploaded_at"])
             done += t.astimezone(TR).date() == now.date()
@@ -151,6 +175,8 @@ def pick(force=False):
     if budget() < SHORT_COST:
         print(f"quota: {budget()} units left today", file=sys.stderr)
         return []
+    if doc_todo():                              # the documentary's own Short goes first, the day it is out
+        return doc_todo()[:1]
     if next_format(allow_reels=True) == "reels":
         return reel_todo()[:1]
     return [todo[-1][1]] if todo else reel_todo()[:1]
@@ -282,11 +308,15 @@ def main_quiz(post_dir):
     import quiz_short
     import short_formats
     post = json.loads((post_dir / "post.json").read_text(encoding="utf-8"))
-    fmt = sys.argv[sys.argv.index("--format") + 1] if "--format" in sys.argv else next_format()
+    doc = doc_video(post_dir) if post.get("doc") else None
+    fmt = sys.argv[sys.argv.index("--format") + 1] if "--format" in sys.argv else "mini" if doc else next_format()
     title = short_formats.yt_title(fmt, post)
     title = title + " #shorts" if title else quiz_title(post)
     spec = {"caption": post["caption"] + "\n\n🎵 Kevin MacLeod (CC BY)"}
-    body = {"snippet": {"title": title, "description": description(spec),
+    desc = description(spec)
+    if doc:
+        desc = f"🎬 Tam belgesel: https://youtu.be/{doc}\n\n{desc}"
+    body = {"snippet": {"title": title, "description": desc,
                         "tags": ["shorts", "hayvanlar", "bu hayvan ne", "tahmin et", "ilginç bilgiler", "terra wild nature"],
                         "categoryId": "15", "defaultLanguage": "tr", "defaultAudioLanguage": "tr"},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}
@@ -305,7 +335,8 @@ def main_quiz(post_dir):
         q = short_formats.from_post(post_dir, work, fmt, recent)
         short_formats.build(work)
     print(f"format: {fmt}")
-    publish(work, body, post_dir, short_formats.en_spec(fmt, post), {"music": q["music"]["file"], "format": fmt})
+    publish(work, body, post_dir, short_formats.en_spec(fmt, post),
+            {"music": q["music"]["file"], "format": fmt, **({"doc_video": doc} if doc else {})})
 
 
 def main(reel_dir):

@@ -50,6 +50,10 @@ def known():
         out[j.get("video_id")] = {"kind": "short", "format": j.get("format", "tahmin"), "music": j.get("music"),
                                   "source": f.parent.name, "group": post.get("group"),
                                   "hook_style": post.get("hook_style"), "uploaded_at": j.get("uploaded_at")}
+    for f in ROOT.glob("youtube/doc_shorts/*/youtube.json"):   # the documentary's own mini Short
+        j, post = load(f), load(f.parent / "post.json")
+        out[j.get("video_id")] = {"kind": "short", "format": "docmini", "source": f.parent.name, "group": post.get("group"),
+                                  "doc": post.get("doc"), "uploaded_at": j.get("uploaded_at")}
     for f in ROOT.glob("posted_reels/*/youtube.json"):
         j, reel = load(f), load(f.parent / "reel.json")
         out[j.get("video_id")] = {"kind": "short", "format": "reels", "source": f.parent.name,
@@ -112,7 +116,7 @@ def main():
         videos[v["id"]] = {"title": sn["title"], "public": public, "published_at": at, "hour_tr": local.hour,
                            "weekday": local.weekday(), "sec": sec,
                            "kind": k.get("kind") or ("doc" if sec > 180 else "short"), "format": k.get("format"),
-                           **{x: k[x] for x in ("source", "group", "hook_style", "music") if k.get(x)},
+                           **{x: k[x] for x in ("source", "group", "hook_style", "music", "doc") if k.get(x)},
                            "views": int(v["statistics"].get("viewCount", 0)),
                            "likes": int(v["statistics"].get("likeCount", 0)),
                            "comments": int(v["statistics"].get("commentCount", 0)), **an.get(v["id"], {})}

@@ -1,0 +1,35 @@
+{
+ "name": "karakulak",
+ "doc": "20261129_turkiyenin_vahsi_hayvanlari",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [["BU KEDİ", "W"]],
+  [["3 METRE", "R"], ["SIÇRAYIP", "W"]],
+  [["KUŞ YAKALIYOR", "R"]]
+ ],
+ "card_title": "KARAKULAK",
+ "card_top": ["Dünyadaki caracal adı", "Türkçe karakulaktan gelir."],
+ "card_bottom": ["Kulaklarının ucunda siyah", "püsküller var. Ağırlığı", "8 ile 19 kilogram."],
+ "right": ["Türkiye'de Antalya ile Muğla", "arasındaki ormanlık", "tepelerde yaşar. Avlanması", "yasak; en büyük tehlike", "karayolu kazaları."],
+ "loc": "Antalya, Muğla",
+ "photos": {
+  "cover": {"file": "photo_cover.jpg", "cx": 0.5, "cy": 0.42, "zoom": 1.2},
+  "top": {"file": "photo_top.jpg", "cx": 0.56, "cy": 0.4, "zoom": 1.6},
+  "inner": {"file": "photo_inner.jpg", "cx": 0.5, "cy": 0.4, "zoom": 1.3}
+ },
+ "credits": [
+  {"use": "cover", "title": "iNaturalist 109451869", "author": "Christiaan Viljoen", "license": "CC BY", "public_domain": false},
+  {"use": "top", "title": "iNaturalist 422085434", "author": "bogsuckers", "license": "CC BY", "public_domain": false},
+  {"use": "inner", "title": "iNaturalist 73094645", "author": "Justin Ponder", "license": "CC BY", "public_domain": false}
+ ],
+ "quiz": {
+  "facts": [
+   {"title": "HAVADA AV", "text": "Güçlü arka bacakları sayesinde üç metreden yükseğe sıçrayıp kuşları havada yakalayabiliyor."},
+   {"title": "TÜRKÇE BİR AD", "text": "Dünyada bilinen caracal adı, Türkçedeki karakulak yani kara kulak sözcüğünden geliyor."},
+   {"title": "TÜRKİYE'DE YAŞIYOR", "text": "Antalya ile Muğla arasındaki ormanlık tepelerde yaşıyor ve Türkiye'de avlanması yasak."}
+  ],
+  "en": {"title": "This Cat Leaps Over 3 Metres to Catch Birds Mid-Air", "description": "The caracal can leap higher than three metres and snatch birds out of the air. Its name comes from the Turkish word karakulak, black ear, and it still lives in the forested hills of southwest Türkiye."}
+ },
+ "caption": "Karakulak, güçlü arka bacaklarıyla üç metreden yükseğe sıçrayıp kuşları havada yakalayabiliyor. Dünyada bilinen caracal adı da Türkçedeki karakulak sözcüğünden geliyor. 🐾\n\n#terrawildnature #ilginçbilgiler #karakulak\n\n📷 Christiaan Viljoen (CC BY), bogsuckers (CC BY), Justin Ponder (CC BY) / iNaturalist"
+}
