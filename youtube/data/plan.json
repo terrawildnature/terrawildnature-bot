@@ -10,11 +10,11 @@
  "formats": {
   "tahmin": {
    "status": "active",
-   "weight": 0.92
+   "weight": 0.72
   },
   "top3": {
    "status": "active",
-   "weight": 1.29
+   "weight": 1.1
   },
   "piksel": {
    "status": "active",
@@ -22,7 +22,7 @@
   },
   "yakindan": {
    "status": "active",
-   "weight": 0.67
+   "weight": 1.03
   },
   "kart": {
    "status": "retired",
@@ -79,8 +79,8 @@
   "2026-12-02 17:17 format kaldırıldı: kart (2026-12-02 17:17: medyan 421 (genel 859), takılma %40)",
   "2026-12-03 GROWTH: yeni format gercek (GERÇEK Mİ?) trial 1.2: 7 günlük medyan yerinde sayıyor (859→~900), iddia+oylama kancası yorum/abone getiriyor mu?"
  ],
- "updated": "2026-12-03 17:22",
- "baseline_48h": 874,
+ "updated": "2026-12-03 23:23",
+ "baseline_48h": 859,
  "skip_groups": [
   "deniz omurgasızı"
  ],
