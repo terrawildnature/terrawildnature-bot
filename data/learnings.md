@@ -578,3 +578,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te benzetme kancası içerik 1,94 (4 paylaşım) güçlü; gönderide memeli 1,16, benzetme güçlü; balık/böcek/amfibi ve tuhaf yetenek zayıf.
 - Bugün uygulanan: Gönderi 13→15: kızıl panda (memeli, gizem: dev pandayla akraba değil) ve timsah varanı (sürüngen, sayı). Reels 8→9: kar leoparı (memeli, benzetme: kuyruğu battaniye gibi). Elenenler: Filipin kartalı (kafes arkası/uzak fotoğraf), monito del monte (fotoğrafların çoğu kamera tuzağı), tepeli geyik/Parson bukalemunu vb. kullanılmış.
 - Sonra kontrol et: kar leoparı Reels'i (benzetme) içerik ≥1,2 mi; kızıl panda gönderisi (gizem) ≥1,0 mı. Not: aday ararken Latince adla birlikte Türkçe adı da used/instagram_posts'ta grep'le.
+
+## 2026-12-03 (sabah çalıştırması)
+- Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı.
+- Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur; `zz_` klasörleri paylaşıldı mı.
