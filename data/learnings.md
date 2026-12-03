@@ -583,3 +583,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı.
 - Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur; `zz_` klasörleri paylaşıldı mı.
+
+## 2026-12-03 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: gönderide memeli skor 1,15, gizem/benzetme/sayı güçlü; balık/böcek/amfibi ve tuhaf yetenek zayıf. Reels'te 10:00 saati çok güçlü (1,71), süperlatif zayıf.
+- Bugün uygulanan: Gönderi 14→15: bodur tavşan (memeli, sayı). Reels 8→9: boynuzlu çığırtkan (kuş, tuhaf görünüm; keşif). Elenen: lirkuşu (zaten Reels'te vardı; kullanılmış listesinde bilimsel adla da ara), solenodon (iyi foto yok).
+- Sonra kontrol et: bodur tavşan (memeli+sayı) içerik ≥1,0 mı; çığırtkan Reels'i tuhaf görünüm kancasında içerik ≥1,0 mı. Not: Commons indirmeleri takılırsa reel.py --preview'i timeout 110 ile çalıştır, takılan fotoğrafı iNaturalist ile değiştir.

@@ -1,0 +1,105 @@
+{
+ "name": "bodur tavşan",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "DÜNYANIN EN KÜÇÜK",
+    "W"
+   ]
+  ],
+  [
+   [
+    "TAVŞANI",
+    "W"
+   ],
+   [
+    "500 GRAMI",
+    "R"
+   ]
+  ],
+  [
+   [
+    "GEÇMİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "BODUR TAVŞAN",
+ "card_top": [
+  "375-500 gram ağırlığıyla",
+  "dünyanın en küçük tavşanı."
+ ],
+ "card_bottom": [
+  "Idaho'da kışın beslenmesinin",
+  "%99'u adaçayı çalısı. Bu yüzden",
+  "sık adaçayları arasında yaşar."
+ ],
+ "right": [
+  "ABD'nin batısındaki Büyük",
+  "Havza'da adaçayı arasında",
+  "yaşar. Kendi yuvasını kazan",
+  "yalnızca iki yerli Kuzey",
+  "Amerika tavşanından biridir."
+ ],
+ "loc": "Kuzey Amerika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.45,
+   "cy": 0.55,
+   "zoom": 1.8
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Brachylagus idahoensis NPS.jpg",
+   "author": "U.S. National Park Service",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "File:Pygmy rabbit (22694681746).jpg",
+   "author": "USFWS - Pacific Region",
+   "license": "Public domain",
+   "public_domain": true
+  }
+ ],
+ "caption": "Kuzey Amerika'nın adaçayı bozkırlarında yaşayan bodur tavşan, yalnızca 375-500 gram ağırlığıyla dünyanın en küçük tavşanı sayılıyor. 🐇🌿\n\n#terrawildnature #ilginçbilgiler #bodurtavşan",
+ "quiz": {
+  "yt_title": "Bu Tavşan Dünyanın En Küçüğü. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "EN KÜÇÜK TAVŞAN",
+    "text": "Ağırlığı yalnızca 375 ile 500 gram arasında değişen, dünyanın en küçük tavşanı."
+   },
+   {
+    "title": "KENDİ YUVASINI KAZAR",
+    "text": "Kuzey Amerika'da yuvasını kendi kazan yalnızca iki yerli tavşandan biri."
+   },
+   {
+    "title": "KIŞ YEMEĞİ ADAÇAYI",
+    "text": "Kışın beslenmesinin yüzde doksan dokuzu adaçayı çalısından oluşabiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Is the World's Smallest Rabbit. Can You Name It?",
+   "description": "The pygmy rabbit weighs only 375 to 500 grams, making it the world's smallest rabbit. It digs its own burrow, one of just two native North American rabbits to do so, and in winter up to 99 percent of its diet can be sagebrush."
+  }
+ }
+}
