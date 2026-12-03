@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Siyah beyaz yakalı lemur",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Magic_Forest.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p5.jpg",
+  "cx": 0.55,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "DİŞİLERİN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "PATRON",
+     "W"
+    ]
+   ],
+   [
+    [
+     "OLDUĞU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "LEMUR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Sürüsünde Dişilerin Patron Olduğu Lemur: Yakalı Lemur",
+ "en": {
+  "title": "The Lemur Where Females Rule: Ruffed Lemur",
+  "description": "In the black-and-white ruffed lemur, females lead the group to food and eat first. Infants cannot cling to their mother, so litters of two to six wait in a nest, and the critically endangered species has declined by 80 percent in 21 years."
+ },
+ "caption": "Madagaskar'ın siyah beyaz yakalı lemurunda dişiler sürüyü yiyeceğe yönlendirip ilk onlar yiyor ve yavrular annelerine tutunamadığı için yuvada bekliyor. 🐒🌿\n\n#terrawildnature #yakalılemur\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Black and white ruffed lemur - 51995639905.jpg",
+  "p2.jpg": "File:Black and white ruffed lemur - 51484594354.jpg",
+  "p3.jpg": "File:Black and white ruffed lemur - 52673270821.jpg",
+  "p4.jpg": "File:Black and white ruffed lemur - 51695850636.jpg",
+  "p5.jpg": "File:Black and white Ruffed Lemur (22383460999).jpg",
+  "p6.jpg": "File:Black and white ruffed lemur - 52673771363.jpg",
+  "p7.jpg": "File:Black and white ruffed lemur - 53007986772.jpg",
+  "p8.jpg": "File:Black and white ruffed lemur - 51484089833.jpg",
+  "p9.jpg": "File:Black and white ruffed lemur - 51483878531.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu lemurun sürüsünde dişiler patron.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı siyah beyaz yakalı lemur ve yalnızca Madagaskar'da yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.25,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yiyecek bulunca sürüyü dişi yönlendiriyor ve ilk o yiyor.",
+   "image": "p3.jpg",
+   "cx": 0.64,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Lemur ailesinin en büyük üyelerinden biri.",
+   "image": "p4.jpg",
+   "cx": 0.57,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yavrular annelerine tutunamıyor; iki ila altı yavru yuvada bekliyor.",
+   "image": "p5.jpg",
+   "cx": 0.55,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Beslenmesinin yüzde doksan ikisini meyve oluşturuyor.",
+   "image": "p6.jpg",
+   "cx": 0.52,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Yüksek sesli çığlık korolarıyla sürüsüyle haberleşiyor.",
+   "image": "p7.jpg",
+   "cx": 0.6,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Son yirmi bir yılda sayısı yüzde seksen azaldı ve kritik tehlikede.",
+   "image": "p8.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Black and white ruffed lemur - 51995639905.jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black and white ruffed lemur - 51484594354.jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black and white ruffed lemur - 52673270821.jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black and white ruffed lemur - 51695850636.jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black and white Ruffed Lemur (22383460999).jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black and white ruffed lemur - 52673771363.jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black and white ruffed lemur - 53007986772.jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black and white ruffed lemur - 51484089833.jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black and white ruffed lemur - 51483878531.jpg",
+   "author": "Mathias Appel",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

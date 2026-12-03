@@ -588,3 +588,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: gönderide memeli skor 1,15, gizem/benzetme/sayı güçlü; balık/böcek/amfibi ve tuhaf yetenek zayıf. Reels'te 10:00 saati çok güçlü (1,71), süperlatif zayıf.
 - Bugün uygulanan: Gönderi 14→15: bodur tavşan (memeli, sayı). Reels 8→9: boynuzlu çığırtkan (kuş, tuhaf görünüm; keşif). Elenen: lirkuşu (zaten Reels'te vardı; kullanılmış listesinde bilimsel adla da ara), solenodon (iyi foto yok).
 - Sonra kontrol et: bodur tavşan (memeli+sayı) içerik ≥1,0 mı; çığırtkan Reels'i tuhaf görünüm kancasında içerik ≥1,0 mı. Not: Commons indirmeleri takılırsa reel.py --preview'i timeout 110 ile çalıştır, takılan fotoğrafı iNaturalist ile değiştir.
+
+## 2026-12-03 (gece çalıştırması)
+- Rapordan öğrenilen: gönderide memeli 1,15, gizem/benzetme güçlü; amfibi/böcek/balık ve tuhaf yetenek zayıf. Reels'te 10:00 saati güçlü, süperlatif zayıf.
+- Bugün uygulanan: Gönderi 13→15: kral akbaba (kuş, sayı: 5 renkli baş) ve Cape kobrası (sürüngen, tehlike). Reels 8→9: siyah beyaz yakalı lemur (memeli, gizem: dişilerin patron olduğu sürü). Elenenler: benekli kedi (yalnızca kamera tuzağı fotoğrafı), kolugo (zaten paylaşılmış).
+- Sonra kontrol et: lemur Reels'i (memeli+gizem) içerik ≥1,0 mı; Cape kobrası (sürüngen+tehlike) ≥1,0 mı. Not: Reels kapağında yatay fotoğraf çok yakınlaşıyor; dikey/hayvanın küçük göründüğü fotoğraf kapak için daha iyi.
