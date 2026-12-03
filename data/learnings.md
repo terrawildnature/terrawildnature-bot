@@ -593,3 +593,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: gönderide memeli 1,15, gizem/benzetme güçlü; amfibi/böcek/balık ve tuhaf yetenek zayıf. Reels'te 10:00 saati güçlü, süperlatif zayıf.
 - Bugün uygulanan: Gönderi 13→15: kral akbaba (kuş, sayı: 5 renkli baş) ve Cape kobrası (sürüngen, tehlike). Reels 8→9: siyah beyaz yakalı lemur (memeli, gizem: dişilerin patron olduğu sürü). Elenenler: benekli kedi (yalnızca kamera tuzağı fotoğrafı), kolugo (zaten paylaşılmış).
 - Sonra kontrol et: lemur Reels'i (memeli+gizem) içerik ≥1,0 mı; Cape kobrası (sürüngen+tehlike) ≥1,0 mı. Not: Reels kapağında yatay fotoğraf çok yakınlaşıyor; dikey/hayvanın küçük göründüğü fotoğraf kapak için daha iyi.
+
+## 2026-12-03 (akşam çalıştırması)
+- Rapordan öğrenilen: gönderide memeli 1,15 ve gizem/benzetme güçlü; balık/böcek/amfibi ve tuhaf yetenek zayıf. Reels'te 10:00 saati güçlü (1,71), süperlatif zayıf.
+- Bugün uygulanan: Gönderi 13→15: büyük nandu (kuş, sayı: yuvada 80 yumurta) ve grönland foku (memeli, sayı: 15 saniyelik doğum). Reels: ayrıca eklendi (aşağıya bak).
+- Sonra kontrol et: nandu (kuş+sayı) ve grönland foku (memeli+sayı) içerik ≥1,0 mı.

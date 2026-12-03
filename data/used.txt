@@ -516,3 +516,5 @@ bodur tavşan | Brachylagus idahoensis (Sylvilagus idahoensis)
 kral akbaba | Sarcoramphus papa
 Cape kobrası | Naja nivea
 siyah beyaz yakalı lemur (Reels) | Varecia variegata
+büyük nandu | Rhea americana
+grönland foku | Pagophilus groenlandicus

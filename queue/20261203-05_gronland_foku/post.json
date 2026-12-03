@@ -1,0 +1,36 @@
+{
+  "name": "grönland foku",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [["BU FOKUN DOĞUMU", "W"]],
+    [["SADECE", "W"], ["15 SANİYE", "R"]],
+    [["SÜREBİLİYOR", "R"]]
+  ],
+  "card_title": "GRÖNLAND FOKU",
+  "card_top": ["Doğum bazen yalnızca 15", "saniye sürüyor; yavru 11 kg."],
+  "card_bottom": ["Yavru ilk 2-3 hafta beyaz", "tüyle buzda kalıyor; günde", "2 kilodan fazla alıyor."],
+  "right": ["Kuzey Atlantik ve Arktik", "Okyanusu'nda buz üstünde", "doğuruyor. Yetişkini 1,7-2 m,", "115-140 kg gelir. 30 yıldan", "fazla yaşayabiliyor."],
+  "loc": "Kuzey Atlantik, Arktik",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.3, "cy": 0.4, "zoom": 1.3},
+    "top": {"file": "photo_top.jpg", "cx": 0.55, "cy": 0.6, "zoom": 1.0},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.56, "cy": 0.64, "zoom": 3.0}
+  },
+  "credits": [
+    {"use": "cover", "title": "File:Pagophilus groenlandicus from iNaturalist photo 33385813.jpg", "author": "jeffcherry", "license": "CC0", "public_domain": true},
+    {"use": "top", "title": "File:Harp Seal (Pagophilus groenlandicus), Greenland Sea IMG 5099.jpg", "author": "Brian Gratwicke", "license": "CC BY 2.0", "public_domain": false},
+    {"use": "inner", "title": "File:Harp Seal (Pagophilus groenlandicus), Greenland Sea IMG 5002.jpg", "author": "Brian Gratwicke", "license": "CC BY 2.0", "public_domain": false}
+  ],
+  "quiz": {
+    "yt_title": "Bu Fokun Doğumu Sadece 15 Saniye Sürebiliyor. Adı Ne?",
+    "facts": [
+      {"title": "15 SANİYELİK DOĞUM", "text": "Anne buzun üstünde doğuruyor ve doğum yalnızca on beş saniye kadar kısa sürebiliyor."},
+      {"title": "YAĞLI SÜT", "text": "Süt başta yüzde yirmi beş yağ içeriyor, sütten kesilmeye kadar yüzde kırka çıkıyor."},
+      {"title": "GÜNDE 2 KİLO", "text": "Yavru emerken günde iki kilodan fazla alıp kısa sürede otuz altı kiloya ulaşıyor."}
+    ],
+    "en": {"title": "This Seal's Birth Can Take 15 Seconds. Name It?",
+           "description": "Harp seal births can take as little as 15 seconds. The pup weighs about 11 kg, its mother's milk rises from 25% to 40% fat, and it gains over 2 kg a day while nursing."}
+  },
+  "caption": "Kuzey Atlantik ve Arktik buzullarının grönland foku buz üzerinde yalnızca 15 saniyede doğum yapabiliyor ve yavrusu günde 2 kilodan fazla alarak büyüyor. 🦭❄️\n\n#terrawildnature #ilginçbilgiler #grönlandfoku\n\n📷 Brian Gratwicke (CC BY 2.0) / Wikimedia Commons"
+}

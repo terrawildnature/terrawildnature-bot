@@ -1,0 +1,36 @@
+{
+  "name": "büyük nandu",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [["BU KUŞUN YUVASINDA", "W"]],
+    [["80'E KADAR", "R"]],
+    [["YUMURTA OLUR", "R"]]
+  ],
+  "card_title": "BÜYÜK NANDU",
+  "card_top": ["Bir yuvada 80 yumurta", "bulunabiliyor; ortalama 26."],
+  "card_bottom": ["Yumurtaları bırakan dişiler", "gidiyor; kuluçkaya ve yavrulara", "tek başına erkek bakıyor."],
+  "right": ["Doğu Güney Amerika'nın", "çayır ve savanlarında yaşar.", "Kıtanın en büyük yerli kuşu:", "20-27 kg gelir, uçamaz ama", "60 km/s'nin üzerinde koşar."],
+  "loc": "Güney Amerika",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.4, "cy": 0.42, "zoom": 1.0},
+    "top": {"file": "photo_top.jpg", "cx": 0.45, "cy": 0.5, "zoom": 1.2},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.55, "cy": 0.45, "zoom": 2.0}
+  },
+  "credits": [
+    {"use": "cover", "title": "File:179 Greater rhea in Encontro das Águas State Park Photo by Giles Laurent.jpg", "author": "Giles Laurent", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "top", "title": "File:032 Greater rhea and Pink Ipê trees in Encontro das Águas State Park Photo by Giles Laurent.jpg", "author": "Giles Laurent", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "inner", "title": "File:Milwaukee County Zoo August 2022 054 (greater rhea).jpg", "author": "Michael Barera", "license": "CC BY-SA 4.0", "public_domain": false}
+  ],
+  "quiz": {
+    "yt_title": "Bu Kuşun Yuvasında 80 Yumurta Olabiliyor. Adı Ne?",
+    "facts": [
+      {"title": "80 YUMURTALIK YUVA", "text": "Tek bir yuvada, bir düzine dişinin bıraktığı 80'e kadar yumurta bulunabiliyor."},
+      {"title": "KULUÇKADA BABA", "text": "Yumurtaların üzerinde yatan ve yavrulara bakan taraf tek başına erkek."},
+      {"title": "ARABAYI GEÇTİ", "text": "Bir bireyin, bir arabanın önünde saatte altmış kilometreyi aşan hızla koştuğu kaydedildi."}
+    ],
+    "en": {"title": "This Bird's Nest Can Hold 80 Eggs. Name It?",
+           "description": "A nest of the greater rhea can hold as many as 80 eggs laid by about a dozen females, and the male alone incubates them and looks after the chicks. One individual was recorded running over 60 km/h in front of a car."}
+  },
+  "caption": "Güney Amerika çayırlarının büyük nandusunda tek bir yuvada 80'e kadar yumurta bulunabiliyor ve kuluçkaya yatıp yavrulara bakan tek başına erkek. 🥚🌾\n\n#terrawildnature #ilginçbilgiler #büyüknandu\n\n📷 Giles Laurent (CC BY-SA 4.0), Michael Barera (CC BY-SA 4.0) / Wikimedia Commons"
+}
