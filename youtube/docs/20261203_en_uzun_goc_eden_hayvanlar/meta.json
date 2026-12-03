@@ -1,0 +1,15 @@
+{
+ "title": "Dünyanın En Uzun Göçünü Yapan Hayvanlar",
+ "description": "Birkaç kilometrelik bir kurbağa yolculuğundan, bir yılda Dünya'nın çevresini iki kez dolaşan 100 gramlık bir kuşa kadar, dünyanın en uzun göçlerini yapan 22 hayvanı kısadan uzuna sıralıyoruz. Serengeti'nin milyonlarca gnusu, Sargasso Denizi'ne giden yılan balıkları, 5.000 km yürüyen ren geyikleri, 22.000 km yüzen gri balinalar, nesiller boyu göç eden diken kelebekleri ve 96.000 km ile rekor kıran kuzey sumrusu bu belgeselde. Ekrandaki kilometre sayacını, dönen dünyayı ve göç panosunu takip edin.",
+ "sources": "İngilizce Wikipedia (tür sayfaları, Serengeti National Park, Megabat, Dyfi Osprey Project, Bosporus, Marathon, Mount Everest, Earth, Equator) ve bu sayfalarda kaynak gösterilen bilimsel yayınlar.",
+ "hashtags": ["#belgesel", "#hayvanlar", "#göç", "#vahşiyaşam", "#terrawildnature"],
+ "tags": ["belgesel", "hayvan belgeseli", "en uzun göç eden hayvanlar", "hayvan göçü", "göçmen kuşlar", "kuzey sumrusu", "gri balina", "ren geyiği", "gnu göçü", "serengeti", "yılan balığı", "kır kırlangıcı", "dünyanın en uzun göçü", "vahşi yaşam", "türkçe belgesel", "doğa belgeseli"],
+ "thumb": {"lines": ["96.000 KM", "UÇAN KUŞ", "HANGİSİ?"], "photo": "33_0", "cx": 0.48, "cy": 0.5, "zoom": 1.0, "bar_labels": ["3 KM", "96.000 KM"]},
+ "story": {"lines": ["EN UZUN", "GÖÇ EDEN", "HAYVANLAR"], "info": "3 km → 96.000 km · 5 kuşak · 22 canlı"},
+ "teaser": {"seg": 18, "title": "Bu Balığın Çiftleştiğini Hiç Kimse Görmedi"},
+ "en": {
+  "title": "The Animals With the Longest Migrations on Earth",
+  "description": "From a toad's journey of a few kilometres to a 100-gram bird that circles the Earth twice in a year, we rank the 22 animals with the longest migrations on Earth, from shortest to longest. The millions of wildebeest of the Serengeti, eels heading for the Sargasso Sea, caribou walking 5,000 km, gray whales swimming 22,000 km, painted ladies migrating over generations and the record-breaking Arctic tern with 96,000 km all feature in this documentary. Follow the odometer, the turning globe and the migration board on screen.",
+  "sources": "English Wikipedia (species pages, Serengeti National Park, Megabat, Dyfi Osprey Project, Bosporus, Marathon, Mount Everest, Earth, Equator) and the scientific publications cited there."
+ }
+}

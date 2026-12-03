@@ -1,0 +1,458 @@
+{
+ "title": "DÜNYANIN EN UZUN GÖÇLERİ",
+ "subtitle": "3 kilometreden 96.000 kilometreye",
+ "mechanic": "flyway_globe",
+ "journey": {
+  "meter": false,
+  "label": "GÖÇ YOLU",
+  "unit": "km",
+  "scale": "log",
+  "min": 1,
+  "max": 100000,
+  "direction": "up",
+  "zones": [
+   [
+    1,
+    10,
+    "KISA YOL"
+   ],
+   [
+    10,
+    1000,
+    "BÖLGESEL"
+   ],
+   [
+    1000,
+    10000,
+    "KITALAR ARASI"
+   ],
+   [
+    10000,
+    40075,
+    "OKYANUS AŞIRI"
+   ],
+   [
+    40075,
+    100000,
+    "DÜNYA TURU"
+   ]
+  ],
+  "stats": [],
+  "range_label": "GÖÇ YOLU",
+  "dec": 0,
+  "palette": [
+   [
+    0,
+    [
+     8,
+     46,
+     54
+    ]
+   ],
+   [
+    1000,
+    [
+     12,
+     36,
+     52
+    ]
+   ],
+   [
+    100000,
+    [
+     22,
+     16,
+     50
+    ]
+   ]
+  ],
+  "rays": 0,
+  "particles": null,
+  "glow": null,
+  "card": [
+   40,
+   100,
+   1180,
+   664
+  ],
+  "sub_cx": 960,
+  "music": [
+   "Heart_of_Nowhere.mp3",
+   "Noble_Race.mp3"
+  ]
+ },
+ "intro_photos": [
+  "33_0",
+  "10_0",
+  "28_0",
+  "16_0"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "depth": 1,
+   "text": "Yüz gram ağırlığında bir kuş, yalnızca on ay içinde doksan altı bin kilometre uçtu. Bu, Dünya'nın çevresini iki kez dolaşmaktan bile daha uzun bir yol. Bu kuşun kim olduğunu ve bu rekoru nasıl kırdığını yolculuğun en sonunda göreceksiniz. Bugün dünyanın en uzun göçlerini yapan hayvanları, en kısa yolculuktan en uzununa doğru sıralıyoruz. Birkaç kilometrelik bir kurbağa göçüyle başlayıp, okyanusları, çölleri ve kıtaları aşan yirmi iki canlıyla tanışacağız. Ekranın sağındaki kilometre sayacını takip edin. Altındaki dünya her yeni göçle dönecek, çevresindeki halkalar ise yolculuğun Dünya'nın çevresinin ne kadarına denk geldiğini gösterecek. En altta da her hayvanın rotası bir havalimanı panosu gibi belirecek. Hazırsanız yola çıkıyoruz.",
+   "text_en": "A bird weighing just 100 grams flew 96,000 kilometres in only ten months. That is farther than going around the Earth twice. You will find out who this bird is, and how it set this record, at the very end of our journey. Today we rank the animals with the longest migrations on Earth, from the shortest trip to the longest. Starting with a toad's journey of a few kilometres, we will meet 22 animals that cross oceans, deserts and continents. Follow the odometer on the right of the screen. The globe beneath it will turn with every new migration, and the rings around it will show how much of the Earth's circumference each journey covers. At the bottom, every animal's route will appear like a board at an airport. If you are ready, let's set off."
+  },
+  {
+   "type": "zone",
+   "depth": 1,
+   "name": "KISA YOL",
+   "range": "1 – 10 km",
+   "range_en": "1 – 10 km",
+   "name_en": "SHORT HAUL",
+   "text": "Yolculuğumuz ilk kuşakta, birkaç kilometrelik kısa göçlerle başlıyor. Göç denince akla önce okyanusları aşan kuşlar gelir. Ama hayvanlar için göç, belli bir mevsimde, belli bir amaçla bir yerden başka bir yere gidip yeniden dönmek demek. Kimi için bu yol bir ormandan küçük bir gölete uzanıyor. Mesafe kısa olabilir ama tehlikeler büyük: yollar, yırtıcılar ve doğru yeri bulma zorunluluğu.",
+   "text_en": "Our journey begins in the first belt, with short migrations of a few kilometres. When we think of migration, birds crossing oceans come to mind first. But for animals, migration means travelling from one place to another in a particular season, for a particular purpose, and coming back again. For some, the road leads from a forest to a small pond. The distance may be short, but the dangers are great: roads, predators and the need to find exactly the right place."
+  },
+  {
+   "type": "creature",
+   "depth": 3,
+   "name": "Siğilli Kurbağa",
+   "latin": "Bufo bufo",
+   "name_en": "Common Toad",
+   "range": "3+ km",
+   "route": "ORMAN → DOĞDUĞU GÖLET",
+   "text": "İlk konuğumuz Avrupa'nın her yerinde rastlanan siğilli kurbağa. Her ilkbahar, yumurtlamak için doğduğu göleti yeniden bulmak üzere yola çıkıyor. Bilim insanları bu kurbağaları başka yerlere taşıyıp üzerlerine izleme cihazı taktı. Üç kilometreden daha uzağa götürülseler bile kendi göletlerini bulabildiler. Yönlerini bulmak için kokudan ve Dünya'nın manyetik alanından yararlandıkları düşünülüyor. Ama bu kısa yolculuğun en büyük tehlikesi asfalt. Siğilli kurbağa, Avrupa'da trafikte en çok ölen amfibi. Bu yüzden birçok ülkede yolların altına kurbağa tünelleri yapılıyor, gönüllüler geceleri onları yolun karşısına taşıyor. Gölete varan dişiler üç ile dört buçuk metre uzunluğunda, binlerce yumurta taşıyan şeritler bırakıyor.",
+   "text_en": "Our first guest is the common toad, found all over Europe. Every spring it sets off to find the very pond where it was born, in order to breed. Scientists moved these toads to other places and fitted them with tracking devices. Even when taken more than three kilometres away, they still found their own pond. They are thought to use smell and the Earth's magnetic field to find their way. But the greatest danger on this short journey is asphalt. The common toad has the highest roadkill rate of any European amphibian. That is why many countries build toad tunnels under roads, and volunteers carry them across at night. At the pond, females lay strings three to four and a half metres long, holding thousands of eggs."
+  },
+  {
+   "type": "landmark",
+   "depth": 8.849,
+   "name": "Everest'in yüksekliği",
+   "name_en": "Height of Mount Everest",
+   "value": "8.849 m",
+   "value_en": "8,849 m",
+   "text": "Kısa bir mola verelim. Sayacımız şimdi sekiz bin sekiz yüz kırk dokuz metreyi gösteriyor. Bu, dünyanın en yüksek dağı Everest'in deniz seviyesinden yüksekliği. Yani siğilli kurbağanın yolu, Everest'in yüksekliğinin yarısı bile değil. Birazdan bu mesafeyi on binlerce kez katlayacağız.",
+   "text_en": "Let's take a short break. Our odometer now reads 8,849 metres. That is the height of Mount Everest, the highest mountain on Earth, above sea level. So the common toad's journey is not even half the height of Everest. Soon we will multiply this distance tens of thousands of times."
+  },
+  {
+   "type": "zone",
+   "depth": 10,
+   "name": "BÖLGESEL",
+   "range": "10 – 1.000 km",
+   "range_en": "10 – 1,000 km",
+   "name_en": "REGIONAL",
+   "text": "İkinci kuşağa giriyoruz: bölgesel göçler. Burada yolculuklar onlarca, yüzlerce kilometreye uzanıyor. Bu hayvanlar çoğunlukla mevsimlere ayak uyduruyor. Kurak mevsimde suyun ve taze otun peşinden gidiyor, kışın karlı dağlardan vadilere iniyor, yazın yeniden yükseklere çıkıyorlar. Bu kuşakta Afrika'nın büyük sürüleri, gökyüzünü karartan yarasalar ve dağ mağaralarına uçan güveler var.",
+   "text_en": "We are entering the second belt: regional migrations. Here journeys stretch for tens or hundreds of kilometres. These animals mostly follow the seasons. In the dry season they chase water and fresh grass, in winter they come down from snowy mountains into the valleys, and in summer they climb back up. In this belt we find Africa's great herds, bats that darken the sky and moths that fly to mountain caves."
+  },
+  {
+   "type": "landmark",
+   "depth": 31,
+   "name": "İstanbul Boğazı",
+   "name_en": "The Bosporus",
+   "value": "31 km",
+   "value_en": "31 km",
+   "text": "Karadeniz'i Marmara Denizi'ne bağlayan İstanbul Boğazı yaklaşık otuz bir kilometre uzunluğunda. Bu, siğilli kurbağanın yolunun on katı. Ama sıradaki hayvanlar için bu mesafe yalnızca bir ısınma turu.",
+   "text_en": "The Bosporus, which links the Black Sea to the Sea of Marmara, is about 31 kilometres long. That is ten times the common toad's journey. But for the animals coming next, this distance is only a warm-up lap."
+  },
+  {
+   "type": "landmark",
+   "depth": 42.195,
+   "name": "Maraton koşusu",
+   "name_en": "A marathon",
+   "value": "42,195 km",
+   "value_en": "42.195 km",
+   "text": "Bir maraton koşusu tam kırk iki virgül yüz doksan beş kilometre. Ekranın sağında, yolculuğun kaç maratona denk geldiğini de görüyorsunuz. Şu an ilk maratonu yeni tamamladık. Listenin sonuna geldiğimizde bu sayı iki bini aşmış olacak.",
+   "text_en": "A marathon is exactly 42.195 kilometres. On the right of the screen you can also see how many marathons our journey adds up to. We have just finished the first one. By the end of the list, that number will be over two thousand."
+  },
+  {
+   "type": "creature",
+   "depth": 241,
+   "name": "Katır Geyiği",
+   "latin": "Odocoileus hemionus",
+   "name_en": "Mule Deer",
+   "range": "241 km",
+   "route": "KIŞ OVASI → YAZ DAĞLARI",
+   "text": "Kuzey Amerika'nın batısında yaşayan katır geyiği, adını katırınkini andıran kocaman kulaklarından alıyor. Kışı alçaktaki kışlaklarda geçiriyor, yaz gelince dağlardaki otlaklara çıkıyor. Wyoming'de araştırmacılar bu türün bilinen en uzun göçünü keşfetti: kış alanından yaz alanına yüz elli mil, yani yaklaşık iki yüz kırk bir kilometre. Tehlike anında çok ilginç bir yöntem kullanıyor: dört ayağı birden yere değecek şekilde zıplayarak, yaylanarak ilerliyor. Erkeklerin boynuzları tek bir gövdeden dallanmak yerine ikiye ikiye çatallanıyor. Bu boynuzlar her kış düşüyor ve ilkbaharda yeniden çıkıyor. Bu döngüyü günlerin uzunluğu yönetiyor. Erkekler elli beş ile yüz elli kilogram arasında, en irileri iki yüz on kilograma ulaşabiliyor.",
+   "text_en": "The mule deer of western North America takes its name from its huge, mule-like ears. It spends winter on low ranges and climbs to mountain meadows when summer comes. In Wyoming, researchers discovered the longest known migration of this species: 150 miles, about 241 kilometres, from winter range to summer range. When in danger it uses a remarkable gait: it bounces along with all four feet landing together. Instead of branching from a single beam, the male's antlers fork in two again and again. These antlers drop every winter and grow back in spring, a cycle controlled by day length. Males weigh between 55 and 150 kilograms, and the largest can reach 210 kilograms."
+  },
+  {
+   "type": "creature",
+   "depth": 500,
+   "name": "Ova Zebrası",
+   "latin": "Equus quagga",
+   "name_en": "Plains Zebra",
+   "range": "500 km",
+   "route": "NAMİBYA → BOTSVANA",
+   "text": "Afrika'da karada yapılan en uzun memeli göçü bir zebraya ait. Ova zebralarının Namibya ile Botsvana arasında beş yüz kilometre yol katettiği kaydedildi. Zebraların otun en iyi olduğu yerleri hatırladığı ve koşulları aylar öncesinden sezebildiği düşünülüyor. Hiçbir iki zebranın çizgileri birbirinin aynısı değil. Erkekleri iki yüz yirmi ile üç yüz yirmi iki kilogram ağırlığında. Yırtıcılardan kaçarken saatte altmış ila yetmiş kilometre hıza ulaşıyorlar. Sürünün aygırı, ailesini korumak için yırtıcılara saldırabiliyor. Yavrular doğduktan hemen sonra ayağa kalkıyor ve zebralar yirmi beş yıl kadar yaşayabiliyor. Bugün yaklaşık beş yüz bin ova zebrası kaldı ve göç yolları giderek artan çitlerle kesiliyor.",
+   "text_en": "The longest overland mammal migration in Africa belongs to a zebra. Plains zebras have been recorded travelling 500 kilometres between Namibia and Botswana. Zebras are thought to remember where the grazing was best and to anticipate conditions months ahead. No two zebras have exactly the same stripes. Males weigh between 220 and 322 kilograms. When fleeing predators they reach 60 to 70 kilometres per hour. A herd's stallion will even attack predators to protect his family. Foals stand up almost immediately after birth, and zebras can live about 25 years. Today around 500,000 plains zebras remain, and their migration routes are increasingly cut by fences."
+  },
+  {
+   "type": "creature",
+   "depth": 750,
+   "name": "Saman Renkli Meyve Yarasası",
+   "latin": "Eidolon helvum",
+   "name_en": "Straw-coloured Fruit Bat",
+   "range": "750 km",
+   "route": "ORMANLAR → KASANKA",
+   "text": "Zambiya'daki Kasanka'da her yıl gökyüzü kararıyor. Buraya on milyona kadar saman renkli meyve yarasası geliyor. Bu, Dünya'daki en büyük memeli göçü olarak biliniyor. Şaşırtıcı olan şu: bu dev göç ancak bin dokuz yüz seksen yılında keşfedildi. Bu yarasaların da içinde bulunduğu göçmen meyve yarasaları yedi yüz elli kilometreye kadar yol katedebiliyor. Kanat açıklığı yetmiş altı santimetreyi bulabiliyor. Kasanka'da geçirdikleri üç ayda yaklaşık üç yüz otuz bin ton meyve yiyorlar. Afrika'nın, belki de bütün dünyanın en geniş yayılışlı meyve yarasası bu. Kolonileri yüz bin ile bir milyon arasında bireyden oluşabiliyor. Meyveleri yiyip tohumları uzaklara taşıyarak ormanların yenilenmesine yardım ediyor. Afrika tik ağacının tohumlarını yayan başlıca hayvan bu yarasa.",
+   "text_en": "Every year the sky darkens over Kasanka in Zambia. Up to ten million straw-coloured fruit bats arrive here. It is known as the largest mammal migration on Earth. And here is the surprise: this huge migration was only discovered in 1980. The migratory fruit bats, this species among them, can travel up to 750 kilometres. Its wingspan can reach 76 centimetres. In the three months they spend at Kasanka they eat about 330,000 tonnes of fruit. It is the most widely distributed fruit bat in Africa, perhaps in the whole world. Its colonies can hold from 100,000 to a million bats. By eating fruit and carrying seeds far away, it helps forests regenerate. It is the main seed disperser of the African teak tree."
+  },
+  {
+   "type": "creature",
+   "depth": 800,
+   "name": "Mavi Gnu",
+   "latin": "Connochaetes taurinus",
+   "name_en": "Blue Wildebeest",
+   "range": "800 km",
+   "route": "SERENGETİ → MASAİ MARA",
+   "text": "Serengeti'deki büyük göç, karada yapılan dünyanın ikinci en uzun göçü. Tam rotası yaklaşık sekiz yüz kilometre. Bu dev döngüye bir buçuk milyondan fazla gnu ve iki yüz elli bin zebra katılıyor. Her yıl tekrarlanan en kalabalık hayvan göçü bu. Ocak ile mart arasında yaklaşık yarım milyon yavru doğuyor ve yavruların yüzde seksen ile doksanı yalnızca üç hafta içinde dünyaya geliyor. On dokuz kilogramlık yavrular doğduktan birkaç dakika sonra ayağa kalkıyor. Gnular saatte seksen kilometreye kadar koşabiliyor. Otuz sekiz derece sıcakta su içmeden beş günde seksen kilometre yürüyebiliyorlar. Yolda onları aslanlar, sırtlanlar ve nehir geçişlerinde Nil timsahları bekliyor. Bugün Afrika'da bu türün yalnızca üç uzun göçü kaldı.",
+   "text_en": "The great migration of the Serengeti is the second longest overland migration in the world. Its full route is about 800 kilometres. More than 1.5 million wildebeest and 250,000 zebras join this huge loop. It is the largest animal migration repeated every year. Between January and March about half a million calves are born, and 80 to 90 percent of them arrive within just three weeks. Calves weighing 19 kilograms stand up within minutes of birth. Wildebeest can run at up to 80 kilometres per hour. In 38 degree heat they can walk 80 kilometres in five days without drinking. Along the way lions, hyenas and, at the river crossings, Nile crocodiles lie in wait. Today only three long-distance migrations of this species remain in Africa."
+  },
+  {
+   "type": "creature",
+   "depth": 965,
+   "name": "Bogong Güvesi",
+   "latin": "Agrotis infusa",
+   "name_en": "Bogong Moth",
+   "range": "965 km",
+   "route": "OVALAR → AVUSTRALYA ALPLERİ",
+   "text": "Avustralya'nın bu küçük güvesi yalnızca üçte bir gram ağırlığında. Yine de yılda iki kez, her seferinde dokuz yüz altmış beş kilometreye kadar yol katedebiliyor. Yönünü yıldızlara ve Dünya'nın manyetik alanına bakarak buluyor. İlkbaharda Avustralya Alplerine uçuyor ve yazı bin beş yüz metrenin üzerindeki serin mağaralarda, hiç beslenmeden, uyuşuk halde geçiriyor. Mağara duvarlarında metrekare başına on yedi bin güve toplanabiliyor. Aborjin halklarının bu güveleri yediğine dair izler iki bin yıl öncesine uzanıyor ve tadının fındığı andırdığı söyleniyor. Bu güveler bir zamanlar Kanberra'daki Parlamento binasını ve Sidney Olimpiyatlarını bile istila etti. Ne yazık ki sayıları hızla azaldı ve iki bin yirmi bir yılında tehlike altındaki türler listesine girdi.",
+   "text_en": "This small Australian moth weighs only a third of a gram. Yet twice a year it can travel up to 965 kilometres each time. It finds its way by looking at the stars and using the Earth's magnetic field. In spring it flies to the Australian Alps and spends the summer dormant, without feeding, in cool caves above 1,500 metres. Up to 17,000 moths can pack into a single square metre of cave wall. Evidence that Aboriginal peoples ate these moths goes back 2,000 years, and they are said to taste like nuts. These moths once even invaded Parliament House in Canberra and the Sydney Olympics. Sadly, their numbers fell sharply and in 2021 the species was listed as endangered."
+  },
+  {
+   "type": "zone",
+   "depth": 1000,
+   "name": "KITALAR ARASI",
+   "range": "1.000 – 10.000 km",
+   "range_en": "1,000 – 10,000 km",
+   "name_en": "INTERCONTINENTAL",
+   "text": "Üçüncü kuşak: kıtalar arası yolculuklar. Artık bin kilometreyi geçtik. Bu mesafelerde hayvanlar okyanusları, çölleri ve sıradağları aşmak zorunda. Yolda yiyecek bulmak her zaman mümkün değil, bu yüzden birçoğu yola çıkmadan önce bol bol yağ depoluyor. Yön bulmak için güneşi, yıldızları ya da Dünya'nın manyetik alanını kullanıyorlar. Bu kuşakta nehirlere tırmanan balıklar, okyanusta kaybolan yılan balıkları ve dünyanın en uzun kara göçünü yapan geyikler var.",
+   "text_en": "The third belt: intercontinental journeys. We have now passed 1,000 kilometres. Over these distances animals have to cross oceans, deserts and mountain ranges. Finding food along the way is not always possible, so many of them store plenty of fat before they set out. To find their way they use the sun, the stars or the Earth's magnetic field. In this belt we meet fish that climb rivers, eels that vanish into the ocean and deer that make the longest land migration on Earth."
+  },
+  {
+   "type": "creature",
+   "depth": 1600,
+   "name": "Kızıl Somon",
+   "latin": "Oncorhynchus nerka",
+   "name_en": "Sockeye Salmon",
+   "range": "1.600 km",
+   "route": "GÖL → PASİFİK OKYANUSU",
+   "text": "Kızıl somon adını, yumurtlamaya dönerken büründüğü renkten alıyor. Gövdesi parlak kırmızıya, başı yeşile dönüyor. Yavrular göllerden okyanusa ulaşmak için bin altı yüz kilometreye kadar yol katedebiliyor. Denizde iki ya da üç yıl geçirdikten sonra doğdukları yere geri dönüyorlar. En uzak yolculuk Amerika'nın Idaho eyaletindeki Redfish Gölü'ne: okyanustan nehir boyunca bin dört yüz kilometreden fazla, üstelik iki bin metre yükseğe. Boyları seksen dört santimetreye, ağırlıkları yedi kilograma ulaşabiliyor. Yolu ne kadar uzun ve zorsa dişiler o kadar az yumurta taşıyor. Erkeklerde sırttaki kambur ne kadar büyükse sıralamada o kadar üstteler. Ve hepsi hayatında yalnızca bir kez yumurtluyor, ardından ölüyor.",
+   "text_en": "The sockeye salmon takes its name from the colour it turns when it returns to spawn. Its body becomes bright red and its head turns green. Young salmon may travel up to 1,600 kilometres from their lakes to reach the ocean. After two or three years at sea they return to where they were born. The longest journey leads to Redfish Lake in Idaho: more than 1,400 kilometres up river from the ocean, and 2,000 metres higher. They can reach 84 centimetres in length and 7 kilograms in weight. The longer and harder the route, the fewer eggs the females carry. Among males, the bigger the hump on the back, the higher the rank. And every one of them spawns only once in its life, then dies."
+  },
+  {
+   "type": "creature",
+   "depth": 2600,
+   "name": "Yeşil Deniz Kaplumbağası",
+   "latin": "Chelonia mydas",
+   "name_en": "Green Sea Turtle",
+   "range": "2.600+ km",
+   "route": "OTLAK → DOĞDUĞU KUMSAL",
+   "text": "Yeşil deniz kaplumbağası adını kabuğundan değil, yağının yeşil renginden alıyor. Beslendiği deniz çayırlarıyla yumurtladığı kumsallar arasında çok uzun yolculuklar yapıyor. Bazıları yumurtlama alanlarına ulaşmak için iki bin altı yüz kilometreden fazla yüzüyor. Dişiler genellikle kendi yumurtadan çıktıkları kumsala geri dönüyor ve yönlerini manyetik bir pusulayla buluyorlar. Güney Atlantik'in ortasındaki Yükseliş Adası'nda yumurtlayan dişiler türün en irileri arasında, üç yüz kilograma kadar çıkabiliyor. Yetişkinken yalnızca bitkiyle beslenen tek deniz kaplumbağası bu. Yavruların cinsiyetini kumun sıcaklığı belirliyor: yuva otuz derecenin üzerindeyse yavrular dişi oluyor. Yumurtadan çıkan yavruların yalnızca yüzde biri yetişkinliğe ulaşabiliyor ve olgunlaşmaları yirmi ile elli yıl sürüyor.",
+   "text_en": "The green sea turtle is named not for its shell but for the green colour of its fat. It makes very long journeys between the seagrass meadows where it feeds and the beaches where it nests. Some swim more than 2,600 kilometres to reach their nesting grounds. Females usually return to the very beach where they hatched, finding their way with a magnetic compass. Females nesting on Ascension Island, in the middle of the South Atlantic, are among the largest of the species, weighing up to 300 kilograms. It is the only sea turtle that eats only plants as an adult. Sand temperature decides the sex of the young: if the nest is above 30 degrees, the hatchlings become female. Only about one percent of hatchlings reach adulthood, and maturing takes 20 to 50 years."
+  },
+  {
+   "type": "creature",
+   "depth": 3200,
+   "name": "Kızıl Sinekkuşu",
+   "latin": "Selasphorus rufus",
+   "name_en": "Rufous Hummingbird",
+   "range": "3.200+ km",
+   "route": "KUZEY AMERİKA → MEKSİKA",
+   "text": "Yalnızca üç ila dört gram ağırlığında bir kuş düşünün. Kızıl sinekkuşu kışı Meksika'nın Guerrero eyaletindeki ormanlarda geçiriyor. Oraya ulaşmak için en yakın yaz yuvasından, karadan üç bin iki yüz kilometreden fazla uçuyor. Boyu yalnızca sekiz santimetre. Buna rağmen öteki bütün sinekkuşlarından daha kuzeyde, Alaska'ya kadar ürüyor. Göç zamanını Kayalık Dağlar'daki kır çiçeklerinin açtığı mevsime göre ayarlıyor. Geceleri enerji tasarrufu için vücudunu yavaşlatıp uyuşuk bir hale geçiyor. Havada asılı dururken kaldırma gücünün yüzde yetmiş beşini kanatlarının aşağı vuruşundan alıyor. Üstelik son derece kavgacı: göç sırasında bile beslendiği çiçekleri diğer kuşlara karşı savunuyor.",
+   "text_en": "Imagine a bird weighing only three to four grams. The rufous hummingbird spends the winter in the forests of the Mexican state of Guerrero. To get there it flies more than 3,200 kilometres overland from its nearest summer home. It is only 8 centimetres long. Even so, it breeds farther north than any other hummingbird, all the way to Alaska. It times its migration to the season when wildflowers bloom in the Rocky Mountains. At night it slows its body down into a torpid state to save energy. When hovering, it gets 75 percent of its lift from the downstroke of its wings. And it is extremely combative: even on migration it defends its feeding flowers against other birds."
+  },
+  {
+   "type": "creature",
+   "depth": 5000,
+   "name": "Ren Geyiği",
+   "latin": "Rangifer tarandus",
+   "name_en": "Caribou",
+   "range": "5.000 km",
+   "route": "KIŞ ALANI → YAZ ALANI",
+   "text": "Karada en uzun göçü yapan memeli bir geyik. Kuzey Amerika'daki bazı ren geyiği, yani karibu sürüleri yılda beş bin kilometreye kadar yol katediyor ve bir milyon kilometrekarelik bir alanı dolaşıyor. İlkbaharda sürüler birleşerek elli bin ile beş yüz bin arasında hayvana ulaşıyor. Göç sırasında günde on dokuz ile elli beş kilometre yürüyorlar. Dişilerinin de düzenli olarak boynuz taşıdığı tek geyik türü bu. Gözleri morötesi ışığı görebiliyor. Yürürken dizlerinden çıt çıt sesler geliyor ve bu ses yüzlerce metre öteden duyulabiliyor. Toynakları mevsime göre değişiyor: yazın sünger gibi yumuşak, kışın buzu kesen sert kenarlı. Likeni sindirebilen tek büyük memeli.",
+   "text_en": "The mammal with the longest migration on land is a deer. Some North American herds of reindeer, known there as caribou, travel up to 5,000 kilometres a year and roam an area of a million square kilometres. In spring, herds merge into groups of 50,000 to 500,000 animals. While migrating they walk 19 to 55 kilometres a day. It is the only deer species in which females also normally grow antlers. Its eyes can see ultraviolet light. When it walks, its knees make clicking sounds that can be heard hundreds of metres away. Its hooves change with the seasons: soft like a sponge in summer, with hard ice-cutting rims in winter. It is the only large mammal that can digest lichen."
+  },
+  {
+   "type": "creature",
+   "depth": 5600,
+   "name": "Balık Kartalı",
+   "latin": "Pandion haliaetus",
+   "name_en": "Osprey",
+   "range": "5.600 km",
+   "route": "GALLER → BATI AFRİKA",
+   "text": "Galler'de üç balık kartalı yavrusuna uydu vericisi takıldı ve Afrika'ya uzanan beş bin altı yüz kilometrelik göçleri adım adım izlendi. Balık kartalı, Antarktika dışındaki bütün kıtalarda yaşayan altı kara kuşundan biri. Kanat açıklığı yüz seksen santimetreye ulaşıyor. Beslenmesinin yüzde doksan dokuzu balık. Suya ayakları önde dalıyor, çoğu zaman tamamen suyun altına giriyor ve dalarken ışığın sudaki kırılmasını hesaba katıyor. Dış parmağını baykuşlar gibi geriye çevirebiliyor, burun deliklerini kapatabiliyor. İki virgül sekiz kilogramlık bir turna balığını yakaladığı kaydedildi. Göç bu kuş için de tehlikeli: İsveç'teki balık kartallarının yıllık ölümlerinin yarısından fazlası göç sırasında oluyor. Avrupa'da bilinen en yaşlı yabani balık kartalı yirmi altı yıl on bir ay yaşadı.",
+   "text_en": "In Wales, three osprey chicks were fitted with satellite trackers and their 5,600-kilometre migration to Africa was followed step by step. The osprey is one of only six land birds found on every continent except Antarctica. Its wingspan reaches 180 centimetres. Fish make up 99 percent of its diet. It plunges into the water feet first, often going completely under, and it corrects for the refraction of light in water as it dives. Like owls, it can turn its outer toe backwards, and it can close its nostrils. It has been recorded catching a pike weighing 2.8 kilograms. Migration is dangerous for this bird too: more than half of the annual deaths of Swedish ospreys happen during migration. The oldest known wild osprey in Europe lived 26 years and 11 months."
+  },
+  {
+   "type": "creature",
+   "depth": 6500,
+   "name": "Avrupa Yılan Balığı",
+   "latin": "Anguilla anguilla",
+   "name_en": "European Eel",
+   "range": "6.500 km",
+   "route": "AVRUPA → SARGASSO DENİZİ",
+   "text": "Avrupa yılan balığı, bilimin en eski sırlarından birini saklıyor. Avrupa'nın nehirlerinde ve göllerinde beş ile yirmi yıl yaşadıktan sonra gümüş yılan balığına dönüşüyor, gözleri büyüyor ve denize açılıyor. Hedefi altı bin beş yüz kilometre ötedeki Sargasso Denizi. Orada yumurtluyor ve ölüyor. Ama doğada çiftleştiği hiç gözlenmedi. Yumurtadan çıkan larvalar yaklaşık üç yüz gün boyunca okyanusta sürüklenerek Avrupa kıyılarına ulaşıyor. Yaşamının beş evresi o kadar farklı ki, bir zamanlar beş ayrı tür sanılıyordu. Boyu bir metre otuz üç santimetreye ulaşabiliyor. İsveç'te bir kuyuda yaşayan bir yılan balığının yüz elli beş yıl yaşadığı anlatılıyor. Bugün kritik tehlike altında, sayıları bin dokuz yüz yetmişlerden bu yana yüzde doksan azaldı.",
+   "text_en": "The European eel holds one of science's oldest secrets. After living for 5 to 20 years in Europe's rivers and lakes, it turns into a silver eel, its eyes grow larger and it heads out to sea. Its destination is the Sargasso Sea, 6,500 kilometres away. There it spawns and dies. Yet it has never been seen mating in the wild. The larvae that hatch drift through the ocean for about 300 days to reach the coasts of Europe. The five stages of its life are so different that they were once thought to be five separate species. It can grow to 1.33 metres. An eel living in a well in Sweden is said to have lived for 155 years. Today it is critically endangered, and its numbers have fallen by 90 percent since the 1970s."
+  },
+  {
+   "type": "zone",
+   "depth": 10000,
+   "name": "OKYANUS AŞIRI",
+   "range": "10.000 – 40.075 km",
+   "range_en": "10,000 – 40,075 km",
+   "name_en": "TRANSOCEANIC",
+   "text": "Dördüncü kuşak: okyanus aşırı göçler. On bin kilometreyi geçtik. Bu kuşaktaki yolculuklar bir yarım küreden ötekine uzanıyor. Kuzeyin kısa ama bereketli yazından güneyin yazına uçan kuşlar, okyanusu boydan boya geçen balinalar ve nesiller boyu süren bir kelebek göçü burada. Bu hayvanlar bir yılın büyük bölümünü yolda geçiriyor. Göstergedeki ilk halka da artık gözle görülür biçimde dolmaya başlayacak.",
+   "text_en": "The fourth belt: transoceanic migrations. We have passed 10,000 kilometres. Journeys in this belt stretch from one hemisphere to the other. Here are birds that fly from the short but rich northern summer to the southern summer, whales that cross the ocean from end to end, and a butterfly migration that spans generations. These animals spend most of the year on the move. The first ring on our gauge will now visibly start to fill.",
+   "music_switch": true
+  },
+  {
+   "type": "creature",
+   "depth": 10000,
+   "name": "Manks Yelkovanı",
+   "latin": "Puffinus puffinus",
+   "name_en": "Manx Shearwater",
+   "range": "10.000+ km",
+   "route": "BRİTANYA → ARJANTİN",
+   "text": "Manks yelkovanı, Britanya ve İrlanda kıyılarındaki adalarda üreyen bir deniz kuşu. Dünyadaki nüfusunun yaklaşık yüzde doksan beşi Avrupa'da. Kışı Brezilya ve Arjantin açıklarında geçiriyor ve güneye yolculuğu on bin kilometreyi aşabiliyor. Bu yüzden elli yaşındaki bir yelkovanın yalnızca göçlerde bir milyon kilometreden fazla uçtuğu hesaplanıyor. Galler'deki Bardsey Adası'nda yaşayan bir kuşun ömrü boyunca sekiz milyon kilometre uçtuğu tahmin ediliyor. Bu tür bir zamanlar bilinen en yaşlı yabani kuşun sahibiydi, o kuş en az elli beş yaşındaydı. Yuvalarına yalnızca geceleri geliyorlar. Geceleri yükselen ürkütücü sesleri yüzünden bazı kolonilere trol adları verilmiş. Yavrular göçe tek başlarına çıkıyor ve birkaç gün içinde iki bin kilometreye kadar uçabiliyor.",
+   "text_en": "The Manx shearwater is a seabird that breeds on islands off Britain and Ireland. About 95 percent of its world population is in Europe. It winters off Brazil and Argentina, and its journey south can exceed 10,000 kilometres. So a 50-year-old shearwater is calculated to have flown more than a million kilometres on migration alone. One bird from Bardsey Island in Wales is estimated to have flown 8 million kilometres in its life. This species once held the record for the oldest known wild bird, at least 55 years old. They come to their burrows only at night. Their eerie night calls gave some colonies troll names. Young birds set off on migration alone and can fly up to 2,000 kilometres within a few days."
+  },
+  {
+   "type": "creature",
+   "depth": 11400,
+   "name": "Swainson Şahini",
+   "latin": "Buteo swainsoni",
+   "name_en": "Swainson's Hawk",
+   "range": "11.400 km",
+   "route": "KUZEY AMERİKA → PAMPALAR",
+   "text": "Kuzey Amerika'nın çayırlarında yaşayan Swainson şahini, kıtanın yırtıcı kuşları arasında en uzun ikinci göçü yapıyor. Üreme alanlarından Güney Amerika'daki pampalara, güney Brezilya ve Arjantin'e kadar on bir bin dört yüz kilometre uçabiliyor. Her göç en az iki ay sürüyor. Neredeyse bütün nüfus yolculuk sırasında dar Panama Kıstağı'ndan geçiyor. Bu kuş kanat çırpmak yerine yükselen sıcak hava sütunlarına biniyor ve bir sütundan ötekine süzülüyor. Halk arasında çekirge şahini diye anılıyor, çünkü çok sayıda çekirge yiyor. Traktörleri ve çayır yangınlarını takip ederek kaçan hayvanları yakalıyor. Hatta mağaralardan çıkan yarasa akınlarının içinden tek tek yarasa kapabiliyor. Arjantin'de ilaçlanmış böcekleri yiyen şahinler zehirlendi ve sayıları bir dönem ciddi biçimde azaldı.",
+   "text_en": "Swainson's hawk, which lives on the prairies of North America, makes the second longest migration of any raptor on the continent. From its breeding grounds to the pampas of South America, in southern Brazil and Argentina, it can fly 11,400 kilometres. Each migration takes at least two months. Almost the entire population passes through the narrow Isthmus of Panama on the way. Instead of flapping, this bird rides rising columns of warm air and glides from one to the next. It is popularly known as the grasshopper hawk because it eats so many grasshoppers. It follows tractors and grass fires to catch fleeing animals. It can even snatch single bats out of the streams of bats leaving caves. In Argentina, hawks that ate insects sprayed with pesticides were poisoned, and their numbers fell sharply for a time."
+  },
+  {
+   "type": "creature",
+   "depth": 11660,
+   "name": "Kır Kırlangıcı",
+   "latin": "Hirundo rustica",
+   "name_en": "Barn Swallow",
+   "range": "11.660 km",
+   "route": "AVRASYA → GÜNEY AFRİKA",
+   "text": "Türkiye'de de çok iyi tanıdığımız kır kırlangıcı, dünyanın en yaygın kırlangıcı. Sadece on altı ile yirmi iki gram ağırlığında. Avrasya'dan güney Afrika'ya göç eden kır kırlangıçlarının yıllık göçlerinde on bir bin altı yüz altmış kilometreye kadar yol katettiği kaydedildi. Britanya ile Güney Afrika arasındaki bu bağlantı ilk kez bin dokuz yüz on iki yılında, ayağına halka takılmış bir kuşla kanıtlandı. Kırlangıç gündüz göç ediyor ve uçarken havada beslenerek ilerliyor. Güney Afrika'da Durban yakınlarındaki küçük bir sazlıkta üç milyondan fazla kırlangıç geceliyor. Afrika'da kaplan balıkları sudan sıçrayıp alçaktan uçan kırlangıçları yakalayabiliyor. Dişiler kuyruk telleri daha uzun olan erkekleri tercih ediyor. Dünyadaki sayıları yaklaşık yüz doksan milyon.",
+   "text_en": "The barn swallow, which we know so well in Türkiye too, is the most widespread swallow in the world. It weighs only 16 to 22 grams. Barn swallows migrating from Eurasia to southern Africa have been recorded covering up to 11,660 kilometres on their annual migration. The link between Britain and South Africa was first proven in 1912, by a bird with a ring on its leg. Swallows migrate by day and feed in the air as they fly. Near Durban in South Africa, more than three million swallows roost in one small reed bed. In Africa, tigerfish can leap out of the water to catch low-flying swallows. Females prefer males with longer tail streamers. There are about 190 million of them in the world."
+  },
+  {
+   "type": "landmark",
+   "depth": 12742,
+   "name": "Dünya'nın çapı",
+   "name_en": "Diameter of the Earth",
+   "value": "12.742 km",
+   "value_en": "12,742 km",
+   "text": "Dünya'nın ortalama çapı on iki bin yedi yüz kırk iki kilometre. Yani on altı gramlık bir kırlangıç, bir yılda neredeyse gezegenin bir yüzeyinden öbür yüzeyine, içinden geçercesine bir mesafe uçuyor. Ama listenin en uzun göçlerine daha çok var.",
+   "text_en": "The average diameter of the Earth is 12,742 kilometres. So a 16-gram swallow flies, in a single year, almost as far as going straight through the planet from one side to the other. But the longest migrations on our list are still far ahead."
+  },
+  {
+   "type": "creature",
+   "depth": 14500,
+   "name": "Diken Kelebeği",
+   "latin": "Vanessa cardui",
+   "name_en": "Painted Lady",
+   "range": "14.500 km",
+   "route": "AFRİKA → KUTUP DAİRESİ",
+   "text": "Diken kelebeği dünyada en geniş yayılışa sahip kelebek. Antarktika dışındaki bütün kıtalarda yaşıyor. Araştırmalar, Britanya'ya gelen diken kelebeklerinin tropikal Afrika'dan Kuzey Kutup Dairesi'ne uzanan, gidiş dönüş on dört bin beş yüz kilometrelik bir göç yaptığını gösteriyor. Ama bu yolu tek bir kelebek değil, birbirini izleyen altı nesle kadar kelebek tamamlıyor. Sonbahar göçü çok yüksekten yapıldığı için gözle nadiren görülüyor, radarla izleniyor. Okyanusu geçtiği kanıtlanan ilk böcek de bu kelebek: Afrika'dan Güney Amerika'daki Fransız Guyanası'na kadar uçtular. Üzerlerindeki çiçek tozları Afrika'dan geldiklerini ortaya çıkardı. İki bin on dokuz yılında İsrail'den yaklaşık bir milyar diken kelebeği geçti. Üç yüzden fazla bitkiyle beslenebiliyor ama ilginç bir şekilde kırmızı rengi göremiyor.",
+   "text_en": "The painted lady is the most widespread butterfly on Earth. It lives on every continent except Antarctica. Research suggests that the painted ladies arriving in Britain make a 14,500-kilometre round trip between tropical Africa and the Arctic Circle. But no single butterfly completes this route; up to six successive generations do. The autumn migration happens so high up that it is rarely seen, and it is tracked by radar. It is also the first insect proven to cross an ocean: they flew from Africa all the way to French Guiana in South America. The pollen on their bodies revealed that they came from Africa. In 2019 about a billion painted ladies passed through Israel. It can feed on more than 300 plants, yet curiously it cannot see the colour red."
+  },
+  {
+   "type": "creature",
+   "depth": 15000,
+   "name": "Büyük Kum Kuşu",
+   "latin": "Calidris canutus",
+   "name_en": "Red Knot",
+   "range": "15.000 km",
+   "route": "ATEŞ TOPRAKLARI → ARKTİK",
+   "text": "Büyük kum kuşu yalnızca yüz ile iki yüz gram ağırlığında. Her ilkbahar Güney Amerika'nın en ucundaki Ateş Topraklarından Kuzey Kutbu'na on beş bin kilometre uçuyor ve her sonbahar aynı yolu tersine yapıyor. Yolculuktan önce vücudunu baştan sona değiştiriyor. Ağırlığını iki katına çıkarabiliyor, uçuş kasları büyürken bacak kasları ve sindirim organları küçülüyor. Yolda Amerika'daki Delaware Körfezi'nde mola veriyor ve atnalı yengeçlerinin yumurtalarıyla besleniyor. Gagasındaki özel algılayıcılar sayesinde kumun altına gömülü yumuşakçaları su basıncındaki değişimden fark edebiliyor. Kabuklu hayvanları bütün olarak yutup midesinde eziyor. Halkalandıktan yirmi yedi yıl sonra yeniden görülen bir kum kuşu kaydedildi. Ne yazık ki bazı göç duraklarında sayıları yüzde yetmiş beş azaldı.",
+   "text_en": "The red knot weighs only 100 to 200 grams. Every spring it flies 15,000 kilometres from Tierra del Fuego, at the southern tip of South America, to the Arctic, and every autumn it makes the same trip in reverse. Before the journey it remodels its whole body. It can double its weight; its flight muscles grow while its leg muscles and digestive organs shrink. On the way it stops at Delaware Bay in the United States and feeds on horseshoe crab eggs. Special sensors in its bill let it detect molluscs buried in the sand from changes in water pressure. It swallows shellfish whole and crushes them in its stomach. One knot was seen again 27 years after it was ringed. Sadly, at some stopover sites their numbers have fallen by 75 percent."
+  },
+  {
+   "type": "creature",
+   "depth": 19000,
+   "name": "Bobolink",
+   "latin": "Dolichonyx oryzivorus",
+   "name_en": "Bobolink",
+   "range": "19.000 km",
+   "route": "KANADA → ARJANTİN",
+   "text": "Bobolink, yaklaşık yirmi sekiz gram ağırlığında, boyu on altı ile on sekiz santimetre arasında küçük bir ötücü kuş. Kuzey Amerika'da ürüyor, kışı Güney Amerika'nın güneyinde, Paraguay, Arjantin ve Bolivya'da geçiriyor. İzlenen bir bobolink, bir yıl içinde tam on dokuz bin kilometre göç etti. Bazı günlerde bin sekiz yüz kilometreye kadar uçabiliyor. Her yıl göç ederken Galápagos Adaları'ndan geçtiği bilinen tek kara kuşu, üstelik bu adalar rotasının iki bin kilometreden fazla dışında. Eskiden pirinç kuşu diye anılıyordu, bilimsel adının anlamı da pirinç yiyen. Şarkısı öylesine karmaşık ki taklitçi kuşlar bile onu kopyalayamıyor. Bugün Kanada'da tehdit altındaki türler arasında yer alıyor.",
+   "text_en": "The bobolink is a small songbird weighing about 28 grams and measuring 16 to 18 centimetres. It breeds in North America and winters in southern South America, in Paraguay, Argentina and Bolivia. One tracked bobolink migrated a full 19,000 kilometres in a single year. On some days it can fly up to 1,800 kilometres. It is the only land bird known to pass through the Galápagos Islands on its annual migration, even though the islands lie more than 2,000 kilometres off its route. It used to be called the rice bird, and its scientific name means rice-eating. Its song is so complex that even mockingbirds cannot copy it. Today it is listed as threatened in Canada."
+  },
+  {
+   "type": "landmark",
+   "depth": 20004,
+   "name": "Kutuptan kutba",
+   "name_en": "Pole to pole",
+   "value": "20.004 km",
+   "value_en": "20,004 km",
+   "text": "Kuzey Kutbu'ndan Güney Kutbu'na, Dünya'nın yüzeyi boyunca mesafe yaklaşık yirmi bin kilometre. Yirmi sekiz gramlık bobolink, bir yılda bu mesafenin neredeyse tamamını uçuyor. Sıradaki hayvanlar ise bu sınırı da geride bırakacak.",
+   "text_en": "From the North Pole to the South Pole, the distance along the Earth's surface is about 20,000 kilometres. The 28-gram bobolink flies almost all of that in a single year. The animals coming next will leave even this limit behind."
+  },
+  {
+   "type": "creature",
+   "depth": 22000,
+   "name": "Gri Balina",
+   "latin": "Eschrichtius robustus",
+   "name_en": "Gray Whale",
+   "range": "22.000 km",
+   "route": "ALASKA → MEKSİKA → ALASKA",
+   "text": "Bir memelinin yaptığı en uzun yıllık göçün sahibi gri balina. Yazı Alaska'nın kuzeyindeki soğuk sularda beslenerek geçiriyor, kışın Meksika'nın sıcak lagünlerine iniyor. Gidiş dönüş on altı bin ile yirmi iki bin kilometre. Gece gündüz durmadan yüzüyor, günde yaklaşık yüz yirmi kilometre yol alıyor. Boyu on beş metreye, ağırlığı kırk beş tona ulaşabiliyor. Sırt yüzgeci yok, onun yerine sırtında altı ile on iki tümsek var. Deniz tabanında yan yatarak çamuru kepçe gibi alıyor ve içindeki küçük canlıları süzüyor. Yavrular lagünlerde dört buçuk metreden uzun doğuyor ve günde otuz beş litreye kadar çok yağlı süt içiyor. Bir zamanlar yavrularını korurken gösterdikleri öfke yüzünden onlara şeytan balığı deniyordu. Bugün aynı lagünlerde teknelere o kadar yaklaşıyorlar ki turistler onlara dokunabiliyor.",
+   "text_en": "The longest annual migration of any mammal belongs to the gray whale. It spends the summer feeding in the cold waters off northern Alaska and in winter heads down to the warm lagoons of Mexico. The round trip is 16,000 to 22,000 kilometres. It swims day and night without stopping, covering about 120 kilometres a day. It can reach 15 metres in length and 45 tonnes in weight. It has no dorsal fin; instead there are 6 to 12 knuckles along its back. It rolls onto its side on the sea floor, scoops up mud and filters out the small creatures inside. Calves are born in the lagoons at more than four and a half metres long and drink up to 35 litres of very rich milk a day. Because of the fury mothers showed when protecting their calves, they were once called devil fish. Today, in those same lagoons, they come so close to boats that tourists can touch them."
+  },
+  {
+   "type": "creature",
+   "depth": 30000,
+   "name": "Kuyrukkakan",
+   "latin": "Oenanthe oenanthe",
+   "name_en": "Northern Wheatear",
+   "range": "30.000 km",
+   "route": "AFRİKA → ARKTİK → AFRİKA",
+   "text": "Kuyrukkakan, yalnızca on yedi ile otuz gram ağırlığında bir ötücü kuş. Minik izleme cihazları, bu kuşun bilinen en uzun göç uçuşlarından birini yaptığını gösterdi: Sahra'nın güneyindeki Afrika ile Kuzey Kutbu'ndaki üreme alanları arasında otuz bin kilometre. Alaska'daki kuşlar her yönde yaklaşık on beş bin kilometre uçuyor, Sibirya'yı ve Arabistan çölünü aşıyor ve günde ortalama iki yüz doksan kilometre yol alıyor. Araştırmacılara göre bu, bir ötücü kuşta kaydedilen en uzun göç. İşin ilginç yanı şu: Alaska'daki kuşlar Güney Asya gibi daha yakın bir yere değil, atalarının kışladığı Afrika'ya dönüyor. Kanada'daki kuşlar ise Kuzey Atlantik'in yaklaşık üç bin beş yüz kilometresini durmadan geçiyor. Okyanusu, buzulları ve çölü aşan bu kuş, yuvasını tavşan yuvalarına ve kaya yarıklarına yapıyor.",
+   "text_en": "The northern wheatear is a songbird weighing only 17 to 30 grams. Tiny tracking devices showed that it makes one of the longest migratory flights known: 30,000 kilometres between sub-Saharan Africa and its Arctic breeding grounds. Birds from Alaska fly about 15,000 kilometres each way, crossing Siberia and the Arabian Desert and covering 290 kilometres a day on average. According to researchers, it is the longest migration ever recorded for a songbird. The curious part is this: Alaskan birds do not go somewhere closer such as southern Asia, but return to Africa, where their ancestors wintered. Birds from Canada cross about 3,500 kilometres of the North Atlantic without stopping. This bird, which crosses ocean, ice and desert, nests in rabbit burrows and rock crevices."
+  },
+  {
+   "type": "zone",
+   "depth": 40075,
+   "name": "DÜNYA TURU",
+   "range": "40.075+ km",
+   "range_en": "40,075+ km",
+   "name_en": "AROUND THE WORLD",
+   "text": "Son kuşağa ulaştık: Dünya turu. Bu kuşaktaki hayvanlar bir yılda gezegenin çevresinden daha uzun bir yol katediyor. Burada yalnızca deniz kuşları var. Okyanusun üzerinde rüzgârları ustaca kullanarak, neredeyse hiç kanat çırpmadan binlerce kilometre süzülebiliyorlar. Göstergedeki halkalara bakın: her halka Dünya'nın bir turunu gösteriyor. İkinci halkayı tamamlayıp üçüncüsüne geçecek tek bir canlı var.",
+   "text_en": "We have reached the last belt: around the world. The animals in this belt travel farther in a year than the circumference of the planet. Only seabirds are found here. Using the winds over the ocean with great skill, they can glide for thousands of kilometres with hardly a wingbeat. Look at the rings on the gauge: each ring stands for one lap of the Earth. Only one animal will complete the second ring and move on to the third."
+  },
+  {
+   "type": "landmark",
+   "depth": 40075,
+   "name": "Ekvator",
+   "name_en": "The Equator",
+   "value": "40.075 km",
+   "value_en": "40,075 km",
+   "text": "Ekvator, Dünya'yı kuzey ve güney yarım küre olarak ikiye ayıran hayali çizgi. Uzunluğu kırk bin yetmiş beş kilometre. Ekranın sağındaki ilk halka şimdi tamamen doldu. Artık sıra, gezegeni bir yılda birden fazla kez dolaşan yolculuklarda.",
+   "text_en": "The equator is the imaginary line that divides the Earth into the northern and southern hemispheres. It is 40,075 kilometres long. The first ring on the right of the screen is now completely full. Now it is the turn of journeys that circle the planet more than once in a single year.",
+   "chapter": true
+  },
+  {
+   "type": "creature",
+   "depth": 74000,
+   "name": "İsli Yelkovan",
+   "latin": "Ardenna grisea",
+   "name_en": "Sooty Shearwater",
+   "range": "74.000 km",
+   "route": "YENİ ZELANDA → ALASKA",
+   "text": "İsli yelkovan, okyanusun üzerinde küçük bir albatros gibi süzülen bir deniz kuşu. Yeni Zelanda'da üreyen yelkovanlara takılan cihazlar şaşırtıcı bir sonuç verdi: bu kuşlar bir yılda yetmiş dört bin kilometre yol katedebiliyor ve günde ortalama beş yüz kilometreden fazla uçuyor. Pasifik Okyanusu'nu sekiz rakamına benzeyen dev bir rotayla dolaşıyor, Japonya'ya, Alaska'ya ve Kaliforniya'ya ulaşıyorlar. Kaliforniya'daki Monterey Körfezi açıklarında yüz binlerce kuştan oluşan sürüleri görülüyor. Balinaları takip ederek onların ürküttüğü balıkları yakalıyor. Bin dokuz yüz altmış bir yılında Monterey Körfezi'nde yaşanan çılgın yelkovan olayı, Hitchcock'un ünlü Kuşlar filmine ilham veren olaylardan biri oldu. Martılardan ve korsan kuşlardan korunmak için yuvalarına yalnızca geceleri dönüyorlar.",
+   "text_en": "The sooty shearwater is a seabird that glides over the ocean like a small albatross. Devices fitted to shearwaters breeding in New Zealand gave a startling result: these birds can travel 74,000 kilometres in a year, flying more than 500 kilometres a day on average. They loop around the Pacific Ocean on a giant figure-of-eight route, reaching Japan, Alaska and California. Off Monterey Bay in California, flocks of hundreds of thousands of birds can be seen. It follows whales to catch the fish they disturb. The 1961 incident of crazed shearwaters in Monterey Bay was one of the events that inspired Hitchcock's famous film The Birds. To stay safe from gulls and skuas, they return to their burrows only at night."
+  },
+  {
+   "type": "creature",
+   "depth": 96000,
+   "name": "Kuzey Sumrusu",
+   "latin": "Sterna paradisaea",
+   "name_en": "Arctic Tern",
+   "range": "96.000 km",
+   "route": "ARKTİK → ANTARKTİKA",
+   "text": "Ve listenin zirvesi: kuzey sumrusu. Yalnızca yüz gram ağırlığında bir kuş. Britanya'nın Farne Adaları'nda ışık ölçer bir cihaz taşıyan bir sumru, bir üreme mevsiminin sonundan ötekinin başına kadar, sadece on ayda doksan altı bin kilometre uçtu. Bu, dünyadaki yeni göç rekoru ve Dünya'nın çevresinin iki katından fazla. Kuzey Kutbu çevresinde ürüyor, güney yazını Antarktika kıyılarında geçiriyor. Böylece yılda iki yaz yaşıyor ve gün ışığını Dünya'daki her canlıdan daha fazla görüyor. Farne Adaları'ndan yola çıkan bir yavru, uçmayı öğrendikten üç ay sonra Avustralya'daki Melbourne'e ulaştı. Otuz yıla kadar yaşayabiliyor ve ömrü boyunca yaklaşık iki virgül dört milyon kilometre uçuyor. Bu, Ay'a üç kez gidip gelmekten daha uzun bir yol. Bu narin görünümlü kuş yuvasını korurken insanlara saldırıyor, kutup ayılarını ve tilkileri bile kaçırabiliyor.",
+   "text_en": "And the top of the list: the Arctic tern. A bird weighing only 100 grams. A tern carrying a light-level geolocator from Britain's Farne Islands flew 96,000 kilometres in just ten months, from the end of one breeding season to the start of the next. That is a new world migration record, and more than twice the Earth's circumference. It breeds around the Arctic and spends the southern summer on the coasts of Antarctica. So it lives through two summers a year and sees more daylight than any other creature on Earth. One chick from the Farne Islands reached Melbourne, Australia, three months after it fledged. It can live up to 30 years and flies about 2.4 million kilometres in its lifetime. That is farther than going to the Moon and back three times. While defending its nest this delicate-looking bird attacks people and can even drive off polar bears and foxes."
+  },
+  {
+   "type": "outro",
+   "depth": 96000,
+   "text": "Bugün birkaç kilometrelik bir kurbağa yolculuğundan başladık ve gezegeni iki kez dolaşan bir kuşla bitirdik. Yolda Serengeti'nin milyonlarca gnusunu, Sargasso Denizi'ne giden gizemli yılan balıklarını, okyanusu boydan boya geçen gri balinaları ve dağ mağaralarında yazı geçiren güveleri gördük. Bu hayvanların ortak noktası, yön bulmak için haritaya ihtiyaç duymamaları. Güneş, yıldızlar ve Dünya'nın manyetik alanı onlara yol gösteriyor. Ama birçoğunun yolu bugün çitlerle, yollarla ve kaybolan mola yerleriyle kesiliyor. Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere.",
+   "text_en": "Today we started with a toad's journey of a few kilometres and finished with a bird that circles the planet twice. Along the way we saw the millions of wildebeest of the Serengeti, mysterious eels heading for the Sargasso Sea, gray whales crossing the ocean from end to end and moths spending the summer in mountain caves. What these animals share is that they need no map to find their way. The sun, the stars and the Earth's magnetic field guide them. But today many of their routes are being cut by fences, roads and disappearing stopover sites. If you enjoyed this journey, don't forget to subscribe to the channel and like the video. See you in the next documentary."
+  }
+ ]
+}
