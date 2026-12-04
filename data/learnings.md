@@ -613,3 +613,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem (1,35) güçlü; amfibi/böcek/balık, süperlatif ve tuhaf yetenek zayıf. Reels'te 10:00 saati güçlü (1,70), süperlatif zayıf.
 - Bugün uygulanan: Gönderi 13→15: çemoa (memeli, sayı: 2 m zıplama) ve savaşçı kartal (kuş, sayı: 5-6 km görüş). Reels 8→9: Berberi koyunu (memeli, tuhaf yetenek: sudan içmeden yaşama; iNaturalist CC0). Elenenler: dev armadillo (iNaturalist fotoğrafları yuva/bulanık), Chaco pekarisi zaten vardı (Pecari tajacu atlandı), sungazer (iyi foto yok).
 - Sonra kontrol et: Berberi koyunu Reels'i (tuhaf yetenek) içerik ≥1,0 mı; kartal (kuş+sayı) ≥1,0 mı. Not: iNaturalist'te topluluk fotoğrafları çoğunlukla uzak çekim; Reels için hayvanı yakın gösteren fotoğraf az çıkıyor.
+
+## 2026-12-04 (gece çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem (1,35) ve Cumartesi güçlü; amfibi/böcek/balık ve tuhaf yetenek zayıf. Reels'te 10:00 saati güçlü (1,70), süperlatif zayıf, sayı kancası 1,12.
+- Bugün uygulanan: Gönderi 13→15: kral yılan (sürüngen, tehlike: yılan yiyen yılan; iNat CC0) ve lechwe (memeli, tuhaf yetenek: diz boyu suda koşma; keşif). Reels 8→9: kırmızı bacaklı douc (memeli, sayı: 6 m atlama; iNat CC BY/BY-SA). Elenenler: vaquita (fotoğraflar yalnızca yüzgeç), Commons kral yılan fotoğrafları (formolde/kafeste), misk geyiği (iNat yalnızca dışkı), büyük fare geyiği zaten paylaşılmış.
+- Sonra kontrol et: kral yılan (sürüngen+tehlike) ve douc Reels'i (memeli+sayı) içerik ≥1,0 mı. Not: Commons indirmeleri yine yavaş; iNaturalist daha güvenilir.

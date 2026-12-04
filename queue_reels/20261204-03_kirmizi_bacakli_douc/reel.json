@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kırmızı bacaklı douc",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Enchanted_Valley.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.52,
+  "cy": 0.34,
+  "title": [
+   [
+    [
+     "6 METRE",
+     "R"
+    ]
+   ],
+   [
+    [
+     "ATLAYAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "RENKLİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "MAYMUN",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Altı Metre Atlayan Renkli Maymun: Kırmızı Bacaklı Douc",
+ "en": {
+  "title": "The Red-Shanked Douc: A Monkey That Leaps 6 Meters",
+  "description": "The red-shanked douc of Vietnam and Laos can leap up to 6 meters between trees, feeds mostly on young leaves and buds, and is one of the few Old World monkeys known to share food."
+ },
+ "caption": "Vietnam ve Laos ormanlarının kırmızı bacaklı douc maymunu ağaçlar arasında altı metre atlayabiliyor ve yiyeceğini diğerleriyle paylaşıyor. 🐒🌿\n\n#terrawildnature #kırmızıbacaklıdouc\n\n📷 Chris Oldnall (CC BY-SA), rjtizard (CC BY), Audrey Kauppila (CC BY), James Hunt (CC BY), nik gaffney (CC BY-SA), Christoph Moning (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/365027497/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/365027524/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/365027509/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/653505103/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/550134590/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/529282402/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/705685320/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/550134578/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/64391917/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu renkli maymun ağaçlar arasında altı metre atlayabiliyor.",
+   "image": "p1.jpg",
+   "cx": 0.52,
+   "cy": 0.34,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı kırmızı bacaklı douc ve Vietnam ile Laos ormanlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.39,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Alt bacakları parlak kırmızı, boynundaki yaka ise turuncu ve siyahtır.",
+   "image": "p3.jpg",
+   "cx": 0.38,
+   "cy": 0.25,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Zamanını ağaç tepelerinde geçirir ve geceyi bile orada uyuyarak geçirir.",
+   "image": "p4.jpg",
+   "cx": 0.67,
+   "cy": 0.31,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yaprak ve tomurcuklarla beslenir, dört bölmeli midesi bu lifleri sindirir.",
+   "image": "p5.jpg",
+   "cx": 0.31,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Gruplar ortalama on sekiz bireyden oluşur.",
+   "image": "p6.jpg",
+   "cx": 0.67,
+   "cy": 0.29,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yiyeceğini paylaşır; bu, Eski Dünya maymunlarında nadir görülür.",
+   "image": "p7.jpg",
+   "cx": 0.6,
+   "cy": 0.46,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Ama ciddi tehlike altında; avlanma ve orman kaybı sayısını azaltıyor.",
+   "image": "p8.jpg",
+   "cx": 0.46,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.47,
+   "cy": 0.37,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/365027497/original.jpeg",
+   "author": "Chris Oldnall",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/365027524/original.jpeg",
+   "author": "Chris Oldnall",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/365027509/original.jpeg",
+   "author": "Chris Oldnall",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/653505103/original.jpg",
+   "author": "rjtizard",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/550134590/original.jpg",
+   "author": "Audrey Kauppila",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/529282402/original.jpg",
+   "author": "James Hunt",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/705685320/original.jpg",
+   "author": "nik gaffney",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/550134578/original.jpg",
+   "author": "Audrey Kauppila",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/64391917/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
