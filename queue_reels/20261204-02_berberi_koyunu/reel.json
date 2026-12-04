@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Berberi koyunu",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Shamanistic.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.3,
+  "cy": 0.35,
+  "title": [
+   [
+    [
+     "SU İÇMEDEN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "ÇÖLDE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YAŞAYAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KOYUN",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Çölde Su İçmeden Yaşayan Koyun: Berberi Koyunu",
+ "en": {
+  "title": "The Barbary Sheep: A Desert Dweller That Needs No Water",
+  "description": "The Barbary sheep of North Africa gets all the water it needs from the plants it eats, can jump over 2 meters from a standstill, and grows horns longer than 76 cm."
+ },
+ "caption": "Kuzey Afrika'nın Berberi koyunu çölde ihtiyaç duyduğu suyun tamamını yediği bitkilerden alabiliyor ve olduğu yerden iki metreden fazla zıplayabiliyor. 🐏🏜️\n\n#terrawildnature #berberikoyunu\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/632794620/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/715837827/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/715838004/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/358400304/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/185811983/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/554905453/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/120679718/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/257656274/original.jpeg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/197676958/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu hayvan çölde su içmeden, yediği bitkilerden suyunu çıkararak yaşayabiliyor.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı Berberi koyunu ve Kuzey Afrika'nın kayalık dağlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Olduğu yerden iki metreden fazla zıplayabiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boynuzları yetmiş altı santimetreyi aşabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.4,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Ağırlığı otuz ile yüz kırk beş kilo arasında değişiyor.",
+   "image": "p5.jpg",
+   "cx": 0.6,
+   "cy": 0.3,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Tehlikeyi görünce genellikle yokuş yukarı kaçıyor.",
+   "image": "p6.jpg",
+   "cx": 0.6,
+   "cy": 0.6,
+   "motion": "pan_left"
+  },
+  {
+   "text": "İspanya ve Güneybatı Amerika'ya sonradan getirildi.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Ana yurdunda ise avlanma ve yaşam alanı kaybı yüzünden azalıyor.",
+   "image": "p8.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.75,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/632794620/original.jpg",
+   "author": "Chris (CP) and Pamela (PP) Pipes",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/715837827/original.jpg",
+   "author": "Norm Herr",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/715838004/original.jpg",
+   "author": "Norm Herr",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/358400304/original.jpeg",
+   "author": "Evelyn Lazzaretti",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/185811983/original.jpeg",
+   "author": "Felix Puff",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/554905453/original.jpg",
+   "author": "Anna Stalcup",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/120679718/original.jpg",
+   "author": "jeanhm",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/257656274/original.jpeg",
+   "author": "Jim Kingdon",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/197676958/original.jpg",
+   "author": "Lucian Davis",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
