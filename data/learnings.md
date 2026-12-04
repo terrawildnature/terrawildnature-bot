@@ -598,3 +598,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: gönderide memeli 1,15 ve gizem/benzetme güçlü; balık/böcek/amfibi ve tuhaf yetenek zayıf. Reels'te 10:00 saati güçlü (1,71), süperlatif zayıf.
 - Bugün uygulanan: Gönderi 13→15: büyük nandu (kuş, sayı: yuvada 80 yumurta) ve grönland foku (memeli, sayı: 15 saniyelik doğum). Reels 8→9: kutup tilkisi (memeli, sayı: 150 cm kar altındaki fok yuvasını koklama; Peaceful_Desolation). Commons çok yavaştı, 8/9 fotoğraf iNaturalist (CC0).
 - Sonra kontrol et: nandu (kuş+sayı) ve grönland foku (memeli+sayı) içerik ≥1,0 mı.
+
+## 2026-12-04 (sabah çalıştırması)
+- Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı.
+- Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur; failed klasörleri varsa önce onlara bak.
