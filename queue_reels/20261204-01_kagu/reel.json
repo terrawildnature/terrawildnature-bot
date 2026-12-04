@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kagu",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Myst_on_the_Moor.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.62,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "BURNUNDA",
+     "R"
+    ]
+   ],
+   [
+    [
+     "BAŞKA KUŞTA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "OLMAYAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YAPI VAR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Burnunda Başka Kuşta Olmayan Yapı Var: Kagu",
+ "en": {
+  "title": "The Kagu: A Bird With a Nose Feature No Other Has",
+  "description": "The kagu of New Caledonia has nasal corns found in no other bird, wings but no flight muscles, and pairs that sing duets for about 15 minutes every morning. Only about 250 to 1,000 remain in the wild."
+ },
+ "caption": "Yeni Kaledonya'nın kagu kuşunun burnundaki yapı dünyada başka hiçbir kuşta bulunmuyor ve kanatları olduğu hâlde uçamıyor. 🐦🌿\n\n#terrawildnature #kagu\n\n📷 JJ Harrison (CC BY-SA 3.0) / Wikimedia Commons, Rosario Douglas (CC BY), Sue Carnahan (CC BY), Lennart Hudel (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Kagu 0A2A2595.jpg",
+  "p2.jpg": "File:Kagu 0A2A3921.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/348560469/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/270562474/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/33484568/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/580091661/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/586256098/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/348560552/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/348208701/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuşun burnundaki yapı, dünyada başka hiçbir kuşta yok.",
+   "image": "p1.jpg",
+   "cx": 0.45,
+   "cy": 0.3,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı kagu ve yalnızca Yeni Kaledonya'da yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.6,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Kanatları var ama uçmak için gereken kasları yok.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Alyuvarları üç kat az ama her biri üç kat fazla hemoglobin taşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.85,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yalnızca etle besleniyor; solucan, salyangoz ve kertenkele yiyor.",
+   "image": "p5.jpg",
+   "cx": 0.4,
+   "cy": 0.3,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Çiftler sabahları yaklaşık on beş dakika süren düetler yapıyor.",
+   "image": "p6.jpg",
+   "cx": 0.3,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Dişi her denemede tek bir yumurta bırakıyor, kuluçkaya ikisi birlikte yatıyor.",
+   "image": "p7.jpg",
+   "cx": 0.33,
+   "cy": 0.22,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bugün doğada yalnızca iki yüz elli ila bin kadar kaldı.",
+   "image": "p8.jpg",
+   "cx": 0.63,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Kagu 0A2A2595.jpg",
+   "author": "JJ Harrison",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Kagu 0A2A3921.jpg",
+   "author": "JJ Harrison",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348560469/original.jpg",
+   "author": "Rosario Douglas",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/270562474/original.jpeg",
+   "author": "Sue Carnahan",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/33484568/original.jpeg",
+   "author": "Lennart Hudel",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/580091661/original.jpg",
+   "author": "Ben Keen",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/586256098/original.jpg",
+   "author": "Ben Keen",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348560552/original.jpg",
+   "author": "Rosario Douglas",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348208701/original.jpeg",
+   "author": "Rosario Douglas",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
