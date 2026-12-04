@@ -608,3 +608,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem (1,35) güçlü, süperlatif/tuhaf yetenek zayıf; Reels'te 10:00 saati güçlü, süperlatif zayıf.
 - Bugün uygulanan: Gönderi 14→15: benekli kuyruklu kuvol (memeli, tehlike: ornitorenk/vombat avlıyor). Reels 8→9: kagu (kuş, gizem: başka kuşta olmayan burun yapısı; Myst_on_the_Moor). Elenenler: kinkajou, lir kuşu (zaten paylaşılmış), iNaturalist kuvol fotoğrafları (ölü hayvan).
 - Sonra kontrol et: kagu Reels'i (kuş+gizem) içerik ≥1,0 mı; kuvol gönderisi (memeli+tehlike) ≥1,0 mı.
+
+## 2026-12-04 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem (1,35) güçlü; amfibi/böcek/balık, süperlatif ve tuhaf yetenek zayıf. Reels'te 10:00 saati güçlü (1,70), süperlatif zayıf.
+- Bugün uygulanan: Gönderi 13→15: çemoa (memeli, sayı: 2 m zıplama) ve savaşçı kartal (kuş, sayı: 5-6 km görüş). Reels 8→9: Berberi koyunu (memeli, tuhaf yetenek: sudan içmeden yaşama; iNaturalist CC0). Elenenler: dev armadillo (iNaturalist fotoğrafları yuva/bulanık), Chaco pekarisi zaten vardı (Pecari tajacu atlandı), sungazer (iyi foto yok).
+- Sonra kontrol et: Berberi koyunu Reels'i (tuhaf yetenek) içerik ≥1,0 mı; kartal (kuş+sayı) ≥1,0 mı. Not: iNaturalist'te topluluk fotoğrafları çoğunlukla uzak çekim; Reels için hayvanı yakın gösteren fotoğraf az çıkıyor.

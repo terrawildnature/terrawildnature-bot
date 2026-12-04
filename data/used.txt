@@ -522,3 +522,5 @@ kutup tilkisi (Reels) | Vulpes lagopus
 kagu (Reels) | Rhynochetos jubatus
 benekli kuyruklu kuvol | Dasyurus maculatus
 Berberi koyunu (Reels) | Ammotragus lervia
+çemoa | Rupicapra rupicapra
+savaşçı kartal | Polemaetus bellicosus

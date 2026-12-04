@@ -1,0 +1,108 @@
+{
+  "name": "savaşçı kartal",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU KARTAL",
+        "W"
+      ]
+    ],
+    [
+      [
+        "5-6 KM UZAKTAKİ",
+        "R"
+      ]
+    ],
+    [
+      [
+        "AVI GÖRÜYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "SAVAŞÇI KARTAL",
+  "card_top": [
+    "Görüşü insandan 3-3,6 kat",
+    "keskin; 5-6 km'den av görür."
+  ],
+  "card_bottom": [
+    "Çakal, varan ve zehirli",
+    "yılan gibi tehlikeli avlara",
+    "bile saldırabiliyor."
+  ],
+  "right": [
+    "Sahra altı Afrika'nın açık",
+    "savanlarında yaşar. Kanat",
+    "açıklığı 240 cm'ye ulaşır.",
+    "Nesli tehlike altında.",
+    "Çiftçilerce sık avlanıyor."
+  ],
+  "loc": "Sahra Altı Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.3,
+      "zoom": 1.4
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.3,
+      "zoom": 1.5
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.62,
+      "cy": 0.45,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Martial Eagle (Polemaetus bellicosus) (16104231953).jpg",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:Polemaetus bellicosus, Tarangire.jpg",
+      "author": "Raf24",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Serengeti National Park 04 - Polemaetus bellicosus - martial eagle.jpg",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Afrika savanlarının savaşçı kartalı insandan en az üç kat keskin gözleriyle 5-6 kilometre uzaktaki avını fark edebiliyor. 🦅🌍\n\n#terrawildnature #ilginçbilgiler #savaşçıkartal\n\n📷 Bernard DUPONT (CC BY-SA 2.0), Raf24 (CC BY-SA 4.0), Thomas Fuhrmann (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Kuş 5 Km Uzaktaki Avını Görüyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "ÜÇ KAT KESKİN GÖZ",
+        "text": "Görme keskinliği insanınkinden üç ila üç buçuk kat daha fazla."
+      },
+      {
+        "title": "5-6 KM MENZİL",
+        "text": "Avını beş altı kilometre uzaktan fark edebiliyor."
+      },
+      {
+        "title": "TEHLİKELİ AVLAR",
+        "text": "Çakal, varan ve zehirli yılan gibi tehlikeli hayvanlara saldırıyor."
+      }
+    ],
+    "en": {
+      "title": "This Bird Spots Prey 5 km Away. Can You Name It?",
+      "description": "This African raptor has eyesight 3 to 3.6 times sharper than a human's, can spot prey 5 to 6 km away, and even attacks jackals and venomous snakes. Can you guess the bird? It's the martial eagle!"
+    }
+  }
+}
