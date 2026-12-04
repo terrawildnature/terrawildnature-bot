@@ -603,3 +603,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı.
 - Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur; failed klasörleri varsa önce onlara bak.
+
+## 2026-12-04 (öğle çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem (1,35) güçlü, süperlatif/tuhaf yetenek zayıf; Reels'te 10:00 saati güçlü, süperlatif zayıf.
+- Bugün uygulanan: Gönderi 14→15: benekli kuyruklu kuvol (memeli, tehlike: ornitorenk/vombat avlıyor). Reels 8→9: kagu (kuş, gizem: başka kuşta olmayan burun yapısı; Myst_on_the_Moor). Elenenler: kinkajou, lir kuşu (zaten paylaşılmış), iNaturalist kuvol fotoğrafları (ölü hayvan).
+- Sonra kontrol et: kagu Reels'i (kuş+gizem) içerik ≥1,0 mı; kuvol gönderisi (memeli+tehlike) ≥1,0 mı.

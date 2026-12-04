@@ -1,0 +1,108 @@
+{
+  "name": "benekli kuyruklu kuvol",
+  "group": "memeli",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU KÜÇÜK AVCI",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ORNİTORENK VE",
+        "R"
+      ]
+    ],
+    [
+      [
+        "VOMBAT AVLIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BENEKLİ KUYRUKLU KUVOL",
+  "card_top": [
+    "Isırık gücü vücut oranında",
+    "memeli etoburların ikincisi."
+  ],
+  "card_bottom": [
+    "Boğazının üstünden ısırarak",
+    "öldürür. Tavşandan vombata",
+    "kadar pek çok av yakalar."
+  ],
+  "right": [
+    "Doğu Avustralya ormanlarında",
+    "yaşar; gündüz kovuk, kaya",
+    "yarığı ve ağaç oyuğunda",
+    "dinlenir. Günde 3-5 km yol",
+    "yürür, ağaca da tırmanır."
+  ],
+  "loc": "Doğu Avustralya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.3,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.6,
+      "cy": 0.4,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.45,
+      "cy": 0.45,
+      "zoom": 1.8
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Tiger Quoll 6178.jpg",
+      "author": "JJ Harrison",
+      "license": "CC BY-SA 3.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:Dasyurus maculatus -Healesville Sanctuary, Australia-8a.jpg",
+      "author": "arndbergmann",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Dasyurus maculatus -Billabong Koala and Wildlife Park, New South Wales, Australia-8a.jpg",
+      "author": "Wade Johanson",
+      "license": "CC BY 2.0",
+      "public_domain": false
+    }
+  ],
+  "quiz": {
+    "yt_title": "Bu Benekli Avcı Ornitorenk Bile Avlıyor. Adı Ne?",
+    "facts": [
+      {
+        "title": "GÜÇLÜ ISIRIK",
+        "text": "Vücut büyüklüğüne oranla ısırığı, yaşayan memeli etoburların ikinci en güçlüsü."
+      },
+      {
+        "title": "BOYNA ISIRIK",
+        "text": "Avını boynunun üstünden ya da kafatasının dibinden ısırarak öldürüyor."
+      },
+      {
+        "title": "GÜNDE 5 KM",
+        "text": "Yiyecek ararken bir günde üç ila beş kilometre yürüyebiliyor."
+      }
+    ],
+    "en": {
+      "title": "This Spotted Hunter Even Preys on Platypus. Name It?",
+      "description": "The spotted-tailed quoll has the second most powerful bite relative to body size of any living mammalian carnivore, kills prey with a bite to the neck or skull base, and can travel 3 to 5 km a day in search of food."
+    }
+  },
+  "caption": "Doğu Avustralya ormanlarının benekli kuyruklu kuvolu vücut büyüklüğüne oranla yaşayan memeli etoburlar arasında ikinci en güçlü ısırığa sahip ve ornitorenk bile avlayabiliyor. 🐾🌿\n\n#terrawildnature #ilginçbilgiler #beneklikuyruklukuvol\n\n📷 JJ Harrison (CC BY-SA 3.0), arndbergmann (CC BY-SA 2.0), Wade Johanson (CC BY 2.0) / Wikimedia Commons"
+}
