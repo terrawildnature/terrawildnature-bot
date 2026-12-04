@@ -1,0 +1,108 @@
+{
+  "name": "kral yılan",
+  "group": "sürüngen",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU YILAN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ZEHİRLİ YILANLARI",
+        "R"
+      ]
+    ],
+    [
+      [
+        "AV OLARAK YİYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "KRAL YILAN",
+  "card_top": [
+    "Başka yılanları avlar;",
+    "zehirli olanları da yer."
+  ],
+  "card_bottom": [
+    "Bakır başlı yılan, mercan",
+    "yılanı ve çıngıraklı yılan",
+    "da avları arasında."
+  ],
+  "right": [
+    "Kuzey Amerika'da yaşar.",
+    "Parlak siyah gövdesinde 23-52",
+    "beyaz halka bulunur.",
+    "En uzun kayıtlı örnek 208 cm.",
+    "Kemirgenleri sıkarak öldürür."
+  ],
+  "loc": "ABD",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.45,
+      "cy": 0.45,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.3,
+      "cy": 0.45,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.78,
+      "cy": 0.3,
+      "zoom": 1.8
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/438796616/original.jpeg",
+      "author": "John Cowles",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/396126968/original.jpg",
+      "author": "Irene",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/288764689/original.jpeg",
+      "author": "Theo Summer",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Kuzey Amerika'nın kral yılanı çıngıraklı yılan ve bakır başlı yılan gibi zehirli yılanları bile avlayıp yiyor ve en uzun kayıtlı örneği 208 santimetreye ulaşıyor. 🐍🌵\n\n#terrawildnature #ilginçbilgiler #kralyılan",
+  "quiz": {
+    "yt_title": "Bu Yılan Çıngıraklı Yılanları Yiyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "YILAN YİYEN YILAN",
+        "text": "Avları arasında başka yılanlar da var."
+      },
+      {
+        "title": "ZEHİRLİ AVLAR",
+        "text": "Bakır başlı yılan, mercan yılanı ve çıngıraklı yılan yiyor."
+      },
+      {
+        "title": "SIKARAK ÖLDÜRÜR",
+        "text": "Kemirgen gibi küçük memelileri sıkıştırarak öldürüyor."
+      }
+    ],
+    "en": {
+      "title": "This Snake Eats Rattlesnakes. Can You Name It?",
+      "description": "This North American snake hunts other snakes, including copperheads, coral snakes and rattlesnakes, squeezes small mammals to death, and the longest recorded one reached 208 cm. Can you guess it? It's the kingsnake!"
+    }
+  }
+}

@@ -524,3 +524,5 @@ benekli kuyruklu kuvol | Dasyurus maculatus
 Berberi koyunu (Reels) | Ammotragus lervia
 çemoa | Rupicapra rupicapra
 savaşçı kartal | Polemaetus bellicosus
+kral yılan | Lampropeltis getula
+lechwe | Kobus leche

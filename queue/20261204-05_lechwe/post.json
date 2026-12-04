@@ -1,0 +1,108 @@
+{
+  "name": "lechwe",
+  "group": "memeli",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [
+      [
+        "BU ANTİLOP",
+        "W"
+      ]
+    ],
+    [
+      [
+        "DİZ BOYU SUDA",
+        "R"
+      ]
+    ],
+    [
+      [
+        "KOŞARAK KAÇIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "LECHWE",
+  "card_top": [
+    "Bacakları su iticidir; diz",
+    "boyu suda hızla koşabilir."
+  ],
+  "card_bottom": [
+    "Yırtıcılardan kaçmak için",
+    "sığ suya girer ve orada",
+    "daha güvende kalır."
+  ],
+  "right": [
+    "Okavango ve Kafue gibi sulak",
+    "alanlarda yaşar, su bitkileri",
+    "ve çayırlarla beslenir.",
+    "Omuz yüksekliği 90-100 cm,",
+    "sürüleri binlerce olabilir."
+  ],
+  "loc": "Güney-Orta Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "zoom": 1.15
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.75,
+      "cy": 0.5,
+      "zoom": 1.2
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Red lechwe (Kobus leche leche) male.jpg",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:Red Lechwe (Kobus leche) (45580604142).jpg",
+      "author": "Gregory \"Slobirdr\" Smith",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Red Lechwe.jpg",
+      "author": "Daftation",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Orta ve Güney Afrika'nın sulak alanlarında yaşayan lechwe antilobu bacaklarındaki su itici madde sayesinde diz boyu suda hızla koşabiliyor ve yırtıcılardan korunmak için sığ suyu kullanıyor. 🦌💦\n\n#terrawildnature #ilginçbilgiler #lechwe\n\n📷 Charles J. Sharp (CC BY-SA 4.0), Gregory \"Slobirdr\" Smith (CC BY-SA 2.0), Daftation (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Antilop Diz Boyu Suda Koşuyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "SU İTİCİ BACAKLAR",
+        "text": "Bacakları su itici bir maddeyle kaplı."
+      },
+      {
+        "title": "SUDA HIZLI KOŞU",
+        "text": "Diz boyu suda bile hızla koşabiliyor."
+      },
+      {
+        "title": "SU BİR KALKAN",
+        "text": "Yırtıcılardan korunmak için sığ suyu kullanıyor."
+      }
+    ],
+    "en": {
+      "title": "This Antelope Runs Fast in Knee-Deep Water. Name It?",
+      "description": "This marsh antelope has water-repellent legs that let it run fast in knee-deep water, which it uses as protection from predators. Can you guess it? It's the lechwe!"
+    }
+  }
+}
