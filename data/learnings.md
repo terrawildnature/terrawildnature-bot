@@ -618,3 +618,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem (1,35) ve Cumartesi güçlü; amfibi/böcek/balık ve tuhaf yetenek zayıf. Reels'te 10:00 saati güçlü (1,70), süperlatif zayıf, sayı kancası 1,12.
 - Bugün uygulanan: Gönderi 13→15: kral yılan (sürüngen, tehlike: yılan yiyen yılan; iNat CC0) ve lechwe (memeli, tuhaf yetenek: diz boyu suda koşma; keşif). Reels 8→9: kırmızı bacaklı douc (memeli, sayı: 6 m atlama; iNat CC BY/BY-SA). Elenenler: vaquita (fotoğraflar yalnızca yüzgeç), Commons kral yılan fotoğrafları (formolde/kafeste), misk geyiği (iNat yalnızca dışkı), büyük fare geyiği zaten paylaşılmış.
 - Sonra kontrol et: kral yılan (sürüngen+tehlike) ve douc Reels'i (memeli+sayı) içerik ≥1,0 mı. Not: Commons indirmeleri yine yavaş; iNaturalist daha güvenilir.
+
+## 2026-12-05 (gece çalıştırması)
+- Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı.
+- Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur. Kuyruktaki zz_ klasörleri (pakarana, quokka) sayıma dahil ama sırası sona alınmış; sahibi gerekirse temizlesin.
