@@ -623,3 +623,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı.
 - Sonra kontrol et: Kuyruk azalırsa önce Reels (<4 ise), sonra gönderi doldur. Kuyruktaki zz_ klasörleri (pakarana, quokka) sayıma dahil ama sırası sona alınmış; sahibi gerekirse temizlesin.
+
+## 2026-12-05 (sabah çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; asıl sorun Instagram erişim anahtarı geçersiz (hata 190), tüm paylaşımlar başarısız; kuyruklar boş, 15 gönderi ve 7 Reels failed klasörlerinde.
+- Bugün uygulanan: Üretim yapılmadı (anahtar düzelmeden paylaşılamaz); sahibine bildirim gönderildi.
+- Sonra kontrol et: Anahtar yenilendiyse failed klasörlerini zz_ olmadan queue/ ve queue_reels/ içine geri taşı, kuyrukları doldur.
