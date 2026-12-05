@@ -628,3 +628,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; asıl sorun Instagram erişim anahtarı geçersiz (hata 190), tüm paylaşımlar başarısız; kuyruklar boş, 15 gönderi ve 7 Reels failed klasörlerinde.
 - Bugün uygulanan: Üretim yapılmadı (anahtar düzelmeden paylaşılamaz); sahibine bildirim gönderildi.
 - Sonra kontrol et: Anahtar yenilendiyse failed klasörlerini zz_ olmadan queue/ ve queue_reels/ içine geri taşı, kuyrukları doldur.
+
+## 2026-12-05 (öğle çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; Instagram anahtarı hâlâ geçersiz (Instagram'a bağlanan tüm iş akışları 12:33 UTC'ye kadar başarısız); kuyruklar boş, 15 gönderi ve 9 Reels failed klasörlerinde.
+- Bugün uygulanan: Üretim yapılmadı (paylaşılamayacak içerik biriktirmek anlamsız).
+- Sonra kontrol et: Anahtar yenilenince failed klasörlerini zz_ olmadan queue/ ve queue_reels/ içine taşı, sonra kuyrukları doldur.
