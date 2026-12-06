@@ -1,0 +1,108 @@
+{
+  "name": "siyah iguana",
+  "group": "sürüngen",
+  "hook_style": "süperlatif",
+  "title": [
+    [
+      [
+        "GUINNESS REKORU:",
+        "W"
+      ]
+    ],
+    [
+      [
+        "DÜNYANIN EN HIZLI",
+        "R"
+      ]
+    ],
+    [
+      [
+        "KERTENKELESİ",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "SİYAH İGUANA",
+  "card_top": [
+    "Meksika ve Orta Amerika'da",
+    "yaşayan iri bir iguana."
+  ],
+  "card_bottom": [
+    "Saatte 34,6 km hıza çıkıp",
+    "Guinness'e göre dünyanın en",
+    "hızlı kertenkelesi sayılır."
+  ],
+  "right": [
+    "Erkekleri 1,3 metreye kadar",
+    "uzar; iyi bir tırmanıcıdır.",
+    "Çoğunlukla bitki yer, ama",
+    "fırsat bulursa kemirgen ve",
+    "kuş gibi hayvanları da yer."
+  ],
+  "loc": "Meksika, Orta Amerika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.4,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.4,
+      "cy": 0.45,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.75,
+      "cy": 0.35,
+      "zoom": 1.8
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Ctenosaura similis 174901434.jpg",
+      "author": "Dario",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "File:Serpentarium Blankenberge Ctenosaura similis 30042015.jpg",
+      "author": "Vassil",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "File:Black Spiny-tailed Iguana-27527.jpg",
+      "author": "Ken Thomas",
+      "license": "Public domain",
+      "public_domain": true
+    }
+  ],
+  "caption": "Meksika ve Orta Amerika'nın siyah iguanası, saatte 34,6 km'lik sürat rekoruyla Guinness'te dünyanın en hızlı kertenkelesi olarak geçiyor. 🦎⚡\n\n#terrawildnature #ilginçbilgiler #siyahiguana",
+  "quiz": {
+    "yt_title": "Bu Kertenkele Saatte 34,6 km Koşuyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "EN HIZLI KERTENKELE",
+        "text": "Guinness rekorlarına göre dünyanın en hızlı kertenkelesi sayılıyor."
+      },
+      {
+        "title": "AĞAÇLARIN TAVUĞU",
+        "text": "Orta Amerika'da yerel olarak \"ağaçların tavuğu\" diye anılıyor."
+      },
+      {
+        "title": "ZEHİRLİ AĞAÇTA YAŞAR",
+        "text": "Çoğu hayvan için zehirli olan manşinil ağacının meyvesini yiyor."
+      }
+    ],
+    "en": {
+      "title": "The World's Fastest Lizard? Can You Name It?",
+      "description": "This lizard is listed by Guinness as the world's fastest, sprinting up to 34.6 km/h, is nicknamed the chicken of the trees, and even eats fruit from the poisonous manchineel tree. Can you guess it? It's the black spiny-tailed iguana!"
+    }
+  }
+}

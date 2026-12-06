@@ -1,0 +1,108 @@
+{
+  "name": "yengeç kuşu",
+  "group": "kuş",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "BU KUŞ YUMURTASINI",
+        "W"
+      ]
+    ],
+    [
+      [
+        "58 SAATE KADAR",
+        "R"
+      ]
+    ],
+    [
+      [
+        "YALNIZ BIRAKIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "YENGEÇ KUŞU",
+  "card_top": [
+    "Kumlu kıyılarda kazdığı tünelin",
+    "içine yuva yapar."
+  ],
+  "card_bottom": [
+    "Yuva sıcaklığı güneşle ideal",
+    "kalır; ebeveynler yumurtayı",
+    "58 saate kadar bırakabilir."
+  ],
+  "right": [
+    "Hint Okyanusu kıyılarında ve",
+    "adalarında yaşar. Yengeç ve",
+    "diğer küçük hayvanlarla",
+    "beslenir. 1500 çifte varan",
+    "kolonilerde ürer."
+  ],
+  "loc": "Hint Okyanusu",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.1
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.61,
+      "cy": 0.35,
+      "zoom": 1.8
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Crab plover 7.jpg",
+      "author": "afsarnayakkan",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:Crab Plover AMSM7466.jpg",
+      "author": "Savithri Singh",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "File:Crab-plover, Pallana beach, Alleppey 18.jpg",
+      "author": "Drsssuresh1961",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Hint Okyanusu kıyılarında yaşayan yengeç kuşu, güneşten ısınan kumlu tünellere yuva yapıyor ve yumurtasını 58 saate kadar yalnız bırakabiliyor. 🦀🌊\n\n#terrawildnature #ilginçbilgiler #yengeçkuşu\n\n📷 afsarnayakkan (CC BY-SA), Drsssuresh1961 (CC BY-SA) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Yumurtasını 58 Saat Yalnız Bırakan Kuş. Adı Ne?",
+    "facts": [
+      {
+        "title": "TÜNELDE YUVA",
+        "text": "Kumlu kıyılarda kazdığı tünelin içine yuva yapıyor."
+      },
+      {
+        "title": "YERİN SICAKLIĞI",
+        "text": "Kuluçka için zemindeki sıcaklıktan yararlanan nadir bir su kuşu."
+      },
+      {
+        "title": "58 SAAT YALNIZ",
+        "text": "Ebeveynler yuvayı 58 saate kadar gözetimsiz bırakabiliyor."
+      }
+    ],
+    "en": {
+      "title": "This Bird Leaves Its Egg Alone 58 Hours. Name It?",
+      "description": "This shorebird nests in sandy burrows, uses the warmth of the ground to incubate its egg, and parents can leave the nest unattended for up to 58 hours. Can you guess it? It's the crab-plover!"
+    }
+  }
+}
