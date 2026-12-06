@@ -1,0 +1,108 @@
+{
+  "name": "büyük boynuzgaga",
+  "group": "kuş",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "BU KUŞUN GAGASINDAKİ",
+        "W"
+      ]
+    ],
+    [
+      [
+        "BOYNUZUN İŞLEVİ",
+        "R"
+      ]
+    ],
+    [
+      [
+        "HÂLÂ BİLİNMİYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BÜYÜK BOYNUZGAGA",
+  "card_top": [
+    "Gagasındaki içi boş kask",
+    "yapısının işlevi bilinmiyor."
+  ],
+  "card_bottom": [
+    "Erkekler havada birbirine",
+    "kask vurarak çarpışır. Kaskın",
+    "cinsel seçilimle oluştuğu düşünülür."
+  ],
+  "right": [
+    "Hindistan ve Güneydoğu Asya",
+    "ormanlarında yaşar.",
+    "Boyu 95-130 cm'dir.",
+    "Suyunu tamamen meyveden alır.",
+    "Kanat sesi uzaktan duyulur."
+  ],
+  "loc": "Güney Asya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.4,
+      "cy": 0.25,
+      "zoom": 1.6
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/716111678/original.jpg",
+      "author": "Luca Manelli",
+      "license": "CC BY-SA",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/253095325/original.jpg",
+      "author": "Lee Ismail",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/111789071/original.jpg",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Hindistan ve Güneydoğu Asya ormanlarının büyük boynuzgagasının gagasındaki içi boş kaskın ne işe yaradığı hâlâ bilinmiyor ve erkekler havada birbirine bu kaskla vuruyor. 🦜🌿\n\n#terrawildnature #ilginçbilgiler #büyükboynuzgaga\n\n📷 Luca Manelli (CC BY-SA), Lee Ismail (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Kuşun Gagasındaki Boynuz Bir Gizem. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "GİZEMLİ KASK",
+        "text": "Gagasının üstündeki içi boş yapının işlevi hâlâ bilinmiyor."
+      },
+      {
+        "title": "HAVADA KAFA KAFAYA",
+        "text": "Erkekler havada birbirine kask vurarak çarpışıyor."
+      },
+      {
+        "title": "SUYU MEYVEDEN ALIR",
+        "text": "İhtiyacı olan suyun tamamını yediği meyvelerden sağlıyor."
+      }
+    ],
+    "en": {
+      "title": "This Bird's Giant Casque Is a Mystery. Name It?",
+      "description": "The casque on this Asian bird's bill has no known function, males butt casques in mid-air, and it gets all its water from fruit. Can you guess it? It's the great hornbill!"
+    }
+  }
+}
