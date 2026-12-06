@@ -648,3 +648,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te gizem kancası güçlü (1,45; içerik 1,66), benzetme içeriği 1,31; gönderide gizem 1,21, amfibi/böcek/balık zayıf.
 - Bugün uygulanan: Gönderi 14→15: büyük boynuzgaga (kuş, gizem: kaskın işlevi bilinmiyor). Reels 8→9: zümrüt ağaç boası (sürüngen, benzetme: yeşil ağaç pitonuna benzer ama akraba değil). Elenen: ipek karıncayiyen (fotoğraflar yaprak arkasında gizli).
 - Sonra kontrol et: boynuzgaga (kuş+gizem) ve boa Reels'i (benzetme) içerik ≥1,0 mı.
+
+## 2026-12-06 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Reels'te gizem/benzetme içeriği güçlü (1,53 / 1,27); gönderide gizem skoru 1,21, tuhaf yetenek, amfibi, böcek, balık zayıf.
+- Bugün uygulanan: Gönderi 13→15: cennet yalıçapkını (kuş, sayı), benekli sırtlan (memeli, süperlatif). Reels 8→9: jaguarundi (memeli, benzetme: gelinciğe benzeyen kedi, Deep_Haze). Elenen: solenodon (tek canlı fotoğraf), su fare geyiği (zaten paylaşılmış).
+- Sonra kontrol et: jaguarundi Reels'i (benzetme) içerik ≥1,0 mı; sırtlan (süperlatif) gönderisi.
