@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Bantlı mangust",
+ "group": "memeli",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Tempting_Secrets.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p6.jpg",
+  "cx": 0.3,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "KOBRAYA",
+     "R"
+    ]
+   ],
+   [
+    [
+     "KARŞI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "EKİP OLUP",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÇALIŞIYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Kobralara Karşı Ekip Olan Hayvan: Bantlı Mangust",
+ "en": {
+  "title": "Banded Mongoose: The Team That Takes On Cobras",
+  "description": "Banded mongooses live in groups of about twenty, sleep in old termite mounds, work as a team against venomous snakes like cobras, and even clean ticks off warthogs."
+ },
+ "caption": "Zehirli kobralara karşı ekip halinde hareket eden bantlı mangustlar, Afrika savanlarında ortalama yirmi bireylik kalabalık gruplar halinde yaşıyor. 🐾🌍\n\n#terrawildnature #bantlımangust\n\n📷 Charles J. Sharp (CC BY-SA), Diego Delso (CC BY-SA), Giles Laurent (CC BY-SA), Thomas Fuhrmann (CC BY-SA) / Wikimedia Commons\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Banded mongoose (Mungos mungo).jpg",
+  "p2.jpg": "File:Mangosta rayada (Mungos mungo), parque nacional de Tarangire, Tanzania, 2024-05-25, DD 86.jpg",
+  "p3.jpg": "File:168 Banded mongoose in Etosha National Park Photo by Giles Laurent.jpg",
+  "p4.jpg": "File:172 Banded mongooses playing at sunset in Etosha National Park Photo by Giles Laurent.jpg",
+  "p5.jpg": "File:Serengeti National Park 08 - banded mongoose (Mungos mungo).jpg",
+  "p6.jpg": "File:167 Banded mongooses standing in Etosha National Park Photo by Giles Laurent.jpg",
+  "p7.jpg": "File:169 Banded mongoose at sunset in Etosha National Park Photo by Giles Laurent.jpg",
+  "p8.jpg": "File:170 Banded mongoose at sunset in Etosha National Park Photo by Giles Laurent.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu hayvan zehirli kobralara karşı tam bir ekip gibi çalışıyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı bantlı mangust ve Afrika savanlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Ortalama yirmi bireylik kalabalık gruplar halinde yaşar.",
+   "image": "p3.jpg",
+   "cx": 0.15,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Geceyi çoğunlukla terk edilmiş termit tepelerinde geçirir.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Besinlerinin çoğunu böcekler ve çok ayaklılar oluşturur.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Dişiler genellikle aynı günlerde doğum yapar.",
+   "image": "p6.jpg",
+   "cx": 0.35,
+   "cy": 0.3,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Her yavruya bir yetişkin eşlik edip yiyecek bulmasına yardım eder.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Kenya'da yaban domuzlarının kenelerini bile temizlerler.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Banded mongoose (Mungos mungo).jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Mangosta rayada (Mungos mungo), parque nacional de Tarangire, Tanzania, 2024-05-25, DD 86.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:168 Banded mongoose in Etosha National Park Photo by Giles Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:172 Banded mongooses playing at sunset in Etosha National Park Photo by Giles Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Serengeti National Park 08 - banded mongoose (Mungos mungo).jpg",
+   "author": "Thomas Fuhrmann",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:167 Banded mongooses standing in Etosha National Park Photo by Giles Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:169 Banded mongoose at sunset in Etosha National Park Photo by Giles Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:170 Banded mongoose at sunset in Etosha National Park Photo by Giles Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ]
+}

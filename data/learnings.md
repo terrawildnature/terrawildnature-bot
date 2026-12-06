@@ -653,3 +653,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te gizem/benzetme içeriği güçlü (1,53 / 1,27); gönderide gizem skoru 1,21, tuhaf yetenek, amfibi, böcek, balık zayıf.
 - Bugün uygulanan: Gönderi 13→15: cennet yalıçapkını (kuş, sayı), benekli sırtlan (memeli, süperlatif). Reels 8→9: jaguarundi (memeli, benzetme: gelinciğe benzeyen kedi, Deep_Haze). Elenen: solenodon (tek canlı fotoğraf), su fare geyiği (zaten paylaşılmış).
 - Sonra kontrol et: jaguarundi Reels'i (benzetme) içerik ≥1,0 mı; sırtlan (süperlatif) gönderisi.
+
+## 2026-12-06 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem hâlâ güçlü (1,21), amfibi/balık/böcek zayıf; Reels'te gizem ve benzetme içeriği güçlü, süperlatif zayıf.
+- Bugün uygulanan: Gönderi 13→15: yengeç kuşu (kuş, gizem), siyah iguana (sürüngen, süperlatif — keşif). Reels 8→9: bantlı mangust (memeli, tehlike: kobralara karşı ekip; müzik Tempting_Secrets).
+- Sonra kontrol et: Reels'te tehlike kancası (veri yetersiz) içerik ≥1,0 mı; yengeç kuşu gizem gönderisi.
