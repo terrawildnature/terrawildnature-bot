@@ -638,3 +638,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; Instagram'a bağlanan son iş akışları (istatistik, reklam bekçisi, seslendirme) hâlâ başarısız; anahtar düzelmemiş görünüyor. Kuyruklar boş, 15 gönderi ve 9 Reels failed klasörlerinde.
 - Bugün uygulanan: Üretim yapılmadı.
 - Sonra kontrol et: Anahtar yenilenince failed klasörlerini zz_ olmadan geri taşı, sonra kuyrukları doldur.
+
+## 2026-12-06 (sabah çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı (hedef dolu).
+- Sonra kontrol et: Paylaşımlar sürüyor mu (Instagram anahtarı düzeldi mi); kuyruk azalırsa önce Reels (<4), sonra gönderi doldur.
