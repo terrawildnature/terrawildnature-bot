@@ -1,0 +1,28 @@
+name: Bağlantı kontrolü
+
+# Hourly: are the Instagram and Meta ads tokens still valid? Opens one issue (e-mail) when not (tools/health.py).
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check tokens
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+          META_ADS_TOKEN: ${{ secrets.META_ADS_TOKEN }}
+        run: |
+          source tools/token.sh load || true
+          python3 tools/health.py
