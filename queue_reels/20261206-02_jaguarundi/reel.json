@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Jaguarundi",
+ "group": "memeli",
+ "hook_style": "benzetme",
+ "music": {
+  "file": "assets/music/Deep_Haze.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p3.jpg",
+  "cx": 0.46,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "GELİNCİĞE",
+     "R"
+    ]
+   ],
+   [
+    [
+     "BENZEYEN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUŞ GİBİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÖTEN KEDİ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Gelinciğe Benzeyen Vahşi Kedi: Jaguarundi",
+ "en": {
+  "title": "Jaguarundi: The Wild Cat That Looks Like a Weasel",
+  "description": "The jaguarundi is a wild cat with a long body, short legs and a small head, it can leap up to 2 metres to catch birds, and it makes 13 different calls including a bird-like chirp."
+ },
+ "caption": "Gelinciğe benzeyen jaguarundi uzun vücudu ve kısa bacaklarıyla Amerika kıtasının ormanlarından çöllerine kadar yaşayan, havada iki metreye sıçrayıp kuş yakalayabilen vahşi bir kedi. 🐆🌿\n\n#terrawildnature #jaguarundi\n\n📷 Pablo H Capovilla (CC BY), Thibaud Aronson (CC BY-SA), Tereso Hernández Morales (CC BY), Barry Stewart (CC BY), Miguel José Rangel Junior (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/98473168/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/567993768/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/323451560/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/98472993/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/19313475/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/725990039/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/525259074/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/729224085/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kedi bir gelincik gibi görünüyor ama gerçekte bir kedidir.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı jaguarundi ve yağmur ormanlarından çöllere kadar Amerika'da yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.3,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Vücudu uzun, bacakları kısa, kafası ise küçük ve dardır.",
+   "image": "p3.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Tüyü ya gri ya da kızıl renktedir, yavruları ise benekli doğar.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Çoğu kedinin aksine gündüz avlanmayı tercih eder.",
+   "image": "p5.jpg",
+   "cx": 0.6,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Havada iki metreye kadar sıçrayıp kuşları yakalayabilir.",
+   "image": "p6.jpg",
+   "cx": 0.25,
+   "cy": 0.7,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Tam on üç farklı ses çıkarır ve bunların arasında kuş cıvıltısına benzeyen bir ötüş de vardır.",
+   "image": "p7.jpg",
+   "cx": 0.7,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "pan_right"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98473168/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/567993768/original.jpg",
+   "author": "Pablo H Capovilla",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/323451560/original.jpg",
+   "author": "Thibaud Aronson",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98472993/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/19313475/original.jpeg",
+   "author": "Tereso Hernández Morales",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/725990039/original.jpg",
+   "author": "Barry Stewart",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/525259074/original.jpg",
+   "author": "Miguel José Rangel Junior",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/729224085/original.jpg",
+   "author": "Julia Ariadna",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
