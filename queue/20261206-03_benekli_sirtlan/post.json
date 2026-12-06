@@ -1,0 +1,108 @@
+{
+  "name": "benekli sırtlan",
+  "group": "memeli",
+  "hook_style": "süperlatif",
+  "title": [
+    [
+      [
+        "AFRİKA'NIN EN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "YAYGIN BÜYÜK",
+        "R"
+      ]
+    ],
+    [
+      [
+        "YIRTICISI",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BENEKLİ SIRTLAN",
+  "card_top": [
+    "Afrika'nın en yaygın büyük",
+    "etobur hayvanıdır."
+  ],
+  "card_bottom": [
+    "Deri ve kemiği bile sindirir.",
+    "Avını saatte 60 km hızla kovalar.",
+    "Dişiler erkeklerden büyüktür."
+  ],
+  "right": [
+    "Sahra altı Afrika'da yaşar.",
+    "Sosyal düzeni babunlara",
+    "benzer, klanlar dişi egemendir.",
+    "Tek başına, 2-5'li ya da büyük",
+    "gruplarla avlanabilir."
+  ],
+  "loc": "Sahra Altı Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.4
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.82,
+      "cy": 0.35,
+      "zoom": 1.9
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Hiena manchada (Crocuta crocuta), parque nacional Kruger, Sudáfrica, 2018-07-26, DD 21.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:Hiena manchada (Crocuta crocuta), parque nacional de Tarangire, Tanzania, 2024-05-25, DD 25.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Hiena manchada (Crocuta crocuta), reserva natural Masái Mara, Kenia, 2024-05-19, DD 54.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Afrika'nın en yaygın büyük yırtıcısı benekli sırtlanın klanlarında dişiler erkeklerden büyük ve baskın, sosyal düzeni ise babunlara benziyor. 🐾🌍\n\n#terrawildnature #ilginçbilgiler #beneklisırtlan\n\n📷 Diego Delso (CC BY-SA) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Yırtıcı Afrika'nın En Yaygın Büyük Etoburu. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "EN YAYGIN YIRTICI",
+        "text": "Afrika'nın en yaygın büyük etoburu olarak biliniyor."
+      },
+      {
+        "title": "KEMİĞİ SİNDİRİR",
+        "text": "Deri, kemik ve diğer hayvansal atıkları yiyip sindirebiliyor."
+      },
+      {
+        "title": "DİŞİLER YÖNETİR",
+        "text": "Klanlarda dişiler erkeklerden büyük ve baskın."
+      }
+    ],
+    "en": {
+      "title": "Africa's Most Common Large Carnivore. Name It?",
+      "description": "This predator is the most common large carnivore in Africa, can digest skin and bone, and lives in clans where females are larger and dominant. Can you guess it? It's the spotted hyena!"
+    }
+  }
+}

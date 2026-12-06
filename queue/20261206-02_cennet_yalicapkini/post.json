@@ -1,0 +1,108 @@
+{
+  "name": "cennet yalıçapkını",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU KUŞ YUVASINI",
+        "W"
+      ]
+    ],
+    [
+      [
+        "TERMİT YUVASINA",
+        "R"
+      ]
+    ],
+    [
+      [
+        "15 CM OYUYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "CENNET YALIÇAPKINI",
+  "card_top": [
+    "Yuvasını ağaçtaki canlı bir",
+    "termit yuvasının içine açar."
+  ],
+  "card_bottom": [
+    "Toprak duvara 15 cm'ye kadar",
+    "tünel, sonuna 13 cm'lik oda açar.",
+    "İki ebeveyn birlikte bakar."
+  ],
+  "right": [
+    "Yeni Gine'nin yağmur",
+    "ormanlarında yaşar.",
+    "Ortadaki kuyruk tüyleri",
+    "çok uzun, ucu kaşık gibidir.",
+    "Yer solucanı ve salyangoz yer."
+  ],
+  "loc": "Yeni Gine",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.36,
+      "zoom": 1.5
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.55,
+      "cy": 0.45,
+      "zoom": 1.25
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.62,
+      "cy": 0.4,
+      "zoom": 1.7
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/440527634/original.jpeg",
+      "author": "James Eaton",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/477472730/original.jpeg",
+      "author": "Justin Philbois",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/338547469/original.jpg",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Yeni Gine ormanlarının cennet yalıçapkını yuvasını ağaçtaki canlı bir termit yuvasının duvarına 15 cm'ye kadar tünel oyarak yapıyor ve iki ebeveyn birlikte yavrulara bakıyor. 🐦🌿\n\n#terrawildnature #ilginçbilgiler #cennetyalıçapkını",
+  "quiz": {
+    "yt_title": "Bu Kuş Yuvasını Termit Yuvasına Oyuyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "TERMİT YUVASI EVİ",
+        "text": "Yuvasını ağaçtaki canlı bir termit yuvasının içine oyuyor."
+      },
+      {
+        "title": "UZUN TÜNEL",
+        "text": "Toprak duvara 15 santime kadar tünel açıp sonunda bir odacık yapıyor."
+      },
+      {
+        "title": "KAŞIK UÇLU KUYRUK",
+        "text": "Ortadaki iki kuyruk tüyü çok uzun ve ucu kaşık biçimli."
+      }
+    ],
+    "en": {
+      "title": "This Bird Nests Inside a Termite Mound. Name It?",
+      "description": "This New Guinea bird digs a tunnel up to 15 cm long into a living termite nest to raise its chicks, and its two central tail feathers are very long with spoon-shaped tips. Can you guess it? It's the paradise kingfisher!"
+    }
+  }
+}
