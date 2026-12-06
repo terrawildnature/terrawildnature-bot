@@ -643,3 +643,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı (hedef dolu).
 - Sonra kontrol et: Paylaşımlar sürüyor mu (Instagram anahtarı düzeldi mi); kuyruk azalırsa önce Reels (<4), sonra gönderi doldur.
+
+## 2026-12-06 (öğle çalıştırması)
+- Rapordan öğrenilen: Reels'te gizem kancası güçlü (1,45; içerik 1,66), benzetme içeriği 1,31; gönderide gizem 1,21, amfibi/böcek/balık zayıf.
+- Bugün uygulanan: Gönderi 14→15: büyük boynuzgaga (kuş, gizem: kaskın işlevi bilinmiyor). Reels 8→9: zümrüt ağaç boası (sürüngen, benzetme: yeşil ağaç pitonuna benzer ama akraba değil). Elenen: ipek karıncayiyen (fotoğraflar yaprak arkasında gizli).
+- Sonra kontrol et: boynuzgaga (kuş+gizem) ve boa Reels'i (benzetme) içerik ≥1,0 mı.

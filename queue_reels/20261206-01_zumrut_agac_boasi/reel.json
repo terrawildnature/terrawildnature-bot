@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Zümrüt ağaç boası",
+ "group": "sürüngen",
+ "hook_style": "benzetme",
+ "music": {
+  "file": "assets/music/Not_As_It_Seems.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p7.jpg",
+  "cx": 0.55,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "AKRABASI",
+     "R"
+    ]
+   ],
+   [
+    [
+     "DEĞİL AMA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "AYNISINA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BENZİYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Yeşil Ağaç Pitonuna Benzeyen Yılan: Zümrüt Ağaç Boası",
+ "en": {
+  "title": "Emerald Tree Boa: The Snake That Looks Like a Python",
+  "description": "The emerald tree boa of South America looks almost identical to the green tree python but is only distantly related; its young are born orange to red and turn green after about a year."
+ },
+ "caption": "Güney Amerika'nın zümrüt ağaç boası yeşil ağaç pitonuna çok benzese de akrabası değil ve yavruları kırmızı doğup yaklaşık bir yılda yeşile dönüyor. 🐍🌿\n\n#terrawildnature #zümrütağaçboası\n\n📷 Lennart Hudel (CC BY), Tom Heijnen (CC BY), eloise kerroux (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/249447353/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/186911113/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/249448600/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/58592502/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/58592527/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/249448340/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/236510077/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/236509348/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu yılan yeşil ağaç pitonuna çok benzer ama akrabası bile değildir.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı zümrüt ağaç boası ve Güney Amerika yağmur ormanlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.3,
+   "cy": 0.25,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yetişkinleri zümrüt yeşilidir ve sırtında beyaz şimşek gibi desenler taşır.",
+   "image": "p3.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Yavruları ise turuncu ile kiremit kırmızısı renkte doğar.",
+   "image": "p4.jpg",
+   "cx": 0.3,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yaklaşık bir yıl içinde bu kırmızı renk zümrüt yeşiline döner.",
+   "image": "p5.jpg",
+   "cx": 0.65,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Metabolizması çok yavaştır; iki öğün arasında aylar geçebilir.",
+   "image": "p6.jpg",
+   "cx": 0.8,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Ön dişleri, zehirsiz yılanlar arasında oranla en uzunlar olabilir.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.2,
+   "cy": 0.45,
+   "motion": "pan_right"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/249447353/original.jpg",
+   "author": "Whaldener Endo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/186911113/original.jpg",
+   "author": "Lennart Hudel",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/249448600/original.jpg",
+   "author": "Whaldener Endo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/58592502/original.jpeg",
+   "author": "Tom Heijnen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/58592527/original.jpeg",
+   "author": "Tom Heijnen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/249448340/original.jpg",
+   "author": "Whaldener Endo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/236510077/original.jpeg",
+   "author": "eloise kerroux",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/236509348/original.jpeg",
+   "author": "eloise kerroux",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
