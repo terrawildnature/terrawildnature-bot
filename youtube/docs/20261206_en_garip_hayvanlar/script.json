@@ -1,0 +1,446 @@
+{
+ "title": "DÜNYANIN EN GARİP HAYVANLARI",
+ "subtitle": "Bunlar gerçek mi?",
+ "mechanic": "specimen_file",
+ "journey": {
+  "meter": false,
+  "label": "TÜR DOSYASI",
+  "unit": "",
+  "max": 1,
+  "direction": "up",
+  "stats": [],
+  "zones": [
+   [
+    0,
+    1,
+    "-"
+   ]
+  ],
+  "palette": [
+   [
+    0,
+    [
+     14,
+     16,
+     34
+    ]
+   ],
+   [
+    1,
+    [
+     14,
+     16,
+     34
+    ]
+   ]
+  ],
+  "rays": 0,
+  "particles": "dust",
+  "glow": null,
+  "range_label": "YAŞAM ALANI",
+  "card": [
+   40,
+   96,
+   1180,
+   664
+  ],
+  "sub_cx": 960,
+  "music": [
+   "Tempting_Secrets.mp3",
+   "Shamanistic.mp3"
+  ]
+ },
+ "intro_photos": [
+  "16_0",
+  "05_0",
+  "08_0",
+  "14_0"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "depth": 0,
+   "text": "Kuzey Kutbu'nun buzlu sularında yaşayan bir hayvanın tek bir dişi üç metre uzunluğa ulaşabiliyor. Bu diş üst dudağını delip spiral çizerek dışarı uzanıyor ve içinde milyonlarca sinir ucu taşıyor. Bu dişin sahibiyle listenin en sonunda tanışacağız. Bugün dünyanın en garip görünümlü hayvanlarını tek tek inceliyoruz. Her biri için bir tür dosyası açacağız, tuhaflıklarını tarayacağız ve sonunda tek bir soruyu yanıtlayacağız: Bu hayvan gerçekten var mı? Ekranın sağındaki tür dosyasını ve arşivi takip edin.",
+   "text_en": "In the icy waters of the Arctic lives an animal with a single tooth that can grow to 3 metres long. This tooth pierces its upper lip, spirals outwards and carries millions of nerve endings. We will meet the owner of this tooth at the very end of the list. Today we examine the world's strangest-looking animals one by one. For each of them we will open a species file, scan its oddities and answer one single question at the end: does this animal really exist? Follow the species file and the archive on the right of the screen."
+  },
+  {
+   "type": "landmark",
+   "depth": 0,
+   "name": "Tanımlanmış hayvan türü",
+   "name_en": "Described animal species",
+   "value": "1,5 MİLYON",
+   "value_en": "1.5 MILLION",
+   "tag": "BİLİNEN TÜRLER",
+   "text": "Önce bir rakam. Bilim insanları bugüne kadar bir buçuk milyondan fazla hayvan türünü tanımladı. Dünyada yedi milyon yedi yüz bine kadar hayvan türü olabileceği tahmin ediliyor. Yani en garip hayvanların çoğunu belki de henüz görmedik.",
+   "text_en": "First, a number. Scientists have so far described more than 1.5 million animal species. It is estimated that there may be as many as 7.77 million animal species on Earth. So we may not even have seen most of the strangest animals yet."
+  },
+  {
+   "type": "zone",
+   "depth": 0,
+   "name": "TUHAF YÜZLER",
+   "name_en": "STRANGE FACES",
+   "range": "4 dosya: burun, dudak, taç",
+   "range_en": "4 files: nose, lips, crest",
+   "text": "İlk bölümümüz tuhaf yüzler. Evrim bazen öyle sonuçlar çıkarır ki ilk bakışta bir karikatür gördüğümüzü sanırız. Bu bölümde kocaman burunlarla, ruj sürülmüş gibi dudaklarla ve dağınık bir saç modelini andıran bir tepeyle tanışacağız.",
+   "text_en": "Our first chapter is strange faces. Sometimes evolution produces results that make us think we are looking at a cartoon. In this chapter we meet huge noses, lips that look as if they wear lipstick and a crest that resembles a messy hairstyle."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Saiga Antilobu",
+   "latin": "Saiga tatarica",
+   "name_en": "Saiga Antelope",
+   "range": "Kazakistan bozkırları",
+   "cls": "MEMELİ",
+   "portrait": [
+    0.42,
+    0.4
+   ],
+   "anomaly": [
+    [
+     "Burun",
+     "Aşağı sarkan şişkin hortum"
+    ],
+    [
+     "Kazakistan",
+     "Dünyadakilerin %99'u"
+    ],
+    [
+     "2015 salgını",
+     "120.000+ saiga öldü"
+    ]
+   ],
+   "text": "Orta Asya bozkırlarında yaşayan saiga antilobunun yüzünün ortasında aşağıya doğru sarkan şişkin bir hortum var. Birbirine çok yakın iki büyük burun deliği yere doğru bakıyor. Antik çağda tarihçi Strabon bu hayvanın burnuyla su içtiğine inanmıştı, ama bu doğru değil. Dünyadaki saigaların yaklaşık yüzde doksan dokuzu Kazakistan'da yaşıyor. İki bin on beş yılının mayıs ayında gizemli bir salgın başladı ve birkaç hafta içinde yüz yirmi binden fazla saiga ölü bulundu. Bu, türün dünya nüfusunun üçte birinden fazlasıydı. Neyse ki koruma çalışmalarıyla saigalar yeniden çoğaldı.",
+   "text_en": "In the middle of the face of the saiga antelope, which lives on the steppes of Central Asia, hangs a swollen, downward-pointing proboscis. Two large, closely spaced nostrils point towards the ground. In ancient times the historian Strabo believed this animal drank through its nose, but that is not true. About 99 percent of the world's saigas live in Kazakhstan. In May 2015 a mysterious epidemic broke out, and within a few weeks more than 120,000 saigas were found dead. That was more than a third of the species' global population. Fortunately, thanks to conservation work, saigas have multiplied again."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Hortum Burunlu Maymun",
+   "latin": "Nasalis larvatus",
+   "name_en": "Proboscis Monkey",
+   "range": "Borneo",
+   "cls": "MEMELİ",
+   "portrait": [
+    0.72,
+    0.3
+   ],
+   "anomaly": [
+    [
+     "Burun",
+     "10 cm'yi aşabilir"
+    ],
+    [
+     "Yüzme",
+     "Su altında 20 metre"
+    ],
+    [
+     "Ayaklar",
+     "Perdeli parmaklar"
+    ]
+   ],
+   "text": "Borneo adasının mangrov ormanlarında yaşayan hortum burunlu maymunun erkeklerinde burun on santimetreyi aşabiliyor ve ağzının altına kadar sarkıyor. Bilim insanları bu burnun sesi güçlendirdiğini düşünüyor. Bu maymunun başka tuhaflıkları da var: şişkin bir göbek ve perdeli ayak parmakları. Belki de suyla en iç içe yaşayan primat o. Su altında yirmi metreye kadar yüzebiliyor ve dallardan doğrudan nehre atlıyor. Ne yazık ki bu tür tehlike altında. Kırk yıla yakın bir sürede nüfusu yarıdan fazla azaldı.",
+   "text_en": "In male proboscis monkeys, which live in the mangrove forests of Borneo, the nose can exceed 10 centimetres and hang down below the mouth. Scientists think this nose makes their calls louder. This monkey has other oddities too: a pot belly and webbed toes. It is perhaps the most aquatic of all primates. It can swim up to 20 metres underwater and leaps from branches straight into the river. Sadly, the species is endangered. Its population fell by more than half in about 40 years."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Kırmızı Dudaklı Yarasa Balığı",
+   "latin": "Ogcocephalus darwini",
+   "name_en": "Red-lipped Batfish",
+   "range": "Galápagos Adaları",
+   "cls": "BALIK",
+   "portrait": [
+    0.5,
+    0.5
+   ],
+   "anomaly": [
+    [
+     "Dudaklar",
+     "Parlak kırmızı"
+    ],
+    [
+     "Yüzgeçler",
+     "Bacak gibi yürüyor"
+    ],
+    [
+     "Adı",
+     "Darwin'in onuruna"
+    ]
+   ],
+   "text": "Galápagos Adaları'nın deniz tabanında ruj sürmüş gibi görünen bir balık yaşıyor. Kırmızı dudaklı yarasa balığının dudakları neredeyse floresan bir kırmızı. Bu balık iyi bir yüzücü değil. Göğüs ve karın yüzgeçleri bacak gibi gelişmiş ve deniz tabanında adeta yürüyor. Başının üstündeki çıkıntıyı bir olta gibi kullanıp avını yaklaştırıyor. Boyu kırk santimetreye kadar ulaşıyor ve üç ile yetmiş altı metre derinlikte yaşıyor. Bilimsel adı ise Charles Darwin'in onuruna verildi.",
+   "text_en": "On the seabed around the Galápagos Islands lives a fish that looks as if it is wearing lipstick. The lips of the red-lipped batfish are an almost fluorescent red. This fish is not a good swimmer. Its pectoral and pelvic fins have evolved like legs, and it practically walks along the seabed. It uses the projection on top of its head like a fishing lure to draw in prey. It reaches up to 40 centimetres in length and lives at depths of 3 to 76 metres. Its scientific name was given in honour of Charles Darwin."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Hoatzin",
+   "latin": "Opisthocomus hoazin",
+   "name_en": "Hoatzin",
+   "range": "Amazon ve Orinoko",
+   "cls": "KUŞ",
+   "portrait": [
+    0.55,
+    0.35
+   ],
+   "anomaly": [
+    [
+     "Yavrular",
+     "Her kanatta 2 pençe"
+    ],
+    [
+     "Sindirim",
+     "Sığır gibi mayalanma"
+    ],
+    [
+     "Koku",
+     "Gübreyi andırıyor"
+    ]
+   ],
+   "text": "Amazon ve Orinoko havzalarının bataklık ormanlarında yaşayan hoatzinin yüzü tüysüz ve mavi, gözleri bordo, başında da diken diken kızıl bir tepe var. Yavrularının her kanadında ise iki pençe bulunuyor. Bir yırtıcı yuvaya saldırdığında yavrular kendilerini suya bırakıyor, su altında yüzerek kaçıyor, sonra pençeli kanatlarıyla tırmanıp yuvaya dönüyor. Yetişkinler çoğunlukla yaprak yiyor ve yaprakları tıpkı sığırlar gibi sindirim sistemindeki bakterilerle mayalandırıyor. Bu yüzden gübreyi andıran bir kokuları var.",
+   "text_en": "The hoatzin lives in the swamp forests of the Amazon and Orinoco basins. Its face is bare and blue, its eyes are maroon and its head is topped with a spiky rufous crest. Hoatzin chicks have two claws on each wing. When a predator attacks the nest, the chicks drop into the water, escape by swimming underwater, then climb back to the nest with their clawed wings. Adults eat mostly leaves and ferment them with bacteria in their gut, just like cattle do. That is why they have a manure-like smell."
+  },
+  {
+   "type": "zone",
+   "depth": 0,
+   "name": "USTA TAKLİTÇİLER",
+   "name_en": "MASTERS OF DISGUISE",
+   "range": "4 dosya: yaprak, çiçek, yosun, diken",
+   "range_en": "4 files: leaf, flower, seaweed, thorns",
+   "music_switch": true,
+   "text": "İkinci bölüme geçiyoruz: usta taklitçiler. Bu hayvanların tuhaf görünümü bir kaza değil, bir hayatta kalma yöntemi. Kimi kuru bir yaprağa, kimi açmış bir çiçeğe, kimi de dalgalarla sallanan bir deniz yosununa benziyor. Şimdi ekrandaki taramayı iyi izleyin.",
+   "text_en": "We move on to the second chapter: masters of disguise. The strange look of these animals is no accident but a way to survive. Some resemble a dry leaf, some an open flower, and some a piece of seaweed swaying in the waves. Now watch the scan on the screen closely."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Şeytani Yaprak Kuyruklu Geko",
+   "latin": "Uroplatus phantasticus",
+   "name_en": "Satanic Leaf-tailed Gecko",
+   "range": "Madagaskar",
+   "cls": "SÜRÜNGEN",
+   "portrait": [
+    0.3,
+    0.42
+   ],
+   "anomaly": [
+    [
+     "Kuyruk",
+     "Çürük yaprak taklidi"
+    ],
+    [
+     "Gözler",
+     "Kirpik gibi çıkıntılar"
+    ],
+    [
+     "Boy",
+     "En fazla 9 cm"
+    ]
+   ],
+   "text": "Madagaskar'ın yağmur ormanlarında kuru bir yaprağın aslında bir kertenkele olduğunu fark etmek neredeyse imkânsız. Şeytani yaprak kuyruklu gekonun yassı kuyruğu çürümüş bir yaprağa benziyor. Gözlerinin üstünde kirpiği andıran sivri çıkıntılar taşıyor. Kuyruğu dahil boyu en fazla dokuz santimetre. Göz kapakları olmadığı için gözlerini uzun diliyle yalayarak temizliyor. Tehlikede ağzını ardına kadar açıp parlak kırmızı ağzını gösteriyor. Bilimsel adındaki phantasticus sözcüğü Latincede hayali demek.",
+   "text_en": "In the rainforests of Madagascar it is almost impossible to notice that a dry leaf is actually a lizard. The flat tail of the satanic leaf-tailed gecko looks like a decaying leaf. Above its eyes it carries pointed projections that look like eyelashes. Including the tail it is at most 9 centimetres long. Because it has no eyelids, it cleans its eyes by licking them with its long tongue. When threatened it opens its jaws wide to show a bright red mouth. The word phantasticus in its scientific name means imaginary in Latin."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Orkide Mantisi",
+   "latin": "Hymenopus coronatus",
+   "name_en": "Orchid Mantis",
+   "range": "Güneydoğu Asya",
+   "cls": "BÖCEK",
+   "portrait": [
+    0.62,
+    0.5
+   ],
+   "anomaly": [
+    [
+     "Bacaklar",
+     "Taç yaprağı gibi"
+    ],
+    [
+     "Renk",
+     "Pembe ile kahverengi"
+    ],
+    [
+     "Av",
+     "Tozlaştırıcı böcekler"
+    ]
+   ],
+   "text": "Güneydoğu Asya'nın tropik ormanlarında bir çiçek kendisine konan böcekleri yiyor. Aslında o bir çiçek değil, orkide mantisi. Dört yürüme bacağı çiçeğin taç yapraklarına benziyor. Rengi pembe ve beyaz, hatta arka plana göre pembeden kahverengiye dönebiliyor. Rüzgârda sallanan bir çiçek gibi ileri geri salınıyor. Araştırmalar bu mantisin tozlaşma yapan böcekleri gerçek çiçeklerden bile daha çok çektiğini gösterdi. Yaklaşan avını dişli ön bacaklarıyla bir anda yakalıyor.",
+   "text_en": "In the tropical forests of Southeast Asia, a flower eats the insects that land on it. In fact it is not a flower but an orchid mantis. Its four walking legs look like flower petals. It is pink and white, and it can even change from pink to brown to match the background. It sways back and forth like a flower moving in the breeze. Research has shown that this mantis attracts more pollinating insects than real flowers do. It snatches approaching prey in an instant with its toothed front legs."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Yapraksı Deniz Ejderi",
+   "latin": "Phycodurus eques",
+   "name_en": "Leafy Seadragon",
+   "range": "Güney Avustralya",
+   "cls": "BALIK",
+   "portrait": [
+    0.45,
+    0.42
+   ],
+   "anomaly": [
+    [
+     "Deri",
+     "Yaprak gibi uzantılar"
+    ],
+    [
+     "Boy",
+     "20 – 24 cm"
+    ],
+    [
+     "Baba",
+     "250 yumurta taşır"
+    ]
+   ],
+   "text": "Güney Avustralya kıyılarında dalgalarla sürüklenen bir parça deniz yosunu aslında bir balık. Yapraksı deniz ejderinin bütün vücudu yaprağı andıran deri uzantılarıyla kaplı. Bu uzantılar yüzmek için değil, yalnızca kamuflaj için. Denizatlarının akrabası ve boyu yirmi ile yirmi dört santimetre. Tıpkı denizatlarında olduğu gibi yumurtalara baba bakıyor. Dişi iki yüz elliye kadar pembe yumurtayı erkeğin kuyruğuna bırakıyor ve yaklaşık dokuz hafta sonra yavrular çıkıyor.",
+   "text_en": "Off the coasts of southern Australia, a piece of seaweed drifting with the waves is actually a fish. The whole body of the leafy seadragon is covered with leaf-like lobes of skin. These lobes are not for swimming; they serve only as camouflage. It is related to seahorses and grows to 20 to 24 centimetres. Just as in seahorses, the father cares for the eggs. The female places up to 250 bright pink eggs on the male's tail, and the young hatch after about nine weeks."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Dikenli Şeytan",
+   "latin": "Moloch horridus",
+   "name_en": "Thorny Devil",
+   "range": "Avustralya çölleri",
+   "cls": "SÜRÜNGEN",
+   "portrait": [
+    0.65,
+    0.5
+   ],
+   "anomaly": [
+    [
+     "Deri",
+     "Su içen kanallar"
+    ],
+    [
+     "Ense",
+     "Sahte bir kafa"
+    ],
+    [
+     "Menü",
+     "Günde binlerce karınca"
+    ]
+   ],
+   "text": "Avustralya'nın çöllerinde yaşayan dikenli şeytanın bütün sırtı sivri dikenlerle kaplı. Ama asıl şaşırtıcı yeteneği su içme şekli. Pulları arasındaki ince kanallar sayesinde ıslak bir yüzeye dokunması yetiyor. Su kılcal etkiyle derisinden ağzına kadar taşınıyor. Ensesinde yumuşak dokudan yapılmış, dikenli bir sahte kafa var. Tehlikede gerçek başını ön bacaklarının arasına indirip yırtıcıya bu sahte kafayı gösteriyor. Boyu en fazla yirmi bir santimetre ve bir günde binlerce karınca yiyebiliyor.",
+   "text_en": "The whole back of the thorny devil, which lives in the deserts of Australia, is covered with sharp spines. But its most surprising skill is the way it drinks. Thanks to fine channels between its scales, simply touching a wet surface is enough. Water is carried by capillary action through its skin all the way to its mouth. On the back of its neck it has a spiny false head made of soft tissue. When threatened it lowers its real head between its front legs and shows the predator this false head. It grows to at most 21 centimetres and can eat thousands of ants in a single day."
+  },
+  {
+   "type": "zone",
+   "depth": 0,
+   "name": "TUHAF SİLAHLAR",
+   "name_en": "STRANGE WEAPONS",
+   "range": "3 dosya: boyun ve dişler",
+   "range_en": "3 files: neck and teeth",
+   "text": "Son bölüme geldik: tuhaf silahlar. Bu hayvanların garip uzantıları çoğunlukla rakiplerle dövüşmek ve eş bulmak için gelişmiş. Kimi boynunu bir sopa gibi sallıyor, kimi dişlerini kendi yüzünün içinden geçirerek büyütüyor. Ve bu bölümün sonunda, yüzyıllar boyunca bir efsaneye kaynak olan o uzun dişle tanışacağız.",
+   "text_en": "We have reached the last chapter: strange weapons. The odd body parts of these animals mostly evolved for fighting rivals and finding mates. One swings its neck like a club, another grows its teeth right through its own face. And at the end of this chapter we will meet the long tooth that fuelled a legend for centuries."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Zürafa Böceği",
+   "latin": "Trachelophorus giraffa",
+   "name_en": "Giraffe Weevil",
+   "range": "Madagaskar",
+   "cls": "BÖCEK",
+   "portrait": [
+    0.62,
+    0.42
+   ],
+   "anomaly": [
+    [
+     "Boyun",
+     "Dişininkinin 2 – 3 katı"
+    ],
+    [
+     "Boy",
+     "2,5 – 5 cm"
+    ],
+    [
+     "Yatak",
+     "Yapraktan rulo"
+    ]
+   ],
+   "text": "Madagaskar'ın ormanlarında kırmızı bir sırt ve upuzun siyah bir boyun görüyoruz. Zürafa böceğinin boyu yalnızca iki buçuk ile beş santimetre. Ama erkeklerin boynu dişilerinkinin iki ila üç katı uzunluğunda. Erkekler bu boynu bir sopa gibi kullanıyor. Başlarını iki yana sallayarak rakiplerine vuruyor ve onları yapraktan düşürmeye çalışıyorlar. Geceleri yapraktan sardıkları küçük rulolarda dinleniyorlar. Dişi ise tek bir yumurtayı bir yaprağa sarıp ağaçtan aşağı bırakıyor.",
+   "text_en": "In the forests of Madagascar we see a red back and a very long black neck. The giraffe weevil is only 2.5 to 5 centimetres long. But the males' necks are two to three times as long as the females'. Males use this neck like a club. They swing their heads from side to side to strike rivals and try to knock them off the leaf. At night they rest inside small tubes they roll from leaves. The female wraps a single egg in a rolled leaf and drops it down from the tree."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Babirusa",
+   "latin": "Babyrousa",
+   "name_en": "Babirusa",
+   "range": "Endonezya, Sulawesi",
+   "cls": "MEMELİ",
+   "portrait": [
+    0.72,
+    0.42
+   ],
+   "anomaly": [
+    [
+     "Üst dişler",
+     "Burnunu delip çıkıyor"
+    ],
+    [
+     "Adı",
+     "Domuz geyik"
+    ],
+    [
+     "Mağara resmi",
+     "35.400 yıllık"
+    ]
+   ],
+   "text": "Endonezya'nın Sulawesi adasında yaşayan babirusa bir domuz. Ama erkeklerinin yüzünde inanması güç bir şey var. Üst köpek dişleri ağızdan dışarı değil, yukarı doğru büyüyor. Burnun derisini delip çıkıyor ve alnına doğru kıvrılıyor. Erkek dişlerini yeterince aşındırmazsa, nadiren de olsa bu dişler büyümeye devam edip kendi kafatasına batabiliyor. Yerel dilde adı domuz geyik anlamına geliyor, çünkü kıvrık dişleri geyik boynuzlarını andırıyor. Sulawesi'deki mağaralarda en az otuz beş bin dört yüz yıllık babirusa resimleri bulundu.",
+   "text_en": "The babirusa, which lives on the Indonesian island of Sulawesi, is a pig. But the males have something hard to believe on their faces. Their upper canine teeth do not grow out of the mouth but upwards. They pierce the skin of the snout and curve back towards the forehead. If a male does not wear its tusks down enough, in rare cases they keep growing and can pierce its own skull. In the local language its name means pig-deer, because the curved tusks are reminiscent of a deer's antlers. Paintings of babirusas at least 35,400 years old have been found in caves on Sulawesi."
+  },
+  {
+   "type": "landmark",
+   "depth": 0,
+   "name": "Basketbol potası",
+   "name_en": "Basketball hoop",
+   "value": "3,05 m",
+   "value_en": "3.05 m",
+   "tag": "KIYAS ETİKETİ",
+   "chapter": true,
+   "text": "Kısa bir kıyas yapalım. Bir basketbol potasının çemberi yerden tam üç virgül sıfır beş metre yükseklikte. Şimdi sıradaki hayvanı düşünün. Onun tek bir dişi, yere dik dursa neredeyse bu çembere ulaşacak kadar uzun olabiliyor.",
+   "text_en": "Let's make a quick comparison. The rim of a basketball hoop is exactly 3.05 metres above the floor. Now think of the next animal. A single one of its teeth, standing upright on the ground, can be long enough to almost reach that rim."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Narval",
+   "latin": "Monodon monoceros",
+   "name_en": "Narwhal",
+   "range": "Kuzey Kutbu",
+   "cls": "MEMELİ",
+   "portrait": [
+    0.32,
+    0.5
+   ],
+   "anomaly": [
+    [
+     "Diş",
+     "1,5 – 3 metre"
+    ],
+    [
+     "Sinir ucu",
+     "Milyonlarca"
+    ],
+    [
+     "Dalış",
+     "2.370 metre"
+    ]
+   ],
+   "text": "Ve son dosyamız: narval. Kuzey Kutbu sularında yaşayan bir balina. Erkeklerin başından uzanan o spiral bir boynuz değil, bir diş. Sol üst köpek dişi dudağı delip dışarı çıkıyor ve ömür boyu büyüyerek bir buçuk ile üç metreye ulaşıyor. İçi boş bu dişte milyonlarca sinir ucu var ve narvalın çevresindeki sıcaklık değişimlerini algılamasına yardım ediyor. Orta Çağ'da Avrupalılar bu dişleri efsanevi tek boynuzlu atın boynuzu sandı. On sekizinci ve on dokuzuncu yüzyıllarda ağırlığının yüzlerce katı altın değerinde olduğu söyleniyordu. Narval ayrıca iki bin üç yüz yetmiş metreye kadar dalabiliyor.",
+   "text_en": "And our last file: the narwhal. A whale that lives in Arctic waters. The spiral that extends from the males' heads is not a horn but a tooth. The upper left canine pierces the lip and keeps growing throughout life, reaching 1.5 to 3 metres. This hollow tooth has millions of nerve endings and helps the narwhal sense temperature changes around it. In the Middle Ages Europeans believed these tusks were the horns of the legendary unicorn. In the 18th and 19th centuries they were said to be worth a couple of hundred times their weight in gold. The narwhal can also dive as deep as 2,370 metres."
+  },
+  {
+   "type": "outro",
+   "depth": 0,
+   "text": "Bugün on bir tür dosyası açtık. Burnuyla su içtiği sanılan bir antilop, ruj sürmüş gibi görünen bir balık, çiçek kılığında bir avcı ve dişleri kendi burnunu delen bir domuz gördük. Hepsinin dosyasına aynı damgayı vurduk: gerçek. Doğada en tuhaf görünen özellik bile bir işe yarıyor. Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere.",
+   "text_en": "Today we opened eleven species files. We saw an antelope once thought to drink through its nose, a fish that looks as if it wears lipstick, a hunter disguised as a flower and a pig whose teeth pierce its own snout. We stamped every file with the same word: real. In nature, even the strangest-looking feature has a purpose. If you enjoyed this journey, don't forget to subscribe to the channel and like the video. See you in the next documentary."
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "03": [
+  {
+   "file": "03_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/530274383/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  },
+  {
+   "file": "03_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/530275740/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  },
+  {
+   "file": "03_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/530276003/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  }
+ ],
+ "04": [
+  {
+   "file": "04_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/472911056/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Tim F"
+  },
+  {
+   "file": "04_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/651315368/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  },
+  {
+   "file": "04_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/463237038/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Chrissy McClarren and Andy Reago"
+  }
+ ],
+ "05": [
+  {
+   "file": "05_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/426721649/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY-SA",
+   "author": "Georgina Jones"
+  },
+  {
+   "file": "05_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/426721656/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY-SA",
+   "author": "Georgina Jones"
+  },
+  {
+   "file": "05_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/161750771/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "jeyre"
+  }
+ ],
+ "06": [
+  {
+   "file": "06_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/146256940/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Don Johnston"
+  },
+  {
+   "file": "06_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/622143459/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Manuel Roncal"
+  }
+ ],
+ "08": [
+  {
+   "file": "08_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/180082279/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Marius Burger"
+  },
+  {
+   "file": "08_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/186417473/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Justin Philbois"
+  },
+  {
+   "file": "08_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/279998493/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Justin Philbois"
+  }
+ ],
+ "09": [
+  {
+   "file": "09_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/175266251/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Cheryl Stinchcomb"
+  },
+  {
+   "file": "09_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/175266318/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Cheryl Stinchcomb"
+  },
+  {
+   "file": "09_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/579541887/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "yipsee"
+  }
+ ],
+ "10": [
+  {
+   "file": "10_0.jpg",
+   "src": "File:Leafy Sea Dragon-Phycodurus eques (23694746864).jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "author": "Sylke Rohrlach from Sydney"
+  },
+  {
+   "file": "10_1.jpg",
+   "src": "File:Phycodurus eques P2023145.JPG",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "author": "Peter Southwood"
+  },
+  {
+   "file": "10_2.jpg",
+   "src": "File:Phycodurus eques Gunther.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "author": "sarahemcc"
+  }
+ ],
+ "11": [
+  {
+   "file": "11_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/355569847/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Astrid Osborne"
+  },
+  {
+   "file": "11_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/606139683/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Astrid Osborne"
+  },
+  {
+   "file": "11_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/355568253/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Astrid Osborne"
+  }
+ ],
+ "13": [
+  {
+   "file": "13_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/394505980/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  },
+  {
+   "file": "13_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/394508193/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  },
+  {
+   "file": "13_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/385615218/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  }
+ ],
+ "14": [
+  {
+   "file": "14_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/726937752/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "rjtizard"
+  },
+  {
+   "file": "14_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/726937610/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "rjtizard"
+  },
+  {
+   "file": "14_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/726937634/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "rjtizard"
+  }
+ ],
+ "16": [
+  {
+   "file": "16_0.jpg",
+   "src": "File:Pod Monodon monoceros.jpg",
+   "source": "Wikimedia Commons",
+   "license": "Public domain",
+   "author": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER"
+  },
+  {
+   "file": "16_1.jpg",
+   "src": "File:Monodon monoceros pod.jpg",
+   "source": "Wikimedia Commons",
+   "license": "Public domain",
+   "author": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER"
+  },
+  {
+   "file": "16_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/310101332/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "steve b"
+  }
+ ]
+}

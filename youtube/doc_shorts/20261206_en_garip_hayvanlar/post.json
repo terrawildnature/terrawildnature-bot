@@ -1,0 +1,109 @@
+{
+ "name": "kirmizi dudakli yarasa baligi",
+ "doc": "20261206_en_garip_hayvanlar",
+ "group": "balık",
+ "hook_style": "tuhaf görünüm",
+ "title": [
+  [
+   [
+    "40 CM'LİK BU BALIK",
+    "W"
+   ]
+  ],
+  [
+   [
+    "YÜZGEÇLERİYLE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "YÜRÜYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KIRMIZI DUDAKLI BALIK",
+ "card_top": [
+  "Dudakları neredeyse",
+  "floresan bir kırmızı."
+ ],
+ "card_bottom": [
+  "İyi yüzemez; bacak gibi",
+  "gelişmiş yüzgeçleriyle",
+  "deniz tabanında yürür."
+ ],
+ "right": [
+  "Galápagos Adaları çevresinde",
+  "3 ile 76 metre derinlikte",
+  "yaşar. Başındaki çıkıntıyı",
+  "olta gibi kullanır. Adı",
+  "Darwin'in onuruna verildi."
+ ],
+ "loc": "Galápagos Adaları",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "zoom": 1.6
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/426721649/original.jpg",
+   "author": "Georgina Jones",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/426721656/original.jpg",
+   "author": "Georgina Jones",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/161750771/original.jpg",
+   "author": "jeyre",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "quiz": {
+  "yt_title": "Bu Balık Ruj Sürmüş Gibi ve Deniz Dibinde Yürüyor",
+  "facts": [
+   {
+    "title": "KIRMIZI DUDAKLAR",
+    "text": "Dudakları neredeyse floresan bir kırmızı, ruj sürmüş gibi görünüyor."
+   },
+   {
+    "title": "YÜRÜYEN BALIK",
+    "text": "İyi yüzemiyor; bacak gibi gelişmiş yüzgeçleriyle deniz tabanında yürüyor."
+   },
+   {
+    "title": "DARWIN'İN ADI",
+    "text": "Galápagos'ta yaşıyor ve bilimsel adı Charles Darwin'in onuruna verildi."
+   }
+  ],
+  "en": {
+   "title": "This Fish Looks Like It Wears Lipstick and Walks",
+   "description": "The red-lipped batfish of the Galápagos has almost fluorescent red lips, walks on the seabed on leg-like fins instead of swimming, and its scientific name honours Charles Darwin."
+  }
+ },
+ "caption": "Galápagos Adaları'nda yaşayan kırmızı dudaklı yarasa balığı iyi yüzemiyor; bacak gibi gelişmiş yüzgeçleriyle deniz tabanında yürüyor ve dudakları ruj sürülmüş gibi parlak kırmızı. 🐟💄\n\n📷 Georgina Jones (CC BY-SA), jeyre (CC BY) / iNaturalist\n\n#hayvanlar #kırmızıdudaklıyarasabalığı"
+}
