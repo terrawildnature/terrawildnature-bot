@@ -658,3 +658,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem hâlâ güçlü (1,21), amfibi/balık/böcek zayıf; Reels'te gizem ve benzetme içeriği güçlü, süperlatif zayıf.
 - Bugün uygulanan: Gönderi 13→15: yengeç kuşu (kuş, gizem), siyah iguana (sürüngen, süperlatif — keşif). Reels 8→9: bantlı mangust (memeli, tehlike: kobralara karşı ekip; müzik Tempting_Secrets).
 - Sonra kontrol et: Reels'te tehlike kancası (veri yetersiz) içerik ≥1,0 mı; yengeç kuşu gizem gönderisi.
+
+## 2026-12-07 (sabah çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı (hedef dolu).
+- Sonra kontrol et: Kuyruk azalırsa önce Reels (<4), sonra gönderi doldur; tehlike kancalı Reels (bantlı mangust) ve yengeç kuşu gizem gönderisi içerik ≥1,0 mı.
