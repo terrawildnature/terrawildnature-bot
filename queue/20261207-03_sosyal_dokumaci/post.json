@@ -1,0 +1,108 @@
+{
+  "name": "sosyal dokumacı",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "TEK BİR YUVADA",
+        "W"
+      ]
+    ],
+    [
+      [
+        "100'DEN FAZLA ÇİFT",
+        "R"
+      ]
+    ],
+    [
+      [
+        "YAŞIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "SOSYAL DOKUMACI",
+  "card_top": [
+    "Yuvaları kuşların yaptığı en",
+    "büyük yapılar arasında."
+  ],
+  "card_bottom": [
+    "Yüzden fazla çift, saman yığını",
+    "gibi görünen ortak yuvada,",
+    "ayrı bölmelerde yaşar."
+  ],
+  "right": [
+    "Kalahari bölgesinde, Güney",
+    "Afrika, Namibya ve Botsvana'da",
+    "yaşar. Yuvaları bazen",
+    "199 yıldan uzun süre kullanılır.",
+    "Suyu yediği böceklerden alır."
+  ],
+  "loc": "Güney Afrika, Namibya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.3,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.1
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.42,
+      "cy": 0.42,
+      "zoom": 1.5
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/418904260/original.jpeg",
+      "author": "Nico",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/654823301/original.jpg",
+      "author": "dune_ninja",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/178606043/original.jpeg",
+      "author": "flamelily",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Güney Afrika'nın Kalahari bölgesindeki sosyal dokumacılar, 100'den fazla çifti barındırabilen ve kuşların yaptığı en büyük yapılar arasında sayılan dev ortak yuvalar örüyor. 🪹🐦\n\n#terrawildnature #ilginçbilgiler #sosyaldokumacı",
+  "quiz": {
+    "yt_title": "Bu Küçük Kuş Dev Bir Apartman Yapıyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "DEV ORTAK YUVA",
+        "text": "Yüzden fazla çifti barındırabilen, saman yığınına benzeyen dev bir yuva örüyor."
+      },
+      {
+        "title": "SICAKLIK AYARI",
+        "text": "Yuvanın içindeki ısı değişimi, dışarıdaki günlük değişimin yarısından azdır."
+      },
+      {
+        "title": "YILLARCA KULLANILIR",
+        "text": "Bazı koloniler yüz doksan dokuz yıldan uzun süre aktif kalabiliyor."
+      }
+    ],
+    "en": {
+      "title": "This Small Bird Builds a Giant Apartment. Name It?",
+      "description": "This small Kalahari bird builds huge communal nests that can house over 100 pairs, keep temperatures steadier than outside, and stay active for generations. It's the sociable weaver!"
+    }
+  }
+}
