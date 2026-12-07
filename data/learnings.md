@@ -663,3 +663,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı (hedef dolu).
 - Sonra kontrol et: Kuyruk azalırsa önce Reels (<4), sonra gönderi doldur; tehlike kancalı Reels (bantlı mangust) ve yengeç kuşu gizem gönderisi içerik ≥1,0 mı.
+
+## 2026-12-07 (öğle çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem kancası güçlü (1,21), amfibi/balık/böcek zayıf; Reels'te gizem/benzetme içeriği güçlü (1,53 / 1,27), süperlatif zayıf.
+- Bugün uygulanan: Gönderi 14→15: altın bambu lemuru (memeli, gizem: siyanür dozuna nasıl dayandığı bilinmiyor). Reels 8→9: maleo (kuş, gizem; tamamı CC0 iNaturalist; müzik Investigations).
+- Sonra kontrol et: lemur gönderisi ve maleo Reels'i (gizem) içerik ≥1,0 mı.
