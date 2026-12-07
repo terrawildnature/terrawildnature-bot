@@ -1,9 +1,9 @@
-# YouTube büyüme raporu — 2026-12-07 00:05 (TR)
+# YouTube büyüme raporu — 2026-12-07 06:06 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **91**, toplam izlenme 117158, video 146
-- Abone değişimi: son 1 gün 1, son 7 gün None (None = henüz yeterli ölçüm yok)
+- Abone: **92**, toplam izlenme 117158, video 146
+- Abone değişimi: son 1 gün 2, son 7 gün 11 (None = henüz yeterli ölçüm yok)
 
 Son 58 puanlanmış Short'un 48 saat medyanı: **898** (takılma eşiği 250).
 İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.38). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
@@ -118,16 +118,16 @@ Son 58 puanlanmış Short'un 48 saat medyanı: **898** (takılma eşiği 250).
 
 | Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |
 |---|---|---|---|---|---|---|---|
-| 2026-11-02 | 34 | 995 | 0.3 | 30 | 4.2 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
-| 2026-11-07 | 29 | 407 | 1.5 | 29 | 6.3 dk (%22) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
-| 2026-11-11 | 25 | 122 | 1.2 | 30 | 4.7 dk (%15) | 0 | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
-| 2026-11-14 | 22 | 320 | 1.0 | 28 | 4.8 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
-| 2026-11-18 | 18 | 134 | 0.2 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
-| 2026-11-21 | 15 | 245 | 1.7 | 29 | 5.4 dk (%18) | 0 | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
-| 2026-11-25 | 11 | 156 | 1.2 | 31 | 3.9 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 8 | 160 | 14.7 | 29 | 4.0 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-11-02 | 34 | 995 | 0.2 | 30 | 4.2 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
+| 2026-11-07 | 29 | 407 | 1.0 | 29 | 6.3 dk (%22) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
+| 2026-11-11 | 25 | 122 | 1.0 | 30 | 4.7 dk (%15) | 0 | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
+| 2026-11-14 | 22 | 320 | 0.3 | 28 | 4.8 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
+| 2026-11-18 | 18 | 134 | 0.0 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
+| 2026-11-21 | 15 | 245 | 1.5 | 29 | 5.4 dk (%18) | 0 | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
+| 2026-11-25 | 11 | 156 | 1.0 | 31 | 3.9 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-28 | 8 | 160 | 9.7 | 29 | 4.0 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 | 2026-12-02 | 4 | 277 | 69.0 | 27 | 5.0 dk (%18) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 1 | 168 | 162.0 | 29 | 0.3 dk (%1) | 0 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-05 | 1 | 194 | 188.0 | 29 | 0.3 dk (%1) | 0 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 
 ## Geçmiş kararlar
 
