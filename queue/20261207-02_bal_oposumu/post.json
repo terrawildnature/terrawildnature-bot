@@ -1,0 +1,112 @@
+{
+  "name": "bal oposumu",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU HAYVANIN YAVRUSU",
+        "W"
+      ]
+    ],
+    [
+      [
+        "SADECE ",
+        "W"
+      ],
+      [
+        "5 MİLİGRAM",
+        "R"
+      ]
+    ],
+    [
+      [
+        "DOĞUYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BAL OPOSUMU",
+  "card_top": [
+    "Yavruları doğarken sadece",
+    "0,005 gram; en küçük memeli."
+  ],
+  "card_bottom": [
+    "Yetişkini sadece 5-10 gram",
+    "ağırlığında; nektar ve çiçek",
+    "tozuyla beslenir."
+  ],
+  "right": [
+    "Batı Avustralya'nın güneybatı",
+    "çalılıklarında yaşar.",
+    "Kuyruğuyla dallara tutunur.",
+    "Banksia çiçeklerini tozlar.",
+    "Tipik ömrü 1-2 yıldır."
+  ],
+  "loc": "Batı Avustralya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.4,
+      "cy": 0.35,
+      "zoom": 1.1
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.65,
+      "cy": 0.5,
+      "zoom": 1.0
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.47,
+      "cy": 0.4,
+      "zoom": 1.8
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/318314830/original.jpeg",
+      "author": "Daniel",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/330412183/original.jpeg",
+      "author": "Greg Tasney",
+      "license": "CC BY-SA",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/330413237/original.jpeg",
+      "author": "Greg Tasney",
+      "license": "CC BY-SA",
+      "public_domain": false
+    }
+  ],
+  "caption": "Batı Avustralya'nın nektarla beslenen bal oposumunun yavruları doğarken yalnızca 0,005 gram geliyor ve bu onları bilinen en küçük memeli yavrusu yapıyor. 🍯🐭\n\n#terrawildnature #ilginçbilgiler #baloposumu\n\n📷 Daniel (CC BY), Greg Tasney (CC BY-SA) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Minik Memeli Sadece Çiçek Nektarı Yiyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "NEKTAR VE POLEN",
+        "text": "Çiçeklerin nektarı ve polen tozuyla besleniyor."
+      },
+      {
+        "title": "EN KÜÇÜK YAVRU",
+        "text": "Yavruları doğarken sadece beş miligram, memeliler arasında en küçüğü."
+      },
+      {
+        "title": "KUYRUĞUYLA TUTUNUR",
+        "text": "Dallarda tırmanırken tutucu kuyruğunu kullanıyor."
+      }
+    ],
+    "en": {
+      "title": "This Tiny Mammal Lives on Flower Nectar. Name It?",
+      "description": "This tiny Australian marsupial feeds on nectar and pollen, its newborns weigh just 0.005 grams, the smallest of any mammal, and it climbs with a prehensile tail. It's the honey possum!"
+    }
+  }
+}
