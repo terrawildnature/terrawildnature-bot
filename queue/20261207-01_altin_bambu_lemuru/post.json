@@ -1,0 +1,108 @@
+{
+  "name": "altın bambu lemuru",
+  "group": "memeli",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "BU LEMUR HER GÜN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "12 KATI SİYANÜR",
+        "R"
+      ]
+    ],
+    [
+      [
+        "YİYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "ALTIN BAMBU LEMURU",
+  "card_top": [
+    "Yediği bambuda çoğu hayvan için",
+    "ölümcül dozun 12 katı var."
+  ],
+  "card_bottom": [
+    "Siyanüre nasıl dayandığı hâlâ",
+    "bilinmiyor. Günde yaklaşık 500 g",
+    "bambu tüketir."
+  ],
+  "right": [
+    "Güneydoğu Madagaskar'da yaşar.",
+    "3-4 bireylik küçük gruplarla",
+    "ağaçlarda dolaşır.",
+    "Doğada yalnızca 600-1000",
+    "birey kaldığı tahmin ediliyor."
+  ],
+  "loc": "Madagaskar",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.25,
+      "cy": 0.4,
+      "zoom": 1.1
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.3,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.6,
+      "cy": 0.2,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Hapalemur aureus 187856167.jpg",
+      "author": "Justin Philbois",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "File:Golden Bamboo Lemur (Hapalemur aureus) eating bamboo ... (44530287785).jpg",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Golden bamboo lemur (Hapalemur aureus) feeding 2.jpg",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Madagaskar'ın kritik tehlikedeki altın bambu lemuru, her gün çoğu hayvan için ölümcül dozun yaklaşık 12 katı siyanür içeren bambu yiyor ve buna nasıl dayandığı hâlâ bilinmiyor. 🌿🐒\n\n#terrawildnature #ilginçbilgiler #altınbambulemuru\n\n📷 Bernard DUPONT (CC BY-SA), Charles J. Sharp (CC BY-SA) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Lemur Her Gün Zehirli Bambu Yiyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "ZEHİRLİ YEMEK",
+        "text": "Yediği bambu sürgünleri siyanür içeriyor."
+      },
+      {
+        "title": "ÖLÜMCÜL DOZ ÜSTÜ",
+        "text": "Günlük aldığı siyanür, çoğu hayvan için ölümcül dozun yaklaşık on iki katı."
+      },
+      {
+        "title": "ÇOK AZ KALDI",
+        "text": "Doğada yalnızca altı yüz ile bin birey kaldığı tahmin ediliyor."
+      }
+    ],
+    "en": {
+      "title": "This Lemur Eats Poison Daily. Can You Name It?",
+      "description": "This Madagascan lemur eats bamboo containing about 12 times the lethal dose of cyanide for most animals each day, and scientists still don't know how it survives. Only 600-1,000 remain in the wild. It's the golden bamboo lemur!"
+    }
+  }
+}
