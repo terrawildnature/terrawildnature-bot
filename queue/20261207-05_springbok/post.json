@@ -1,0 +1,112 @@
+{
+  "name": "springbok",
+  "group": "memeli",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [
+      [
+        "BU ANTİLOP",
+        "W"
+      ]
+    ],
+    [
+      [
+        "HAVAYA",
+        "W"
+      ],
+      [
+        "2 METRE",
+        "R"
+      ]
+    ],
+    [
+      [
+        "ZIPLIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "SPRİNGBOK",
+  "card_top": [
+    "Katı bacaklarla art arda",
+    "2 metreye kadar zıplıyor."
+  ],
+  "card_bottom": [
+    "Saatte 88 km hıza ulaşabilir.",
+    "Sulu bitkilerle beslenip",
+    "yıllarca su içmeden yaşar."
+  ],
+  "right": [
+    "Güney ve güneybatı Afrika'nın",
+    "kurak bölgelerinde yaşar.",
+    "Eskiden milyonlarcası göçer,",
+    "sürüler yüzlerce km uzardı.",
+    "Ulusal hayvanı Güney Afrika."
+  ],
+  "loc": "Güney Afrika, Namibya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.45,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.3,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.6,
+      "cy": 0.55,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:174 Male Springbok in Etosha National Park Photo by Giles Laurent.jpg",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:096 Juvenile Springbok jumping in Etosha National Park Photo by Giles Laurent.jpg",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Springbok (Antidorcas marsupialis hofmeyri) in the road.jpg",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Güney Afrika'nın ulusal hayvanı springbok, 'pronking' denilen sert bacaklı sıçrayışlarla yerden 2 metre yüksekliğe zıplayabiliyor. 🦌💨\n\n#terrawildnature #ilginçbilgiler #springbok\n\n📷 Giles Laurent (CC BY-SA 4.0), Charles J. Sharp (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Antilop Havaya 2 Metre Zıplıyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "HAVAYA ZIPLIYOR",
+        "text": "Sert bacaklarla art arda, yerden 2 metre yüksekliğe sıçrayabiliyor."
+      },
+      {
+        "title": "SAATTE 88 KM",
+        "text": "Saatte 88 kilometre hıza ulaşabilen çok hızlı bir antilop."
+      },
+      {
+        "title": "SUSUZ YAŞAM",
+        "text": "Sulu bitkilerle beslenerek yıllarca su içmeden yaşayabiliyor."
+      }
+    ],
+    "en": {
+      "title": "This Antelope Leaps 2 Metres. Can You Name It?",
+      "description": "It bounces up to 2 metres into the air with stiff legs, can run 88 km/h, and can live for years without drinking water."
+    }
+  }
+}

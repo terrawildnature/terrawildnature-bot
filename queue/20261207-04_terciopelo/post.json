@@ -1,0 +1,112 @@
+{
+  "name": "terciopelo",
+  "group": "sürüngen",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "KOSTA RİKA'DAKİ",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ISIRIKLARIN",
+        "W"
+      ],
+      [
+        "%46'SI",
+        "R"
+      ]
+    ],
+    [
+      [
+        "BU YILANDAN",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "TERCİOPELO ENGEREĞİ",
+  "card_top": [
+    "Kosta Rika'daki ısırıkların",
+    "%46'sından sorumludur."
+  ],
+  "card_bottom": [
+    "Boyu 2,5 metreye, ağırlığı 6",
+    "kiloya ulaşır; en büyük",
+    "engerekler arasındadır."
+  ],
+  "right": [
+    "Kuzeydoğu Meksika'dan Güney",
+    "Amerika'nın kuzeyine kadar",
+    "yaşar. Geceleri avlanır,",
+    "gündüz yaprak altında bekler.",
+    "Bir batında 86'ya kadar yavru."
+  ],
+  "loc": "Orta ve Güney Amerika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.3,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.4,
+      "cy": 0.8,
+      "zoom": 1.8
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.55,
+      "cy": 0.25,
+      "zoom": 2.2
+    }
+  },
+  "credits": [
+    {
+      "use": "top",
+      "title": "File:Bothrops asper on the trail (Panama).jpg",
+      "author": "Brian Gratwicke",
+      "license": "CC BY 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "cover",
+      "title": "File:Bothrops asper (Fer-de-Lance Viper), Ecuador - © Robert Wedderburn.JPG",
+      "author": "Robert Wedderburn",
+      "license": "CC BY-SA 3.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Bothrops asper (Fer-de-Lance Viper), Ecuador - © Robert Wedderburn.JPG",
+      "author": "Robert Wedderburn",
+      "license": "CC BY-SA 3.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Kosta Rika'daki yılan ısırıklarının %46'sından sorumlu olan terciopelo, 2,5 metreye varan boyuyla en büyük engerekler arasında yer alıyor. 🐍⚠️\n\n#terrawildnature #ilginçbilgiler #terciopelo\n\n📷 Brian Gratwicke (CC BY 2.0), Robert Wedderburn (CC BY-SA 3.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Yılan Bir Bölgenin Isırıklarının %46'sından Sorumlu",
+    "facts": [
+      {
+        "title": "ISIRIKLARIN %46'SI",
+        "text": "Kosta Rika'daki yılan ısırıklarının yaklaşık yarısından sorumlu."
+      },
+      {
+        "title": "DEV ENGEREK",
+        "text": "Boyu 2,5 metreye ulaşıyor ve en büyük engerekler arasında yer alıyor."
+      },
+      {
+        "title": "KAMUFLAJ USTASI",
+        "text": "Yaprak yığınında kıpırdamadan yatıp geceleri yaklaşan kemirgenleri bekliyor."
+      }
+    ],
+    "en": {
+      "title": "This Snake Causes 46% of Bites in Its Region",
+      "description": "It is responsible for 46% of all snakebites in Costa Rica, grows up to 2.5 metres long, and lies perfectly still in leaf litter waiting to ambush rodents at night."
+    }
+  }
+}
