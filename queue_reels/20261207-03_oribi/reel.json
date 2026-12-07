@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Oribi",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Lasting_Hope.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p4.jpg",
+  "cx": 0.6,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "DIŞKIDAN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "TÖREN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YAPAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ANTİLOP",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Dışkıdan Tören Yapan Antilop: Oribi",
+ "en": {
+  "title": "Oribi: The Antelope With a Dung Ceremony",
+  "description": "The oribi of Africa's grasslands whistles to warn its group of danger, and its herd members build temporary dung middens together in a behaviour called the dung ceremony."
+ },
+ "caption": "Afrika'nın küçük antilobu oribi, tehlikeyi ıslıkla haber veriyor ve topluluk üyeleri birlikte geçici dışkı yığınları oluşturduğu bir 'dışkı töreni' yapıyor. 🦌🌾\n\n#terrawildnature #oribi\n\n📷 William Stephens (CC BY), Julien Renoult (CC BY), Fábio Olmos (CC BY), Manuel Schwarz (CC BY), Sheelagh Halsey (CC BY), Michael Bakker Paiva (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/305789353/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/63262975/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/58015587/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/406641344/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/207952024/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/53976375/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/338826429/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/339384366/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu küçük antilopun dışkıdan bir töreni var.",
+   "image": "p4.jpg",
+   "cx": 0.6,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Adı oribi ve Afrika'nın otlaklarında yaşıyor.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Senegal'den Etiyopya'ya ve güneyde Güney Afrika'ya kadar görülüyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boynu ve bacakları uzun, tüyleri parlak sarımsı kahverengi.",
+   "image": "p3.jpg",
+   "cx": 0.47,
+   "cy": 0.35,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Çenesi, karnı ve kıçı bembeyazdır.",
+   "image": "p5.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boynuz yalnızca erkeklerde var; ince ve düzdür.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Tehlikeyi hissedince bir ila üç kez ıslık çalarak uyarıyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Topluluktaki hayvanlar geçici dışkı yığınları oluşturuyor; buna dışkı töreni deniyor.",
+   "image": "p8.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p4.jpg",
+   "cx": 0.6,
+   "cy": 0.3,
+   "motion": "pan_left"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/305789353/original.jpeg",
+   "author": "Ricardo Lima",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/63262975/original.jpg",
+   "author": "William Stephens",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/58015587/original.jpg",
+   "author": "Julien Renoult",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/406641344/original.jpeg",
+   "author": "Fábio Olmos",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/207952024/original.jpg",
+   "author": "Manuel Schwarz",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/53976375/original.jpg",
+   "author": "Sheelagh Halsey",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/338826429/original.jpeg",
+   "author": "Michael Bakker Paiva",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/339384366/original.jpeg",
+   "author": "Michael Bakker Paiva",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
