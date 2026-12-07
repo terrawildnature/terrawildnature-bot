@@ -668,3 +668,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem kancası güçlü (1,21), amfibi/balık/böcek zayıf; Reels'te gizem/benzetme içeriği güçlü (1,53 / 1,27), süperlatif zayıf.
 - Bugün uygulanan: Gönderi 14→15: altın bambu lemuru (memeli, gizem: siyanür dozuna nasıl dayandığı bilinmiyor). Reels 8→9: maleo (kuş, gizem; tamamı CC0 iNaturalist; müzik Investigations).
 - Sonra kontrol et: lemur gönderisi ve maleo Reels'i (gizem) içerik ≥1,0 mı.
+
+## 2026-12-07 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike (1,26) ve gizem (1,20) kancaları güçlü, amfibi/balık/böcek zayıf; Reels'te gizem/benzetme içeriği güçlü (1,42 / 1,25), süperlatif zayıf (0,69).
+- Bugün uygulanan: Gönderi 13→15: bal oposumu (memeli, sayı: yavru 5 mg), sosyal dokumacı (kuş, sayı: 100+ çift tek yuvada). Reels 8→9: Hint dev sincabı (memeli, sayı; müzik Serpentine_Trek). Tehlike/gizem canlı fotoğrafı bulunamadığı/zaman nedeniyle sayı kancası ağırlıklı kaldı.
+- Sonra kontrol et: Sayı kancalı gönderilerin içerik ≥1,0 olup olmadığı; bir sonraki çalıştırmada tehlike/gizem kancalı canlılara öncelik ver.

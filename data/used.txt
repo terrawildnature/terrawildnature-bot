@@ -539,3 +539,4 @@ altın bambu lemuru | Hapalemur aureus
 maleo (Reels) | Macrocephalon maleo
 bal oposumu | Tarsipes rostratus
 sosyal dokumacı | Philetairus socius
+hint dev sincabı (Reels) | Ratufa indica
