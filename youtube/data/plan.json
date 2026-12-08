@@ -14,15 +14,15 @@
   },
   "top3": {
    "status": "active",
-   "weight": 0.35
+   "weight": 0.38
   },
   "piksel": {
    "status": "active",
-   "weight": 0.92
+   "weight": 0.91
   },
   "yakindan": {
    "status": "active",
-   "weight": 0.68
+   "weight": 0.67
   },
   "kart": {
    "status": "retired",
@@ -68,6 +68,10 @@
    "status": "trial",
    "weight": 1.2,
    "reason": "2026-12-03: postun doğrulanmış başlığı ilk saniyede iddia olarak + GERÇEK/YALAN oylaması (soru başlıkları 859 vs düz 421; mini'nin başlık kancası 895-946)"
+  },
+  "docmini": {
+   "status": "trial",
+   "weight": 1.2
   }
  },
  "history": [
@@ -79,8 +83,8 @@
   "2026-12-02 17:17 format kaldırıldı: kart (2026-12-02 17:17: medyan 421 (genel 859), takılma %40)",
   "2026-12-03 GROWTH: yeni format gercek (GERÇEK Mİ?) trial 1.2: 7 günlük medyan yerinde sayıyor (859→~900), iddia+oylama kancası yorum/abone getiriyor mu?"
  ],
- "updated": "2026-12-08 06:09",
- "baseline_48h": 895.0,
+ "updated": "2026-12-08 12:10",
+ "baseline_48h": 898.5,
  "skip_groups": [
   "deniz omurgasızı"
  ],
