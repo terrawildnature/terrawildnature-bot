@@ -688,3 +688,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike/gizem kancaları güçlü; amfibi/balık/deniz omurgasızı zayıf (0,59-0,76). Reels'te gizem/benzetme güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Reels 8→9: yeşil ağaç pitonu (sürüngen, gizem: renk değiştiren yavru; müzik Lost_Frontier). Gönderi 13→15: gösterişli sübye (deniz omurgasızı, tuhaf yetenek — keşif) ve boyacı ok kurbağası (amfibi, gizem — keşif); iki zayıf grup keşif payı olarak seçildi, güçlü memeli aday (solenodon) ölü hayvan fotoğrafı yüzünden elendi.
 - Sonra kontrol et: sübye ve kurbağa gönderilerinin içerik değeri ≥1,0 mı (değilse zayıf grupları azalt); yeşil ağaç pitonu Reels'i gizem kancasıyla içerik ≥1,0 mı. Commons 429 verirse Wikipedia API'yi de sınırlıyor: aralıklı iste.
+
+## 2026-12-08 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike (1,23) ve gizem (1,19) güçlü; balık/deniz omurgasızı/böcek zayıf (0,70-0,76). Reels'te süperlatif zayıf (0,70), gizem içeriği güçlü (1,46), sayı en sağlam.
+- Bugün uygulanan: Reels 8→9: Moğol ceylanı (memeli, sayı: çeyrek milyonluk sürü; müzik Long_Road_Ahead). Gönderi 13→15: Blakiston balık baykuşu (kuş, süperlatif/sayı: Japonya'da 100-150 kuş) ve büyük killi armadillo (memeli, tuhaf yetenek: topraktan nefes). Elenenler: misk geyiği, rus desmanı, Saksonya kralı, ipek karıncayiyen, Filipin kartalı, springhare (fotoğraflar dışkı/ölü hayvan/kafes ya da çok uzak).
+- Sonra kontrol et: Moğol ceylanı Reels'i (sayı) ve baykuş gönderisi içerik ≥1,0 mı. iNaturalist'te indirmeden önce her fotoğrafı küçük önizleme sayfasında (contact sheet) gözle tara: çoğu tür için ilk sonuçlar dışkı/ölü hayvan olabiliyor.
