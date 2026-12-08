@@ -543,3 +543,4 @@ hint dev sincabı (Reels) | Ratufa indica
 terciopelo | Bothrops asper
 springbok | Antidorcas marsupialis
 oribi (Reels) | Ourebia ourebi
+taç kartal | Stephanoaetus coronatus

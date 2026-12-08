@@ -1,0 +1,36 @@
+{
+  "name": "taç kartal",
+  "group": "kuş",
+  "hook_style": "tehlike",
+  "title": [
+    [["BU KARTAL MAYMUNUN", "W"]],
+    [["KAFATASINI", "R"]],
+    [["EZEBİLİR", "R"]]
+  ],
+  "card_title": "TAÇ KARTAL",
+  "card_top": ["Dev pençeleriyle avının", "kafatasını ezerek öldürebilir."],
+  "card_bottom": ["Maymun, antilop ve kemirgenleri", "avlar. İnsan çocuğuna saldırdığı", "sanılan nadir kartallardandır."],
+  "right": ["Sahra altı Afrika'nın yağmur", "ormanlarında yaşar. Başındaki", "çift tepelik havalanır.", "Dünyanın en büyük yuvalarından", "birini yapar; 2 yılda bir ürer."],
+  "loc": "Sahra altı Afrika",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.48, "cy": 0.3, "zoom": 1.5},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.45, "cy": 0.35, "zoom": 1.5},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.55, "cy": 0.55, "zoom": 1.3}
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/620053877/original.jpg", "author": "Anna Stalcup", "license": "CC0", "public_domain": true},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/620053973/original.jpg", "author": "Anna Stalcup", "license": "CC0", "public_domain": true},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/103721770/original.jpg", "author": "Dave Brown", "license": "CC0", "public_domain": true}
+  ],
+  "quiz": {
+    "yt_title": "Bu Kartal Maymun Avlıyor. Adını Biliyor musun?",
+    "facts": [
+      {"title": "KAFATASI EZİCİ", "text": "Dev pençeleriyle avının kafatasını ezerek öldürebilir."},
+      {"title": "MAYMUN AVCISI", "text": "Ormandaki maymunlar bu kartalın başlıca av listesinde yer alıyor."},
+      {"title": "DEV YUVA", "text": "Kartallar arasında en büyük yuvalardan birini yapıyor ve iki yılda bir ürüyor."}
+    ],
+    "en": {"title": "This Eagle Hunts Monkeys. Can You Name It?",
+           "description": "The African crowned eagle can crush a victim's skull with its huge talons, hunts forest monkeys, and builds one of the largest nests of any eagle."}
+  },
+  "caption": "Afrika yağmur ormanlarının tepesindeki taç kartal, dev pençeleriyle avının kafatasını ezebiliyor ve maymunları bile avlıyor. 🦅🌳\n\n#terrawildnature #ilginçbilgiler #taçkartal"
+}
