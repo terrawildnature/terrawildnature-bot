@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Sarus Turnası",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Noble_Race.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.6,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "1,8 METRE",
+     "R"
+    ]
+   ],
+   [
+    [
+     "BOYUNDA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "UÇAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TURNA",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Uçan Kuşların En Uzunu: Sarus Turnası",
+ "en": {
+  "title": "The Tallest Flying Bird: Sarus Crane",
+  "description": "The sarus crane stands up to 1.8 m tall, making it the tallest flying bird, and pairs form long-lasting bonds and perform dance-like displays."
+ },
+ "caption": "Boyu 1,8 metreye varan sarus turnası uçabilen kuşların en uzunu ve çiftleri dans benzeri hareketlerle uzun ömürlü bağ kuruyor. 🦩🌾\n\n#terrawildnature #sarusturnası\n\n📷 Giles Laurent (CC BY-SA), Charles J. Sharp (CC BY-SA), Tisha Mukherjee (CC BY-SA), PJeganathan (CC BY-SA) / Wikimedia Commons\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Sarus Crane by Tisha Mukherjee 10.jpg",
+  "p2.jpg": "File:053 Sarus crane in Keoladeo National Park Photo by Giles Laurent.jpg",
+  "p3.jpg": "File:055 Sarus cranes in Keoladeo National Park Photo by Giles Laurent.jpg",
+  "p4.jpg": "File:Sarus cranes (Grus antigone).jpg",
+  "p5.jpg": "File:Sarus crane (Grus antigone antigone) feeding juvenile Lumbini.jpg",
+  "p6.jpg": "File:Sarus Crane by Tisha Mukherjee 04.jpg",
+  "p7.jpg": "File:Sarus crane (Grus antigone) from maharashtra JEG2937.jpg",
+  "p8.jpg": "File:Sarus crane (Grus antigone) in gondia district, maharashtra JEG2972.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuş, uçabilen kuşların en uzunu.",
+   "image": "p2.jpg",
+   "cx": 0.6,
+   "cy": 0.25,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Adı sarus turnası ve boyu 1,8 metreye kadar çıkıyor.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Hindistan'da, Güneydoğu Asya'da ve kuzey Avustralya'da yaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Başı ve boynunun üstü kırmızı, gövdesi grimsi.",
+   "image": "p5.jpg",
+   "cx": 0.25,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Çiftler uzun ömürlü bağ kuruyor; Hindistan'da sadakat simgesi sayılıyor.",
+   "image": "p6.jpg",
+   "cx": 0.3,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yüksek sesle ötüp sıçrayarak dans benzeri hareketler yapıyorlar.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Sazlardan, yaklaşık iki metre genişliğinde adaya benzer dev bir yuva yapıyorlar.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Böcek, kurbağa ve yumru kök yiyorlar.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p2.jpg",
+   "cx": 0.6,
+   "cy": 0.25,
+   "motion": "pan_left"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Sarus Crane by Tisha Mukherjee 10.jpg",
+   "author": "Tisha Mukherjee",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:053 Sarus crane in Keoladeo National Park Photo by Giles Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:055 Sarus cranes in Keoladeo National Park Photo by Giles Laurent.jpg",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Sarus cranes (Grus antigone).jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Sarus crane (Grus antigone antigone) feeding juvenile Lumbini.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Sarus Crane by Tisha Mukherjee 04.jpg",
+   "author": "Tisha Mukherjee",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Sarus crane (Grus antigone) from maharashtra JEG2937.jpg",
+   "author": "PJeganathan",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Sarus crane (Grus antigone) in gondia district, maharashtra JEG2972.jpg",
+   "author": "PJeganathan",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ]
+}

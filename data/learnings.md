@@ -678,3 +678,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı (hedef dolu).
 - Sonra kontrol et: Kuyruk azalırsa önce Reels (<4), sonra gönderi doldur; sayı kancalı gönderilerin içeriği ≥1,0 mı, tehlike/gizem kancalarına öncelik ver.
+
+## 2026-12-08 (sabah çalıştırması)
+- Rapordan öğrenilen: gönderilerde tehlike (1,26) ve gizem (1,20) güçlü; balık/deniz omurgasızı/amfibi/böcek zayıf (0,59-0,76). Reels'te süperlatif zayıf (0,69), sayı en sağlam.
+- Bugün uygulanan: gönderi = kuş/tehlike (taç kartal); Reels = kuş/sayı kancası (sarus turnası, süperlatif yerine rakamlı başlık). Reels'te iNaturalist aramasında yanlış tür (kanada turnası) çıktı; Commons'a geçildi.
+- Sonra kontrol et: taç kartal (tehlike) içerik değeri ≥1,0 mı; sarus Reels'i izlenme süresi; iNaturalist sonuçlarını indirmeden önce türü gözle doğrula.
