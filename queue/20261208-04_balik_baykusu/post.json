@@ -1,0 +1,112 @@
+{
+  "name": "Blakiston balık baykuşu",
+  "group": "kuş",
+  "hook_style": "süperlatif",
+  "title": [
+    [
+      [
+        "DÜNYANIN EN BÜYÜK",
+        "W"
+      ]
+    ],
+    [
+      [
+        "BAYKUŞU ",
+        "W"
+      ],
+      [
+        "150'DEN",
+        "R"
+      ]
+    ],
+    [
+      [
+        "AZ KALDI",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BLAKISTON BALIK BAYKUŞU",
+  "card_top": [
+    "Yaşayan en büyük baykuş;",
+    "dişisi 4,6 kg'a ulaşabilir."
+  ],
+  "card_bottom": [
+    "Japonya'da yalnızca 100-150",
+    "kuş kaldığı tahmin ediliyor.",
+    "Nesli tehlike altında."
+  ],
+  "right": [
+    "Hokkaido ve Kuril Adaları'nda",
+    "yaşar; Asya anakarasında da",
+    "bulunur. Nehir kıyısındaki",
+    "yaşlı ormanlarda balık avlar.",
+    "Dişi erkekten %25 büyüktür."
+  ],
+  "loc": "Japonya, Rusya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.45,
+      "cy": 0.55,
+      "zoom": 1.0
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.45,
+      "cy": 0.55,
+      "zoom": 1.8
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/748256034/original.jpg",
+      "author": "Huey",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/633988912/original.jpg",
+      "author": "Casey H. Richart",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/120864361/original.jpg",
+      "author": "Morten Ross",
+      "license": "CC BY",
+      "public_domain": false
+    }
+  ],
+  "caption": "Dünyanın en büyük baykuşu Blakiston balık baykuşunun Japonya'da yalnızca 100-150 kuşu kaldığı tahmin ediliyor. 🦉🐟\n\n#terrawildnature #ilginçbilgiler #balıkbaykuşu\n\n📷 Huey (CC BY), Casey H. Richart (CC BY), Morten Ross (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Devasa Baykuş Balık Avlıyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "EN BÜYÜK BAYKUŞ",
+        "text": "Yaşayan en büyük baykuş türü; dişileri 4,6 kiloya kadar çıkabiliyor."
+      },
+      {
+        "title": "BALIK AVCISI",
+        "text": "Nehir kıyılarında avlanıp esas olarak balıkla besleniyor."
+      },
+      {
+        "title": "ÇOK AZ KALDI",
+        "text": "Japonya'da yalnızca yaklaşık yüz elli kuşun yaşadığı tahmin ediliyor."
+      }
+    ],
+    "en": {
+      "title": "This Giant Owl Hunts Fish. Can You Name It?",
+      "description": "The Blakiston's fish owl is the largest living owl, with females up to 4.6 kg. It hunts fish along rivers, and only about 100-150 birds are thought to remain in Japan."
+    }
+  }
+}

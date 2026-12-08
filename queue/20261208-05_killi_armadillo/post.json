@@ -1,0 +1,112 @@
+{
+  "name": "büyük killi armadillo",
+  "group": "memeli",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [
+      [
+        "BU ZIRHLI HAYVAN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "TOPRAĞIN ",
+        "W"
+      ],
+      [
+        "İÇİNDEN",
+        "R"
+      ]
+    ],
+    [
+      [
+        "NEFES ALIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BÜYÜK KILLI ARMADİLLO",
+  "card_top": [
+    "Burun delikleri toprakla",
+    "kapansa da nefes alabilir."
+  ],
+  "card_bottom": [
+    "Başı ve sırtı kemik plakalı;",
+    "karın tarafı sık kıllarla",
+    "kaplı. Tehlikede yuvaya koşar."
+  ],
+  "right": [
+    "Arjantin, Bolivya ve Paraguay",
+    "bozkır ve ormanlarında yaşar.",
+    "Boyu 26-34 cm, ağırlığı",
+    "ortalama 2 kg'dır. Gece aktiftir.",
+    "Esarette 30 yılı aşabilir."
+  ],
+  "loc": "Güney Amerika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.4,
+      "cy": 0.5,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.65,
+      "cy": 0.55,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.4
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/258575441/original.jpg",
+      "author": "Allan Harris",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/258575455/original.jpg",
+      "author": "Allan Harris",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/351488630/original.jpeg",
+      "author": "Facu Lamela",
+      "license": "CC BY",
+      "public_domain": false
+    }
+  ],
+  "caption": "Burun delikleri toprakla kapansa bile toprak parçacıkları arasındaki havayı kullanıp nefes alabilen büyük killi armadillo, zırhlı bedeniyle usta bir kazıcı. 🦔🌎\n\n#terrawildnature #ilginçbilgiler #killiarmadillo\n\n📷 Facu Lamela (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Zırhlı Kazıcı Toprağın İçinden Nefes Alıyor. Kim Bu?",
+    "facts": [
+      {
+        "title": "TOPRAKTAN NEFES",
+        "text": "Burnu toprakla kapansa bile parçacıklar arasındaki havayı kullanarak nefes alabiliyor."
+      },
+      {
+        "title": "KEMİK ZIRH",
+        "text": "Başı ve sırtı ince kemik plakalarla kaplı, karın tarafı ise sık kıllarla örtülü."
+      },
+      {
+        "title": "UZUN ÖMÜR",
+        "text": "Esaret altında otuz yıldan fazla yaşadığı bilinen usta bir kazıcı."
+      }
+    ],
+    "en": {
+      "title": "This Armored Digger Breathes Through Soil. Name It?",
+      "description": "The big hairy armadillo can keep breathing even when its nostrils are covered in soil, using the air between soil particles. It has bony armor plates and can live over 30 years in captivity."
+    }
+  }
+}
