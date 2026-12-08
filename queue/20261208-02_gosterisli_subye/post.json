@@ -1,0 +1,112 @@
+{
+  "name": "gösterişli sübye",
+  "group": "deniz omurgasızı",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [
+      [
+        "BU SÜBYE",
+        "W"
+      ]
+    ],
+    [
+      [
+        "DENİZ ",
+        "W"
+      ],
+      [
+        "DİBİNDE",
+        "R"
+      ]
+    ],
+    [
+      [
+        "YÜRÜYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "GÖSTERİŞLİ SÜBYE",
+  "card_top": [
+    "Kollarıyla deniz tabanında",
+    "yürüyen nadir bir sübye."
+  ],
+  "card_bottom": [
+    "Tehlikede rengi siyah, beyaz",
+    "ve sarıya döner; kol uçları",
+    "kırmızıya parlar."
+  ],
+  "right": [
+    "Avustralya'dan Filipinler'e",
+    "kadar sığ sularda yaşar.",
+    "Mantosu en çok 8 cm olur.",
+    "Balık ve kabukluları avlar.",
+    "Eti zehirli olabilir."
+  ],
+  "loc": "Hint-Pasifik",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.52,
+      "cy": 0.42,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.4,
+      "cy": 0.6,
+      "zoom": 1.5
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "zoom": 1.15
+    }
+  },
+  "credits": [
+    {
+      "use": "inner",
+      "title": "File:Flamboyant cuttlefish (Ascarosepion pfefferi) (14217841147).jpg",
+      "author": "Rickard Zerpe",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:Flamboyant Cuttlefish, Bitung, ID-SW, ID imported from iNaturalist photo 472470571.jpg",
+      "author": "no rights reserved",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "cover",
+      "title": "File:Flamboyant Cuttlefish (Ascarosepion pfefferi) (6059288111).jpg",
+      "author": "Bernard DUPONT",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Deniz tabanında yüzmek yerine kollarıyla yürüyen gösterişli sübye, tehlikede siyah, beyaz ve sarı desene geçip kol uçlarını kırmızıya boyuyor. 🦑✨\n\n#terrawildnature #ilginçbilgiler #sübye\n\n📷 Rickard Zerpe (CC BY-SA 2.0), Bernard DUPONT (CC BY-SA 2.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Canlı Yüzmek Yerine Yürüyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "KOLLARIYLA YÜRÜR",
+        "text": "Yüzmek yerine alt kollarını kullanarak deniz tabanında adım adım yürüyor."
+      },
+      {
+        "title": "RENK DEĞİŞTİRİR",
+        "text": "Tehlike anında siyah, beyaz ve sarı desene geçip kol uçlarını kırmızıya boyuyor."
+      },
+      {
+        "title": "ZEHİRLİ OLABİLİR",
+        "text": "Etinin zehirli olabileceği düşünülüyor; parlak renkleri yırtıcılara uyarı veriyor olabilir."
+      }
+    ],
+    "en": {
+      "title": "This Creature Walks Instead of Swimming. Name It?",
+      "description": "The flamboyant cuttlefish walks along the seafloor on its lower arms, flashes black, white and yellow with red arm tips when threatened, and its flesh may be toxic."
+    }
+  }
+}
