@@ -1,9 +1,9 @@
-# YouTube büyüme raporu — 2026-12-08 00:09 (TR)
+# YouTube büyüme raporu — 2026-12-08 06:09 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
 - Abone: **95**, toplam izlenme 121252, video 151
-- Abone değişimi: son 1 gün 4, son 7 gün 13 (None = henüz yeterli ölçüm yok)
+- Abone değişimi: son 1 gün 3, son 7 gün 13 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **895** (takılma eşiği 250).
 İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.35). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
@@ -125,9 +125,9 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **895** (takılma eşiği 250).
 | 2026-11-18 | 19 | 134 | 0.0 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
 | 2026-11-21 | 16 | 246 | 1.7 | 29 | 5.3 dk (%18) | 0 | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
 | 2026-11-25 | 12 | 157 | 0.8 | 31 | 4.0 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 9 | 160 | 4.0 | 29 | 4.1 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-11-28 | 9 | 160 | 2.5 | 29 | 4.1 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 | 2026-12-02 | 5 | 277 | 55.2 | 27 | 4.5 dk (%17) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 2 | 241 | 117.5 | 29 | 2.6 dk (%9) | 0 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-05 | 2 | 254 | 124.0 | 29 | 2.6 dk (%9) | 0 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 
 ## Geçmiş kararlar
 
