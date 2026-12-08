@@ -1,0 +1,91 @@
+name: Deneme Reels paylaş
+
+# Once a day (16:45, started by the scheduler, watchdog.yml): one of the best already-posted Reels (tools/trial.py) is
+# rendered again from its reel.json and published as a trial Reel, shown only to non-followers. A failure writes
+# failed_at into trial.json so it is not retried every 5 minutes; it is tried again another day, at most twice.
+on:
+  workflow_dispatch: {}
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  trial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick a Reel
+        id: pick
+        run: |
+          DIR=$(python tools/trial.py --show)
+          if [ -z "$DIR" ]; then echo "Bugün deneme Reels'i yok"; exit 0; fi
+          echo "dir=$DIR" >> "$GITHUB_OUTPUT"
+          echo "name=$(basename "$DIR")" >> "$GITHUB_OUTPUT"
+      - name: Install tools
+        if: ${{ steps.pick.outputs.dir }}
+        run: |
+          pip install -q pillow numpy edge-tts
+          if ! command -v ffmpeg >/dev/null; then
+            for i in 1 2 3; do
+              curl -fsSL --retry 3 --max-time 300 -o /tmp/ffmpeg.tar.xz                 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz && break
+              sleep 10
+            done
+            mkdir -p /tmp/ffmpeg && tar -xJf /tmp/ffmpeg.tar.xz -C /tmp/ffmpeg --strip-components=1
+            echo "/tmp/ffmpeg/bin" >> "$GITHUB_PATH"
+          fi
+      - name: Render video and cover
+        id: render
+        if: ${{ steps.pick.outputs.dir }}
+        run: |
+          W="/tmp/trial/${{ steps.pick.outputs.name }}"
+          mkdir -p "$W" && cp "${{ steps.pick.outputs.dir }}/reel.json" "$W/"
+          python tools/reel.py --cover "$W"
+          python tools/reel.py "$W"
+      - name: Publish trial Reel
+        id: pub
+        if: ${{ steps.pick.outputs.dir }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          W="/tmp/trial/${{ steps.pick.outputs.name }}"
+          N="trial_${{ steps.pick.outputs.name }}"
+          cp "$W/reel.mp4" "$N.mp4" && cp "$W/cover.jpg" "$N.jpg"
+          gh release view reel-media >/dev/null 2>&1 || gh release create reel-media --title "Reels (geçici video dosyaları)" --notes "Paylaşım sırasında geçici olarak tutulur, sonra silinir."
+          gh release upload reel-media "$N.mp4" "$N.jpg" --clobber
+          export VIDEO_URL="https://github.com/${{ github.repository }}/releases/download/reel-media/$N.mp4"
+          export COVER_URL="https://github.com/${{ github.repository }}/releases/download/reel-media/$N.jpg"
+          source tools/token.sh load
+          python tools/publish.py --trial "$W" "${{ steps.pick.outputs.dir }}"
+          gh release delete-asset reel-media "$N.mp4" -y || true
+          gh release delete-asset reel-media "$N.jpg" -y || true
+      - name: Note the failure (no retry today)
+        if: ${{ failure() && steps.pick.outputs.dir }}
+        run: |
+          python - "${{ steps.pick.outputs.dir }}/trial.json" <<'EOF'
+          import json, sys, time
+          from pathlib import Path
+          f = Path(sys.argv[1])
+          t = json.loads(f.read_text()) if f.exists() else {}
+          t.update(failed_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), fails=t.get("fails", 0) + 1)
+          f.write_text(json.dumps(t, indent=2))
+          EOF
+      - name: Commit
+        if: ${{ always() && steps.pick.outputs.dir }}
+        run: |
+          git config user.name "terrawildnature-bot"
+          git config user.email "terrawildnature-bot@users.noreply.github.com"
+          git add posted_reels
+          git commit -m "Deneme Reels: ${{ steps.pick.outputs.name }}" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

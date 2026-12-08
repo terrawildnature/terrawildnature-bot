@@ -20,6 +20,7 @@ START = dt.date(2026, 11, 5)              # the 5 posts / 3 reels schedule start
 SCHEDULE = {
     "post": ("publish.yml", ["09:00", "12:00", "15:30", "18:00", "22:00"], 0),
     "reel": ("publish-reel.yml", ["10:15", "13:15", "19:45"], 0),   # the video takes ~10 min: up at 10:30, 13:30, 20:00
+    "trial": ("trial-reel.yml", ["16:45"], 0),   # one trial Reel a day from the best posted Reels (tools/trial.py)
     # Shorts: youtube-shorts.yml runs hourly and catches up by itself (hours in youtube/data/plan.json)
 }
 
@@ -35,7 +36,8 @@ def stamp(f, key):
 def done_today(kind, today):
     files = {"post": (ROOT.glob("posted/*/published.json"), "published_at"),
              "reel": (ROOT.glob("posted_reels/*/published.json"), "published_at"),
-             "short": (ROOT.glob("posted/*/youtube.json"), "uploaded_at")}[kind]
+             "short": (ROOT.glob("posted/*/youtube.json"), "uploaded_at"),
+             "trial": (ROOT.glob("posted_reels/*/trial.json"), "published_at")}[kind]
     return sum(1 for f in files[0] if (t := stamp(f, files[1])) and t.date() == today)
 
 
@@ -44,6 +46,9 @@ def has_work(kind):
         return any((d / "post.json").exists() for d in (ROOT / "queue").iterdir())
     if kind == "reel":
         return any((d / "reel.json").exists() for d in (ROOT / "queue_reels").iterdir())
+    if kind == "trial":
+        import trial
+        return bool(trial.pick())
     import shorts
     return bool(shorts.pick(force=True))
 

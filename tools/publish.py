@@ -10,6 +10,7 @@ Exit code 2 when the queue is empty (so the workflow run shows as failed and you
   python tools/publish.py --refresh  refresh the long-lived token, print new token to stdout
   python tools/publish.py --list-posts  write every existing post's date + caption to data/instagram_posts.txt
   python tools/publish.py --reel <dir>  publish <dir>/reel.mp4 as a Reel with <dir>/cover.jpg, move <dir> to posted_reels/
+  python tools/publish.py --trial <render dir> <posted_reels dir>  publish again as a trial Reel (tools/trial.py)
 """
 import json
 import os
@@ -119,6 +120,30 @@ def publish_reel(me, reel_dir):
          "duration_s": duration_s}, indent=2))
 
 
+def publish_trial(me, render_dir, posted_dir):
+    """Publish an already-posted Reel again as a trial Reel (tools/trial.py picks it): shown only to non-followers,
+    graduation MANUAL so it never reaches the grid or the followers by itself. No Threads copy and no duplicate check:
+    the caption is the original's on purpose. Writes posted_dir/trial.json."""
+    spec = json.loads((Path(render_dir) / "reel.json").read_text(encoding="utf-8"))
+    c = call("POST", f"{me['user_id']}/media", media_type="REELS", video_url=os.environ["VIDEO_URL"],
+             caption=with_doc_note(spec["caption"]), cover_url=os.environ["COVER_URL"],
+             share_to_feed="false", is_ai_generated="true",
+             trial_params=json.dumps({"graduation_strategy": "MANUAL"}))
+    for _ in range(60):
+        st = call("GET", c["id"], fields="status_code,status").get("status_code")
+        if st == "FINISHED":
+            break
+        if st in ("ERROR", "EXPIRED"):
+            sys.exit(f"trial container {c['id']} status {st}: {call('GET', c['id'], fields='status')}")
+        time.sleep(15)
+    else:
+        sys.exit("trial reel not processed after 15 minutes")
+    pub = call("POST", f"{me['user_id']}/media_publish", creation_id=c["id"])
+    print(f"published trial reel media id {pub['id']}")
+    (Path(posted_dir) / "trial.json").write_text(json.dumps(
+        {"media_id": pub["id"], "published_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}, indent=2))
+
+
 def next_post():
     posts = sorted(p for p in (ROOT / "queue").iterdir() if (p / "post.json").exists()
                    and (p / "a.jpg").exists() and (p / "b.jpg").exists())
@@ -136,6 +161,10 @@ def main():
         return
     if "--reel" in sys.argv:
         publish_reel(me, sys.argv[sys.argv.index("--reel") + 1])
+        return
+    if "--trial" in sys.argv:
+        i = sys.argv.index("--trial")
+        publish_trial(me, sys.argv[i + 1], sys.argv[i + 2])
         return
     if "--stats" in sys.argv:
         acct = call("GET", "me", fields="username,followers_count,follows_count,media_count")
