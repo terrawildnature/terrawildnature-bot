@@ -683,3 +683,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: gönderilerde tehlike (1,26) ve gizem (1,20) güçlü; balık/deniz omurgasızı/amfibi/böcek zayıf (0,59-0,76). Reels'te süperlatif zayıf (0,69), sayı en sağlam.
 - Bugün uygulanan: gönderi = kuş/tehlike (taç kartal); Reels = kuş/sayı kancası (sarus turnası, süperlatif yerine rakamlı başlık). Reels'te iNaturalist aramasında yanlış tür (kanada turnası) çıktı; Commons'a geçildi.
 - Sonra kontrol et: taç kartal (tehlike) içerik değeri ≥1,0 mı; sarus Reels'i izlenme süresi; iNaturalist sonuçlarını indirmeden önce türü gözle doğrula.
+
+## 2026-12-08 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike/gizem kancaları güçlü; amfibi/balık/deniz omurgasızı zayıf (0,59-0,76). Reels'te gizem/benzetme güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Reels 8→9: yeşil ağaç pitonu (sürüngen, gizem: renk değiştiren yavru; müzik Lost_Frontier). Gönderi 13→15: gösterişli sübye (deniz omurgasızı, tuhaf yetenek — keşif) ve boyacı ok kurbağası (amfibi, gizem — keşif); iki zayıf grup keşif payı olarak seçildi, güçlü memeli aday (solenodon) ölü hayvan fotoğrafı yüzünden elendi.
+- Sonra kontrol et: sübye ve kurbağa gönderilerinin içerik değeri ≥1,0 mı (değilse zayıf grupları azalt); yeşil ağaç pitonu Reels'i gizem kancasıyla içerik ≥1,0 mı. Commons 429 verirse Wikipedia API'yi de sınırlıyor: aralıklı iste.

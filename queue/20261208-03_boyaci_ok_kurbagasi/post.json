@@ -1,0 +1,105 @@
+{
+  "name": "boyacı ok kurbağası",
+  "group": "amfibi",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "BU KURBAĞA ZEHRİNİ",
+        "W"
+      ]
+    ],
+    [
+      [
+        "KENDİ ",
+        "W"
+      ],
+      [
+        "ÜRETMİYOR",
+        "R"
+      ]
+    ],
+    [
+      [
+        "YEDİĞİNDEN ALIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BOYACI OK KURBAĞASI",
+  "card_top": [
+    "Zehrini kendisi üretmiyor,",
+    "yediği karıncalardan alıyor."
+  ],
+  "card_bottom": [
+    "30'dan fazla farklı renk ve",
+    "desen çeşidi var; her biri",
+    "belirli bir bölgeye özgü."
+  ],
+  "right": [
+    "Guyana Kalkanı'nın doğusunda",
+    "yağmur ormanlarında yaşar.",
+    "Boyu genelde 5 cm kadardır.",
+    "Parlak renkleri yırtıcılara",
+    "'zehirliyim' uyarısı verir."
+  ],
+  "loc": "Güney Amerika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.42,
+      "cy": 0.4,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.45,
+      "cy": 0.45,
+      "zoom": 1.1
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.58,
+      "cy": 0.55,
+      "zoom": 3.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Dyeing dart frog (Dendrobates tinctorius) (23772473920).jpg",
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Dyeing dart frog (Dendrobates tinctorius) (23985427211).jpg",
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Zehrini kendisi üretmeyip yediği karıncalardan alan boyacı ok kurbağasının 30'dan fazla renk çeşidi var. 🐸🌿\n\n#terrawildnature #ilginçbilgiler #boyacıokkurbağası\n\n📷 Raita Futo (CC BY 2.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Kurbağanın 30'dan Fazla Rengi Var. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "30'DAN FAZLA RENK",
+        "text": "Aynı türün bölgeye göre değişen otuzdan fazla farklı renk ve desen çeşidi var."
+      },
+      {
+        "title": "ZEHRİ ÖDÜNÇ ALIR",
+        "text": "Zehri kendisi üretmiyor, yediği karınca ve akarlardan topluyor."
+      },
+      {
+        "title": "UYARI RENKLERİ",
+        "text": "Parlak renkleri yırtıcılara tadının kötü ve acı verici olduğunu hatırlatıyor."
+      }
+    ],
+    "en": {
+      "title": "This Frog Has 30+ Colors. Can You Name It?",
+      "description": "The dyeing poison dart frog has more than 30 color morphs, does not make its own poison but collects it from the ants and mites it eats, and its bright colors warn predators."
+    }
+  }
+}
