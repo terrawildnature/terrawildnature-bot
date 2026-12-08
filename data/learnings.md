@@ -673,3 +673,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,26) ve gizem (1,20) kancaları güçlü, amfibi/balık/böcek zayıf; Reels'te gizem/benzetme içeriği güçlü (1,42 / 1,25), süperlatif zayıf (0,69).
 - Bugün uygulanan: Gönderi 13→15: bal oposumu (memeli, sayı: yavru 5 mg), sosyal dokumacı (kuş, sayı: 100+ çift tek yuvada). Reels 8→9: Hint dev sincabı (memeli, sayı; müzik Serpentine_Trek). Tehlike/gizem canlı fotoğrafı bulunamadığı/zaman nedeniyle sayı kancası ağırlıklı kaldı.
 - Sonra kontrol et: Sayı kancalı gönderilerin içerik ≥1,0 olup olmadığı; bir sonraki çalıştırmada tehlike/gizem kancalı canlılara öncelik ver.
+
+## 2026-12-08 (gece çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı (hedef dolu).
+- Sonra kontrol et: Kuyruk azalırsa önce Reels (<4), sonra gönderi doldur; sayı kancalı gönderilerin içeriği ≥1,0 mı, tehlike/gizem kancalarına öncelik ver.
