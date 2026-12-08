@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Yeşil Ağaç Pitonu",
+ "group": "sürüngen",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Lost_Frontier.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p6.jpg",
+  "cx": 0.5,
+  "cy": 0.55,
+  "title": [
+   [
+    [
+     "SARI DOĞUP",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YEŞİLE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DÖNEN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YILAN",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Sarı Doğup Yeşile Dönen Yılan: Yeşil Ağaç Pitonu",
+ "en": {
+  "title": "The Snake Born Yellow That Turns Green",
+  "description": "The green tree python hatches yellow or red and turns bright green as it grows, spending most of its life coiled in rainforest trees."
+ },
+ "caption": "Yavruyken sarı ya da kızıl olan yeşil ağaç pitonu, büyüyünce yemyeşil oluyor ve hayatının çoğunu yağmur ormanı ağaçlarında geçiriyor. 🐍🌿\n\n#terrawildnature #yeşilağaçpitonu\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Morelia viridis 7.jpg",
+  "p2.jpg": "File:Morelia viridis 9.jpg",
+  "p3.jpg": "File:Morelia viridis 8.jpg",
+  "p4.jpg": "File:Morelia viridis 10.jpg",
+  "p5.jpg": "File:Morelia viridis 5.jpg",
+  "p6.jpg": "File:Krajta zelena.JPG",
+  "p7.jpg": "File:MoreliaViridisOslo.jpg",
+  "p8.jpg": "File:Morelia-viridis-1.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu yılan yavruyken sarı ya da kızıl, büyüyünce yemyeşil oluyor.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Adı yeşil ağaç pitonu.",
+   "image": "p2.jpg",
+   "cx": 0.3,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yeni Gine'de, bazı Endonezya adalarında ve Avustralya'nın Cape York Yarımadası'nda yaşıyor.",
+   "image": "p3.jpg",
+   "cx": 0.25,
+   "cy": 0.6,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boyu iki metreye kadar çıkabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Hayatının çoğunu ağaçlarda geçiriyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Dinlenirken gövdesini dala halka yapıp başını ortasına koyuyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Kuyruğuyla dala tutunup S şeklinde bekliyor ve kemirgenleri avlıyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Sarı yavrularda renk, yaklaşık bir yaşında yalnızca beş on günde yeşile dönüyor.",
+   "image": "p8.jpg",
+   "cx": 0.25,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.5,
+   "motion": "pan_right"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Morelia viridis 7.jpg",
+   "author": "TimVickers/Czeva/L. Shyamal",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Morelia viridis 9.jpg",
+   "author": "TimVickers/Czeva/L. Shyamal",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Morelia viridis 8.jpg",
+   "author": "TimVickers/Czeva/L. Shyamal",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Morelia viridis 10.jpg",
+   "author": "TimVickers/Czeva/L. Shyamal",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Morelia viridis 5.jpg",
+   "author": "TimVickers/Czeva/L. Shyamal",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Krajta zelena.JPG",
+   "author": "TimVickers/Czeva/L. Shyamal",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:MoreliaViridisOslo.jpg",
+   "author": "TimVickers/Czeva/L. Shyamal",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Morelia-viridis-1.jpg",
+   "author": "TimVickers/Czeva/L. Shyamal",
+   "license": "Public domain",
+   "public_domain": true
+  }
+ ]
+}
