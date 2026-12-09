@@ -1,0 +1,112 @@
+{
+  "name": "kaplan yılanı",
+  "group": "sürüngen",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU YILANIN ZEHRİNDEN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "SADECE ",
+        "W"
+      ],
+      [
+        "3 MİLİGRAM",
+        "R"
+      ]
+    ],
+    [
+      [
+        "ÖLDÜREBİLİR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "KAPLAN YILANI",
+  "card_top": [
+    "Avustralya'nın sarı siyah bantlı,",
+    "güçlü zehirli yılanı."
+  ],
+  "card_bottom": [
+    "Zehir verimi 35-65 mg, ölümcül doz",
+    "3 mg. Tedavisiz ısırıkların %40-60'ı",
+    "ölümle sonuçlanıyor."
+  ],
+  "right": [
+    "Güney Avustralya ve Tasmanya'da",
+    "yaşar; boyu genelde 1,2 metre.",
+    "Tehdit edilince gövdesini yassı",
+    "yapıp başını kaldırır. Yüzer,",
+    "ağaca ve binalara tırmanır."
+  ],
+  "loc": "Avustralya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.78,
+      "cy": 0.4,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.7,
+      "cy": 0.5,
+      "zoom": 1.1
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.28,
+      "cy": 0.45,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/616541164/original.jpg",
+      "author": "Max Tibby",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "File:Eastern Tiger Snake (Notechis scutatus) (8398218886).jpg",
+      "author": "Matt from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/444148656/original.jpeg",
+      "author": "John Cull",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Avustralya'nın sarı siyah bantlı kaplan yılanının zehrinden yalnızca 3 miligram bir insan için ölümcül olabiliyor, tedavi edilmeyen ısırıkların %40-60'ı ölümle sonuçlanıyor. 🐍⚠️\n\n#terrawildnature #ilginçbilgiler #kaplanyılanı\n\n📷 Matt from Melbourne, Australia (CC BY 2.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Yılanın Zehrinden 3 Miligram Yeter. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "3 MİLİGRAM YETER",
+        "text": "İnsan için ölümcül zehir dozu yalnızca üç miligram olarak hesaplanıyor."
+      },
+      {
+        "title": "ZEHRİ BOL",
+        "text": "Tek ısırıkta 35 ile 65 miligram arasında zehir verebiliyor."
+      },
+      {
+        "title": "YASSILAŞIYOR",
+        "text": "Tehdit edilince gövdesini yassılaştırıp başını yerden kaldırarak saldırıya hazırlanıyor."
+      }
+    ],
+    "en": {
+      "title": "This Snake's Venom: 3 Milligrams Can Kill. Name It?",
+      "description": "This is the tiger snake of southern Australia. A lethal dose of its venom for humans is just 3 milligrams, while a single bite can deliver 35 to 65 milligrams. When threatened, it flattens its body and raises its head off the ground."
+    }
+  }
+}
