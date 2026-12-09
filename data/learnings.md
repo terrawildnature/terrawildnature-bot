@@ -703,3 +703,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike kancası güçlü (skor 1,23); balık/deniz omurgasızı/böcek/amfibi gönderileri zayıf (0,59-0,76). Reels'te süperlatif zayıf (0,70).
 - Bugün uygulanan: 1 gönderi (büyük mavi turako, kuş, sayı kancası) ve 1 Reels (ipek karıncayiyeni, memeli, sayı kancası) hazırlandı; zayıf grupları ve süperlatif kancayı kullanmadım. Solenodon (tehlike) canlı fotoğraf bulunmadığı için elendi.
 - Sonra kontrol et: Kuş gönderisi ve sayı kancalı Reels'in içerik değeri ≥1,00 mi; aksi halde tehlike kancalı sürüngen/memeli adaylarına dön.
+
+## 2026-12-09 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike kancası güçlü (1,23); balık/deniz omurgasızı/böcek/amfibi zayıf (0,70-0,76). Reels'te süperlatif zayıf (0,70), sayı en sağlam.
+- Bugün uygulanan: Gönderi 13→15: jabiru (kuş, sayı: 2,8 m kanat) ve Afrika bufalosu (memeli, tehlike). Reels 8→9: elan antilobu (memeli, sayı: 2,5 m zıplayış). Elenenler: siyah kayman, ölüm engereği, sarı karınlı deniz yılanı (zayıf/kafesli fotoğraflar), kolyeli pekari (kullanılmış).
+- Sonra kontrol et: Bufalo (tehlike) içerik ≥1,0 mı; elan Reels'i izlenme süresi. Reels kapağında başı yazı örtebiliyor: başı fotoğrafın üst üçte birinde olan kareleri tercih et. Sürüngen adaylarında iNaturalist foto kalitesi sorun: indirmeden önce contact sheet ile tara.
