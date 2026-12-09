@@ -1,9 +1,9 @@
-# YouTube büyüme raporu — 2026-12-09 00:13 (TR)
+# YouTube büyüme raporu — 2026-12-09 06:14 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
 - Abone: **95**, toplam izlenme 123911, video 156
-- Abone değişimi: son 1 gün 0, son 7 gün 13 (None = henüz yeterli ölçüm yok)
+- Abone değişimi: son 1 gün 0, son 7 gün 12 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **900** (takılma eşiği 250).
 İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.39). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
@@ -123,11 +123,11 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **900** (takılma eşiği 250).
 | 2026-11-11 | 27 | 122 | 0.5 | 30 | 4.7 dk (%15) | 0 | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
 | 2026-11-14 | 24 | 321 | 0.5 | 28 | 4.8 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 20 | 134 | 0.0 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
-| 2026-11-21 | 17 | 252 | 2.5 | 29 | 5.3 dk (%18) | 0 | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
+| 2026-11-21 | 17 | 253 | 2.7 | 29 | 5.3 dk (%18) | 0 | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
 | 2026-11-25 | 13 | 157 | 0.8 | 31 | 4.0 dk (%13) | 0 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
 | 2026-11-28 | 10 | 160 | 0.3 | 29 | 4.1 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 | 2026-12-02 | 6 | 277 | 46.0 | 27 | 4.5 dk (%17) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 3 | 290 | 94.7 | 29 | 3.6 dk (%12) | 0 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-05 | 3 | 306 | 100.0 | 29 | 3.6 dk (%12) | 0 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 
 ## Geçmiş kararlar
 
