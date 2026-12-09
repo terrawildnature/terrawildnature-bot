@@ -708,3 +708,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike kancası güçlü (1,23); balık/deniz omurgasızı/böcek/amfibi zayıf (0,70-0,76). Reels'te süperlatif zayıf (0,70), sayı en sağlam.
 - Bugün uygulanan: Gönderi 13→15: jabiru (kuş, sayı: 2,8 m kanat) ve Afrika bufalosu (memeli, tehlike). Reels 8→9: elan antilobu (memeli, sayı: 2,5 m zıplayış). Elenenler: siyah kayman, ölüm engereği, sarı karınlı deniz yılanı (zayıf/kafesli fotoğraflar), kolyeli pekari (kullanılmış).
 - Sonra kontrol et: Bufalo (tehlike) içerik ≥1,0 mı; elan Reels'i izlenme süresi. Reels kapağında başı yazı örtebiliyor: başı fotoğrafın üst üçte birinde olan kareleri tercih et. Sürüngen adaylarında iNaturalist foto kalitesi sorun: indirmeden önce contact sheet ile tara.
+
+## 2026-12-09 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike (1,27) güçlü, tuhaf yetenek/tuhaf görünüm zayıf (0,75-0,77); Reels'te gizem (1,36) güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 13→15: kaplan yılanı (sürüngen, tehlike) ve mavi gnu (memeli, sayı). Reels 8→9: Afrika harrier şahini (kuş, çift eklemli bilek; gizem tadında tuhaf yetenek). Elenenler: mermer kedisi (kamera tuzağı fotoğrafları), Ganj yunusu ve büyük grison (ölü hayvan/uzak/kafesli iNat fotoğrafları).
+- Sonra kontrol et: Kaplan yılanı (tehlike) içerik ≥1,0 mı; harrier Reels'i izlenme süresi. Commons/iNat'te önce contact sheet ile tara; hızlı indirme için timeout 40 kullan.

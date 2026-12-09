@@ -1,0 +1,38 @@
+{
+  "name": "mavi gnu",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [["BU ANTİLOP SAATTE", "W"]],
+    [["80 KM HIZLA", "R"]],
+    [["KOŞUYOR", "R"]]
+  ],
+  "card_title": "MAVİ GNU",
+  "card_top": ["Doğu ve Güney Afrika'nın", "iri, ön gövdesi güçlü antilobu."],
+  "card_bottom": ["Erkekler 165-290 kg gelir. Yavru", "doğduktan birkaç dakika sonra", "kendi ayaklarının üstünde duruyor."],
+  "right": ["Kısa otlu savanlarda yaşar.", "Nüfusu yaklaşık 1,5 milyon.", "Üç topluluğu yağmurla zamanlı,", "uzun göç yapar. Aslan, çita ve", "Nil timsahı için ana av."],
+  "loc": "Doğu Afrika",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.72, "cy": 0.3, "zoom": 1.2},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.35, "cy": 0.55, "zoom": 1.4},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.32, "cy": 0.45, "zoom": 1.8}
+  },
+  "credits": [
+    {"use": "cover", "title": "File:Ñu común (Connochaetes taurinus), parque nacional de Amboseli, Kenia, 2024-05-23, DD 17.jpg", "author": "Diego Delso", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "top", "title": "File:Western white-bearded wildebeest (Connochaetes taurinus mearnsi) Serengeti.jpg", "author": "Charles J. Sharp", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "inner", "title": "File:Ñu común (Connochaetes taurinus), parque nacional de Tarangire, Tanzania, 2024-05-25, DD 30.jpg", "author": "Diego Delso", "license": "CC BY-SA 4.0", "public_domain": false}
+  ],
+  "caption": "Doğu ve Güney Afrika savanlarının mavi gnusu saatte 80 kilometre hıza ulaşabiliyor, yavruları ise doğduktan birkaç dakika sonra ayağa kalkıyor. 🐃🌍\n\n#terrawildnature #ilginçbilgiler #mavignu\n\n📷 Diego Delso (CC BY-SA 4.0), Charles J. Sharp (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Antilop Saatte 80 Km Koşuyor. Adını Biliyor musun?",
+    "facts": [
+      {"title": "80 KM HIZ", "text": "Çevik ve ürkek bu antilop saatte seksen kilometre hıza çıkabiliyor."},
+      {"title": "DAKİKALARDA AYAKTA", "text": "Yavrular doğduktan birkaç dakika sonra kendi ayakları üzerinde durabiliyor."},
+      {"title": "1,5 MİLYON", "text": "Dünyadaki nüfusunun yaklaşık bir buçuk milyon olduğu tahmin ediliyor."}
+    ],
+    "en": {
+      "title": "This Antelope Runs 80 km/h. Can You Name It?",
+      "description": "This is the blue wildebeest, which can reach 80 km/h. Calves can stand within minutes of birth, and the population is estimated at around 1.5 million."
+    }
+  }
+}
