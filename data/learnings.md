@@ -698,3 +698,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı (hedef dolu).
 - Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur; tehlike/gizem kancalarına öncelik ver.
+
+## 2026-12-09 (sabah çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike kancası güçlü (skor 1,23); balık/deniz omurgasızı/böcek/amfibi gönderileri zayıf (0,59-0,76). Reels'te süperlatif zayıf (0,70).
+- Bugün uygulanan: 1 gönderi (büyük mavi turako, kuş, sayı kancası) ve 1 Reels (ipek karıncayiyeni, memeli, sayı kancası) hazırlandı; zayıf grupları ve süperlatif kancayı kullanmadım. Solenodon (tehlike) canlı fotoğraf bulunmadığı için elendi.
+- Sonra kontrol et: Kuş gönderisi ve sayı kancalı Reels'in içerik değeri ≥1,00 mi; aksi halde tehlike kancalı sürüngen/memeli adaylarına dön.
