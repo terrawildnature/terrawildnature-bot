@@ -693,3 +693,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,23) ve gizem (1,19) güçlü; balık/deniz omurgasızı/böcek zayıf (0,70-0,76). Reels'te süperlatif zayıf (0,70), gizem içeriği güçlü (1,46), sayı en sağlam.
 - Bugün uygulanan: Reels 8→9: Moğol ceylanı (memeli, sayı: çeyrek milyonluk sürü; müzik Long_Road_Ahead). Gönderi 13→15: Blakiston balık baykuşu (kuş, süperlatif/sayı: Japonya'da 100-150 kuş) ve büyük killi armadillo (memeli, tuhaf yetenek: topraktan nefes). Elenenler: misk geyiği, rus desmanı, Saksonya kralı, ipek karıncayiyen, Filipin kartalı, springhare (fotoğraflar dışkı/ölü hayvan/kafes ya da çok uzak).
 - Sonra kontrol et: Moğol ceylanı Reels'i (sayı) ve baykuş gönderisi içerik ≥1,0 mı. iNaturalist'te indirmeden önce her fotoğrafı küçük önizleme sayfasında (contact sheet) gözle tara: çoğu tür için ilk sonuçlar dışkı/ölü hayvan olabiliyor.
+
+## 2026-12-09 (gece çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı (hedef dolu).
+- Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur; tehlike/gizem kancalarına öncelik ver.
