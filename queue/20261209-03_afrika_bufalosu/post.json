@@ -1,0 +1,108 @@
+{
+  "name": "afrika bufalosu",
+  "group": "memeli",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU HAYVAN BAZEN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ASLANI BİLE",
+        "R"
+      ]
+    ],
+    [
+      [
+        "ÖLDÜRÜYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "AFRİKA BUFALOSU",
+  "card_top": [
+    "Boynuzları 165 cm'ye ulaşır;",
+    "tabanları kemikten bir kalkan."
+  ],
+  "card_bottom": [
+    "Erkekler 650-900 kg gelir. Sürüler",
+    "2.000 başa varabilir. Aslanları",
+    "bazen püskürtür, hatta öldürür."
+  ],
+  "right": [
+    "Güney Etiyopya'dan Güney",
+    "Afrika'ya kadar izole bölgelerde",
+    "yaşar. Saatte 55-60 km hızla",
+    "koşar ve yaklaşık 1,5 metre",
+    "zıplayabilir. Ömrü ~12 yıl."
+  ],
+  "loc": "Doğu ve Güney Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.35,
+      "cy": 0.42,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.38,
+      "cy": 0.5,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.38,
+      "cy": 0.5,
+      "zoom": 2.2
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:029 African buffalo in the Serengeti National Park Photo by Giles Laurent.jpg",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:Búfalo cafre (Syncerus caffer), parque nacional del lago Nakuru, Kenia, 2024-05-18, DD 84.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Búfalo cafre (Syncerus caffer), parque nacional del Lago Mburo, Uganda, 2024-02-01, DD 25.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Boynuzlarının kemik kalkanıyla ünlü Afrika bufalosu, 900 kilosuna rağmen saatte 55-60 km hızla koşuyor ve aslanları bile bazen püskürtüp öldürebiliyor. 🦬🌍\n\n#terrawildnature #ilginçbilgiler #afrikabufalosu\n\n📷 Giles Laurent (CC BY-SA 4.0), Diego Delso (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Dev Aslanları Bile Püskürtüyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "KEMİK KALKAN",
+        "text": "Erkeklerin boynuz tabanları birleşip başın üstünde kemikten bir zırh oluşturuyor."
+      },
+      {
+        "title": "AĞIR SİKLET",
+        "text": "Erkekler altı yüz elli ile dokuz yüz kilo arasında geliyor."
+      },
+      {
+        "title": "ASLANA KARŞI",
+        "text": "Arkasını çalılığa verip aslanları püskürtüyor, bazen onları öldürüyor."
+      }
+    ],
+    "en": {
+      "title": "This Giant Fights Off Lions. Can You Name It?",
+      "description": "This is the African buffalo. Males weigh 650 to 900 kilograms, and the horn bases fuse into a bony shield. They can run at 55 to 60 km/h and sometimes drive off or even kill lions."
+    }
+  }
+}
