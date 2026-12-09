@@ -1,0 +1,38 @@
+{
+  "name": "jabiru",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [["BU LEYLEĞİN KANATLARI", "W"]],
+    [["2,8 METREYE", "R"], [" KADAR", "W"]],
+    [["AÇILIYOR", "R"]]
+  ],
+  "card_title": "JABİRU",
+  "card_top": ["Orta ve Güney Amerika'nın", "en uzun boylu uçan kuşu."],
+  "card_bottom": ["Boyu 120-140 cm, kanat açıklığı", "2,3-2,8 metre. Erkekler dişilerden", "yaklaşık %25 daha büyük."],
+  "right": ["Meksika'dan Arjantin'e kadar", "bataklıklarda yaşar; en çok", "Pantanal'da görülür. Avını", "görmekten çok dokunarak bulur.", "Yuvası 1,8 metre derinleşir."],
+  "loc": "Pantanal, Brezilya",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.55, "cy": 0.45, "zoom": 1.1},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.78, "cy": 0.62, "zoom": 1.0},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.45, "cy": 0.4, "zoom": 2.0}
+  },
+  "credits": [
+    {"use": "cover", "title": "File:033 Jabiru taking off in Encontro das Águas State Park Photo by Giles Laurent.jpg", "author": "Giles Laurent", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "top", "title": "File:Jabiru (Jabiru mycteria) foraging.jpg", "author": "Bernard DUPONT", "license": "CC BY-SA 2.0", "public_domain": false},
+    {"use": "inner", "title": "File:Jabiru (Jabiru mycteria) 2.JPG", "author": "Charles J. Sharp", "license": "CC BY-SA 4.0", "public_domain": false}
+  ],
+  "caption": "Meksika'dan Arjantin'e uzanan bataklıkların devi jabiru, 2,8 metreye varan kanat açıklığıyla Güney Amerika'nın en uzun boylu uçan kuşu sayılıyor. 🪽🌾\n\n#terrawildnature #ilginçbilgiler #jabiru\n\n📷 Giles Laurent (CC BY-SA 4.0), Bernard DUPONT (CC BY-SA 2.0), Charles J. Sharp (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Leyleğin Kanatları 2,8 Metre. Adını Biliyor musun?",
+    "facts": [
+      {"title": "UÇAN DEV", "text": "Orta ve Güney Amerika'nın en uzun boylu uçan kuşu olarak kabul ediliyor."},
+      {"title": "DOKUNARAK AVLANIYOR", "text": "Sığ sularda avını gözünden çok dokunma duyusuyla buluyor."},
+      {"title": "DEV YUVA", "text": "Her yıl büyüttüğü çubuk yuvası yaklaşık bir buçuk metre derinliğe ulaşabiliyor."}
+    ],
+    "en": {
+      "title": "This Stork's Wings Span 2.8 Meters. Can You Name It?",
+      "description": "This is the jabiru, the tallest flying bird in Central and South America, with a wingspan of up to 2.8 meters. It hunts in shallow water more by touch than by sight and keeps enlarging a stick nest up to about 1.8 meters deep."
+    }
+  }
+}
