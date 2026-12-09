@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Elan Antilobu",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Heart_of_Nowhere.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.52,
+  "cy": 0.22,
+  "title": [
+   [
+    [
+     "YARIM TON",
+     "R"
+    ]
+   ],
+   [
+    [
+     "AĞIRLIKTA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "2,5 METRE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ZIPLIYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Yarım Tonluk Dev 2,5 Metre Zıplıyor: Elan Antilobu",
+ "en": {
+  "title": "The Half-Ton Antelope That Jumps 2.5 Meters",
+  "description": "The common eland, the second largest antelope in the world, can weigh up to 942 kilograms yet leap 2.5 meters from a standing start."
+ },
+ "caption": "Dünyanın ikinci büyük antilobu elan, yarım tonu aşan ağırlığına rağmen olduğu yerden 2,5 metre zıplayabiliyor. 🦌🌍\n\n#terrawildnature #elanantilobu\n\n📷 Charles J. Sharp (CC BY-SA 4.0), Thomas Fuhrmann (CC BY-SA 4.0), Diego Delso (CC BY-SA 4.0), Bernard DUPONT (CC BY-SA 2.0) / Wikimedia Commons, Jude Kesl (CC BY), Emily Turteltaub Nelson (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:East African eland (Taurotragus oryx pattersonianus) male Serengeti.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/110412809/original.jpg",
+  "p3.jpg": "File:Masai Mara National Reserve 2021-10 - Common Eland ( Taurotragus oryx ).jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/566341065/original.jpg",
+  "p5.jpg": "File:Eland común (Taurotragus oryx), reserva natural Masái Mara, Kenia, 2024-05-20, DD 08.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/318020030/original.jpeg",
+  "p7.jpg": "File:Day 72 Common Elands (Taurotragus oryx) males locking horns ... (53366675659).jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/619591569/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/619059153/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Yarım tondan ağır bu dev, olduğu yerden iki buçuk metre zıplıyor.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı elan antilobu ve dünyanın ikinci büyük antilobu.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkekleri 942 kiloya kadar çıkabiliyor, omuz yüksekliği 183 santimi buluyor.",
+   "image": "p3.jpg",
+   "cx": 0.45,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Güney ve Doğu Afrika'nın açık arazilerinde yaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Sürüleri 500 hayvana kadar ulaşabiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yürürken bacaklarından tıkırtı geliyor; toynakların iki yarısı birbirine çarpıyor.",
+   "image": "p6.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Suyunu büyük ölçüde yediği bitkilerden karşılıyor.",
+   "image": "p7.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "En yüksek hızı saatte 40 kilometre ama çabuk yoruluyor.",
+   "image": "p8.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_right"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:East African eland (Taurotragus oryx pattersonianus) male Serengeti.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/110412809/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Masai Mara National Reserve 2021-10 - Common Eland ( Taurotragus oryx ).jpg",
+   "author": "Thomas Fuhrmann",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/566341065/original.jpg",
+   "author": "Jude Kesl",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "File:Eland común (Taurotragus oryx), reserva natural Masái Mara, Kenia, 2024-05-20, DD 08.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/318020030/original.jpeg",
+   "author": "Henggang Cui",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Day 72 Common Elands (Taurotragus oryx) males locking horns ... (53366675659).jpg",
+   "author": "Bernard DUPONT",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/619591569/original.jpg",
+   "author": "Anna Stalcup",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/619059153/original.jpg",
+   "author": "Emily Turteltaub Nelson",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
