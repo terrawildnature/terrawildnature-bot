@@ -1,0 +1,112 @@
+{
+  "name": "büyük mavi turako",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU TACLI KUŞ",
+        "W"
+      ]
+    ],
+    [
+      [
+        "76 CM'YE",
+        "R"
+      ],
+      [
+        " KADAR",
+        "W"
+      ]
+    ],
+    [
+      [
+        "BÜYÜYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BÜYÜK MAVİ TURAKO",
+  "card_top": [
+    "Turakoların en büyüğü;",
+    "boyu 70-76 cm'ye ulaşır."
+  ],
+  "card_bottom": [
+    "Dik, mavi-siyah bir tacı var.",
+    "Ağırlığı 800 ile 1231 gram",
+    "arasında değişir."
+  ],
+  "right": [
+    "Gine'den Güney Sudan'a uzanan",
+    "Afrika yağmur ormanlarında",
+    "yaşar. 6-7 kuşluk gruplar",
+    "hâlinde dolaşır. Yaprak, çiçek",
+    "ve meyve yer."
+  ],
+  "loc": "Afrika yağmur ormanları",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.58,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.6,
+      "cy": 0.2,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.4,
+      "cy": 0.65,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:A Great Blue Turaco perched on a Tree.jpg",
+      "author": "Vanmulondo",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:Great blue turaco at Sedgwick County Zoo in Wichita, Kansas.jpg",
+      "author": "Leoniceno",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "File:Great blue turaco (Corythaeola cristata).jpg",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Afrika yağmur ormanlarında yaşayan büyük mavi turako, 70-76 cm boyuyla turakoların en büyüğü olup altı yedi kuşluk gruplar hâlinde dolaşıyor. 🪶🌳\n\n#terrawildnature #ilginçbilgiler #büyükmaviturako\n\n📷 Vanmulondo (CC BY-SA 4.0), Charles J. Sharp (CC BY-SA 4.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Taçlı Mavi Dev 76 cm'ye Ulaşıyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "TURAKOLARIN DEVİ",
+        "text": "Ailesinin en büyük üyesi olan bu kuşun boyu yetmiş altı santimetreye ulaşıyor."
+      },
+      {
+        "title": "KALABALIK GRUP",
+        "text": "Genellikle altı yedi kuşluk küçük sürüler hâlinde dolaşıyor."
+      },
+      {
+        "title": "YÜKSEK YUVA",
+        "text": "Çubuklardan yaptığı yuvayı yerden sekiz ile yirmi beş metre yüksekte kuruyor."
+      }
+    ],
+    "en": {
+      "title": "This Crested Blue Giant Hits 76 cm. Can You Name It?",
+      "description": "This is the great blue turaco, the largest of all turacos at up to 76 cm long. It travels in small groups of six or seven and builds its stick nest 8 to 25 metres above the ground."
+    }
+  }
+}
