@@ -10,7 +10,7 @@
  "formats": {
   "tahmin": {
    "status": "active",
-   "weight": 0.66
+   "weight": 0.62
   },
   "top3": {
    "status": "active",
@@ -18,11 +18,11 @@
   },
   "piksel": {
    "status": "active",
-   "weight": 0.72
+   "weight": 0.8
   },
   "yakindan": {
    "status": "active",
-   "weight": 1.18
+   "weight": 1.29
   },
   "kart": {
    "status": "retired",
@@ -56,12 +56,12 @@
   },
   "reels": {
    "status": "active",
-   "weight": 0.79,
+   "weight": 0.88,
    "reason": "2026-11-30: Analytics: Reels-kopya Shorts 1.20 abone/1000 izlenme, yeni kurgular 0.12 (10 kat fark)"
   },
   "mini": {
    "status": "active",
-   "weight": 2.42,
+   "weight": 2.41,
    "reason": "2026-11-30: reels anlatımı (abone/1000 1.21) + yakindan açılışı (en yüksek medyan 1034)"
   },
   "gercek": {
@@ -83,8 +83,8 @@
   "2026-12-02 17:17 format kaldırıldı: kart (2026-12-02 17:17: medyan 421 (genel 859), takılma %40)",
   "2026-12-03 GROWTH: yeni format gercek (GERÇEK Mİ?) trial 1.2: 7 günlük medyan yerinde sayıyor (859→~900), iddia+oylama kancası yorum/abone getiriyor mu?"
  ],
- "updated": "2026-12-09 06:14",
- "baseline_48h": 900.5,
+ "updated": "2026-12-09 12:15",
+ "baseline_48h": 902.5,
  "skip_groups": [
   "deniz omurgasızı"
  ],
