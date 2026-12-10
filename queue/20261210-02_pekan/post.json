@@ -1,0 +1,108 @@
+{
+  "name": "pekan",
+  "group": "memeli",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU HAYVAN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "KİRPİYİ YÜZÜNDEN",
+        "R"
+      ]
+    ],
+    [
+      [
+        "ISIRIP ÖLDÜRÜYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "PEKAN (FISHER)",
+  "card_top": [
+    "Dikenli kirpiyi yüzüne tekrar",
+    "tekrar ısırarak avlayabilir."
+  ],
+  "card_bottom": [
+    "Kirpi yaklaşık 25-30 dakikada",
+    "ölür. Pekan, kirpiyi avlayan",
+    "az sayıdaki yırtıcıdan biri."
+  ],
+  "right": [
+    "Kanada'nın kuzey ormanlarında",
+    "yaşar; adına rağmen balık",
+    "yemez, sansargillerdendir.",
+    "Arka bilekleri 180°'ye yakın",
+    "döner, ağaçtan baş aşağı iner."
+  ],
+  "loc": "Kuzey Amerika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.4
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.3,
+      "cy": 0.45,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.66,
+      "cy": 0.52,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Fisher 3 (15427016011).jpg",
+      "author": "Pacific Southwest Region USFWS",
+      "license": "Public domain",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "File:Fishers (14584727897).jpg",
+      "author": "Mount Rainier National Park",
+      "license": "Public domain",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "File:Fisher (15429855132).jpg",
+      "author": "Pacific Southwest Region USFWS",
+      "license": "Public domain",
+      "public_domain": true
+    }
+  ],
+  "caption": "Kuzey Amerika ormanlarının pekanı, dikenli kirpileri yüzlerine tekrar tekrar ısırarak avlayabilen az sayıdaki yırtıcılardan biri. 🦡🌲\n\n#terrawildnature #ilginçbilgiler #pekan",
+  "quiz": {
+    "yt_title": "Bu Hayvan Dikenli Kirpiyi Bile Avlıyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "KİRPİ AVCISI",
+        "text": "Dikenli kirpiyi yüzüne tekrar tekrar ısırarak avlayabilen az sayıdaki yırtıcıdan biri."
+      },
+      {
+        "title": "BAŞ AŞAĞI İNİYOR",
+        "text": "Arka bilekleri neredeyse yüz seksen derece dönüyor ve ağaçlardan baş aşağı inebiliyor."
+      },
+      {
+        "title": "ADI YANILTICI",
+        "text": "Adı balıkçı anlamına gelse de nadiren balık yiyor."
+      }
+    ],
+    "en": {
+      "title": "This Animal Hunts Porcupines. Can You Name It?",
+      "description": "This forest predator is one of the few animals that hunts porcupines, biting them repeatedly on the face. Its hind ankles rotate almost 180 degrees so it can climb down trees head-first. And despite its name, it rarely eats fish. It's the fisher!"
+    }
+  }
+}
