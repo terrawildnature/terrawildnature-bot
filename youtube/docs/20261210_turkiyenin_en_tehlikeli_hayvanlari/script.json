@@ -1,0 +1,420 @@
+{
+ "title": "TÜRKİYE'NİN EN TEHLİKELİ HAYVANLARI",
+ "subtitle": "Sarı alarmdan kırmızı alarma",
+ "mechanic": "hazard_alarm",
+ "journey": {
+  "meter": false,
+  "label": "ALARM",
+  "unit": "",
+  "max": 1,
+  "direction": "up",
+  "stats": [],
+  "zones": [
+   [
+    0,
+    1,
+    "-"
+   ]
+  ],
+  "palette": [
+   [
+    0,
+    [
+     24,
+     18,
+     12
+    ]
+   ],
+   [
+    1,
+    [
+     24,
+     18,
+     12
+    ]
+   ]
+  ],
+  "rays": 0,
+  "particles": null,
+  "glow": null,
+  "range_label": "YAŞAM ALANI",
+  "card": [
+   40,
+   104,
+   1120,
+   630
+  ],
+  "sub_cx": 960,
+  "music": [
+   "The_Descent.mp3",
+   "Crossing_the_Chasm.mp3"
+  ]
+ },
+ "intro_photos": [
+  "15_0",
+  "13_0",
+  "04_0",
+  "06_0"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "text": "Türkiye'de sadece altı yılda, küçük bir hayvanın taşıdığı tek bir virüs iki bin beş yüz sekiz kişiye bulaştı ve yüz otuz üç kişinin ölümüne yol açtı. Bu hayvan ne bir yılan ne de bir akrep. Listenin birinci sırasındaki bu canlıyı görünce şaşıracaksınız. Bugün Türkiye'nin en tehlikeli hayvanlarını onuncu sıradan birinci sıraya doğru tek tek tanıyoruz. Alarm seviyesi sarıdan kırmızıya yükseldikçe tehlike de artacak. Ekranın sağındaki uyarı üçgenini ve alttaki risk çizgisini takip edin.",
+   "text_en": "In Türkiye, in just six years, a single virus carried by a small animal infected 2,508 people and caused 133 deaths. This animal is neither a snake nor a scorpion. You will be surprised when you see the creature at number one on our list. Today we meet Türkiye's most dangerous animals one by one, from number ten to number one. As the alarm level rises from yellow to red, so does the danger. Follow the warning triangle on the right of the screen and the risk line below.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "level": 0,
+   "name": "SARI ALARM",
+   "name_en": "YELLOW ALERT",
+   "range": "Çok acı verir, nadiren öldürür",
+   "range_en": "Very painful, rarely deadly",
+   "text": "İlk alarm seviyemiz sarı. Bu seviyedeki hayvanlar insana saldırmak için değil, kendini korumak için iğne batırır. Çoğu, yaz aylarında hepimizin yüzdüğü sığ sularda yaşıyor ve kumun ya da kayaların arasında saklanıyor. Sokmaları dayanılmaz bir acı verebilir, ama hiçbiri bizi kovalamaz. Denize girerken neye dikkat edeceğinizi bilmek, tatilinizi kurtarabilir.",
+   "text_en": "Our first alert level is yellow. Animals at this level do not sting to attack people but to protect themselves. Most of them live in the shallow waters where we all swim in summer, hiding in the sand or among the rocks. Their stings can cause unbearable pain, but none of them will chase us. Knowing what to watch out for when you go into the sea can save your holiday.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 10,
+   "name": "İğneli Vatoz",
+   "latin": "Dasyatis pastinaca",
+   "name_en": "Common Stingray",
+   "range": "Tüm kıyılarımız",
+   "portrait": [
+    0.37,
+    0.8
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "35 cm'lik zehirli diken"
+    ],
+    [
+     "NEREDE",
+     "Akdeniz ve Karadeniz"
+    ],
+    [
+     "DİKKAT",
+     "Kuma gömülür"
+    ]
+   ],
+   "text": "Onuncu sırada, kıyılarımızın sessiz sakini iğneli vatoz var. Kuyruğunda otuz beş santimetreye kadar uzayabilen, testere gibi dişli ve dibinde zehir bezi bulunan bir diken taşıyor. Akdeniz'in ve Karadeniz'in her yerinde yaşıyor ve gündüzleri genellikle kendini kuma gömüyor. Saldırgan bir hayvan değil, ama üzerine basıldığında kuyruğunu savurur ve son derece acı veren bir yara açar. Bu türün bilinen en büyük örneği iki bin on altı yılında İzmir'de bulundu ve kanatlarının genişliği iki metre yirmi bir santimetreydi.",
+   "text_en": "At number ten is the quiet resident of our coasts, the common stingray. On its tail it carries a serrated spine up to 35 centimetres long with a venom gland at its base. It lives throughout the Mediterranean and the Black Sea and usually buries itself in the sand during the day. It is not aggressive, but when stepped on it whips its tail and inflicts an excruciating wound. The largest known specimen of this species was found in İzmir in 2016, with a fin width of 2.21 metres.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 9,
+   "name": "Trakonya",
+   "latin": "Trachinus draco",
+   "name_en": "Greater Weever",
+   "range": "Karadeniz, Ege, Akdeniz",
+   "portrait": [
+    0.4,
+    0.5
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "Zehirli sırt dikenleri"
+    ],
+    [
+     "NEREDE",
+     "Kumlu sığ dipler"
+    ],
+    [
+     "DİKKAT",
+     "Sadece gözleri görünür"
+    ]
+   ],
+   "text": "Dokuzuncu sırada, plajlarımızın gizli tehlikesi trakonya var. Bu balık gündüzleri ince kumun içine gömülür ve dışarıda sadece gözleri ile sırt yüzgecinin ucu kalır. Sırt yüzgecindeki dikenlerin ve solungaç kapaklarındaki dikenlerin dibinde zehir bezleri bulunur. Dikene basıldığında zehir, dikenin üzerindeki derin bir oluktan yaranın içine akar. Bu yüzden trakonya, Akdeniz'in en zehirli balıklarından biri sayılıyor. Listenin devamı daha da şaşırtıcı; bu tür belgeselleri kaçırmamak için kanala abone olabilirsiniz.",
+   "text_en": "At number nine is the hidden danger of our beaches, the greater weever. During the day this fish buries itself in fine sand, leaving only its eyes and the tip of its dorsal fin exposed. Venom glands sit at the base of the spines on its dorsal fin and on its gill covers. When a spine is stepped on, the venom runs through a deep groove along the spine into the wound. That is why the greater weever is considered one of the most venomous fishes in the Mediterranean. The rest of the list is even more surprising; subscribe to the channel so you don't miss documentaries like this.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 8,
+   "name": "Aslan Balığı",
+   "latin": "Pterois miles",
+   "name_en": "Devil Firefish",
+   "range": "Doğu Akdeniz",
+   "portrait": [
+    0.45,
+    0.45
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "13 zehirli sırt dikeni"
+    ],
+    [
+     "NEREDE",
+     "Doğu Akdeniz"
+    ],
+    [
+     "KÖKENİ",
+     "Kızıldeniz'den göçmen"
+    ]
+   ],
+   "text": "Sekizinci sırada, aslında bu sulara ait olmayan bir yabancı var: aslan balığı. Hint Okyanusu ve Kızıldeniz'in yerlisi olan bu balık, Süveyş Kanalı'ndan geçerek Akdeniz'e ulaştı. Akdeniz'deki ilk kaydı bin dokuz yüz doksan bir yılında İsrail açıklarında yapıldı ve bugün Doğu Akdeniz'de artık yaygın. Sırt yüzgecinde on üç uzun ve güçlü diken var ve bu dikenler son derece zehirli. Sokması nadiren öldürür, ama dayanılmaz bir ağrıya, kusmaya, kasılmalara ve nefes darlığına yol açabilir.",
+   "text_en": "At number eight is a stranger that does not really belong in these waters: the devil firefish, a lionfish. Native to the Indian Ocean and the Red Sea, it reached the Mediterranean through the Suez Canal. It was first recorded in the Mediterranean off Israel in 1991, and today it is common in the eastern Mediterranean. Its dorsal fin has 13 long, strong spines, and they are highly venomous. A sting is rarely fatal, but it can cause extreme pain, vomiting, convulsions and breathing difficulties.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "level": 1,
+   "name": "TURUNCU ALARM",
+   "name_en": "ORANGE ALERT",
+   "range": "Nadiren de olsa can alabilir",
+   "range_en": "Can kill, if rarely",
+   "text": "Alarm seviyesi turuncuya yükseliyor. Bu seviyedeki hayvanların zehri, nadir de olsa insan hayatına mal olabiliyor. Artık sadece denizde değil, tarlalarda, taş yığınlarında ve hatta sofralarımızda da dikkatli olmamız gerekiyor. Bu bölümde küçük bir örümcek, yendiğinde öldürebilen bir balık ve adı insan öldüren anlamına gelen bir akreple tanışacağız.",
+   "text_en": "The alert level rises to orange. The venom of animals at this level can, if rarely, cost a human life. Now we have to be careful not only in the sea but also in fields, among piles of stones and even at our dinner tables. In this chapter we meet a small spider, a fish that can kill when eaten, and a scorpion whose name means man killer.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 7,
+   "name": "Akdeniz Karadulu",
+   "latin": "Latrodectus tredecimguttatus",
+   "name_en": "Mediterranean Black Widow",
+   "range": "Bozkır ve tarlalar",
+   "portrait": [
+    0.45,
+    0.45
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "Sinir zehri"
+    ],
+    [
+     "NEREDE",
+     "Bozkır ve tarlalar"
+    ],
+    [
+     "TEHLİKELİ",
+     "Sadece dişisi"
+    ]
+   ],
+   "text": "Yedinci sırada, adını hepimizin duyduğu bir örümcek var: Akdeniz karadulu. Latince adı on üç benekli anlamına geliyor, çünkü siyah karnının üzerinde genellikle kırmızı renkli on üç benek taşıyor. İnsan için tehlikeli olan sadece dişinin ısırığı, çünkü erkek derimizi delecek kadar güçlü değil. Bozkırlarda ve çayırlarda yaşar ve elle hasat yapılan tahıl tarlalarında ciddi bir sorun olabilir. Isırığı çok acı vericidir ve nadir durumlarda öldürücüdür. Kazakistan'da karakurt, yani kara böcek diye anılıyor ve develeri ısırıp öldürdüğüne dair kayıtlar var.",
+   "text_en": "At number seven is a spider we have all heard of: the Mediterranean black widow. Its Latin name means thirteen-spotted, because its black abdomen usually carries thirteen red spots. Only the female's bite is dangerous to humans, because the male is not strong enough to pierce our skin. It lives in steppes and grasslands and can be a serious problem in grain fields harvested by hand. Its bite is very painful and in rare cases fatal. In Kazakhstan it is called karakurt, black bug, and there are reports of it biting and killing camels.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 6,
+   "name": "Gümüş Yanaklı Balon Balığı",
+   "latin": "Lagocephalus sceleratus",
+   "name_en": "Silver-cheeked Toadfish",
+   "range": "Akdeniz kıyıları",
+   "portrait": [
+    0.5,
+    0.45
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "Tetrodotoksin"
+    ],
+    [
+     "NEREDE",
+     "Güney kıyılarımız"
+    ],
+    [
+     "DİKKAT",
+     "Asla yenmemeli"
+    ]
+   ],
+   "text": "Altıncı sırada ısırmayan, sokmayan ama yine de öldürebilen bir hayvan var: gümüş yanaklı balon balığı. Bu balık da Süveyş Kanalı'ndan geçerek Akdeniz'e gelen bir göçmen ve Türkiye'nin güney kıyılarında yakalanıyor. Asıl tehlikesi vücudundaki tetrodotoksin adlı zehir. Bu zehir en çok yumurtalıklarında, daha az olarak da derisinde, kaslarında ve karaciğerinde bulunuyor. Yenildiğinde istemsiz kasları felç ederek solunumu durdurabilir ya da kalp yetmezliğine yol açabilir. Mısır, İsrail ve Türkiye'de bu balığı yemekten kaynaklanan ölümler bildirildi.",
+   "text_en": "At number six is an animal that neither bites nor stings, yet can still kill: the silver-cheeked toadfish. This fish is another migrant that reached the Mediterranean through the Suez Canal, and it is caught off the south coast of Türkiye. Its real danger is a poison in its body called tetrodotoxin. The toxin is found mostly in its ovaries and to a lesser extent in its skin, muscles and liver. When eaten, it paralyses involuntary muscles and can stop breathing or cause heart failure. Fatal poisonings from eating this fish have been reported in Egypt, Israel and Türkiye.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 5,
+   "name": "Kalın Kuyruklu Akrep",
+   "latin": "Androctonus crassicauda",
+   "name_en": "Arabian Fat-tailed Scorpion",
+   "range": "Türkiye ve Orta Doğu",
+   "portrait": [
+    0.55,
+    0.5
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "Sinir ve kalp zehri"
+    ],
+    [
+     "NEREDE",
+     "Kurak alanlar, yıkıntılar"
+    ],
+    [
+     "ADI",
+     "İnsan öldüren"
+    ]
+   ],
+   "text": "Beşinci sırada, cinsinin adı eski Yunancada insan öldüren anlamına gelen bir akrep var: kalın kuyruklu akrep. Boyu on santimetreyi geçebiliyor ve rengi açık kahverengiden simsiyaha kadar değişebiliyor. Gündüzleri yarıklarda ve eski, terk edilmiş yapıların kalıntılarında saklanıyor, geceleri böcekleri ve küçük kertenkeleleri avlıyor. Zehri sinir sistemini ve kalbi etkileyen toksinler içeriyor ve akrepler arasında en güçlülerden biri sayılıyor. Sokması solunum durmasına ve kalp yetmezliğine yol açarak insan ölümlerine neden olabiliyor.",
+   "text_en": "At number five is a scorpion whose genus name means man killer in Ancient Greek: the Arabian fat-tailed scorpion. It can grow to over 10 centimetres, and its colour ranges from light brown to jet black. By day it hides in crevices and in the ruins of old, neglected buildings; at night it hunts insects and small lizards. Its venom contains toxins that affect the nervous system and the heart, and it is considered among the most potent of all scorpions. Its sting can cause human deaths through respiratory arrest and heart failure.",
+   "depth": 0
+  },
+  {
+   "type": "landmark",
+   "name": "Akrep panzehiri",
+   "name_en": "Scorpion antivenom",
+   "value": "1942",
+   "value_en": "1942",
+   "tag": "ACİL DURUM BİLGİSİ",
+   "text": "Bu akrebin Türkiye için ayrı bir önemi var. Onun zehrinden üretilen panzehir, bin dokuz yüz kırk iki yılından beri Türkiye'de bütün akrep sokmalarının tedavisinde kullanılıyor.",
+   "text_en": "This scorpion has a special importance for Türkiye. Antivenom produced from its venom has been used in Türkiye to treat all scorpion stings since 1942.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "level": 2,
+   "music_switch": true,
+   "name": "KIRMIZI ALARM",
+   "name_en": "RED ALERT",
+   "range": "Hayati tehlike",
+   "range_en": "Life-threatening",
+   "text": "Ve alarm seviyesi kırmızı. Listenin ilk dört sırasındaki hayvanlarla karşılaşmak hayati tehlike anlamına gelebilir. Üç tanesi zehirli birer engerek ve Türkiye'nin kayalık yamaçlarında, çalılıklarında ve dağlarında yaşıyor. Dördüncüsü ise belki de hiç tahmin etmeyeceğiniz kadar küçük bir canlı. Şimdi çok daha dikkatli ilerliyoruz.",
+   "text_en": "And the alert level is red. Meeting the animals in the top four of the list can be life-threatening. Three of them are venomous vipers living on Türkiye's rocky slopes, scrublands and mountains. The fourth is a creature perhaps far smaller than you would ever guess. Now we move on much more carefully.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 4,
+   "name": "Koca Engerek",
+   "latin": "Macrovipera lebetina",
+   "name_en": "Blunt-nosed Viper",
+   "range": "Kuzey Afrika'dan Hindistan'a",
+   "portrait": [
+    0.6,
+    0.45
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "Engerek zehri"
+    ],
+    [
+     "BOY",
+     "150 cm'ye kadar"
+    ],
+    [
+     "DURUMU",
+     "Kesin koruma altında"
+    ]
+   ],
+   "text": "Dördüncü sırada Türkiye'nin en iri yılanlarından biri var: koca engerek. Dişileri bir buçuk metre boya ulaşabiliyor, erkekleri ise biraz daha küçük kalıyor. Geniş, üçgen biçimli başı boynundan belirgin şekilde ayrılıyor ve burnu yuvarlak ve küt. Kuzey Afrika'dan Ege adalarına, Türkiye'den Orta Asya'ya ve Hindistan'a kadar geniş bir alanda yaşıyor. Bütün engerekler gibi zehirli ve bu kadar iri bir engerekle karşılaşmak her zaman ciddi bir tehlike. Bern Sözleşmesi ile kesin koruma altında.",
+   "text_en": "At number four is one of Türkiye's largest snakes: the blunt-nosed viper. Females can reach one and a half metres, while males stay a little smaller. Its broad, triangular head is clearly distinct from the neck, and its snout is rounded and blunt. It lives across a vast range, from North Africa to the Aegean islands, and from Türkiye to Central Asia and India. Like all vipers it is venomous, and meeting such a large viper is always a serious danger. It is strictly protected under the Bern Convention.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 3,
+   "name": "Osmanlı Engereği",
+   "latin": "Montivipera xanthina",
+   "name_en": "Ottoman Viper",
+   "range": "Trakya, Batı Anadolu",
+   "portrait": [
+    0.5,
+    0.6
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "Çok güçlü zehir"
+    ],
+    [
+     "NEREDE",
+     "Trakya, Batı Anadolu"
+    ],
+    [
+     "BOY",
+     "70 – 95 cm"
+    ]
+   ],
+   "text": "Üçüncü sırada, adını bu topraklardan alan bir yılan var: Osmanlı engereği. İngilizcede Türk engereği diye de anılıyor. Türün ilk tanımında yeri olarak Likya'daki antik Ksantos kenti gösterildi. Trakya'da, Batı Anadolu'da ve iç kesimlerde Kayseri'ye kadar yaşıyor. Boyu genellikle yetmiş ila doksan beş santimetre ve gri ya da beyaz sırtında siyah bir zikzak çizgisi var. Isırdığında az miktarda zehir verir, ama zehri son derece güçlüdür ve yetişkin insanların ölümüne yol açtığı bilinir.",
+   "text_en": "At number three is a snake named after these lands: the Ottoman viper, also known in English as the Turkish viper. The original description of the species gave the ancient Lycian city of Xanthos as its locality. It lives in Thrace and western Anatolia, inland as far east as Kayseri. It usually grows to 70 to 95 centimetres and has a black zigzag stripe along its grey or white back. It injects only small amounts of venom when it bites, but the venom is highly potent and is known to have caused deaths in adult humans.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 2,
+   "name": "Boynuzlu Engerek",
+   "latin": "Vipera ammodytes",
+   "name_en": "Nose-horned Viper",
+   "range": "Balkanlar ve Türkiye",
+   "portrait": [
+    0.55,
+    0.35
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "13 mm'lik zehir dişleri"
+    ],
+    [
+     "UNVANI",
+     "Avrupa'nın en tehlikelisi"
+    ],
+    [
+     "İŞARETİ",
+     "Burnunda boynuz"
+    ]
+   ],
+   "text": "İkinci sırada, Avrupa'da bulunan muhtemelen en tehlikeli yılan var: boynuzlu engerek. Bu ünü büyük boyutundan, on üç milimetreye kadar uzayan zehir dişlerinden ve zehrinin yüksek etkisinden geliyor. En belirgin özelliği burnunun ucundaki tek boynuz. Dokuz ila on yedi küçük pulun oluşturduğu bu boynuz yaklaşık beş milimetre uzunluğunda ve aslında yumuşak ve esnek. Balkanlardan Türkiye'ye, Gürcistan'a ve Suriye'ye kadar yaşıyor. Zehri hem kanı hem de sinir sistemini etkileyen bileşenler içeriyor, ancak hastane bakımı alındığında nadiren öldürüyor.",
+   "text_en": "At number two is probably the most dangerous snake found in Europe: the nose-horned viper. Its reputation comes from its large size, its fangs up to 13 millimetres long and its highly toxic venom. Its most distinctive feature is the single horn on the tip of its snout. Made of nine to seventeen small scales, this horn is about 5 millimetres long and is actually soft and flexible. It lives from the Balkans to Türkiye, Georgia and Syria. Its venom contains components that affect both the blood and the nervous system, but it is rarely deadly when hospital care is available.",
+   "depth": 0
+  },
+  {
+   "type": "landmark",
+   "chapter": true,
+   "name": "KKKA vakası, 2002 – 2008",
+   "name_en": "CCHF cases in Türkiye, 2002 – 2008",
+   "value": "2.508",
+   "value_en": "2,508",
+   "tag": "SAĞLIK BAKANLIĞI KAYDI",
+   "text": "Birinci sıraya geçmeden önce bir rakam. İki bin iki ile iki bin sekiz arasında Türkiye Sağlık Bakanlığı, Kırım Kongo kanamalı ateşi adlı hastalıktan iki bin beş yüz sekiz vaka ve yüz otuz üç ölüm bildirdi. Bu hastalığın virüsünü insanlara çoğunlukla tek bir canlı bulaştırıyor.",
+   "text_en": "One number before we reach number one. Between 2002 and 2008, Türkiye's Ministry of Health reported 2,508 cases of a disease called Crimean-Congo hemorrhagic fever and 133 deaths. The virus behind this disease usually reaches people through a single kind of creature.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "rank": 1,
+   "name": "Hyalomma Kenesi",
+   "latin": "Hyalomma marginatum",
+   "name_en": "Hyalomma Tick",
+   "range": "Kırsal alanlar",
+   "portrait": [
+    0.45,
+    0.5
+   ],
+   "threat": [
+    [
+     "SİLAHI",
+     "Taşıdığı virüs"
+    ],
+    [
+     "HASTALIK",
+     "Kırım Kongo kanamalı ateşi"
+    ],
+    [
+     "ÖLÜM ORANI",
+     "%10 – 40"
+    ]
+   ],
+   "text": "Ve birinci sırada, belki de hiç beklemediğiniz bir canlı var: Hyalomma kenesi. Yılanlar ve akrepler kendi zehirleriyle tehlikeliyken, bu kenenin asıl silahı taşıdığı virüs. Kırım Kongo kanamalı ateşi insanlara genellikle Hyalomma kenelerinin ısırığıyla bulaşıyor. Hastalık ateş, kas ağrısı ve kanamalarla seyrediyor ve Dünya Sağlık Örgütü'ne göre ölüm oranı genellikle yüzde on ile kırk arasında. Yavruları göçmen kuşlara tutunarak yeni bölgelere taşınabiliyor. En çok risk altında olanlar çiftçiler ve mezbaha çalışanları. Bu yüzden kırda dolaştıktan sonra vücudu kene için kontrol etmek hayat kurtarabilir.",
+   "text_en": "And at number one is a creature you may never have expected: the Hyalomma tick. Snakes and scorpions are dangerous because of their own venom, but this tick's real weapon is the virus it carries. Crimean-Congo hemorrhagic fever usually reaches people through the bite of Hyalomma ticks. The disease brings fever, muscle pain and bleeding, and according to the World Health Organization its fatality rate is typically between 10 and 40 percent. Its young can travel to new regions by clinging to migrating birds. Farmers and slaughterhouse workers are most at risk. That is why checking your body for ticks after walking in the countryside can save your life.",
+   "depth": 0
+  },
+  {
+   "type": "outro",
+   "text": "Onuncu sıradan birinciye, Türkiye'nin en tehlikeli hayvanlarıyla tanıştık. Ama listenin zirvesinde, aralarındaki en küçük canlılardan biri olan bir kene vardı. Unutmayın, bu hayvanların neredeyse hiçbiri bize saldırmak istemez; tehlike çoğu zaman fark etmeden basmaktan, dokunmaktan ya da yemekten doğar. Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere.",
+   "text_en": "From number ten to number one, we have met Türkiye's most dangerous animals. But at the top of the list stood a tick, one of the smallest creatures of them all. Remember, almost none of these animals wants to attack us; the danger usually comes from stepping on, touching or eating them without noticing. If you enjoyed this journey, don't forget to subscribe to the channel and like the video. See you in the next documentary.",
+   "depth": 0
+  }
+ ]
+}

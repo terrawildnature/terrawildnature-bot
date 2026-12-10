@@ -1,0 +1,190 @@
+{
+ "02": [
+  {
+   "file": "02_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/238459579/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "shahar chaikin"
+  },
+  {
+   "file": "02_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/304899853/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Justin Philbois"
+  },
+  {
+   "file": "02_2.jpg",
+   "src": "File:Common stingray (Dasyatis pastinaca) 01.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "author": "Chris Taklis"
+  }
+ ],
+ "03": [
+  {
+   "file": "03_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/640297061/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Andra Waagmeester"
+  },
+  {
+   "file": "03_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/198515386/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Marino Linić"
+  }
+ ],
+ "04": [
+  {
+   "file": "04_0.jpg",
+   "src": "File:Pez fuego diablo (Pterois miles), mar Rojo, Egipto, 2023-04-18, DD 159.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "author": "Diego Delso"
+  },
+  {
+   "file": "04_1.jpg",
+   "src": "File:Pez fuego diablo (Pterois miles), Zanzíbar, Tanzania, 2024-05-31, DD 27.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "author": "Diego Delso"
+  }
+ ],
+ "06": [
+  {
+   "file": "06_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/741102822/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Paolo Giampaoletti"
+  },
+  {
+   "file": "06_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/741102971/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Paolo Giampaoletti"
+  },
+  {
+   "file": "06_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/153783656/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  }
+ ],
+ "07": [
+  {
+   "file": "07_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/580312384/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Julien Renoult"
+  },
+  {
+   "file": "07_1.jpg",
+   "src": "File:Silver puffer (Lagocephalus sceleratus) (48272090586).jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "author": "Rickard Zerpe"
+  }
+ ],
+ "08": [
+  {
+   "file": "08_0.jpg",
+   "src": "File:Iranian Fat-tailed Scorpion (Androctonus crassicauda), Kashan, IR-ES, Iran.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "author": "Kian Kaftarbaz"
+  },
+  {
+   "file": "08_1.jpg",
+   "src": "File:Arabian fat-tailed scorpion (Androctonus crassicauda) in UAQ desert.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "author": "AmethystDreams"
+  }
+ ],
+ "11": [
+  {
+   "file": "11_0.jpg",
+   "src": "File:Benny Trapp Montivipera xanthina.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "author": "Benny Trapp"
+  },
+  {
+   "file": "11_1.jpg",
+   "src": "File:Ottomaanse adder - Ottoman viper - Montivipera xanthina.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "author": "Bouke ten Cate"
+  }
+ ],
+ "12": [
+  {
+   "file": "12_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/339648597/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "James Eaton"
+  },
+  {
+   "file": "12_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/584988860/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Morgan Caygill"
+  }
+ ],
+ "13": [
+  {
+   "file": "13_0.jpg",
+   "src": "File:Vipera ammodytes dettaglio del capo.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "author": "Maurizio.amendolia"
+  },
+  {
+   "file": "13_1.jpg",
+   "src": "File:Benny Trapp Vipera ammodytes.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY 3.0",
+   "author": "Benny Trapp"
+  },
+  {
+   "file": "13_2.jpg",
+   "src": "File:Vipera ammodytes esemplare di un giovane maschio.jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "author": "Maurizio.amendolia"
+  }
+ ],
+ "15": [
+  {
+   "file": "15_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/287914663/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Ludivine Lamare"
+  },
+  {
+   "file": "15_1.jpg",
+   "src": "File:Hyalomma marginatum (male).jpg",
+   "source": "Wikimedia Commons",
+   "license": "CC BY 4.0",
+   "author": "Laura Carrera-Faja"
+  },
+  {
+   "file": "15_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/144677115/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Julien Tchilinguirian"
+  }
+ ]
+}

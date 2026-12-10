@@ -1,0 +1,109 @@
+{
+ "name": "boynuzlu engerek",
+ "doc": "20261210_turkiyenin_en_tehlikeli_hayvanlari",
+ "group": "sürüngen",
+ "hook_style": "süperlatif",
+ "title": [
+  [
+   [
+    "BU YILANIN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "ZEHİR DİŞİ",
+    "R"
+   ]
+  ],
+  [
+   [
+    "13 MİLİMETRE",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "BOYNUZLU ENGEREK",
+ "card_top": [
+  "Avrupa'nın muhtemelen en",
+  "tehlikeli yılanı sayılıyor."
+ ],
+ "card_bottom": [
+  "Zehir dişleri 13 mm'ye",
+  "kadar uzar. Zehri hem kanı",
+  "hem sinirleri etkiler."
+ ],
+ "right": [
+  "Balkanlardan Türkiye'ye,",
+  "Gürcistan'a ve Suriye'ye",
+  "kadar yaşar. Burnundaki",
+  "5 mm'lik boynuz aslında",
+  "yumuşak ve esnektir."
+ ],
+ "loc": "Balkanlar, Türkiye",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.72,
+   "cy": 0.5,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.45,
+   "cy": 0.35,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Vipera ammodytes dettaglio del capo.jpg",
+   "author": "Maurizio.amendolia",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Benny Trapp Vipera ammodytes.jpg",
+   "author": "Benny Trapp",
+   "license": "CC BY 3.0",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "File:Vipera ammodytes esemplare di un giovane maschio.jpg",
+   "author": "Maurizio.amendolia",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ],
+ "quiz": {
+  "yt_title": "Avrupa'nın En Tehlikeli Yılanı Türkiye'de de Yaşıyor",
+  "facts": [
+   {
+    "title": "13 MM ZEHİR DİŞİ",
+    "text": "Zehir dişleri on üç milimetreye kadar uzayabiliyor."
+   },
+   {
+    "title": "YUMUŞAK BOYNUZ",
+    "text": "Burnundaki boynuz küçük pullardan oluşuyor ve aslında yumuşak ve esnek."
+   },
+   {
+    "title": "PANZEHİR KAYNAĞI",
+    "text": "Zehri, diğer Avrupa engereklerine karşı panzehir üretiminde kullanılıyor."
+   }
+  ],
+  "en": {
+   "title": "Europe's Most Dangerous Snake Also Lives in Türkiye",
+   "description": "The nose-horned viper is probably the most dangerous snake in Europe: its fangs reach 13 millimetres, the horn on its snout is soft and flexible, and its venom is used to make antivenom against other European vipers."
+  }
+ },
+ "caption": "Avrupa'nın muhtemelen en tehlikeli yılanı olan boynuzlu engerek Türkiye'de de yaşıyor; zehir dişleri 13 milimetreye kadar uzuyor ve burnundaki boynuz aslında yumuşak. 🐍⚠️\n\n📷 Maurizio.amendolia (CC BY-SA 4.0), Benny Trapp (CC BY 3.0) / Wikimedia Commons\n\n#hayvanlar #boynuzluengerek"
+}
