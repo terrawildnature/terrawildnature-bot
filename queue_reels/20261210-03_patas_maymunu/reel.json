@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Patas Maymunu",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Feral_Chase.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.57,
+  "cy": 0.18,
+  "title": [
+   [
+    [
+     "SAATTE 55",
+     "R"
+    ]
+   ],
+   [
+    [
+     "KİLOMETRE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "HIZLA KOŞAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "MAYMUN",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Patas Maymunu: En Hızlı Koşan Primat",
+ "en": {
+  "title": "Patas Monkey: The Fastest Running Primate",
+  "description": "The patas monkey can sprint at up to 55 km/h, making it the fastest runner among primates, and it flees on the ground rather than into trees."
+ },
+ "caption": "Patas maymunu saatte 55 kilometre hıza çıkarak primatlar arasında en hızlı koşucu unvanını taşıyor ve tehlikede ağaca değil yere kaçıyor. 🐒💨\n\n#terrawildnature #patasmaymunu\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/456796888/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/347817234/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/347913859/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/347913864/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/602309085/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/343715391/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/8764030/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/8755364/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/8755089/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu maymun saatte 55 kilometre hızla koşabiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.4,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Primatlar arasında en hızlı koşucu o: patas maymunu.",
+   "image": "p1.jpg",
+   "cx": 0.48,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Açık ormanlarda yaşadığı için tehlikede ağaca değil, yere kaçıyor.",
+   "image": "p6.jpg",
+   "cx": 0.25,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Gruplarda genellikle tek yetişkin erkek ve 60'a kadar birey bulunuyor; yolu dişiler belirliyor.",
+   "image": "p2.jpg",
+   "cx": 0.57,
+   "cy": 0.25,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boyuna göre primatlar arasında en uzun günlük mesafeleri katediyor.",
+   "image": "p5.jpg",
+   "cx": 0.43,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Erkeklerin köpek dişleri, Afrika'daki uzun kuyruklu maymunların en uzunu.",
+   "image": "p4.jpg",
+   "cx": 0.62,
+   "cy": 0.25,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Çakal ve yaban kedisi gibi avcılara karşı saldırıya bile geçtikleri görülmüş.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.6,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.57,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/456796888/original.jpeg",
+   "author": "Don Wellmann",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/347817234/original.jpeg",
+   "author": "Erwin Sieben",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/347913859/original.jpeg",
+   "author": "Erwin Sieben",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/347913864/original.jpeg",
+   "author": "Erwin Sieben",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/602309085/original.jpg",
+   "author": "Arne Holgersson",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/343715391/original.jpg",
+   "author": "Scott Edmunds",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/8764030/original.jpg",
+   "author": "Sara L Giles",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/8755364/original.jpg",
+   "author": "Sara L Giles",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/8755089/original.jpg",
+   "author": "Sara L Giles",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
