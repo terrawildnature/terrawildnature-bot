@@ -187,11 +187,52 @@ def end_card(im, lt, big, lines=("YORUMLARA YAZ",), dark=0.42):
     return im
 
 
+def focus(img, cx, cy, zoom=1.0, keep=0.6, box=None, empty=None):
+    """Crop centre for a 9:16 window at `zoom` that actually shows the animal (GROWTH 2026-12-10).
+
+    The posts' cx/cy were chosen for the 4:5 Instagram layout; in a 9:16 window (and even more in yakindan's 4.2x
+    close-up) they can land on empty sky (kral akbaba: the first 2.4 s were a plain blue frame, 17 views). Detail
+    (gradient energy) stands in for the animal: the authored centre is kept unless its window holds less than `keep`
+    of the best window's detail. With `empty`, it is kept unless its detail density is below `empty` x the photo's
+    average (only a really blank close-up moves: on grass/moss backgrounds detail is not the animal). `box` =
+    (x0, y0, x1, y1) in 0-1 limits the search (the close-up stays inside the frame it zooms out to)."""
+    g = np.asarray(img.convert("L").resize((256, max(8, round(256 * img.height / img.width)))), dtype=np.float32)
+    gy, gx = np.abs(np.diff(g, axis=0))[:, :-1], np.abs(np.diff(g, axis=1))[:-1, :]
+    e = gx + gy
+    e = np.where(e > 6, e, 0)                       # ignore sensor noise / jpeg grain in flat sky
+    ih, iw = e.shape
+    I = np.pad(e.cumsum(0).cumsum(1), ((1, 0), (1, 0)))
+    h = min(ih, iw * H / W) / max(zoom, 1.0)
+    w = h * W / H
+    hh, ww = max(1, int(round(h))), max(1, int(round(w)))
+
+    def energy(x, y):
+        x0 = int(min(max(0, x - ww / 2), iw - ww)); y0 = int(min(max(0, y - hh / 2), ih - hh))
+        return I[y0 + hh, x0 + ww] - I[y0, x0 + ww] - I[y0 + hh, x0] + I[y0, x0]
+
+    bx0, by0, bx1, by1 = box or (0, 0, 1, 1)
+    xs = np.linspace(max(bx0 * iw, ww / 2), min(bx1 * iw, iw - ww / 2), 24) if ww < iw else [iw / 2]
+    ys = np.linspace(max(by0 * ih, hh / 2), min(by1 * ih, ih - hh / 2), 24) if hh < ih else [ih / 2]
+    best, bxy = -1.0, (cx * iw, cy * ih)
+    for y in ys:
+        for x in xs:
+            v = energy(x, y)
+            if v > best:
+                best, bxy = v, (x, y)
+    own = energy(cx * iw, cy * ih)
+    if empty is not None:
+        if own >= empty * e.mean() * hh * ww:
+            return cx, cy
+    elif best <= 0 or own >= keep * best:
+        return cx, cy
+    return bxy[0] / iw, bxy[1] / ih
+
+
 class Pics:
     """The post's three photos (cover, top, inner) with their crop centres and zooms."""
 
     def __init__(self, d, spec):
-        self.d, self.spec, self.raw, self.shots = d, spec, {}, {}
+        self.d, self.spec, self.raw, self.shots, self.fix = d, spec, {}, {}, {}
 
     def img(self, key):
         if key not in self.raw:
@@ -200,7 +241,10 @@ class Pics:
 
     def at(self, key):
         s = self.spec[key]
-        return s.get("cx", .5), s.get("cy", .5), s.get("zoom", 1.0)
+        if key not in self.fix:
+            cx, cy, z = s.get("cx", .5), s.get("cy", .5), s.get("zoom", 1.0)
+            self.fix[key] = (*focus(self.img(key), cx, cy, z), z)
+        return self.fix[key]
 
     def still(self, key, mult=1.0, size=(W, H)):
         cx, cy, z = self.at(key)
@@ -340,6 +384,13 @@ def f_yakindan(sp, P):
     cx, cy, z0 = P.at("cover")
     z0 = max(1.0, z0)
     z_hi = z0 * 4.2
+    # the close-up aims at the most detailed spot inside the final frame (not at empty sky), then glides back
+    ih, iw = P.img("cover").height, P.img("cover").width
+    fh = min(ih, iw * H / W) / z0 / ih
+    fw = fh * ih * W / H / iw
+    moved = (cx, cy) != (P.spec["cover"].get("cx", .5), P.spec["cover"].get("cy", .5))
+    hx, hy = focus(P.img("cover"), cx, cy, z_hi, keep=0.75, empty=None if moved else 0.2,
+                   box=(cx - fw / 2, cy - fh / 2, cx + fw / 2, cy + fh / 2))
     segs = [Seg("hook", pick(k, ["Bu çok yakın bir çekim. Sence hangi hayvan?",
                                  "Yakından bak! Bu hangi hayvanın parçası?"]), dur=2.4),
             Seg("zoom", "Yavaşça uzaklaşalım...", dur=4.4, sfx=[("tick", 1.5), ("tick", 2.5), ("tick", 3.5),
@@ -365,11 +416,11 @@ def f_yakindan(sp, P):
         lt = now - s.start
         if s.kind in ("hook", "zoom"):
             if s.kind == "hook":
-                z = z_hi * (1 + 0.03 * lt)
+                z, e = z_hi * (1 + 0.03 * lt), 0.0
             else:
                 e = reel.ease(min(lt / (s.dur - 0.4), 1))
                 z = z_hi * (z0 / z_hi) ** e
-            im = crop(img, cx, cy, z)
+            im = crop(img, hx + (cx - hx) * e, hy + (cy - hy) * e, z)
             dr = ImageDraw.Draw(im)
             viewfinder(dr, now, z / z0)
             if s.kind == "hook" or lt < 1.2:
