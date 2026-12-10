@@ -10,7 +10,7 @@
  "formats": {
   "tahmin": {
    "status": "active",
-   "weight": 1.08
+   "weight": 1.01
   },
   "top3": {
    "status": "active",
@@ -18,11 +18,11 @@
   },
   "piksel": {
    "status": "active",
-   "weight": 0.66
+   "weight": 0.7
   },
   "yakindan": {
    "status": "active",
-   "weight": 1.07
+   "weight": 1.01
   },
   "kart": {
    "status": "retired",
@@ -56,17 +56,17 @@
   },
   "reels": {
    "status": "active",
-   "weight": 0.73,
+   "weight": 0.83,
    "reason": "2026-11-30: Analytics: Reels-kopya Shorts 1.20 abone/1000 izlenme, yeni kurgular 0.12 (10 kat fark)"
   },
   "mini": {
    "status": "active",
-   "weight": 2.19,
+   "weight": 2.41,
    "reason": "2026-11-30: reels anlatımı (abone/1000 1.21) + yakindan açılışı (en yüksek medyan 1034)"
   },
   "gercek": {
-   "status": "trial",
-   "weight": 1.2,
+   "status": "active",
+   "weight": 2.03,
    "reason": "2026-12-03: postun doğrulanmış başlığı ilk saniyede iddia olarak + GERÇEK/YALAN oylaması (soru başlıkları 859 vs düz 421; mini'nin başlık kancası 895-946)"
   },
   "docmini": {
@@ -84,7 +84,7 @@
   "2026-12-03 GROWTH: yeni format gercek (GERÇEK Mİ?) trial 1.2: 7 günlük medyan yerinde sayıyor (859→~900), iddia+oylama kancası yorum/abone getiriyor mu?",
   "2026-12-10 GROWTH: yakindan kanca kadrajı düzeltildi (focus): kral akbaba Short'unun ilk 2,4 sn'si boş gökyüzüydü (17 izl.); yeni format yok (7 gün medyanı 899→930)"
  ],
- "updated": "2026-12-10 12:18",
+ "updated": "2026-12-10 18:19",
  "baseline_48h": 902.5,
  "skip_groups": [
   "deniz omurgasızı"
