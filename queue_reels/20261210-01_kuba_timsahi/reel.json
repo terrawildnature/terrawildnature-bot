@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Küba Timsahı",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Shamanistic.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p3.jpg",
+  "cx": 0.6,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "BU TİMSAH",
+     "R"
+    ]
+   ],
+   [
+    [
+     "KARADA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DÖRTNALA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KOŞUYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Karada Dörtnala Koşan Timsah: Küba Timsahı",
+ "en": {
+  "title": "The Crocodile That Gallops on Land",
+  "description": "The Cuban crocodile, found only in Cuba's Zapata Swamp, is the most terrestrial crocodile and can run at up to 35 km/h with a galloping gait."
+ },
+ "caption": "Küba timsahı, dünyada yalnızca Küba'nın Zapata bataklığında yaşıyor ve karada dörtnala koşabilen en karasal timsah olarak biliniyor. 🐊🌴\n\n#terrawildnature #kubatimsahi\n\n📷 kuhnmi (CC BY 2.0), Lukas Plewnia (CC BY-SA 2.0), Zanbog (CC BY-SA 2.0), Agnieszka Kwiecień, Nova (CC BY-SA 4.0), Jarek Tuszyński (CC BY-SA 3.0) / Wikimedia Commons, James Telford (CC BY), TOUROULT Julien (CC BY), Josh Noseworthy (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Cuban Crocodile (48122409086).jpg",
+  "p2.jpg": "File:Krokodyl kubański (14943312331).jpg",
+  "p3.jpg": "File:Cuban Crocodile Image 003.jpg",
+  "p4.jpg": "File:Cuban crocodile.jpg",
+  "p5.jpg": "File:Crocodylus rhombifer Krokodyl kubański 2018-07-19 Orlando 01.jpg",
+  "p6.jpg": "File:Washington DC Zoo - Crocodylus rhombifer 1.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/61008785/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/421696512/original.jpeg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/448717006/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu timsah karada saatte 35 kilometreye kadar dörtnala koşabiliyor.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı Küba timsahı ve dünyada yalnızca Küba'daki Zapata bataklığında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boyu genelde iki metre civarı; büyük erkekler üç buçuk metreye ulaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.6,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Uzun ve güçlü bacaklarıyla bilinen en karasal timsah.",
+   "image": "p5.jpg",
+   "cx": 0.7,
+   "cy": 0.6,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Kuyruğuyla sudan fırlayıp dallardaki küçük hayvanları kapabiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.75,
+   "cy": 0.35,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Arka dişleri kör olduğu için kaplumbağa kabuklarını kırabiliyor.",
+   "image": "p6.jpg",
+   "cx": 0.3,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yeni Dünya'nın en saldırgan timsahı sayılıyor.",
+   "image": "p7.jpg",
+   "cx": 0.2,
+   "cy": 0.65,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Esaretteki bireylerin birlikte avlandığı gözlemlendi.",
+   "image": "p8.jpg",
+   "cx": 0.25,
+   "cy": 0.3,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.7,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Cuban Crocodile (48122409086).jpg",
+   "author": "kuhnmi",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Krokodyl kubański (14943312331).jpg",
+   "author": "Lukas Plewnia",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Cuban Crocodile Image 003.jpg",
+   "author": "Ltshears - Trisha M Shears",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Cuban crocodile.jpg",
+   "author": "Zanbog",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Crocodylus rhombifer Krokodyl kubański 2018-07-19 Orlando 01.jpg",
+   "author": "Agnieszka Kwiecień, Nova",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Washington DC Zoo - Crocodylus rhombifer 1.jpg",
+   "author": "Jarek Tuszyński",
+   "license": "CC BY-SA 3.0",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/61008785/original.jpeg",
+   "author": "James Telford",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/421696512/original.jpeg",
+   "author": "TOUROULT Julien",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/448717006/original.jpeg",
+   "author": "Josh Noseworthy",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
