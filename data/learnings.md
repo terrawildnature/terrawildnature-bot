@@ -728,3 +728,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,27) güçlü, tuhaf görünüm/yetenek zayıf (0,75-0,77); Reels'te gizem (1,36) güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 13→15: pekan (memeli, tehlike: kirpi avcısı) ve Pesquet papağanı (kuş, tuhaf görünüm = keşif). Reels 8→9: yengeç yiyen fok (memeli, gizem: adı yanıltıcı). Elenenler: Filipin kartalı (kafesli/doldurulmuş foto), Çin su geyiği/marabu/hamerkop/yağ kuşu/potu (kullanılmış), serow (zayıf içerik).
 - Sonra kontrol et: Papağan (tuhaf görünüm) içerik ≥1,0 mı; fok Reels'i gizem kancasıyla izlenme süresi. Aday havuzu tükeniyor: önce bilimsel ad listesini used.txt ile otomatik süz, sonra foto ara.
+
+## 2026-12-10 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike (1,24) güçlü; tuhaf yetenek/görünüm, balık/amfibi zayıf. Reels'te tuhaf görünüm (1,21) ve gizem güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 13→15: devekuşu (kuş, tehlike: tekmesi aslanı öldürebilir) ve Borneo orangutanı (memeli, sayı: 1,5 m kol). Reels 8→9: patas maymunu (memeli, sayı: 55 km/s). Elenen: hayalet yarasa (iNat'ta tek foto, Commons'ta sadece müze örneği).
+- Sonra kontrol et: Devekuşu (tehlike) içerik ≥1,0 mı; orangutan/patas sayı kancaları. Kapakta cx/cy: hayvanın başı fotoğraf yüksekliğinin ~üst yarısında kalacak şekilde ayarla (patas'ta ilk iki deneme başı yazının altına düşürdü).

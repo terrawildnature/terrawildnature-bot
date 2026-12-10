@@ -1,0 +1,108 @@
+{
+  "name": "devekuşu",
+  "group": "kuş",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU KUŞUN TEKMESİ",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ASLANI BİLE",
+        "R"
+      ]
+    ],
+    [
+      [
+        "ÖLDÜREBİLİR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "DEVEKUŞU",
+  "card_top": [
+    "Tekmesi yaklaşık 225 kgf",
+    "kuvvet uygulayabiliyor."
+  ],
+  "card_bottom": [
+    "Kaçmayı tercih etse de köşeye",
+    "sıkışınca insanı, sırtlanı,",
+    "aslanı öldürebilir."
+  ],
+  "right": [
+    "Afrika savanlarında yaşar.",
+    "Yaşayan en büyük kuştur;",
+    "boyu 2,75 metreye ulaşır.",
+    "Saatte 70 km'ye çıkabilir.",
+    "Karadaki en büyük göze sahip."
+  ],
+  "loc": "Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.38,
+      "cy": 0.5,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.33,
+      "cy": 0.4,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/97594763/original.jpeg",
+      "author": "Dave Brown",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/546065297/original.jpg",
+      "author": "Collier Sparks",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/419513490/original.jpeg",
+      "author": "Nico",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Afrika savanlarının devekuşu, yaklaşık 225 kgf'lik tekmesiyle köşeye sıkıştığında insanı, sırtlanı ve hatta aslanı öldürebiliyor. 🐦💥\n\n#terrawildnature #ilginçbilgiler #devekuşu",
+  "quiz": {
+    "yt_title": "Bu Kuşun Tekmesi Aslanı Bile Öldürebiliyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "ÖLÜMCÜL TEKME",
+        "text": "Tekmesi yaklaşık iki yüz yirmi beş kilogram kuvvet uygulayabiliyor."
+      },
+      {
+        "title": "DEV GÖZLER",
+        "text": "Gözleri, karada yaşayan tüm omurgalılar arasında en büyük olanı."
+      },
+      {
+        "title": "DEV ADIMLAR",
+        "text": "Tek adımda üç ila beş metre ilerleyebiliyor."
+      }
+    ],
+    "en": {
+      "title": "This Bird's Kick Can Kill a Lion. Can You Name It?",
+      "description": "Its kick delivers about 225 kgf of force, enough to kill hyenas and even lions when cornered. It has the largest eyes of any land vertebrate, and a single stride covers 3 to 5 meters. It's the ostrich!"
+    }
+  }
+}

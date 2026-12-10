@@ -1,0 +1,112 @@
+{
+  "name": "borneo orangutanı",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU HAYVANIN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "KOLLARI ",
+        "W"
+      ],
+      [
+        "1,5 METREYE",
+        "R"
+      ]
+    ],
+    [
+      [
+        "KADAR UZANIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BORNEO ORANGUTANI",
+  "card_top": [
+    "Kolları 1,5 metreye kadar",
+    "uzanabiliyor."
+  ],
+  "card_bottom": [
+    "Erkekler ortalama 75 kilo;",
+    "yanaklarında kas ve yağdan",
+    "oluşan büyük kanatlar var."
+  ],
+  "right": [
+    "Sadece Borneo'da yaşar.",
+    "400'den fazla yiyecek yer:",
+    "incir, yaprak, bal, böcek.",
+    "Sopayla sırtını kaşıyor.",
+    "Yaklaşık 104.700 birey kaldı."
+  ],
+  "loc": "Borneo",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.58,
+      "cy": 0.4,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.6,
+      "cy": 0.3,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/458899420/original.jpg",
+      "author": "Philipp Hoenle",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/390616506/original.jpeg",
+      "author": "Justin Philbois",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/109597147/original.jpg",
+      "author": "laiet17",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Borneo'nun orangutanı kolları 1,5 metreye kadar uzanıyor ve 400'den fazla çeşit yiyecekle besleniyor; kritik derecede tehlike altında. 🦧🌳\n\n#terrawildnature #ilginçbilgiler #orangutan",
+  "quiz": {
+    "yt_title": "Bu Hayvanın Kolları 1,5 Metreye Uzanıyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "UZUN KOLLAR",
+        "text": "Kolları bir buçuk metreye kadar uzanabiliyor."
+      },
+      {
+        "title": "GENİŞ MENÜ",
+        "text": "Dört yüzden fazla farklı yiyecek türüyle besleniyor."
+      },
+      {
+        "title": "ALET KULLANIYOR",
+        "text": "Sırtını kaşımak için sopa kullandığı görülmüş."
+      }
+    ],
+    "en": {
+      "title": "This Ape's Arms Reach 1.5 Meters. Can You Name It?",
+      "description": "Its arms can reach up to 1.5 meters, it eats over 400 types of food, and it has been seen using a stick as a backscratcher. It's the Bornean orangutan!"
+    }
+  }
+}

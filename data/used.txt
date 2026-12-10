@@ -565,3 +565,5 @@ pekan | Pekania pennanti
 akbaba başlı papağan (Pesquet papağanı) | Psittrichas fulgidus
 yengeç yiyen fok (Reels) | Lobodon carcinophaga
 patas maymunu (Reels) | Erythrocebus patas
+devekuşu | Struthio camelus
+borneo orangutanı | Pongo pygmaeus
