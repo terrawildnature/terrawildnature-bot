@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Yengeç Yiyen Fok",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Frozen_Star.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p11.jpg",
+  "cx": 0.65,
+  "cy": 0.2,
+  "title": [
+   [
+    [
+     "ADI YENGEÇ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YİYEN FOK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "AMA HİÇ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YEMİYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Adı Yengeç Yiyen Fok Ama Yengeç Yemiyor",
+ "en": {
+  "title": "The Crabeater Seal That Never Eats Crabs",
+  "description": "The crabeater seal, despite its name, feeds mostly on Antarctic krill and is by far the most abundant seal species on Earth."
+ },
+ "caption": "Yengeç yiyen fok adına rağmen yengeç yemiyor; besininin büyük kısmı Antarktika krili ve dünyanın en bol bulunan fok türü sayılıyor. 🦭❄️\n\n#terrawildnature #yengeçyiyenfok\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/98640729/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/98643369/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/98641133/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/452581483/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/353912303/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/442800844/original.png",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/446977490/original.jpeg",
+  "p10.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/353912310/original.jpeg",
+  "p11.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/98642946/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Adı yengeç yiyen fok ama hiç yengeç yemiyor.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.25,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Besinin yüzde 90'ından fazlası Antarktika krili.",
+   "image": "p1.jpg",
+   "cx": 0.35,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Dişleri krili süzen kusursuz bir elek gibi çalışıyor.",
+   "image": "p11.jpg",
+   "cx": 0.65,
+   "cy": 0.25,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Dünyada en çok bulunan fok türü; en az 7 milyon bireyi var.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yetişkinler ortalama 2,3 metre ve 200 kilo.",
+   "image": "p7.jpg",
+   "cx": 0.65,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Buzda kısa mesafede saatte 26 kilometreye kadar hızlanabiliyor.",
+   "image": "p9.jpg",
+   "cx": 0.7,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Hayatta kalanların yüzde 78'inde leopar foku saldırısı izleri var.",
+   "image": "p5.jpg",
+   "cx": 0.75,
+   "cy": 0.6,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Bazıları sudan 100 kilometreden fazla uzağa yürüyor.",
+   "image": "p8.jpg",
+   "cx": 0.7,
+   "cy": 0.35,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p10.jpg",
+   "cx": 0.35,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98640729/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98643369/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98641133/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/452581483/original.jpeg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/353912303/original.jpeg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/442800844/original.png",
+   "author": "Peter Shanks",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/446977490/original.jpeg",
+   "author": "Peter Shanks",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/353912310/original.jpeg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98642946/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

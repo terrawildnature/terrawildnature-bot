@@ -723,3 +723,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,27) güçlü; tuhaf yetenek/tuhaf görünüm ve balık/amfibi zayıf. Reels'te gizem (1,36) güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 14→15: Mozambik tükürük kobrası (sürüngen, tehlike). Reels 8→9: Küba timsahı (sürüngen, tehlike: karada dörtnala koşar). Elenenler: Tazmanya canavarı (kullanılmış); Küba timsahında akvaryum/kafesli kareler (iNat ile değiştirildi).
 - Sonra kontrol et: İki tehlike kancalı sürüngen içerik ≥1,0 mı; sürüngen sıklığı artmasın (kuyrukta kaplan yılanı da var). Kapakta hayvanın yüzü kırpılırsa cx/cy ile başı üst yarıda tut.
+
+## 2026-12-10 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike (1,27) güçlü, tuhaf görünüm/yetenek zayıf (0,75-0,77); Reels'te gizem (1,36) güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 13→15: pekan (memeli, tehlike: kirpi avcısı) ve Pesquet papağanı (kuş, tuhaf görünüm = keşif). Reels 8→9: yengeç yiyen fok (memeli, gizem: adı yanıltıcı). Elenenler: Filipin kartalı (kafesli/doldurulmuş foto), Çin su geyiği/marabu/hamerkop/yağ kuşu/potu (kullanılmış), serow (zayıf içerik).
+- Sonra kontrol et: Papağan (tuhaf görünüm) içerik ≥1,0 mı; fok Reels'i gizem kancasıyla izlenme süresi. Aday havuzu tükeniyor: önce bilimsel ad listesini used.txt ile otomatik süz, sonra foto ara.
