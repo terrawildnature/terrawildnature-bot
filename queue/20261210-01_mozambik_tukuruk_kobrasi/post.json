@@ -1,0 +1,108 @@
+{
+  "name": "mozambik tükürük kobrası",
+  "group": "sürüngen",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU KOBRA ZEHRİNİ",
+        "W"
+      ]
+    ],
+    [
+      [
+        "3 METREYE KADAR",
+        "R"
+      ]
+    ],
+    [
+      [
+        "TÜKÜRÜYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "MOZAMBİK KOBRASI",
+  "card_top": [
+    "Tehdit edilince dikilip",
+    "zehrini 2-3 m öteye tükürür."
+  ],
+  "card_bottom": [
+    "Zehir gözlere isabet ederse",
+    "görmeyi bozabilir, hatta",
+    "körlüğe yol açabilir."
+  ],
+  "right": [
+    "Afrika savanlarında yaşar ve",
+    "su kenarlarını sever.",
+    "Boyu ortalama 90-105 cm;",
+    "en uzunu 154 cm ölçüldü.",
+    "Kara mamba zehrine bağışık."
+  ],
+  "loc": "Güney Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.5
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.56,
+      "cy": 0.45,
+      "zoom": 1.6
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.54,
+      "cy": 0.3,
+      "zoom": 2.5
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:Naja mossambica 670486.jpg",
+      "author": "i_c_riddell",
+      "license": "CC BY 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:Naja mossambica 102538858.jpg",
+      "author": "suncana",
+      "license": "CC BY 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Mozambique Spitting Cobra (Naja mossambica) juvenile spreading a hood (13849799504).jpg",
+      "author": "Bernard DUPONT",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Mozambik tükürük kobrası, tehdit edildiğinde dikilip zehrini 2-3 metre öteye isabetle tükürebiliyor. 🐍💥\n\n#terrawildnature #ilginçbilgiler #tükürükkobrası\n\n📷 i_c_riddell (CC BY 4.0), suncana (CC BY 4.0), Bernard DUPONT (CC BY-SA 2.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Yılan Zehrini Metrelerce Öteye Fırlatıyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "ZEHİR TÜKÜRÜYOR",
+        "text": "Tehdit edilince dikilip zehrini iki üç metre öteye isabetle tükürebiliyor."
+      },
+      {
+        "title": "KÖRLÜK RİSKİ",
+        "text": "Zehir gözlere isabet ederse görme bozulabilir, hatta körlük bile olabilir."
+      },
+      {
+        "title": "MAMBAYI YİYOR",
+        "text": "Kara mamba gibi zehirli yılanları avlıyor ve zehrine bağışıklık geliştirmiş."
+      }
+    ],
+    "en": {
+      "title": "This Snake Spits Venom Up to 3 Meters. Name It?",
+      "description": "When threatened, this cobra rears up and spits venom two to three meters with great accuracy. A hit in the eyes can cause vision problems or even blindness. It even hunts venomous snakes like the black mamba and has developed immunity to their venom. It's the Mozambique spitting cobra!"
+    }
+  }
+}

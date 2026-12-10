@@ -718,3 +718,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı (hedef dolu).
 - Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur; tehlike/gizem kancalarına öncelik ver.
+
+## 2026-12-10 (sabah çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike (1,27) güçlü; tuhaf yetenek/tuhaf görünüm ve balık/amfibi zayıf. Reels'te gizem (1,36) güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 14→15: Mozambik tükürük kobrası (sürüngen, tehlike). Reels 8→9: Küba timsahı (sürüngen, tehlike: karada dörtnala koşar). Elenenler: Tazmanya canavarı (kullanılmış); Küba timsahında akvaryum/kafesli kareler (iNat ile değiştirildi).
+- Sonra kontrol et: İki tehlike kancalı sürüngen içerik ≥1,0 mı; sürüngen sıklığı artmasın (kuyrukta kaplan yılanı da var). Kapakta hayvanın yüzü kırpılırsa cx/cy ile başı üst yarıda tut.
