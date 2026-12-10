@@ -1,0 +1,108 @@
+{
+  "name": "akbaba başlı papağan",
+  "group": "kuş",
+  "hook_style": "tuhaf görünüm",
+  "title": [
+    [
+      [
+        "BU PAPAĞANIN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "KAFASI AKBABAYA",
+        "R"
+      ]
+    ],
+    [
+      [
+        "BENZİYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "PESQUET PAPAĞANI",
+  "card_top": [
+    "Yüzü tüysüz, gagası kancalı;",
+    "bu yüzden akbabaya benzer."
+  ],
+  "card_bottom": [
+    "Neredeyse yalnızca incir gibi",
+    "meyvelerle beslenir. Tüyleri",
+    "çok değerli, avlanıyor."
+  ],
+  "right": [
+    "Yeni Gine'nin dağ yağmur",
+    "ormanlarında yaşar.",
+    "Boyu yaklaşık 46 cm.",
+    "Çiftler halinde ya da 20'ye",
+    "kadar gruplarla görülür."
+  ],
+  "loc": "Yeni Gine",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.35,
+      "cy": 0.25,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.62,
+      "cy": 0.3,
+      "zoom": 1.4
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.55,
+      "cy": 0.4,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:PesquetsParrot1 CincinnatiZoo.jpg",
+      "author": "Ltshears",
+      "license": "CC BY-SA 3.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:At Loro Parque, Tenerife 2019 057.jpg",
+      "author": "Mike Peel",
+      "license": "CC BY-SA 4.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:152 Borstenkopf (Walsrode 1982) (17206296896).jpg",
+      "author": "Rüdiger Stehn",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Yeni Gine ormanlarının Pesquet papağanı, tüysüz siyah yüzü ve kancalı gagasıyla bir akbabayı andırıyor ve neredeyse yalnızca incir gibi meyvelerle besleniyor. 🦜🌿\n\n#terrawildnature #ilginçbilgiler #pesquetpapağanı\n\n📷 Ltshears (CC BY-SA 3.0), Mike Peel (CC BY-SA 4.0), Rüdiger Stehn (CC BY-SA 2.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Papağanın Kafası Akbabaya Benziyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "AKBABA PROFİLİ",
+        "text": "Tüysüz siyah yüzü ve kancalı gagası kafasını küçük gösterip akbabaya benzetiyor."
+      },
+      {
+        "title": "İNCİR UZMANI",
+        "text": "Neredeyse yalnızca birkaç incir türüyle ve diğer meyvelerle besleniyor."
+      },
+      {
+        "title": "TÜYLERİ AVLATIYOR",
+        "text": "Tüyleri çok değerli olduğu için aşırı avlanıyor ve nesli tehlike altında."
+      }
+    ],
+    "en": {
+      "title": "This Parrot Has a Head Like a Vulture. Name It?",
+      "description": "This New Guinea rainforest parrot has a bare black face and hooked bill that give it a vulture-like profile. It feeds almost entirely on a few fig species and other fruit. Its prized feathers have led to overhunting. It's Pesquet's parrot!"
+    }
+  }
+}
