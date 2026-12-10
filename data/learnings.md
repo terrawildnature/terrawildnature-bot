@@ -713,3 +713,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,27) güçlü, tuhaf yetenek/tuhaf görünüm zayıf (0,75-0,77); Reels'te gizem (1,36) güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 13→15: kaplan yılanı (sürüngen, tehlike) ve mavi gnu (memeli, sayı). Reels 8→9: Afrika harrier şahini (kuş, çift eklemli bilek; gizem tadında tuhaf yetenek). Elenenler: mermer kedisi (kamera tuzağı fotoğrafları), Ganj yunusu ve büyük grison (ölü hayvan/uzak/kafesli iNat fotoğrafları).
 - Sonra kontrol et: Kaplan yılanı (tehlike) içerik ≥1,0 mı; harrier Reels'i izlenme süresi. Commons/iNat'te önce contact sheet ile tara; hızlı indirme için timeout 40 kullan.
+
+## 2026-12-10 (gece çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı (hedef dolu).
+- Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur; tehlike/gizem kancalarına öncelik ver.
