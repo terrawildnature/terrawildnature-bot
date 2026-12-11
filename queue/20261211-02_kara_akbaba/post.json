@@ -1,0 +1,108 @@
+{
+ "name": "kara akbaba",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU AKBABANIN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KANAT AÇIKLIĞI",
+    "R"
+   ]
+  ],
+  [
+   [
+    "3 METREYİ AŞIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KARA AKBABA",
+ "card_top": [
+  "Eski Dünya'nın en büyük",
+  "akbabası, 12 kiloya çıkar."
+ ],
+ "card_bottom": [
+  "Güçlü gagası kalın deriyi ve",
+  "kaburgaları bile parçalar.",
+  "Leş başında rakip kalmaz."
+ ],
+ "right": [
+  "Avrupa'dan Asya'ya uzanan",
+  "dağlarda ve ormanlarda yaşar.",
+  "Yuvası ağaçta; çubuklardan",
+  "kocaman bir yığın kurar.",
+  "Tek yumurta yapar; 39 yıl yaşar."
+ ],
+ "loc": "Avrasya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "zoom": 1.0
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.62,
+   "cy": 0.55,
+   "zoom": 2.4
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/692039977/original.jpg",
+   "author": "steve b",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/266897893/original.jpg",
+   "author": "Nicolás Tamargo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/266897893/original.jpg",
+   "author": "Nicolás Tamargo",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Avrasya dağlarının kara akbabası, 3 metreyi aşan kanat açıklığı ve 12 kiloya varan ağırlığıyla Eski Dünya'nın en büyük akbabası sayılıyor. 🦅⛰️\n\n#terrawildnature #ilginçbilgiler #karaakbaba",
+ "quiz": {
+  "yt_title": "Bu Dev Kuşun Kanatları 3 Metreyi Aşıyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "DEV KANATLAR",
+    "text": "Kanat açıklığı üç metreyi aşıyor ve ağırlığı on iki kiloya çıkabiliyor."
+   },
+   {
+    "title": "KEMİK KIRAN GAGA",
+    "text": "Güçlü gagasıyla kalın leş derisini yırtıyor, kaburgaları bile kırabiliyor."
+   },
+   {
+    "title": "LEŞ BAŞINDA PATRON",
+    "text": "Sessizce beklerek diğer akbabaları yemek bitene kadar uzak tutuyor."
+   }
+  ],
+  "en": {
+   "title": "This Giant Bird Has a 3-Metre Wingspan. Know It?",
+   "description": "This vulture is the largest Old World vulture, with wings spanning over 3 metres and a weight of up to 12.5 kg. Its powerful bill tears through tough hide and even breaks ribs, and at a carcass it keeps other vultures at bay until it has eaten its fill."
+  }
+ }
+}

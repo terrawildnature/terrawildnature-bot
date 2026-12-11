@@ -1,0 +1,112 @@
+{
+ "name": "kara kayman",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "title": [
+  [
+   [
+    "BU KAYMAN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "6 METREYE",
+    "R"
+   ],
+   [
+    " KADAR",
+    "W"
+   ]
+  ],
+  [
+   [
+    "BÜYÜYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KARA KAYMAN",
+ "card_top": [
+  "Alligatorgiller ailesinin",
+  "en büyük yaşayan türü."
+ ],
+ "card_bottom": [
+  "Zirve avcıdır; geceleri balık,",
+  "geyik, kapibara ve hatta",
+  "nehir yunusu avlayabilir."
+ ],
+ "right": [
+  "Amazon havzasının nehir ve",
+  "bataklıklarında yaşar.",
+  "Ağırlığı 450 kiloyu aşabilir.",
+  "Anne yavruları ağzında",
+  "güvenli havuza taşır."
+ ],
+ "loc": "Amazon",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.6,
+   "zoom": 1.0
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/563645732/original.jpg",
+   "author": "Russ Namitz",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/563645353/original.jpg",
+   "author": "Russ Namitz",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/563645509/original.jpg",
+   "author": "Russ Namitz",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Amazon'un karanlık sularında yaşayan kara kayman, 5-6,5 metreye varan boyuyla alligatorgiller ailesinin en büyük türü ve nehirlerin zirve avcısı. 🐊🌿\n\n#terrawildnature #ilginçbilgiler #karakayman",
+ "quiz": {
+  "yt_title": "Bu Amazon Avcısı 6 Metreye Kadar Büyüyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "DEV BOY",
+    "text": "Beş ile altı buçuk metreye ulaşıyor, yarım tondan fazla ağırlığı olabiliyor."
+   },
+   {
+    "title": "ZİRVE AVCI",
+    "text": "Balıktan geyiğe, kapibaradan nehir yunusuna kadar çok çeşitli hayvan avlıyor."
+   },
+   {
+    "title": "ANNE TAŞIYOR",
+    "text": "Dişi, yavruları ağzında taşıyıp güvenli bir havuza götürüyor."
+   }
+  ],
+  "en": {
+   "title": "This Amazon Predator Grows to 6 Metres. Know It?",
+   "description": "This caiman reaches 5 to 6.5 metres and can weigh over 450 kg, making it the largest living member of its family. It hunts at night, taking anything from fish to deer and capybaras, and mothers carry their hatchlings to safe pools in their mouths."
+  }
+ }
+}
