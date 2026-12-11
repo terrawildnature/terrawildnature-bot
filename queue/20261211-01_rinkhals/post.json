@@ -1,0 +1,36 @@
+{
+  "name": "rinkhals",
+  "group": "sürüngen",
+  "hook_style": "tehlike",
+  "title": [
+    [["BU YILAN ZEHRİNİ", "W"]],
+    [["3 METREYE", "R"], ["KADAR", "W"]],
+    [["TÜKÜRÜYOR", "R"]]
+  ],
+  "card_title": "RİNKHALS",
+  "card_top": ["Gerçek bir kobra değil ama", "başını kaldırıp başlık açar."],
+  "card_bottom": ["Zehrini 3 metreye kadar yüze", "ve gözlere nişanlar. Her şey", "başarısız olursa ölü taklidi yapar."],
+  "right": ["Güney Afrika çayırlarında yaşar.", "Boyu genelde 90-110 cm olur.", "En çok kara kurbağası yer;", "kemirgen ve kertenkele de avlar.", "Yavrularını yumurtasız doğurur."],
+  "loc": "Güney Afrika",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.6, "cy": 0.3, "zoom": 1.0},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.5, "cy": 0.3, "zoom": 1.0},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.55, "cy": 0.3, "zoom": 1.6}
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/59843087/original.jpg", "author": "nmoorhatch", "license": "CC BY", "public_domain": false},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/651427097/original.jpg", "author": "Jimmy Whatmore", "license": "CC0", "public_domain": true},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/75779198/original.jpeg", "author": "Dave Brown", "license": "CC0", "public_domain": true}
+  ],
+  "caption": "Güney Afrika çayırlarının rinkhalsi, zehrini 3 metreye kadar yüze nişanlayıp tehlikede ölü taklidi yapabiliyor. 🐍💥\n\n#terrawildnature #ilginçbilgiler #rinkhals\n\n📷 nmoorhatch (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Yılan Zehrini Gözünüze Nişanlıyor. Adını Biliyor musun?",
+    "facts": [
+      {"title": "ZEHİR TÜKÜRÜR", "text": "Başını kaldırıp zehrini üç metreye kadar yüze ve gözlere fırlatabiliyor."},
+      {"title": "ÖLÜ TAKLİDİ", "text": "Tehlikede sırtüstü dönüp ağzını açar ve dilini dışarı sarkıtır."},
+      {"title": "YUMURTLAMAZ", "text": "Kobralardan farklı olarak yumurtlamaz, bir seferde yirmi otuz canlı yavru doğurur."}
+    ],
+    "en": {"title": "This Snake Spits Venom at Your Eyes. Know It?",
+           "description": "The rinkhals can spit venom up to 3 metres, aiming for the face and eyes. When all else fails it plays dead on its back, tongue out, and unlike true cobras it gives birth to 20-30 live young."}
+  }
+}
