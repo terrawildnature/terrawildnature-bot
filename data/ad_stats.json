@@ -1,23 +1,23 @@
 {
- "checked": "2026-12-11T07:17+00:00",
+ "checked": "2026-12-11T18:39+00:00",
  "adset_status": "ACTIVE",
- "spend_try": 6680.53,
- "reach": 106099,
- "impressions": 155730,
+ "spend_try": 6837.8,
+ "reach": 107992,
+ "impressions": 159260,
  "frequency": 1.47,
  "thruplays": 0,
  "followers": {
   "start": 1342,
-  "now": 2304,
-  "date": "2026-12-10",
+  "now": 2362,
+  "date": "2026-12-11",
   "organic_per_day": 6.8,
-  "gained": 962,
-  "extra_from_ad": 820,
+  "gained": 1020,
+  "extra_from_ad": 871,
   "window": {
-   "since": "2026-12-07",
-   "gained": 188,
-   "spend": 1075.6
+   "since": "2026-12-08",
+   "gained": 163,
+   "spend": 1038.74
   }
  },
- "cost_per_extra_follower": 5.72
+ "cost_per_extra_follower": 6.37
 }
