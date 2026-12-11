@@ -1,19 +1,15 @@
 {
  "account": {
   "username": "terrawildnature",
-  "followers_count": 2304,
+  "followers_count": 2362,
   "follows_count": 18,
-  "media_count": 496,
+  "media_count": 506,
   "id": "29086642960932360",
   "daily": [
    {
     "name": "follower_count",
     "period": "day",
     "values": [
-     {
-      "value": 11,
-      "end_time": "2026-11-12T08:00:00+0000"
-     },
      {
       "value": 12,
       "end_time": "2026-11-13T08:00:00+0000"
@@ -123,8 +119,12 @@
       "end_time": "2026-12-09T08:00:00+0000"
      },
      {
-      "value": 0,
+      "value": 56,
       "end_time": "2026-12-10T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-11T08:00:00+0000"
      }
     ],
     "title": "Follower Count",
@@ -135,10 +135,6 @@
     "name": "reach",
     "period": "day",
     "values": [
-     {
-      "value": 6229,
-      "end_time": "2026-11-12T08:00:00+0000"
-     },
      {
       "value": 6314,
       "end_time": "2026-11-13T08:00:00+0000"
@@ -248,8 +244,12 @@
       "end_time": "2026-12-09T08:00:00+0000"
      },
      {
-      "value": 4588,
+      "value": 12023,
       "end_time": "2026-12-10T08:00:00+0000"
+     },
+     {
+      "value": 5085,
+      "end_time": "2026-12-11T08:00:00+0000"
      }
     ],
     "title": "Reach",
@@ -264,11 +264,11 @@
     "values": [
      {
       "value": {},
-      "end_time": "2026-12-09T08:00:00+0000"
+      "end_time": "2026-12-10T08:00:00+0000"
      },
      {
       "value": {},
-      "end_time": "2026-12-10T08:00:00+0000"
+      "end_time": "2026-12-11T08:00:00+0000"
      }
     ],
     "title": "Online Followers",
@@ -279,22 +279,232 @@
  },
  "posts": [
   {
-   "id": "18141260020636415",
-   "timestamp": "2026-12-10T15:05:06+0000",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
+   "id": "17917482819666942",
+   "timestamp": "2026-12-11T16:51:32+0000",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
    "like_count": 0,
    "comments_count": 0,
-   "caption": "Güney Afrika'nın ulusal hayvanı springbok, 'pronking' denilen sert bacaklı sıçrayışlarla yerden 2 metre yüksekliğe zıpla",
-   "permalink": "https://www.instagram.com/p/DgxbzVbmyat/",
+   "caption": "En küçük karıncayiyen olan ipek karıncayiyeni, tamamen ağaçlarda yaşıyor ve her gün 700 ile 5 bin arasında karınca yiyeb",
+   "permalink": "https://www.instagram.com/reel/Dg0Ms-chegu/",
    "insights": {
-    "reach": 43,
-    "views": 87,
+    "reach": 132,
+    "views": 148,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6256,
+    "ig_reels_video_view_total_time": 819547
+   }
+  },
+  {
+   "id": "18104610050390365",
+   "timestamp": "2026-12-11T15:04:01+0000",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "like_count": 4,
+   "comments_count": 0,
+   "caption": "Burun delikleri toprakla kapansa bile toprak parçacıkları arasındaki havayı kullanıp nefes alabilen büyük killi armadill",
+   "permalink": "https://www.instagram.com/p/Dg0AeIuFiGi/",
+   "insights": {
+    "reach": 93,
+    "views": 190,
+    "likes": 4,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 5,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "id": "18442404643149839",
+   "timestamp": "2026-12-11T13:50:45+0000",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "like_count": 2,
+   "comments_count": 0,
+   "caption": "Soyu tükendi sanılan takahe, elli yıl sonra bir vadide yeniden bulunan uçamayan bir Yeni Zelanda kuşu. 🦜🌿\n\n🎬 Tam belgese",
+   "permalink": "https://www.instagram.com/reel/Dgz4C6ToGzn/",
+   "insights": {
+    "reach": 248,
+    "views": 269,
+    "likes": 2,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 10584,
+    "ig_reels_video_view_total_time": 2603774
+   }
+  },
+  {
+   "id": "18006771146796055",
+   "timestamp": "2026-12-11T12:33:41+0000",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "like_count": 3,
+   "comments_count": 0,
+   "caption": "Dünyanın en büyük baykuşu Blakiston balık baykuşunun Japonya'da yalnızca 100-150 kuşu kaldığı tahmin ediliyor. 🦉🐟\n\n#terr",
+   "permalink": "https://www.instagram.com/p/DgzvRDBllPr/",
+   "insights": {
+    "reach": 57,
+    "views": 110,
+    "likes": 3,
+    "comments": 0,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 6,
+    "follows": 0,
+    "profile_visits": 1
+   }
+  },
+  {
+   "id": "18095334716234228",
+   "timestamp": "2026-12-11T10:20:27+0000",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "like_count": 3,
+   "comments_count": 0,
+   "caption": "Moğol ceylanları 2007'de Moğolistan bozkırında çeyrek milyon bireylik dev bir sürü oluşturdu. 🦌🌾\n\n🎬 Tam belgeseller YouT",
+   "permalink": "https://www.instagram.com/reel/Dgzf8qJpYEj/",
+   "insights": {
+    "reach": 371,
+    "views": 427,
+    "likes": 3,
+    "comments": 0,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 11767,
+    "ig_reels_video_view_total_time": 4377560
+   }
+  },
+  {
+   "id": "18082910465765780",
+   "timestamp": "2026-12-11T09:03:07+0000",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "like_count": 5,
+   "comments_count": 0,
+   "caption": "Zehrini kendisi üretmeyip yediği karıncalardan alan boyacı ok kurbağasının 30'dan fazla renk çeşidi var. 🐸🌿\n\n#terrawildn",
+   "permalink": "https://www.instagram.com/p/DgzXK-nlWiP/",
+   "insights": {
+    "reach": 83,
+    "views": 151,
+    "likes": 5,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 5,
+    "follows": 0,
+    "profile_visits": 1
+   }
+  },
+  {
+   "id": "17993660930870154",
+   "timestamp": "2026-12-11T07:20:39+0000",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "like_count": 23,
+   "comments_count": 0,
+   "caption": "Yavruyken sarı ya da kızıl olan yeşil ağaç pitonu, büyüyünce yemyeşil oluyor ve hayatının çoğunu yağmur ormanı ağaçların",
+   "permalink": "https://www.instagram.com/reel/DgzLWjhT2KH/",
+   "insights": {
+    "reach": 1656,
+    "views": 1816,
+    "likes": 23,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 23,
+    "ig_reels_avg_watch_time": 13848,
+    "ig_reels_video_view_total_time": 22849549
+   }
+  },
+  {
+   "id": "18123197065978786",
+   "timestamp": "2026-12-11T06:02:38+0000",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "like_count": 6,
+   "comments_count": 0,
+   "caption": "Deniz tabanında yüzmek yerine kollarıyla yürüyen gösterişli sübye, tehlikede siyah, beyaz ve sarı desene geçip kol uçlar",
+   "permalink": "https://www.instagram.com/p/DgzChC0lTDw/",
+   "insights": {
+    "reach": 115,
+    "views": 211,
+    "likes": 6,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 6,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "id": "17898043902684849",
+   "timestamp": "2026-12-10T19:00:56+0000",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "like_count": 7,
+   "comments_count": 0,
+   "caption": "Afrika yağmur ormanlarının tepesindeki taç kartal, dev pençeleriyle avının kafatasını ezebiliyor ve maymunları bile avlı",
+   "permalink": "https://www.instagram.com/p/Dgx2yZ1GQH6/",
+   "insights": {
+    "reach": 192,
+    "views": 330,
+    "likes": 7,
+    "comments": 0,
+    "saved": 2,
+    "shares": 2,
+    "total_interactions": 11,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "id": "17979386499166228",
+   "timestamp": "2026-12-10T16:52:32+0000",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "like_count": 3,
+   "comments_count": 0,
+   "caption": "Boyu 1,8 metreye varan sarus turnası uçabilen kuşların en uzunu ve çiftleri dans benzeri hareketlerle uzun ömürlü bağ ku",
+   "permalink": "https://www.instagram.com/reel/DgxoBgyvHS8/",
+   "insights": {
+    "reach": 169,
+    "views": 196,
+    "likes": 3,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 7781,
+    "ig_reels_video_view_total_time": 1338420
+   }
+  },
+  {
+   "id": "18141260020636415",
+   "timestamp": "2026-12-10T15:05:06+0000",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "like_count": 5,
+   "comments_count": 0,
+   "caption": "Güney Afrika'nın ulusal hayvanı springbok, 'pronking' denilen sert bacaklı sıçrayışlarla yerden 2 metre yüksekliğe zıpla",
+   "permalink": "https://www.instagram.com/p/DgxbzVbmyat/",
+   "insights": {
+    "reach": 150,
+    "views": 254,
+    "likes": 5,
+    "comments": 0,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 7,
     "follows": 0,
     "profile_visits": 0
    }
@@ -304,20 +514,20 @@
    "timestamp": "2026-12-10T13:52:17+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "caption": "Erkeği parlak yeşil, dişisi kırmızı ve mavi olan eklektus papağanı, iki cinsiyet arasındaki renk farkı yüzünden 20. yüzy",
    "permalink": "https://www.instagram.com/reel/DgxTZcAxPSe/",
    "insights": {
-    "reach": 136,
-    "views": 143,
-    "likes": 0,
+    "reach": 303,
+    "views": 325,
+    "likes": 1,
     "comments": 0,
-    "saved": 0,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9457,
-    "ig_reels_video_view_total_time": 1295609
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 11468,
+    "ig_reels_video_view_total_time": 3486444
    }
   },
   {
@@ -325,20 +535,20 @@
    "timestamp": "2026-12-10T12:34:50+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 1,
+   "like_count": 7,
    "comments_count": 0,
    "caption": "Kosta Rika'daki yılan ısırıklarının %46'sından sorumlu olan terciopelo, 2,5 metreye varan boyuyla en büyük engerekler ar",
    "permalink": "https://www.instagram.com/p/DgxKmtvm0Ri/",
    "insights": {
-    "reach": 87,
-    "views": 154,
-    "likes": 1,
+    "reach": 239,
+    "views": 386,
+    "likes": 7,
     "comments": 0,
-    "saved": 0,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 1,
+    "total_interactions": 8,
     "follows": 0,
-    "profile_visits": 0
+    "profile_visits": 1
    }
   },
   {
@@ -346,20 +556,20 @@
    "timestamp": "2026-12-10T10:21:11+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "like_count": 0,
+   "like_count": 2,
    "comments_count": 0,
    "caption": "Afrika'nın küçük antilobu oribi, tehlikeyi ıslıkla haber veriyor ve topluluk üyeleri birlikte geçici dışkı yığınları olu",
    "permalink": "https://www.instagram.com/reel/Dgw7PFLhyEX/",
    "insights": {
-    "reach": 179,
-    "views": 194,
-    "likes": 0,
+    "reach": 248,
+    "views": 276,
+    "likes": 2,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 11767,
-    "ig_reels_video_view_total_time": 2094583
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 11620,
+    "ig_reels_video_view_total_time": 2881908
    }
   },
   {
@@ -367,18 +577,18 @@
    "timestamp": "2026-12-10T09:03:53+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 3,
+   "like_count": 9,
    "comments_count": 0,
    "caption": "Güney Afrika'nın Kalahari bölgesindeki sosyal dokumacılar, 100'den fazla çifti barındırabilen ve kuşların yaptığı en büy",
    "permalink": "https://www.instagram.com/p/DgwydhfHFiB/",
    "insights": {
-    "reach": 87,
-    "views": 180,
-    "likes": 3,
+    "reach": 187,
+    "views": 322,
+    "likes": 9,
     "comments": 0,
-    "saved": 0,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 3,
+    "total_interactions": 10,
     "follows": 0,
     "profile_visits": 2
    }
@@ -388,20 +598,20 @@
    "timestamp": "2026-12-10T07:21:32+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "like_count": 10,
+   "like_count": 12,
    "comments_count": 0,
    "caption": "Hindistan'a özgü rengarenk Hint dev sincabı, yaklaşık iki kilogram ağırlığında olmasına rağmen ağaçtan ağaca altı metrey",
    "permalink": "https://www.instagram.com/reel/DgwmrM1tbgr/",
    "insights": {
-    "reach": 1160,
-    "views": 1247,
-    "likes": 10,
+    "reach": 1319,
+    "views": 1412,
+    "likes": 12,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "total_interactions": 11,
-    "ig_reels_avg_watch_time": 8594,
-    "ig_reels_video_view_total_time": 9977741
+    "total_interactions": 13,
+    "ig_reels_avg_watch_time": 8543,
+    "ig_reels_video_view_total_time": 11268895
    }
   },
   {
@@ -409,18 +619,18 @@
    "timestamp": "2026-12-10T06:03:23+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 7,
+   "like_count": 10,
    "comments_count": 0,
    "caption": "Batı Avustralya'nın nektarla beslenen bal oposumunun yavruları doğarken yalnızca 0,005 gram geliyor ve bu onları bilinen",
    "permalink": "https://www.instagram.com/p/Dgwdzx-FmN3/",
    "insights": {
-    "reach": 151,
-    "views": 305,
-    "likes": 7,
+    "reach": 243,
+    "views": 446,
+    "likes": 10,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 7,
+    "total_interactions": 10,
     "follows": 0,
     "profile_visits": 0
    }
@@ -430,18 +640,18 @@
    "timestamp": "2026-12-09T19:01:49+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 4,
+   "like_count": 6,
    "comments_count": 0,
    "caption": "Madagaskar'ın kritik tehlikedeki altın bambu lemuru, her gün çoğu hayvan için ölümcül dozun yaklaşık 12 katı siyanür içe",
    "permalink": "https://www.instagram.com/p/DgvSF23D6Ce/",
    "insights": {
-    "reach": 125,
-    "views": 230,
-    "likes": 4,
+    "reach": 187,
+    "views": 318,
+    "likes": 6,
     "comments": 0,
     "saved": 0,
     "shares": 1,
-    "total_interactions": 5,
+    "total_interactions": 7,
     "follows": 0,
     "profile_visits": 1
    }
@@ -451,20 +661,20 @@
    "timestamp": "2026-12-09T16:48:30+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "like_count": 5,
+   "like_count": 7,
    "comments_count": 0,
    "caption": "Sulawesi'ye özgü maleo, devasa yumurtalarını güneş ya da volkanik ısıyla ısınan kuma gömüp gidiyor ve yavruları doğumdan",
    "permalink": "https://www.instagram.com/reel/DgvCzKXq-1Z/",
    "insights": {
-    "reach": 392,
-    "views": 428,
-    "likes": 5,
+    "reach": 407,
+    "views": 444,
+    "likes": 7,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 13400,
-    "ig_reels_video_view_total_time": 5279745
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 13142,
+    "ig_reels_video_view_total_time": 5388370
    }
   },
   {
@@ -472,18 +682,18 @@
    "timestamp": "2026-12-09T15:01:17+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 6,
+   "like_count": 8,
    "comments_count": 0,
    "caption": "Meksika ve Orta Amerika'nın siyah iguanası, saatte 34,6 km'lik sürat rekoruyla Guinness'te dünyanın en hızlı kertenkeles",
    "permalink": "https://www.instagram.com/p/Dgu2kkUEXM6/",
    "insights": {
-    "reach": 183,
-    "views": 331,
-    "likes": 6,
+    "reach": 243,
+    "views": 416,
+    "likes": 8,
     "comments": 0,
     "saved": 1,
     "shares": 1,
-    "total_interactions": 8,
+    "total_interactions": 10,
     "follows": 0,
     "profile_visits": 3
    }
@@ -514,18 +724,18 @@
    "timestamp": "2026-12-09T12:30:45+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 4,
+   "like_count": 6,
    "comments_count": 0,
    "caption": "Hint Okyanusu kıyılarında yaşayan yengeç kuşu, güneşten ısınan kumlu tünellere yuva yapıyor ve yumurtasını 58 saate kada",
    "permalink": "https://www.instagram.com/p/DgulV_jlIXL/",
    "insights": {
-    "reach": 138,
-    "views": 214,
-    "likes": 4,
+    "reach": 192,
+    "views": 291,
+    "likes": 6,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 4,
+    "total_interactions": 6,
     "follows": 0,
     "profile_visits": 0
    }
@@ -540,15 +750,15 @@
    "caption": "Zehirli kobralara karşı ekip halinde hareket eden bantlı mangustlar, Afrika savanlarında ortalama yirmi bireylik kalabal",
    "permalink": "https://www.instagram.com/reel/DguWoKxvgq6/",
    "insights": {
-    "reach": 231,
-    "views": 241,
+    "reach": 236,
+    "views": 246,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 8212,
-    "ig_reels_video_view_total_time": 1888866
+    "ig_reels_avg_watch_time": 8270,
+    "ig_reels_video_view_total_time": 1943639
    }
   },
   {
@@ -556,18 +766,18 @@
    "timestamp": "2026-12-09T09:05:28+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 2,
+   "like_count": 6,
    "comments_count": 0,
    "caption": "Afrika'nın en yaygın büyük yırtıcısı benekli sırtlanın klanlarında dişiler erkeklerden büyük ve baskın, sosyal düzeni is",
    "permalink": "https://www.instagram.com/p/DguN2ekG84t/",
    "insights": {
-    "reach": 157,
-    "views": 250,
-    "likes": 2,
+    "reach": 210,
+    "views": 324,
+    "likes": 6,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "total_interactions": 3,
+    "total_interactions": 7,
     "follows": 0,
     "profile_visits": 0
    }
@@ -582,15 +792,15 @@
    "caption": "Gelinciğe benzeyen jaguarundi uzun vücudu ve kısa bacaklarıyla Amerika kıtasının ormanlarından çöllerine kadar yaşayan, ",
    "permalink": "https://www.instagram.com/reel/DguB55Ry-5k/",
    "insights": {
-    "reach": 1664,
-    "views": 1829,
+    "reach": 1684,
+    "views": 1844,
     "likes": 20,
     "comments": 0,
-    "saved": 3,
+    "saved": 2,
     "shares": 0,
-    "total_interactions": 24,
-    "ig_reels_avg_watch_time": 9804,
-    "ig_reels_video_view_total_time": 16500878
+    "total_interactions": 23,
+    "ig_reels_avg_watch_time": 9817,
+    "ig_reels_video_view_total_time": 16659510
    }
   },
   {
@@ -598,18 +808,18 @@
    "timestamp": "2026-12-09T06:04:40+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 3,
+   "like_count": 5,
    "comments_count": 0,
    "caption": "Yeni Gine ormanlarının cennet yalıçapkını yuvasını ağaçtaki canlı bir termit yuvasının duvarına 15 cm'ye kadar tünel oya",
    "permalink": "https://www.instagram.com/p/Dgt5KKllvFK/",
    "insights": {
-    "reach": 130,
-    "views": 209,
-    "likes": 3,
+    "reach": 170,
+    "views": 270,
+    "likes": 5,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 3,
+    "total_interactions": 5,
     "follows": 0,
     "profile_visits": 0
    }
@@ -619,18 +829,18 @@
    "timestamp": "2026-12-08T19:02:53+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 7,
+   "like_count": 10,
    "comments_count": 0,
    "caption": "Hindistan ve Güneydoğu Asya ormanlarının büyük boynuzgagasının gagasındaki içi boş kaskın ne işe yaradığı hâlâ bilinmiyo",
    "permalink": "https://www.instagram.com/p/DgstbJ1idgH/",
    "insights": {
-    "reach": 293,
-    "views": 493,
-    "likes": 7,
+    "reach": 343,
+    "views": 559,
+    "likes": 10,
     "comments": 0,
     "saved": 1,
     "shares": 1,
-    "total_interactions": 9,
+    "total_interactions": 12,
     "follows": 0,
     "profile_visits": 0
    }
@@ -645,15 +855,15 @@
    "caption": "Güney Amerika'nın zümrüt ağaç boası yeşil ağaç pitonuna çok benzese de akrabası değil ve yavruları kırmızı doğup yaklaşı",
    "permalink": "https://www.instagram.com/reel/DgseIi9trVi/",
    "insights": {
-    "reach": 1399,
-    "views": 1515,
+    "reach": 1403,
+    "views": 1521,
     "likes": 22,
     "comments": 1,
     "saved": 2,
     "shares": 0,
     "total_interactions": 25,
-    "ig_reels_avg_watch_time": 12622,
-    "ig_reels_video_view_total_time": 17658735
+    "ig_reels_avg_watch_time": 12621,
+    "ig_reels_video_view_total_time": 17707601
    }
   },
   {
@@ -661,18 +871,18 @@
    "timestamp": "2026-12-08T15:02:05+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 4,
+   "like_count": 6,
    "comments_count": 0,
    "caption": "Orta ve Güney Afrika'nın sulak alanlarında yaşayan lechwe antilobu bacaklarındaki su itici madde sayesinde diz boyu suda",
    "permalink": "https://www.instagram.com/p/DgsR3Z7kVpK/",
    "insights": {
-    "reach": 223,
-    "views": 370,
-    "likes": 4,
+    "reach": 268,
+    "views": 434,
+    "likes": 6,
     "comments": 0,
     "saved": 1,
     "shares": 1,
-    "total_interactions": 6,
+    "total_interactions": 8,
     "follows": 0,
     "profile_visits": 1
    }
@@ -682,20 +892,20 @@
    "timestamp": "2026-12-08T13:31:50+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "like_count": 92,
+   "like_count": 93,
    "comments_count": 2,
    "caption": "Yaşayan en büyük yabani sığır olan gaurun boğaları ortalama bin beş yüz kiloyu bulabiliyor ve çağrıları bir buçuk kilome",
    "permalink": "https://www.instagram.com/reel/DgsHd7EA7MD/",
    "insights": {
-    "reach": 10470,
-    "views": 11498,
-    "likes": 92,
+    "reach": 10624,
+    "views": 11665,
+    "likes": 93,
     "comments": 2,
     "saved": 17,
     "shares": 11,
-    "total_interactions": 124,
-    "ig_reels_avg_watch_time": 16819,
-    "ig_reels_video_view_total_time": 178371433
+    "total_interactions": 125,
+    "ig_reels_avg_watch_time": 16801,
+    "ig_reels_video_view_total_time": 180780133
    }
   },
   {
@@ -703,18 +913,18 @@
    "timestamp": "2026-12-08T12:32:02+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 7,
+   "like_count": 6,
    "comments_count": 0,
    "caption": "Kuzey Amerika'nın kral yılanı çıngıraklı yılan ve bakır başlı yılan gibi zehirli yılanları bile avlayıp yiyor ve en uzun",
    "permalink": "https://www.instagram.com/p/DgsAsOwEdyH/",
    "insights": {
-    "reach": 306,
-    "views": 508,
-    "likes": 7,
+    "reach": 366,
+    "views": 604,
+    "likes": 6,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 7,
+    "total_interactions": 6,
     "follows": 0,
     "profile_visits": 1
    }
@@ -729,15 +939,15 @@
    "caption": "Vietnam ve Laos ormanlarının kırmızı bacaklı douc maymunu ağaçlar arasında altı metre atlayabiliyor ve yiyeceğini diğerl",
    "permalink": "https://www.instagram.com/reel/DgrxfAZBRLO/",
    "insights": {
-    "reach": 208,
-    "views": 228,
+    "reach": 210,
+    "views": 231,
     "likes": 1,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4634,
-    "ig_reels_video_view_total_time": 968673
+    "ig_reels_avg_watch_time": 4587,
+    "ig_reels_video_view_total_time": 972604
    }
   },
   {
@@ -750,8 +960,8 @@
    "caption": "Afrika savanlarının savaşçı kartalı insandan en az üç kat keskin gözleriyle 5-6 kilometre uzaktaki avını fark edebiliyor",
    "permalink": "https://www.instagram.com/p/DgrojXglixZ/",
    "insights": {
-    "reach": 192,
-    "views": 325,
+    "reach": 219,
+    "views": 364,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -771,15 +981,15 @@
    "caption": "Kuzey Afrika'nın Berberi koyunu çölde ihtiyaç duyduğu suyun tamamını yediği bitkilerden alabiliyor ve olduğu yerden iki ",
    "permalink": "https://www.instagram.com/reel/DgrcrhNP0Pv/",
    "insights": {
-    "reach": 391,
-    "views": 422,
+    "reach": 398,
+    "views": 432,
     "likes": 5,
     "comments": 0,
     "saved": 1,
     "shares": 0,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 13032,
-    "ig_reels_video_view_total_time": 4991526
+    "ig_reels_avg_watch_time": 12959,
+    "ig_reels_video_view_total_time": 5067138
    }
   },
   {
@@ -792,8 +1002,8 @@
    "caption": "Avrupa dağlarının çemoası saatte 50 km hızla koşabiliyor ve 2 metre yüksekliğe zıplayabiliyor. 🐐⛰️\n\n#terrawildnature #il",
    "permalink": "https://www.instagram.com/p/DgrUdeKEckF/",
    "insights": {
-    "reach": 215,
-    "views": 353,
+    "reach": 244,
+    "views": 402,
     "likes": 8,
     "comments": 0,
     "saved": 0,
@@ -813,8 +1023,8 @@
    "caption": "Doğu Avustralya ormanlarının benekli kuyruklu kuvolu vücut büyüklüğüne oranla yaşayan memeli etoburlar arasında ikinci e",
    "permalink": "https://www.instagram.com/p/DgqIws9mVMi/",
    "insights": {
-    "reach": 260,
-    "views": 395,
+    "reach": 281,
+    "views": 431,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -834,15 +1044,15 @@
    "caption": "Yeni Kaledonya'nın kagu kuşunun burnundaki yapı dünyada başka hiçbir kuşta bulunmuyor ve kanatları olduğu hâlde uçamıyor",
    "permalink": "https://www.instagram.com/reel/Dgp5iSTTRnW/",
    "insights": {
-    "reach": 426,
-    "views": 480,
+    "reach": 428,
+    "views": 482,
     "likes": 5,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 14805,
-    "ig_reels_video_view_total_time": 6396165
+    "ig_reels_avg_watch_time": 14801,
+    "ig_reels_video_view_total_time": 6423774
    }
   },
   {
@@ -850,18 +1060,18 @@
    "timestamp": "2026-12-07T15:03:05+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 5,
+   "like_count": 6,
    "comments_count": 0,
    "caption": "Kuzey Atlantik ve Arktik buzullarının grönland foku buz üzerinde yalnızca 15 saniyede doğum yapabiliyor ve yavrusu günde",
    "permalink": "https://www.instagram.com/p/DgptMBuljwu/",
    "insights": {
-    "reach": 263,
-    "views": 421,
-    "likes": 5,
+    "reach": 278,
+    "views": 451,
+    "likes": 6,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 5,
+    "total_interactions": 6,
     "follows": 0,
     "profile_visits": 1
    }
@@ -876,8 +1086,8 @@
    "caption": "Güney Amerika çayırlarının büyük nandusunda tek bir yuvada 80'e kadar yumurta bulunabiliyor ve kuluçkaya yatıp yavrulara",
    "permalink": "https://www.instagram.com/p/Dgpb_S_Ef0K/",
    "insights": {
-    "reach": 277,
-    "views": 431,
+    "reach": 299,
+    "views": 473,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -897,15 +1107,15 @@
    "caption": "Arktik'in kutup tilkisi 150 santim karın altındaki fok yuvasını bile koklayarak bulabiliyor ve kürkü memeliler arasında ",
    "permalink": "https://www.instagram.com/reel/DgpMvXyRIqq/",
    "insights": {
-    "reach": 258,
-    "views": 297,
+    "reach": 259,
+    "views": 300,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7677,
-    "ig_reels_video_view_total_time": 1957707
+    "ig_reels_avg_watch_time": 7778,
+    "ig_reels_video_view_total_time": 1998954
    }
   },
   {
@@ -913,18 +1123,18 @@
    "timestamp": "2026-12-07T09:01:59+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 7,
+   "like_count": 6,
    "comments_count": 0,
    "caption": "Güney Afrika'nın kurak bölgelerinde yaşayan Cape kobrasının zehri sinir ve solunum sistemini etkiliyor ve tedavi edilmey",
    "permalink": "https://www.instagram.com/p/DgpD3UNFliC/",
    "insights": {
-    "reach": 411,
-    "views": 701,
-    "likes": 7,
+    "reach": 449,
+    "views": 759,
+    "likes": 6,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "total_interactions": 8,
+    "total_interactions": 7,
     "follows": 0,
     "profile_visits": 0
    }
@@ -939,15 +1149,15 @@
    "caption": "Madagaskar'ın siyah beyaz yakalı lemurunda dişiler sürüyü yiyeceğe yönlendirip ilk onlar yiyor ve yavrular annelerine tu",
    "permalink": "https://www.instagram.com/reel/Dgo4AIrPAL5/",
    "insights": {
-    "reach": 1225,
-    "views": 1349,
+    "reach": 1231,
+    "views": 1356,
     "likes": 7,
     "comments": 0,
     "saved": 1,
     "shares": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 5581,
-    "ig_reels_video_view_total_time": 7005089
+    "ig_reels_avg_watch_time": 5570,
+    "ig_reels_video_view_total_time": 7012679
    }
   },
   {
@@ -960,8 +1170,8 @@
    "caption": "Orta ve Güney Amerika ormanlarının kral akbabası, başındaki çıplak derinin sarı, turuncu, mavi, mor ve kırmızı renklerin",
    "permalink": "https://www.instagram.com/p/DgovMY_ET6n/",
    "insights": {
-    "reach": 314,
-    "views": 516,
+    "reach": 337,
+    "views": 549,
     "likes": 7,
     "comments": 0,
     "saved": 0,
@@ -981,8 +1191,8 @@
    "caption": "Kuzey Amerika'nın adaçayı bozkırlarında yaşayan bodur tavşan, yalnızca 375-500 gram ağırlığıyla dünyanın en küçük tavşan",
    "permalink": "https://www.instagram.com/p/DgnkC7WmTJZ/",
    "insights": {
-    "reach": 293,
-    "views": 448,
+    "reach": 313,
+    "views": 486,
     "likes": 6,
     "comments": 0,
     "saved": 1,
@@ -1002,15 +1212,15 @@
    "caption": "Güney Amerika bataklıklarının boynuzlu çığırtkanı, kuşlar arasında benzeri olmayan, sürekli uzayan sert bir boynuzu alnı",
    "permalink": "https://www.instagram.com/reel/DgnUzASCG_H/",
    "insights": {
-    "reach": 2066,
-    "views": 2213,
+    "reach": 2070,
+    "views": 2220,
     "likes": 19,
     "comments": 0,
     "saved": 4,
     "shares": 1,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 10370,
-    "ig_reels_video_view_total_time": 21341756
+    "ig_reels_avg_watch_time": 10360,
+    "ig_reels_video_view_total_time": 21352638
    }
   },
   {
@@ -1023,8 +1233,8 @@
    "caption": "Yeni Gine'nin ağaç sakini timsah varanı, gövdesinin 2 ila 2,7 katı uzunluğundaki kuyruğuyla dallar arasında zıplarken de",
    "permalink": "https://www.instagram.com/p/DgnIjBNkZjv/",
    "insights": {
-    "reach": 275,
-    "views": 401,
+    "reach": 292,
+    "views": 429,
     "likes": 5,
     "comments": 0,
     "saved": 1,
@@ -1044,8 +1254,8 @@
    "caption": "Dev pandayla değil rakunlar ve gelincikler gibi hayvanlarla akraba olan kızıl panda, bileğindeki uzamış kemiği sahte bir",
    "permalink": "https://www.instagram.com/p/Dgm3UjQG4jb/",
    "insights": {
-    "reach": 260,
-    "views": 400,
+    "reach": 278,
+    "views": 434,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -1060,20 +1270,20 @@
    "timestamp": "2026-12-06T10:20:45+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "like_count": 12,
+   "like_count": 14,
    "comments_count": 0,
    "caption": "Asya'nın yüksek dağlarındaki kar leoparı, uyurken kalın ve tüylü kuyruğunu battaniye gibi yüzüne örterek ısınıyor. 🐆❄️\n\n",
    "permalink": "https://www.instagram.com/reel/DgmoAqnhmXs/",
    "insights": {
-    "reach": 551,
-    "views": 607,
-    "likes": 12,
+    "reach": 556,
+    "views": 622,
+    "likes": 14,
     "comments": 0,
     "saved": 0,
     "shares": 1,
-    "total_interactions": 13,
-    "ig_reels_avg_watch_time": 10147,
-    "ig_reels_video_view_total_time": 5591292
+    "total_interactions": 15,
+    "ig_reels_avg_watch_time": 10104,
+    "ig_reels_video_view_total_time": 5648628
    }
   },
   {
@@ -1086,8 +1296,8 @@
    "caption": "Güney Amerika ormanlarının gececi ağaç sakini Brezilya oklukirpisi, yaklaşık bir metre olan boyunun yarısını dikensiz ve",
    "permalink": "https://www.instagram.com/p/DgmfN3klpX9/",
    "insights": {
-    "reach": 377,
-    "views": 605,
+    "reach": 401,
+    "views": 651,
     "likes": 5,
     "comments": 1,
     "saved": 0,
@@ -1107,15 +1317,15 @@
    "caption": "Gerçekten gece yaşayan tek maymun cinsinden Azara gece maymunu, eşiyle ortalama dokuz yıl birlikte kalıyor ve yavruyu an",
    "permalink": "https://www.instagram.com/reel/DgmTUUVKCR1/",
    "insights": {
-    "reach": 2003,
-    "views": 2169,
+    "reach": 2006,
+    "views": 2175,
     "likes": 18,
     "comments": 0,
     "saved": 1,
     "shares": 6,
     "total_interactions": 25,
-    "ig_reels_avg_watch_time": 6582,
-    "ig_reels_video_view_total_time": 13335136
+    "ig_reels_avg_watch_time": 6601,
+    "ig_reels_video_view_total_time": 13406660
    }
   },
   {
@@ -1123,18 +1333,18 @@
    "timestamp": "2026-12-06T06:02:40+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 4,
+   "like_count": 5,
    "comments_count": 0,
    "caption": "Orta ve Güney Amerika ormanlarının renkli motmotu, yırtıcıyı fark edince kaşık uçlu kuyruğunu sallayarak onu gördüğünü b",
    "permalink": "https://www.instagram.com/p/DgmKi_pgDO5/",
    "insights": {
-    "reach": 245,
-    "views": 418,
-    "likes": 4,
+    "reach": 260,
+    "views": 448,
+    "likes": 5,
     "comments": 0,
     "saved": 3,
     "shares": 0,
-    "total_interactions": 7,
+    "total_interactions": 8,
     "follows": 1,
     "profile_visits": 2
    }
@@ -1149,8 +1359,8 @@
    "caption": "Amazon'un küçük siyah maymunu Goeldi maymunu, kurak mevsimde mantarla besleniyor ve bunu yapan tek tropik primat olarak ",
    "permalink": "https://www.instagram.com/p/DgiaIvcIDco/",
    "insights": {
-    "reach": 425,
-    "views": 660,
+    "reach": 438,
+    "views": 686,
     "likes": 10,
     "comments": 0,
     "saved": 2,
@@ -1171,14 +1381,14 @@
    "permalink": "https://www.instagram.com/reel/DgiK38BKzVs/",
    "insights": {
     "reach": 3168,
-    "views": 3548,
+    "views": 3551,
     "likes": 44,
     "comments": 0,
     "saved": 2,
     "shares": 1,
     "total_interactions": 47,
-    "ig_reels_avg_watch_time": 11987,
-    "ig_reels_video_view_total_time": 39677975
+    "ig_reels_avg_watch_time": 11983,
+    "ig_reels_video_view_total_time": 39701586
    }
   },
   {
@@ -1191,8 +1401,8 @@
    "caption": "Hint alt kıtasının nehirlerinde yaşayan, balık avlamaya uyum sağlamış ince burunlu gavyal, 2007'den beri IUCN'nin kritik",
    "permalink": "https://www.instagram.com/p/Dgh-ma0G-wv/",
    "insights": {
-    "reach": 396,
-    "views": 614,
+    "reach": 412,
+    "views": 650,
     "likes": 7,
     "comments": 0,
     "saved": 3,
@@ -1212,8 +1422,8 @@
    "caption": "Afrika ve Orta Doğu kayalıklarında yaşayan kaya damanı, sadece birkaç kilo olmasına rağmen fillerle uzaktan akraba bir h",
    "permalink": "https://www.instagram.com/p/DghtZVkljyy/",
    "insights": {
-    "reach": 366,
-    "views": 550,
+    "reach": 380,
+    "views": 571,
     "likes": 5,
     "comments": 0,
     "saved": 4,
@@ -1233,15 +1443,15 @@
    "caption": "Avustralya yağmur ormanlarında yaşayan lirkuşu, erkeğinin seslerinin yüzde 70-80'ini başka canlıları taklit ederek çıkar",
    "permalink": "https://www.instagram.com/reel/DghepkQA2z-/",
    "insights": {
-    "reach": 1116,
-    "views": 1200,
+    "reach": 1119,
+    "views": 1203,
     "likes": 20,
     "comments": 0,
     "saved": 2,
     "shares": 0,
     "total_interactions": 22,
-    "ig_reels_avg_watch_time": 10955,
-    "ig_reels_video_view_total_time": 12150013
+    "ig_reels_avg_watch_time": 10935,
+    "ig_reels_video_view_total_time": 12160770
    }
   },
   {
@@ -1254,8 +1464,8 @@
    "caption": "Güneydoğu Asya'nın sulak alanlarında yaşayan Amboina kutu kaplumbağası, yediği meyvelerle incir ağaçları gibi bitkilerin",
    "permalink": "https://www.instagram.com/p/DghV2v7oa7T/",
    "insights": {
-    "reach": 420,
-    "views": 659,
+    "reach": 431,
+    "views": 688,
     "likes": 5,
     "comments": 0,
     "saved": 4,
@@ -1275,15 +1485,15 @@
    "caption": "Güney ve Güneydoğu Asya'nın sulak alanlarında yaşayan balıkçı kedi, kısmen perdeli pençeleriyle iyi yüzüyor ve beslenmes",
    "permalink": "https://www.instagram.com/reel/DghJ-DPJDbu/",
    "insights": {
-    "reach": 1877,
-    "views": 2018,
+    "reach": 1880,
+    "views": 2021,
     "likes": 14,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 9388,
-    "ig_reels_video_view_total_time": 17631487
+    "ig_reels_avg_watch_time": 9394,
+    "ig_reels_video_view_total_time": 17671862
    }
   },
   {
@@ -1291,18 +1501,18 @@
    "timestamp": "2026-12-04T06:04:26+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 4,
+   "like_count": 5,
    "comments_count": 0,
    "caption": "Tüylerinde yedi farklı renk taşıyan peri pittası, yazı Doğu Asya'da geçirip kışın Güneydoğu Asya'ya göç eden, gökkuşağın",
    "permalink": "https://www.instagram.com/p/DghBKPlkR0m/",
    "insights": {
-    "reach": 307,
-    "views": 451,
-    "likes": 4,
+    "reach": 319,
+    "views": 476,
+    "likes": 5,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "total_interactions": 5,
+    "total_interactions": 6,
     "follows": 1,
     "profile_visits": 0
    }
@@ -1317,8 +1527,8 @@
    "caption": "Güney Amerika ormanlarının beyaz yüzlü sakisi hareketinin %70'inden fazlasını sıçrayarak yapıyor ve bu yüzden \"uçan maym",
    "permalink": "https://www.instagram.com/p/Dgf1du9FFn4/",
    "insights": {
-    "reach": 400,
-    "views": 605,
+    "reach": 412,
+    "views": 637,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -1338,15 +1548,15 @@
    "caption": "Ağaç tepelerinde yaşayan Wallace'ın uçan kurbağası, bacakları arasındaki deri zarlarla 15 metre ya da daha fazla süzüleb",
    "permalink": "https://www.instagram.com/reel/DgfmQguTIqs/",
    "insights": {
-    "reach": 277,
-    "views": 312,
+    "reach": 280,
+    "views": 317,
     "likes": 5,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 4345,
-    "ig_reels_video_view_total_time": 1255831
+    "ig_reels_avg_watch_time": 4365,
+    "ig_reels_video_view_total_time": 1279074
    }
   },
   {
@@ -1359,8 +1569,8 @@
    "caption": "Kırmızı ibisin yavruları gri-kahverengi doğar; parlak kızıl renk, yaklaşık iki yıl boyunca yedikleri kırmızı kabuklulard",
    "permalink": "https://www.instagram.com/p/DgfZ7R_Gzao/",
    "insights": {
-    "reach": 385,
-    "views": 567,
+    "reach": 396,
+    "views": 588,
     "likes": 8,
     "comments": 0,
     "saved": 2,
@@ -1380,8 +1590,8 @@
    "caption": "Mavi morfo kelebeğinin göz kamaştıran mavisi bir boya değil, kanat pullarındaki mikroskobik katmanların ışığı yansıtıp g",
    "permalink": "https://www.instagram.com/p/DgfIsDAoJwA/",
    "insights": {
-    "reach": 344,
-    "views": 505,
+    "reach": 355,
+    "views": 520,
     "likes": 8,
     "comments": 0,
     "saved": 2,
@@ -1401,15 +1611,15 @@
    "caption": "Dünyanın en küçük maymunu cüce marmoset, ortalama sadece 100 gram ağırlığında ve başını 180 derece çevirebiliyor. 🐒🌳\n\n#t",
    "permalink": "https://www.instagram.com/reel/Dge5eKyBEeR/",
    "insights": {
-    "reach": 2045,
-    "views": 2196,
+    "reach": 2047,
+    "views": 2198,
     "likes": 24,
     "comments": 0,
     "saved": 4,
     "shares": 8,
     "total_interactions": 38,
-    "ig_reels_avg_watch_time": 8596,
-    "ig_reels_video_view_total_time": 17390256
+    "ig_reels_avg_watch_time": 8593,
+    "ig_reels_video_view_total_time": 17402502
    }
   },
   {
@@ -1422,8 +1632,8 @@
    "caption": "Dünyanın en küçük antiloplarından Kirk dik-diki, burnundaki özel boşlukta kanını soğutarak susuz savanlarda az su kaybed",
    "permalink": "https://www.instagram.com/p/DgewncnkfKh/",
    "insights": {
-    "reach": 310,
-    "views": 472,
+    "reach": 321,
+    "views": 496,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -1438,20 +1648,20 @@
    "timestamp": "2026-12-03T07:18:00+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "like_count": 16,
+   "like_count": 17,
    "comments_count": 0,
    "caption": "Atlantik deniz papağanı, rengarenk gagasındaki parlak kaplamaları her üreme mevsiminden sonra döküp denizde bir dakikaya",
    "permalink": "https://www.instagram.com/reel/Dgeks7Ay4pi/",
    "insights": {
-    "reach": 2175,
-    "views": 2352,
-    "likes": 16,
+    "reach": 2178,
+    "views": 2356,
+    "likes": 17,
     "comments": 0,
     "saved": 1,
     "shares": 0,
-    "total_interactions": 17,
-    "ig_reels_avg_watch_time": 12505,
-    "ig_reels_video_view_total_time": 26924218
+    "total_interactions": 18,
+    "ig_reels_avg_watch_time": 12496,
+    "ig_reels_video_view_total_time": 26942971
    }
   },
   {
@@ -1464,8 +1674,8 @@
    "caption": "Meksika ve Orta Amerika'da yaşayan Geoffroy örümcek maymununun 63-85 cm'lik kuyruğu o kadar güçlü ki hayvanın tüm ağırlı",
    "permalink": "https://www.instagram.com/p/Dgecd8xDsCN/",
    "insights": {
-    "reach": 322,
-    "views": 475,
+    "reach": 337,
+    "views": 501,
     "likes": 6,
     "comments": 0,
     "saved": 0,
@@ -1480,18 +1690,18 @@
    "timestamp": "2026-12-02T19:03:37+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 11,
+   "like_count": 12,
    "comments_count": 0,
    "caption": "Antarktika kıtasında yaşayan tek yerli kara kuşu olan beyaz kılıfgaga, penguenlerin kustuğu krili ve balığı çalarak besl",
    "permalink": "https://www.instagram.com/p/DgdQvR1j62G/",
    "insights": {
-    "reach": 569,
-    "views": 930,
-    "likes": 11,
+    "reach": 589,
+    "views": 963,
+    "likes": 12,
     "comments": 0,
     "saved": 2,
     "shares": 0,
-    "total_interactions": 13,
+    "total_interactions": 14,
     "follows": 0,
     "profile_visits": 1
    }
@@ -1506,15 +1716,15 @@
    "caption": "Kırmızı kuyruklu tropik kuşu okyanusa 50 metreye varan yükseklikten dalarak uçan balık ve kalamar avlıyor. 🐦🌊\n\n#terrawil",
    "permalink": "https://www.instagram.com/reel/DgdBbYuyiHs/",
    "insights": {
-    "reach": 1595,
-    "views": 1704,
+    "reach": 1597,
+    "views": 1708,
     "likes": 7,
     "comments": 0,
     "saved": 0,
     "shares": 1,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 19319,
-    "ig_reels_video_view_total_time": 30910664
+    "ig_reels_avg_watch_time": 19312,
+    "ig_reels_video_view_total_time": 30957452
    }
   },
   {
@@ -1527,8 +1737,8 @@
    "caption": "Afrika'nın en büyük uçan kuşu olan kori toyunun erkekleri 18 kiloya kadar çıkabiliyor ve uçabilen en ağır hayvanlar aras",
    "permalink": "https://www.instagram.com/p/Dgc1K5DlTas/",
    "insights": {
-    "reach": 420,
-    "views": 651,
+    "reach": 435,
+    "views": 676,
     "likes": 8,
     "comments": 1,
     "saved": 2,
@@ -1548,8 +1758,8 @@
    "caption": "Adında koyun geçse de genetik olarak keçilere daha yakın olan bharal, yani mavi koyun, Himalayaların 5.500 metreye varan",
    "permalink": "https://www.instagram.com/p/Dgcj-KeFveA/",
    "insights": {
-    "reach": 361,
-    "views": 506,
+    "reach": 374,
+    "views": 524,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -1564,20 +1774,20 @@
    "timestamp": "2026-12-02T10:19:06+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "like_count": 139,
+   "like_count": 140,
    "comments_count": 0,
    "caption": "Erkeği parlak yeşil, dişisi kırmızı ve mavi olan eklektus papağanı, iki cinsiyet arasındaki renk farkı yüzünden 20. yüzy",
    "permalink": "https://www.instagram.com/reel/DgcUq8zOtlA/",
    "insights": {
-    "reach": 5962,
-    "views": 6527,
-    "likes": 139,
+    "reach": 5995,
+    "views": 6568,
+    "likes": 140,
     "comments": 0,
     "saved": 28,
     "shares": 27,
-    "total_interactions": 195,
-    "ig_reels_avg_watch_time": 16179,
-    "ig_reels_video_view_total_time": 96415191
+    "total_interactions": 196,
+    "ig_reels_avg_watch_time": 16205,
+    "ig_reels_video_view_total_time": 97085542
    }
   },
   {
@@ -1590,8 +1800,8 @@
    "caption": "Yılana benzese de aslında gekoların akrabası olan Burton ayaksız kertenkelesi, neredeyse yalnızca diğer kertenkelelerle ",
    "permalink": "https://www.instagram.com/p/DgcL4ztG7r8/",
    "insights": {
-    "reach": 502,
-    "views": 800,
+    "reach": 516,
+    "views": 828,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -1611,15 +1821,15 @@
    "caption": "Adını iddiaya göre Alman imparatoru II. Wilhelm'in bıyığına benzeyen uzun beyaz bıyığından alan imparator tamarin, yakla",
    "permalink": "https://www.instagram.com/reel/Dgb_-lspi_L/",
    "insights": {
-    "reach": 1303,
-    "views": 1397,
+    "reach": 1305,
+    "views": 1400,
     "likes": 12,
     "comments": 1,
     "saved": 2,
     "shares": 2,
     "total_interactions": 17,
-    "ig_reels_avg_watch_time": 7913,
-    "ig_reels_video_view_total_time": 10319089
+    "ig_reels_avg_watch_time": 7901,
+    "ig_reels_video_view_total_time": 10327689
    }
   },
   {
@@ -1627,18 +1837,18 @@
    "timestamp": "2026-12-02T06:01:19+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 5,
+   "like_count": 4,
    "comments_count": 0,
    "caption": "Güney Amerika ormanlarının kırmızı kuyruklu agoutisi, son derece keskin dişleri sayesinde Brazil fındığını aletsiz açabi",
    "permalink": "https://www.instagram.com/p/Dgb3NpMlq4w/",
    "insights": {
-    "reach": 426,
-    "views": 668,
-    "likes": 5,
+    "reach": 434,
+    "views": 680,
+    "likes": 4,
     "comments": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 5,
+    "total_interactions": 4,
     "follows": 0,
     "profile_visits": 1
    }
@@ -1653,8 +1863,8 @@
    "caption": "Güney Afrika çöllerinin namaqua kumtavuğu, erkeğin karın tüylerinde yaklaşık 25 ml su taşıyıp kilometrelerce uzaktaki ya",
    "permalink": "https://www.instagram.com/p/DgasGaGGy9d/",
    "insights": {
-    "reach": 449,
-    "views": 697,
+    "reach": 456,
+    "views": 709,
     "likes": 7,
     "comments": 0,
     "saved": 2,
@@ -1675,14 +1885,14 @@
    "permalink": "https://www.instagram.com/reel/Dgacq5FJr0W/",
    "insights": {
     "reach": 413,
-    "views": 467,
+    "views": 469,
     "likes": 4,
     "comments": 0,
     "saved": 1,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 7534,
-    "ig_reels_video_view_total_time": 3126819
+    "ig_reels_avg_watch_time": 7583,
+    "ig_reels_video_view_total_time": 3162505
    }
   },
   {
@@ -1695,8 +1905,8 @@
    "caption": "Yeni Gine ve Kuzey Avustralya ormanlarının benekli kuskusu, yılanlarınki gibi dikey yarık gözbebekleri ve dalları kavray",
    "permalink": "https://www.instagram.com/p/DgaQh9hFR14/",
    "insights": {
-    "reach": 346,
-    "views": 516,
+    "reach": 352,
+    "views": 527,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -1716,8 +1926,8 @@
    "caption": "Sahra altı Afrika'nın yumurta yiyen yılanı neredeyse dişsiz; yuttuğu yumurtayı omur çıkıntılarıyla kırıp içini mideye gö",
    "permalink": "https://www.instagram.com/p/DgZ_QdllV6_/",
    "insights": {
-    "reach": 561,
-    "views": 927,
+    "reach": 567,
+    "views": 934,
     "likes": 11,
     "comments": 0,
     "saved": 0,
@@ -1738,14 +1948,14 @@
    "permalink": "https://www.instagram.com/reel/DgZwAZti91_/",
    "insights": {
     "reach": 1998,
-    "views": 2172,
+    "views": 2173,
     "likes": 15,
     "comments": 0,
     "saved": 1,
     "shares": 1,
     "total_interactions": 17,
-    "ig_reels_avg_watch_time": 10050,
-    "ig_reels_video_view_total_time": 20201276
+    "ig_reels_avg_watch_time": 10048,
+    "ig_reels_video_view_total_time": 20207891
    }
   },
   {
@@ -1758,8 +1968,8 @@
    "caption": "Orta ve Güney Amerika'nın dev potusu gündüzleri dik ve hareketsiz durup bir ağaç kütüğüne dönüşerek yırtıcılardan saklan",
    "permalink": "https://www.instagram.com/p/DgZnMSOm6Fy/",
    "insights": {
-    "reach": 300,
-    "views": 445,
+    "reach": 303,
+    "views": 449,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -1779,15 +1989,15 @@
    "caption": "Arjantin ovalarının dev kemirgeni ovalık vizkaça, yuvasının girişini süpürge, masa ve beton parçalarıyla kapatabiliyor. ",
    "permalink": "https://www.instagram.com/reel/DgZbSEHByUK/",
    "insights": {
-    "reach": 548,
-    "views": 621,
+    "reach": 552,
+    "views": 627,
     "likes": 7,
     "comments": 0,
     "saved": 2,
     "shares": 0,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 8914,
-    "ig_reels_video_view_total_time": 4840431
+    "ig_reels_avg_watch_time": 8951,
+    "ig_reels_video_view_total_time": 4896424
    }
   },
   {
@@ -1800,8 +2010,8 @@
    "caption": "Kuzey Amerika'nın yakalı kertenkelesi, tehlikede arka bacaklarının üstünde yaklaşık 26 km/s hızla koşabiliyor. 🦎🏜️\n\n#ter",
    "permalink": "https://www.instagram.com/p/DgZSfVvkWu_/",
    "insights": {
-    "reach": 319,
-    "views": 479,
+    "reach": 323,
+    "views": 483,
     "likes": 7,
     "comments": 0,
     "saved": 0,
@@ -1821,15 +2031,15 @@
    "caption": "Doğu Afrika'nın en büyük gine tavuğu olan akbaba gine tavuğu, çıplak boynuyla akbabaya benzese de aslında bir tavuk akra",
    "permalink": "https://www.instagram.com/reel/DgYPHqtTwOj/",
    "insights": {
-    "reach": 435,
-    "views": 490,
+    "reach": 436,
+    "views": 491,
     "likes": 5,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 7156,
-    "ig_reels_video_view_total_time": 3249021
+    "ig_reels_avg_watch_time": 7142,
+    "ig_reels_video_view_total_time": 3249946
    }
   },
   {
@@ -1842,8 +2052,8 @@
    "caption": "Adı Nahuatl dilinde genellikle jaguar anlamına gelen bir kelimeden türeyen oselot, aslında omuzda 40-50 cm boyunda benek",
    "permalink": "https://www.instagram.com/p/DgYO1hPj2MP/",
    "insights": {
-    "reach": 375,
-    "views": 582,
+    "reach": 379,
+    "views": 587,
     "likes": 10,
     "comments": 0,
     "saved": 0,
@@ -1864,14 +2074,14 @@
    "permalink": "https://www.instagram.com/reel/DgYMOThh6Tq/",
    "insights": {
     "reach": 453,
-    "views": 506,
+    "views": 507,
     "likes": 2,
     "comments": 0,
     "saved": 1,
     "shares": 6,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 10943,
-    "ig_reels_video_view_total_time": 5045163
+    "ig_reels_avg_watch_time": 10921,
+    "ig_reels_video_view_total_time": 5045939
    }
   },
   {
@@ -1884,8 +2094,8 @@
    "caption": "Orta Amerika'nın turkuaz kaşlı motmotu, raket uçlu kuyruğunu sarkaç gibi sallayarak yırtıcılara onları fark ettiğini gös",
    "permalink": "https://www.instagram.com/p/DgYL5E7Dw2C/",
    "insights": {
-    "reach": 393,
-    "views": 639,
+    "reach": 396,
+    "views": 643,
     "likes": 9,
     "comments": 0,
     "saved": 1,
@@ -1905,8 +2115,8 @@
    "caption": "Himalayaların satir tragopanı, çiftleşme mevsiminde başında mavi boynuzlar büyütüp bunları gösteri sırasında şişiren eşs",
    "permalink": "https://www.instagram.com/p/DgYBKkEicK4/",
    "insights": {
-    "reach": 330,
-    "views": 501,
+    "reach": 334,
+    "views": 506,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -1926,8 +2136,8 @@
    "caption": "Madagaskar'ın Nosy Be adasındaki minik yaprak bukalemunu, dişisi en fazla 3,4 cm'e ulaşarak bilinen en küçük üçüncü kert",
    "permalink": "https://www.instagram.com/p/DgWKwhrDkU2/",
    "insights": {
-    "reach": 371,
-    "views": 569,
+    "reach": 375,
+    "views": 572,
     "likes": 6,
     "comments": 0,
     "saved": 1,
@@ -1947,15 +2157,15 @@
    "caption": "Yeni Zelanda'nın dağlarında yaşayan kea, çantaları ve arabaları kurcalayıp hatta bir turistin pasaportunu bile kaptığı b",
    "permalink": "https://www.instagram.com/reel/DgV7yBTBLsv/",
    "insights": {
-    "reach": 2052,
-    "views": 2210,
+    "reach": 2053,
+    "views": 2211,
     "likes": 14,
     "comments": 0,
     "saved": 1,
     "shares": 1,
     "total_interactions": 17,
-    "ig_reels_avg_watch_time": 17173,
-    "ig_reels_video_view_total_time": 35188459
+    "ig_reels_avg_watch_time": 17165,
+    "ig_reels_video_view_total_time": 35189409
    }
   },
   {
@@ -1968,8 +2178,8 @@
    "caption": "Dikenkuyruklu kertenkeleler, yumurtadan çıkınca ilk öğün olarak annelerinin dışkısını yiyerek sindirim için gereken bağı",
    "permalink": "https://www.instagram.com/p/DgV3J3OG_jS/",
    "insights": {
-    "reach": 444,
-    "views": 669,
+    "reach": 449,
+    "views": 674,
     "likes": 10,
     "comments": 0,
     "saved": 0,
@@ -1989,8 +2199,8 @@
    "caption": "Arı ve yaban arısı iğnesine bağışık olan gökkuşağı arıkuşu, avını dala sürterek iğnesini temizlerken zehir sıçramasın di",
    "permalink": "https://www.instagram.com/p/DgVuC0iD9Vk/",
    "insights": {
-    "reach": 403,
-    "views": 625,
+    "reach": 407,
+    "views": 628,
     "likes": 5,
     "comments": 0,
     "saved": 4,
@@ -2010,15 +2220,15 @@
    "caption": "Üreme mevsiminde kendi vücut ısısını yükseltebilen Arjantin siyah beyaz tegusu, kısmen sıcakkanlı olan nadir kertenkelel",
    "permalink": "https://www.instagram.com/reel/DgVdjQZRbH_/",
    "insights": {
-    "reach": 2063,
-    "views": 2194,
+    "reach": 2066,
+    "views": 2195,
     "likes": 10,
     "comments": 0,
     "saved": 1,
     "shares": 0,
     "total_interactions": 11,
-    "ig_reels_avg_watch_time": 8873,
-    "ig_reels_video_view_total_time": 18367701
+    "ig_reels_avg_watch_time": 8869,
+    "ig_reels_video_view_total_time": 18369065
    }
   },
   {
@@ -2031,8 +2241,8 @@
    "caption": "Tibet Platosu'nda 5.500 metreye kadar çıkabilen çiru, yetişkinken bile fetal hemoglobin taşıyan ve bunu belgelenmiş tek ",
    "permalink": "https://www.instagram.com/p/DgVXW8VFDa1/",
    "insights": {
-    "reach": 372,
-    "views": 573,
+    "reach": 375,
+    "views": 578,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -2052,15 +2262,15 @@
    "caption": "Tırnaklarının içi lastik gibi bir çekirdekle pürüzsüz kayalara tutunan Himalaya tahrı, 2.500 ile 5.000 metre arasındaki ",
    "permalink": "https://www.instagram.com/reel/DgVMzQfCMHL/",
    "insights": {
-    "reach": 2779,
-    "views": 2935,
+    "reach": 2780,
+    "views": 2936,
     "likes": 17,
     "comments": 0,
     "saved": 1,
     "shares": 0,
     "total_interactions": 18,
-    "ig_reels_avg_watch_time": 8059,
-    "ig_reels_video_view_total_time": 22250982
+    "ig_reels_avg_watch_time": 8056,
+    "ig_reels_video_view_total_time": 22252049
    }
   },
   {
@@ -2073,8 +2283,8 @@
    "caption": "İngilizcedeki 'gecko' sözcüğü, erkeğinin 'tokay' diye duyulan çağrısından türeyen tokay gekosunun adına dayanıyor; güçlü",
    "permalink": "https://www.instagram.com/p/DgVGHSFm32T/",
    "insights": {
-    "reach": 386,
-    "views": 613,
+    "reach": 389,
+    "views": 618,
     "likes": 6,
     "comments": 0,
     "saved": 4,
@@ -2094,8 +2304,8 @@
    "caption": "Erkeklerinin kafatasındaki özel boşluklar ve boynuz çekirdekleri çarpışma darbesini emdiği için büyük boynuzlu koyun, ra",
    "permalink": "https://www.instagram.com/p/DgTgc24I311/",
    "insights": {
-    "reach": 530,
-    "views": 838,
+    "reach": 535,
+    "views": 843,
     "likes": 7,
     "comments": 0,
     "saved": 2,
@@ -2116,14 +2326,14 @@
    "permalink": "https://www.instagram.com/reel/DgTVdBusTjY/",
    "insights": {
     "reach": 1946,
-    "views": 2152,
+    "views": 2153,
     "likes": 7,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 12064,
-    "ig_reels_video_view_total_time": 24345591
+    "ig_reels_avg_watch_time": 12058,
+    "ig_reels_video_view_total_time": 24346269
    }
   },
   {
@@ -2136,8 +2346,8 @@
    "caption": "Pembe rengini flamingolar gibi yediği besindeki pigmentten alan pembe kaşıkçı, gagasını suda yana sallayarak çamurdaki k",
    "permalink": "https://www.instagram.com/p/DgTSQvgnTO8/",
    "insights": {
-    "reach": 401,
-    "views": 610,
+    "reach": 403,
+    "views": 616,
     "likes": 5,
     "comments": 0,
     "saved": 3,
@@ -2152,18 +2362,18 @@
    "timestamp": "2026-11-28T20:25:51+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 9,
+   "like_count": 10,
    "comments_count": 0,
    "caption": "1994'te yeniden bulunana kadar soyunun tükendiği sanılan tepeli geko, göz kapağı olmadığı için gözlerini dilini sürerek ",
    "permalink": "https://www.instagram.com/p/DgTG-GbCfPW/",
    "insights": {
-    "reach": 352,
-    "views": 538,
-    "likes": 9,
+    "reach": 354,
+    "views": 544,
+    "likes": 10,
     "comments": 0,
     "saved": 2,
     "shares": 0,
-    "total_interactions": 11,
+    "total_interactions": 12,
     "follows": 0,
     "profile_visits": 1
    }
@@ -2178,15 +2388,15 @@
    "caption": "Dünya nüfusunun yaklaşık yüzde altmışı İzlanda'da yaşayan Atlantik deniz papağanı, kıyıya yalnızca üremek için gelip yuv",
    "permalink": "https://www.instagram.com/reel/DgS1VN6xEu1/",
    "insights": {
-    "reach": 1888,
-    "views": 1991,
+    "reach": 1889,
+    "views": 1992,
     "likes": 11,
     "comments": 0,
     "saved": 3,
     "shares": 0,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 7923,
-    "ig_reels_video_view_total_time": 14809169
+    "ig_reels_avg_watch_time": 7919,
+    "ig_reels_video_view_total_time": 14810001
    }
   },
   {
@@ -2199,8 +2409,8 @@
    "caption": "Boynundaki neredeyse deriyi delecek kadar sivri omurlarla tehlikede rakibine toslayan potto, Afrika yağmur ormanlarında ",
    "permalink": "https://www.instagram.com/p/DgSyJ9elf8n/",
    "insights": {
-    "reach": 324,
-    "views": 482,
+    "reach": 328,
+    "views": 490,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -2220,15 +2430,15 @@
    "caption": "Ne tilki ne de kurt olan yeleli kurt, omuzda 110 santime kadar yükselerek yabani köpekgillerin en uzun boylusu olup hem ",
    "permalink": "https://www.instagram.com/reel/DgSnuGUwLiS/",
    "insights": {
-    "reach": 2302,
-    "views": 2469,
+    "reach": 2304,
+    "views": 2471,
     "likes": 28,
     "comments": 0,
     "saved": 6,
     "shares": 0,
     "total_interactions": 34,
-    "ig_reels_avg_watch_time": 9627,
-    "ig_reels_video_view_total_time": 22055749
+    "ig_reels_avg_watch_time": 9633,
+    "ig_reels_video_view_total_time": 22089891
    }
   },
   {
@@ -2241,8 +2451,8 @@
    "caption": "Yalnızca 4 kilo ağırlığındaki kaya hiraksı, fildişini andıran uzun üst kesici dişleriyle uzaktan da olsa filin akrabası ",
    "permalink": "https://www.instagram.com/p/DgShbafFeS9/",
    "insights": {
-    "reach": 357,
-    "views": 540,
+    "reach": 362,
+    "views": 548,
     "likes": 5,
     "comments": 0,
     "saved": 2,
@@ -2262,8 +2472,8 @@
    "caption": "Gündüz bir ağaç gövdesinin uzantısı gibi dikilen büyük potu, kamuflajı sayesinde genellikle 12 metreden yüksek dallarda ",
    "permalink": "https://www.instagram.com/p/DgRGdAZFn2c/",
    "insights": {
-    "reach": 278,
-    "views": 425,
+    "reach": 281,
+    "views": 433,
     "likes": 7,
     "comments": 0,
     "saved": 0,
@@ -2304,8 +2514,8 @@
    "caption": "Avustralya'nın yumurtlayan memelisi kısa gagalı ekidna, burnundaki elektroreseptörlerle insandan yaklaşık 1000 kat hassa",
    "permalink": "https://www.instagram.com/p/DgQ2AXKoFGa/",
    "insights": {
-    "reach": 302,
-    "views": 453,
+    "reach": 306,
+    "views": 460,
     "likes": 6,
     "comments": 0,
     "saved": 2,
@@ -2325,8 +2535,8 @@
    "caption": "Güney Amerika ormanlarının sürü halinde avlanan küçük avcısı çalı köpeği, sadece 5-8 kilo olmasına rağmen kendinden en a",
    "permalink": "https://www.instagram.com/p/DgQpkSlFtzS/",
    "insights": {
-    "reach": 371,
-    "views": 592,
+    "reach": 373,
+    "views": 598,
     "likes": 3,
     "comments": 0,
     "saved": 4,
@@ -2367,8 +2577,8 @@
    "caption": "Güneydoğu Asya ormanlarının gece süzülücüsü Sunda kolugosu, derisinden yapılı geniş zarı sayesinde 100 metre süzülürken ",
    "permalink": "https://www.instagram.com/p/DgQWYdhlqMK/",
    "insights": {
-    "reach": 248,
-    "views": 376,
+    "reach": 251,
+    "views": 379,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -2409,8 +2619,8 @@
    "caption": "Karayipler'deki Hispaniola adasının burnu boynuzlu sakini gergedan iguanası, tek seferde 2 ile 34 arasında yumurta bırak",
    "permalink": "https://www.instagram.com/p/DgQD2jZlFE9/",
    "insights": {
-    "reach": 290,
-    "views": 477,
+    "reach": 293,
+    "views": 480,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -2430,8 +2640,8 @@
    "caption": "Kuzey Kenya'nın otlaklarında yaşayan Grévy zebrası, 450 kiloya kadar çıkan ağırlığıyla yabani atgillerin en büyüğü ve çi",
    "permalink": "https://www.instagram.com/p/DgOjiRPINN8/",
    "insights": {
-    "reach": 434,
-    "views": 670,
+    "reach": 438,
+    "views": 677,
     "likes": 5,
     "comments": 0,
     "saved": 3,
@@ -2472,8 +2682,8 @@
    "caption": "Batı Afrika ormanlarının çekingen gece sakini pigme su aygırı, yetişkinken sıradan su aygırının dörtte birinden azı kada",
    "permalink": "https://www.instagram.com/p/DgOTTn0G36s/",
    "insights": {
-    "reach": 466,
-    "views": 730,
+    "reach": 470,
+    "views": 737,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -2493,8 +2703,8 @@
    "caption": "Boksör karides, uzun beyaz antenlerini sallayıp dans ederek balıklara temizliğe hazır olduğunu duyuruyor ve parazitlerin",
    "permalink": "https://www.instagram.com/p/DgOGy5wHzgF/",
    "insights": {
-    "reach": 306,
-    "views": 445,
+    "reach": 309,
+    "views": 450,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2535,8 +2745,8 @@
    "caption": "Bantlı deniz kraiti avlanmak için uzak sulara açılsa da 5 kilometre ötedeki başka bir adaya götürüldüğünde bile kendi ad",
    "permalink": "https://www.instagram.com/p/DgNyjNWI8kv/",
    "insights": {
-    "reach": 336,
-    "views": 513,
+    "reach": 338,
+    "views": 517,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -2577,8 +2787,8 @@
    "caption": "Güney kırmızı muntjak, memeliler arasında bilinen en düşük kromozom sayısına sahip: erkeğinde yalnızca 7, dişisinde 6 kr",
    "permalink": "https://www.instagram.com/p/DgNoOY0Gxea/",
    "insights": {
-    "reach": 335,
-    "views": 499,
+    "reach": 338,
+    "views": 503,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -2598,8 +2808,8 @@
    "caption": "Yeni Gine ormanlarının dantel tacı güvercini Victoria taçlı güvercin, bugün yaşayan en büyük güvercin türü olarak kabul ",
    "permalink": "https://www.instagram.com/p/DgNg1QlEZM_/",
    "insights": {
-    "reach": 396,
-    "views": 528,
+    "reach": 400,
+    "views": 532,
     "likes": 5,
     "comments": 0,
     "saved": 1,
@@ -2619,8 +2829,8 @@
    "caption": "Çin'de \"dördüne benzemez\" anlamına gelen sibuxiang adıyla bilinen Père David geyiği, 19. yüzyıl sonunda neredeyse yok ol",
    "permalink": "https://www.instagram.com/p/DgL-uDdjXyy/",
    "insights": {
-    "reach": 667,
-    "views": 982,
+    "reach": 668,
+    "views": 987,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -2635,20 +2845,20 @@
    "timestamp": "2026-11-26T00:33:48+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
-   "like_count": 67,
+   "like_count": 68,
    "comments_count": 0,
    "caption": "Kum kedisi, pati tabanlarını kaplayan uzun tüyler sayesinde kızgın çölde yürüyor ve geride belirsiz izler bırakıyor. 🐱🏜️",
    "permalink": "https://www.instagram.com/reel/DgL06hNBBqz/",
    "insights": {
-    "reach": 3573,
-    "views": 3868,
-    "likes": 67,
+    "reach": 3574,
+    "views": 3869,
+    "likes": 68,
     "comments": 0,
     "saved": 9,
     "shares": 68,
-    "total_interactions": 145,
-    "ig_reels_avg_watch_time": 16034,
-    "ig_reels_video_view_total_time": 57532440
+    "total_interactions": 146,
+    "ig_reels_avg_watch_time": 16039,
+    "ig_reels_video_view_total_time": 57564555
    }
   },
   {
@@ -2661,8 +2871,8 @@
    "caption": "Doğu Avustralya'da yaşayan ve Çin ejderhasına benzetilen mavi ejderha deniz salyangozu, avladığı hidroidlerdeki alglerin",
    "permalink": "https://www.instagram.com/p/DgLilxHFr-a/",
    "insights": {
-    "reach": 449,
-    "views": 615,
+    "reach": 451,
+    "views": 618,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -2682,15 +2892,15 @@
    "caption": "Dünyanın en ağır yılanı olan yeşil anakonda, esnek çene kemikleri sayesinde kafasından büyük avı yutabiliyor. 🐍🌿\n\n#terra",
    "permalink": "https://www.instagram.com/reel/DgLTMQYNOZ8/",
    "insights": {
-    "reach": 1375,
-    "views": 1537,
+    "reach": 1376,
+    "views": 1538,
     "likes": 12,
     "comments": 0,
     "saved": 0,
     "shares": 1,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 18192,
-    "ig_reels_video_view_total_time": 25397044
+    "ig_reels_avg_watch_time": 18188,
+    "ig_reels_video_view_total_time": 25409704
    }
   },
   {
@@ -2703,8 +2913,8 @@
    "caption": "Güney Afrika'nın çöllerinde yaşayan zırhlı kuşak kertenkelesi, 60'a varabilen gruplar halinde kaya çatlaklarında yaşıyor",
    "permalink": "https://www.instagram.com/p/DgLOtl_HXF1/",
    "insights": {
-    "reach": 527,
-    "views": 778,
+    "reach": 530,
+    "views": 781,
     "likes": 7,
     "comments": 0,
     "saved": 0,
@@ -2745,8 +2955,8 @@
    "caption": "Okyanus yüzeyinde sert yelkeniyle rüzgârla sürüklenen velella aslında tek bir hayvan değil, çoğu 7 cm'den küçük bir hidr",
    "permalink": "https://www.instagram.com/p/DgK-_MTGume/",
    "insights": {
-    "reach": 443,
-    "views": 643,
+    "reach": 445,
+    "views": 645,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -2766,8 +2976,8 @@
    "caption": "Afrika'nın kayalık yamaçlarında yaşayan kaya antilopu, ömür boyu sürebilen eşleşmesiyle çiftin yarısı otlarken diğeri nö",
    "permalink": "https://www.instagram.com/p/DgJf114ETKL/",
    "insights": {
-    "reach": 589,
-    "views": 787,
+    "reach": 591,
+    "views": 790,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -2808,8 +3018,8 @@
    "caption": "Hint-Pasifik resiflerinde yaşayan kalem deniz kestanesi, 10 cm'ye kadar uzayan kalın kırmızı dikenleriyle sert kayalara ",
    "permalink": "https://www.instagram.com/p/DgJLCkuHLX2/",
    "insights": {
-    "reach": 552,
-    "views": 758,
+    "reach": 553,
+    "views": 761,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -2829,8 +3039,8 @@
    "caption": "Sahra'nın çöllerinde yıllık yağışın 100 mm'nin altına düştüğü yerlerde bile yaşayan addaks, suyu bitkilerden ve çiyden a",
    "permalink": "https://www.instagram.com/p/DgJDJLlj3YE/",
    "insights": {
-    "reach": 546,
-    "views": 761,
+    "reach": 547,
+    "views": 764,
     "likes": 5,
     "comments": 0,
     "saved": 1,
@@ -2871,8 +3081,8 @@
    "caption": "Hint-Pasifik'in sığ mercan resiflerinde yaşayan mavi deniz yıldızı, 30 cm'ye kadar genişleyebilen beş kollu gövdesiyle ç",
    "permalink": "https://www.instagram.com/p/DgIwnH8mxrZ/",
    "insights": {
-    "reach": 471,
-    "views": 632,
+    "reach": 473,
+    "views": 636,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -2913,8 +3123,8 @@
    "caption": "Batı Yeni Gine'nin dağlık ormanlarında yaşayan uzun gagalı ekidna, 16,5 kiloya ulaşabilen yaşayan en büyük monotrem olma",
    "permalink": "https://www.instagram.com/p/DgIbhQTmsM6/",
    "insights": {
-    "reach": 587,
-    "views": 833,
+    "reach": 588,
+    "views": 837,
     "likes": 4,
     "comments": 0,
     "saved": 3,
@@ -2935,7 +3145,7 @@
    "permalink": "https://www.instagram.com/p/DgHD4Qzmy0-/",
    "insights": {
     "reach": 597,
-    "views": 814,
+    "views": 819,
     "likes": 2,
     "comments": 0,
     "saved": 2,
@@ -2955,15 +3165,15 @@
    "caption": "Güney Amerika'nın uluyan maymunlarından karaya, ulumasıyla iki kilometre öteden duyulabiliyor ve erkekleri yaşlandıkça a",
    "permalink": "https://www.instagram.com/reel/DgG8CKGDmdv/",
    "insights": {
-    "reach": 2046,
-    "views": 2245,
+    "reach": 2049,
+    "views": 2246,
     "likes": 9,
     "comments": 0,
     "saved": 3,
     "shares": 4,
     "total_interactions": 17,
-    "ig_reels_avg_watch_time": 9692,
-    "ig_reels_video_view_total_time": 19800925
+    "ig_reels_avg_watch_time": 9693,
+    "ig_reels_video_view_total_time": 19813306
    }
   },
   {
@@ -2977,7 +3187,7 @@
    "permalink": "https://www.instagram.com/p/DgG1vfwGsOy/",
    "insights": {
     "reach": 575,
-    "views": 790,
+    "views": 792,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -2998,7 +3208,7 @@
    "permalink": "https://www.instagram.com/p/DgGon87GdGu/",
    "insights": {
     "reach": 672,
-    "views": 1026,
+    "views": 1031,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -3039,8 +3249,8 @@
    "caption": "Dağ kayalıklarının minik sakini Amerikan pikası, sıcak havada serinleyecek yer bulamazsa 25,5 dereceden sonra birkaç saa",
    "permalink": "https://www.instagram.com/p/DgGSQbSG6Zr/",
    "insights": {
-    "reach": 654,
-    "views": 884,
+    "reach": 656,
+    "views": 887,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -3081,8 +3291,8 @@
    "caption": "Jibonlar ormanda daldan dala sallanarak saatte 55 kilometreye varan hızlara ulaşıyor, tek seferde 15 metreye kadar mesaf",
    "permalink": "https://www.instagram.com/p/DgGDlLjCWsV/",
    "insights": {
-    "reach": 517,
-    "views": 715,
+    "reach": 520,
+    "views": 719,
     "likes": 6,
     "comments": 0,
     "saved": 1,
@@ -3102,8 +3312,8 @@
    "caption": "Sadece 5 cm boyundaki palyaço karidesi, çiftler hâlinde avlanıp yavaş deniz yıldızlarını sırtüstü çevirerek yumuşak doku",
    "permalink": "https://www.instagram.com/p/DgF49QtFXpi/",
    "insights": {
-    "reach": 469,
-    "views": 664,
+    "reach": 470,
+    "views": 667,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -3123,8 +3333,8 @@
    "caption": "Antarktika'nın buz altındaki ustası Weddell foku, 600 metreye dalıp bir saate kadar su altında kalabiliyor. 🦭❄️\n\n#terraw",
    "permalink": "https://www.instagram.com/p/DgECOk0oDUu/",
    "insights": {
-    "reach": 542,
-    "views": 775,
+    "reach": 543,
+    "views": 777,
     "likes": 6,
     "comments": 0,
     "saved": 0,
@@ -3160,20 +3370,20 @@
    "timestamp": "2026-11-22T15:40:39+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 9,
+   "like_count": 10,
    "comments_count": 0,
    "caption": "Çapı 2 metreyi, ağırlığı 200 kiloyu bulabilen Nomura denizanası, pirinç tanesi kadarken altı ayda bir insanın boyunu aşı",
    "permalink": "https://www.instagram.com/p/DgDJj3zlqNs/",
    "insights": {
-    "reach": 538,
-    "views": 719,
-    "likes": 9,
+    "reach": 539,
+    "views": 727,
+    "likes": 10,
     "comments": 0,
     "saved": 1,
     "shares": 2,
-    "total_interactions": 12,
+    "total_interactions": 13,
     "follows": 0,
-    "profile_visits": 0
+    "profile_visits": 2
    }
   },
   {
@@ -3186,8 +3396,8 @@
    "caption": "Çanı 2 metreyi, kolları ise 30 metreyi aşabilen aslan yeleli denizanası, soğuk kuzey denizlerinin en büyük denizanaların",
    "permalink": "https://www.instagram.com/p/DgC6OHCkVW2/",
    "insights": {
-    "reach": 550,
-    "views": 757,
+    "reach": 551,
+    "views": 761,
     "likes": 8,
     "comments": 0,
     "saved": 1,
@@ -3228,8 +3438,8 @@
    "caption": "Kurtlar gibi ulumayan, bunun yerine ıslık çalan kızıl yaban köpeği, Asya'da 2.500'den az yetişkini kalmış tehlike altınd",
    "permalink": "https://www.instagram.com/p/DgCgejSlX8K/",
    "insights": {
-    "reach": 662,
-    "views": 935,
+    "reach": 667,
+    "views": 944,
     "likes": 11,
     "comments": 0,
     "saved": 3,
@@ -3270,8 +3480,8 @@
    "caption": "Derin denizlerin dev izopodu, tutulduğu akvaryumda tam 5 yıl hiçbir şey yemeden hayatta kalabildi. 🦐🌊\n\n#terrawildnature ",
    "permalink": "https://www.instagram.com/p/DgCNG-6EVo0/",
    "insights": {
-    "reach": 579,
-    "views": 795,
+    "reach": 583,
+    "views": 804,
     "likes": 12,
     "comments": 0,
     "saved": 3,
@@ -3286,18 +3496,18 @@
    "timestamp": "2026-11-21T19:36:16+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 5,
+   "like_count": 6,
    "comments_count": 0,
    "caption": "Küp gibi sert bir zırhla kaplı sarı kutu balığı, tehdit altında zehirli mukus salgılayıp yavruyken parlak sarı rengiyle ",
    "permalink": "https://www.instagram.com/p/DgA_uzvFL59/",
    "insights": {
-    "reach": 592,
-    "views": 852,
-    "likes": 5,
+    "reach": 595,
+    "views": 861,
+    "likes": 6,
     "comments": 0,
     "saved": 5,
     "shares": 0,
-    "total_interactions": 10,
+    "total_interactions": 11,
     "follows": 0,
     "profile_visits": 1
    }
@@ -3333,8 +3543,8 @@
    "caption": "2013'te yeni tür olarak tanımlanan olinguito, Amerika kıtasında 35 yıl sonra bilime tanıtılan ilk yeni etobur memeli old",
    "permalink": "https://www.instagram.com/p/DgAk0FfFGcw/",
    "insights": {
-    "reach": 750,
-    "views": 1064,
+    "reach": 751,
+    "views": 1068,
     "likes": 12,
     "comments": 0,
     "saved": 7,
@@ -3354,8 +3564,8 @@
    "caption": "Arktik sularının kabuksuz deniz salyangozu deniz meleği, iki küçük kanadını çırparak yüzüyor ve besini bulamazsa bir yıl",
    "permalink": "https://www.instagram.com/p/DgAVlzKm934/",
    "insights": {
-    "reach": 612,
-    "views": 849,
+    "reach": 613,
+    "views": 853,
     "likes": 5,
     "comments": 0,
     "saved": 1,
@@ -3396,8 +3606,8 @@
    "caption": "Amazon'ın sel ormanlarında yaşayan kel uakari, pigmentsiz derisi ve kılcal damarlarıyla parlak kırmızı yüzünü sağlık işa",
    "permalink": "https://www.instagram.com/p/Df_7uRsm68R/",
    "insights": {
-    "reach": 707,
-    "views": 1007,
+    "reach": 711,
+    "views": 1013,
     "likes": 10,
     "comments": 0,
     "saved": 4,
@@ -3438,8 +3648,8 @@
    "caption": "Afrika savanlarının siğilli domuzu, yemek yerken ön ayaklarını bükerek bileklerinin üstünde ilerliyor ve 25 cm'ye varan ",
    "permalink": "https://www.instagram.com/p/Df_oeLllq_8/",
    "insights": {
-    "reach": 809,
-    "views": 1130,
+    "reach": 811,
+    "views": 1139,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -3459,8 +3669,8 @@
    "caption": "Burnundaki testere benzeri uzantının her yanında 14-24 diş taşıyan büyük dişli testere balığı, bugün IUCN'ye göre kritik",
    "permalink": "https://www.instagram.com/p/Df-cVcOFE6b/",
    "insights": {
-    "reach": 649,
-    "views": 877,
+    "reach": 651,
+    "views": 883,
     "likes": 8,
     "comments": 0,
     "saved": 2,
@@ -3501,8 +3711,8 @@
    "caption": "Fareye benzese de aslında fillerle aynı Afrotheria grubunda yer alan siyah-kızıl sengi, uzun hortumsu burnuyla toprağı e",
    "permalink": "https://www.instagram.com/p/Df-BeXVnMps/",
    "insights": {
-    "reach": 583,
-    "views": 793,
+    "reach": 587,
+    "views": 800,
     "likes": 5,
     "comments": 0,
     "saved": 2,
@@ -3522,8 +3732,8 @@
    "caption": "Endonezya'nın çamurlu diplerinde yaşayan taklitçi ahtapot, aslan balığından deniz yılanına kadar 18 farklı canlıyı takli",
    "permalink": "https://www.instagram.com/p/Df9yf6aG3kt/",
    "insights": {
-    "reach": 530,
-    "views": 704,
+    "reach": 534,
+    "views": 709,
     "likes": 5,
     "comments": 0,
     "saved": 1,
@@ -3564,8 +3774,8 @@
    "caption": "Çin'in sisli dağ ormanlarında yaşayan tepeli geyiğin erkekleri, üst çenelerindeki 2,6 santime varan vampir gibi dişleriy",
    "permalink": "https://www.instagram.com/p/Df9YI25lt58/",
    "insights": {
-    "reach": 623,
-    "views": 862,
+    "reach": 625,
+    "views": 865,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -3606,8 +3816,8 @@
    "caption": "Kuzey Amerika'nın dağ keçisi, çatallı toynakları ve ek parmakları sayesinde 60 dereceden dik yamaçlara tırmanırken −46 °",
    "permalink": "https://www.instagram.com/p/Df9EEG_laPU/",
    "insights": {
-    "reach": 503,
-    "views": 653,
+    "reach": 506,
+    "views": 656,
     "likes": 5,
     "comments": 0,
     "saved": 1,
@@ -3627,8 +3837,8 @@
    "caption": "Çanını zemine yapıştırıp ömrünün çoğunu ters biçimde geçiren ters denizanası, besininin yaklaşık %90'ını dokularındaki a",
    "permalink": "https://www.instagram.com/p/Df737QEneB1/",
    "insights": {
-    "reach": 407,
-    "views": 541,
+    "reach": 408,
+    "views": 544,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -3664,18 +3874,18 @@
    "timestamp": "2026-11-19T15:54:20+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 3,
+   "like_count": 4,
    "comments_count": 1,
    "caption": "Ördek gagasını andıran burnu ve kabuk ezen dişleriyle benekli kartal vatozu, sudan fırlayıp yüzeyin üstüne sıçrayabiliyo",
    "permalink": "https://www.instagram.com/p/Df7cvqeFkYx/",
    "insights": {
-    "reach": 389,
-    "views": 497,
-    "likes": 3,
+    "reach": 391,
+    "views": 499,
+    "likes": 4,
     "comments": 1,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 4,
+    "total_interactions": 5,
     "follows": 0,
     "profile_visits": 0
    }
@@ -3690,8 +3900,8 @@
    "caption": "Fosilinden tanımlanıp soyu tükendi sanılan Chaco pekarisi, 1971'de Arjantin'de canlı bulunarak bilim dünyasını şaşırttı.",
    "permalink": "https://www.instagram.com/p/Df7OBQvlZUP/",
    "insights": {
-    "reach": 647,
-    "views": 961,
+    "reach": 651,
+    "views": 964,
     "likes": 9,
     "comments": 0,
     "saved": 2,
@@ -3732,8 +3942,8 @@
    "caption": "Sidewinder yılanının gözlerinin üstünde boynuz gibi yükselen pullar var ve kumda yana doğru kayarak ilerliyor. 🐍🏜️\n\n#ter",
    "permalink": "https://www.instagram.com/p/Df6zujhEeIp/",
    "insights": {
-    "reach": 373,
-    "views": 514,
+    "reach": 377,
+    "views": 517,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -3774,8 +3984,8 @@
    "caption": "Beluga balinası alnındaki melon organının şeklini değiştirebiliyor, sırt yüzgeci olmadığı için buzların altında rahatça ",
    "permalink": "https://www.instagram.com/p/Df6fXcslSro/",
    "insights": {
-    "reach": 324,
-    "views": 462,
+    "reach": 327,
+    "views": 464,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -3795,8 +4005,8 @@
    "caption": "Güneydoğu Asya ormanlarının 35 santimlik küçük sakini büyük fare geyiği, boynuz yerine erkeklerde uzamış üst köpek dişle",
    "permalink": "https://www.instagram.com/p/Df5SdkSm20N/",
    "insights": {
-    "reach": 361,
-    "views": 510,
+    "reach": 363,
+    "views": 512,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -3837,8 +4047,8 @@
    "caption": "Kuzey Atlantik'in top gibi yuvarlak lumpfish balığı, karnındaki yüzgeçlerle oluşan emme diski sayesinde kayalara sımsıkı",
    "permalink": "https://www.instagram.com/p/Df44GF7Efd-/",
    "insights": {
-    "reach": 333,
-    "views": 454,
+    "reach": 334,
+    "views": 455,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -3853,18 +4063,18 @@
    "timestamp": "2026-11-18T13:43:48+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 3,
+   "like_count": 4,
    "comments_count": 0,
    "caption": "Avustralya'nın yapraklı deniz ejderi, yosun gibi görünen uzantıları sayesinde kelp ormanlarında kaybolurken yumurtaları ",
    "permalink": "https://www.instagram.com/p/Df4pAgakWaS/",
    "insights": {
-    "reach": 251,
-    "views": 333,
-    "likes": 3,
+    "reach": 252,
+    "views": 334,
+    "likes": 4,
     "comments": 0,
     "saved": 0,
     "shares": 1,
-    "total_interactions": 4,
+    "total_interactions": 5,
     "follows": 0,
     "profile_visits": 0
    }
@@ -3900,8 +4110,8 @@
    "caption": "Rakun köpeği, kış uykusuna yatan tek köpekgil olarak biliniyor ve ağaçlara bile tırmanabiliyor. 🦊❄️\n\n#terrawildnature #i",
    "permalink": "https://www.instagram.com/p/Df4OpVeFtH3/",
    "insights": {
-    "reach": 299,
-    "views": 392,
+    "reach": 300,
+    "views": 393,
     "likes": 6,
     "comments": 0,
     "saved": 3,
@@ -3942,8 +4152,8 @@
    "caption": "Deniz turşusu denen pirozom aslında tek bir hayvan değil, ışık saçabilen çok sayıda minik hayvanın oluşturduğu tüp şekli",
    "permalink": "https://www.instagram.com/p/Df36iXIEVjQ/",
    "insights": {
-    "reach": 272,
-    "views": 424,
+    "reach": 273,
+    "views": 427,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -3963,8 +4173,8 @@
    "caption": "Güneydoğu Asya ormanlarının sevimli görünen Bengal yavaş lorisi, kolundaki bezden zehirli bir madde salgılıyor ve türü t",
    "permalink": "https://www.instagram.com/p/Df2uYsCmaLR/",
    "insights": {
-    "reach": 233,
-    "views": 357,
+    "reach": 235,
+    "views": 363,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -4005,8 +4215,8 @@
    "caption": "3 metreye ve 30 kiloya ulaşabilen dev murena, resifte avı dışarı kaçırıp gruper balığıyla ortak avlanıyor. 🌊🐟\n\n#terrawil",
    "permalink": "https://www.instagram.com/p/Df2S3C3oBYw/",
    "insights": {
-    "reach": 240,
-    "views": 307,
+    "reach": 243,
+    "views": 310,
     "likes": 6,
     "comments": 0,
     "saved": 0,
@@ -4026,8 +4236,8 @@
    "caption": "Karayip resiflerinde yaşayan sarı başlı çene balığının erkeği, yumurtalar çıkana kadar hepsini ağzında taşıyor. 🐟🪨\n\n#ter",
    "permalink": "https://www.instagram.com/p/Df2EC5IIKfo/",
    "insights": {
-    "reach": 291,
-    "views": 386,
+    "reach": 292,
+    "views": 388,
     "likes": 5,
     "comments": 0,
     "saved": 1,
@@ -4068,8 +4278,8 @@
    "caption": "Tehlikede su yutarak şişen ve pullarını diken gibi dikleştiren benekli kirpi balığı, karaciğerinde ve derisinde tetrodot",
    "permalink": "https://www.instagram.com/p/Df1p-Qnlr7I/",
    "insights": {
-    "reach": 197,
-    "views": 285,
+    "reach": 198,
+    "views": 286,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -4110,8 +4320,8 @@
    "caption": "Fare sanılan ama aslında fillere daha yakın akraba olan kaya sengisi, hortum benzeri burnuyla böcek avlıyor ve saatte 28",
    "permalink": "https://www.instagram.com/p/Df1V0fNFtTA/",
    "insights": {
-    "reach": 206,
-    "views": 294,
+    "reach": 207,
+    "views": 295,
     "likes": 6,
     "comments": 0,
     "saved": 4,
@@ -4131,8 +4341,8 @@
    "caption": "Hint-Pasifik resiflerinin yaprak akrep balığı, yan yana sallanarak suda sürüklenen ölü bir yaprağı taklit ediyor ve yakl",
    "permalink": "https://www.instagram.com/p/Df0I6zfCdC2/",
    "insights": {
-    "reach": 171,
-    "views": 268,
+    "reach": 172,
+    "views": 269,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -4173,8 +4383,8 @@
    "caption": "Gözleri başının üstünde ve ikiye bölünmüş olan dört gözlü balık, su yüzeyinde yüzerken aynı anda hem suyun altını hem üs",
    "permalink": "https://www.instagram.com/p/DfzzVO0Glqv/",
    "insights": {
-    "reach": 207,
-    "views": 314,
+    "reach": 208,
+    "views": 315,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -4194,8 +4404,8 @@
    "caption": "Köpekgiller arasında vücuduna göre en büyük kulaklara sahip olan fennek, bu kulaklarla hem ısıyı dışarı atıyor hem de ku",
    "permalink": "https://www.instagram.com/p/Dfzr-n_FNwM/",
    "insights": {
-    "reach": 171,
-    "views": 251,
+    "reach": 172,
+    "views": 252,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -4215,8 +4425,8 @@
    "caption": "Dişisinin kesesi arkaya baktığı için kazarken toprak dolmayan büyük bilbi, Avustralya'nın kurak bölgelerinde su içmeden ",
    "permalink": "https://www.instagram.com/p/DfziS1loKMr/",
    "insights": {
-    "reach": 179,
-    "views": 271,
+    "reach": 180,
+    "views": 272,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -4257,8 +4467,8 @@
    "caption": "Hem solungaçla hem de akciğer gibi çalışan yüzme kesesiyle havadan nefes alabilen uzun burunlu gar, oksijeni az bataklık",
    "permalink": "https://www.instagram.com/p/DfzJuWcmyLp/",
    "insights": {
-    "reach": 138,
-    "views": 202,
+    "reach": 140,
+    "views": 204,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -4320,8 +4530,8 @@
    "caption": "Gençken simsiyah, erkekken mavi-sarı, dişiyken sarı olan şerit yılanbalığı, rengi cinsiyetiyle birlikte değişen tek mura",
    "permalink": "https://www.instagram.com/p/Dfy5DaZkRwF/",
    "insights": {
-    "reach": 183,
-    "views": 270,
+    "reach": 185,
+    "views": 272,
     "likes": 5,
     "comments": 0,
     "saved": 0,
@@ -4341,8 +4551,8 @@
    "caption": "Avrupa'nın en ağır yabani kara hayvanı olan Avrupa bizonu, 1921'de Białowieża Ormanı'ndaki son yabani bireyi vurulduktan",
    "permalink": "https://www.instagram.com/p/DfxiYIdiTd3/",
    "insights": {
-    "reach": 346,
-    "views": 532,
+    "reach": 349,
+    "views": 533,
     "likes": 12,
     "comments": 0,
     "saved": 3,
@@ -4383,8 +4593,8 @@
    "caption": "Kuzey Atlantik'in soğuk diplerinde yaşayan kurt balığı, köpeği andıran sivri dişleri ve kıran dişleriyle midye ile yenge",
    "permalink": "https://www.instagram.com/p/DfxHX6olHpT/",
    "insights": {
-    "reach": 159,
-    "views": 248,
+    "reach": 161,
+    "views": 249,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -4404,8 +4614,8 @@
    "caption": "Adı uçan lemur olsa da lemur olmayan ve uçamayan Sunda kolugosu, boyundan parmak uçlarına uzanan zarıyla 100 metre süzül",
    "permalink": "https://www.instagram.com/p/Dfw4Z-UG5mo/",
    "insights": {
-    "reach": 151,
-    "views": 235,
+    "reach": 152,
+    "views": 236,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -4441,18 +4651,18 @@
    "timestamp": "2026-11-15T09:39:26+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
-   "like_count": 5,
+   "like_count": 6,
    "comments_count": 0,
    "caption": "Hint-Pasifik'in büyük mavi halkalı ahtapotu, balonbalığında da bulunan tetrodotoksin zehriyle savunuyor kendini ve ısırı",
    "permalink": "https://www.instagram.com/p/DfweqPOFQfi/",
    "insights": {
-    "reach": 126,
-    "views": 182,
-    "likes": 5,
+    "reach": 127,
+    "views": 183,
+    "likes": 6,
     "comments": 0,
     "saved": 0,
     "shares": 4,
-    "total_interactions": 9,
+    "total_interactions": 10,
     "follows": 0,
     "profile_visits": 0
    }
@@ -4488,8 +4698,8 @@
    "caption": "Pasifik resiflerinin küçük mandarin balığı, mavi rengini yalnızca iki omurgalıda bilinen özel bir hücre pigmentinden alı",
    "permalink": "https://www.instagram.com/p/DfwLDg9FEvo/",
    "insights": {
-    "reach": 127,
-    "views": 181,
+    "reach": 128,
+    "views": 183,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -4509,8 +4719,8 @@
    "caption": "Avustralya'nın en büyük zehirli kara yılanı olan kral kahverengi yılan, kurbanını tekrar tekrar ısırıp çiğneyerek zehirl",
    "permalink": "https://www.instagram.com/p/Dfu9gClFv7R/",
    "insights": {
-    "reach": 183,
-    "views": 284,
+    "reach": 185,
+    "views": 286,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -4551,8 +4761,8 @@
    "caption": "Yeni Gine'nin dağ ormanlarında yaşayan mavi başlıklı ifrit, yediği böceklerden aldığı batrakotoksin adlı sinir zehrini t",
    "permalink": "https://www.instagram.com/p/DfuiUw2kQaU/",
    "insights": {
-    "reach": 144,
-    "views": 233,
+    "reach": 146,
+    "views": 235,
     "likes": 3,
     "comments": 0,
     "saved": 2,
@@ -4572,8 +4782,8 @@
    "caption": "Filipin tarsiyerinin gözleri yuvasında oynamadığı için başını 180° çevirebiliyor ve vücuduna oranla tüm memelilerin en b",
    "permalink": "https://www.instagram.com/p/DfuTbz0FXDR/",
    "insights": {
-    "reach": 134,
-    "views": 205,
+    "reach": 135,
+    "views": 207,
     "likes": 2,
     "comments": 0,
     "saved": 2,
@@ -4614,8 +4824,8 @@
    "caption": "Çekiç başlı köpekbalıklarının en büyüğü olan bu dev avcı, vatozları avlarken zehirli dikenlerden etkilenmiyor; Florida'd",
    "permalink": "https://www.instagram.com/p/Dft5uvDm07K/",
    "insights": {
-    "reach": 136,
-    "views": 222,
+    "reach": 137,
+    "views": 224,
     "likes": 5,
     "comments": 0,
     "saved": 1,
@@ -4656,8 +4866,8 @@
    "caption": "Boyu çoğunlukla 60 santimi geçmeyen testere pullu engerek, Hindistan'da en çok yılan ısırığına ve ölüme yol açan \"büyük ",
    "permalink": "https://www.instagram.com/p/Dftlw9slTiN/",
    "insights": {
-    "reach": 155,
-    "views": 255,
+    "reach": 156,
+    "views": 256,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -4677,8 +4887,8 @@
    "caption": "Kuzey Amerika'nın dev semenderi hellbender, vücudunun yanlarındaki kalın deri kıvrımlarından oksijen alarak neredeyse de",
    "permalink": "https://www.instagram.com/p/DfsZ2XsG_zb/",
    "insights": {
-    "reach": 133,
-    "views": 219,
+    "reach": 134,
+    "views": 222,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -4719,8 +4929,8 @@
    "caption": "Güney Amerika'nın dev kırkayağı Scolopendra gigantea, 30 cm'yi aşan boyuyla mağara tavanına tırmanıp yarasaları avlayabi",
    "permalink": "https://www.instagram.com/p/Dfr-ycuGyST/",
    "insights": {
-    "reach": 132,
-    "views": 198,
+    "reach": 134,
+    "views": 200,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -4740,8 +4950,8 @@
    "caption": "Japonya'nın en değerli balıklarından torafugu, karaciğerinde ve yumurtalığında yoğun biçimde tetrodotoksin denen zehri t",
    "permalink": "https://www.instagram.com/p/DfrwgPNGy67/",
    "insights": {
-    "reach": 126,
-    "views": 187,
+    "reach": 127,
+    "views": 190,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -4782,8 +4992,8 @@
    "caption": "Hindistan ormanlarının devi dev orman akrebi, 23 cm'ye ulaşan boyuyla dünyanın en büyük akrebi sayılıyor ve avını zehriy",
    "permalink": "https://www.instagram.com/p/DfrWcSNkWts/",
    "insights": {
-    "reach": 117,
-    "views": 180,
+    "reach": 119,
+    "views": 183,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -4824,8 +5034,8 @@
    "caption": "Güney Amerika yağmur ormanlarının sessiz avcısı surucucu, 3,65 metreye kadar uzayabilen vücuduyla dünyanın en uzun enger",
    "permalink": "https://www.instagram.com/p/DfrCSQeERr2/",
    "insights": {
-    "reach": 125,
-    "views": 193,
+    "reach": 127,
+    "views": 196,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -4845,8 +5055,8 @@
    "caption": "Hint-Pasifik resiflerinin aslan balığı, 18 zehirli dikeniyle avcıları uzak tutuyor ve istila ettiği Karayipler'de çok az",
    "permalink": "https://www.instagram.com/p/Dfp1M3mFKog/",
    "insights": {
-    "reach": 121,
-    "views": 179,
+    "reach": 122,
+    "views": 181,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -4887,8 +5097,8 @@
    "caption": "Kuzey Amerika'nın kemancı örümceği, sekiz yerine altı gözüyle ve doku çürüten zehriyle bilinen iki tehlikeli yerli örümc",
    "permalink": "https://www.instagram.com/p/DfpbR6yFAQX/",
    "insights": {
-    "reach": 118,
-    "views": 170,
+    "reach": 119,
+    "views": 172,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -4908,8 +5118,8 @@
    "caption": "Resif taş balığı kayalara karışıp hareketsiz bekleyen ve dünyanın en zehirli balığı sayılan bir resif avcısı. 🐟☠️\n\n#terr",
    "permalink": "https://www.instagram.com/p/DfpMGsBlkZ8/",
    "insights": {
-    "reach": 118,
-    "views": 166,
+    "reach": 120,
+    "views": 168,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -4950,8 +5160,8 @@
    "caption": "Deve örümceği adına rağmen ne örümcek ne akrep; zehir bezi olmayan ve ağ örmeyen bu çöl avcısı dev çeneleriyle avını ezi",
    "permalink": "https://www.instagram.com/p/Dfoxo-bFR3A/",
    "insights": {
-    "reach": 130,
-    "views": 201,
+    "reach": 132,
+    "views": 203,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -4992,8 +5202,8 @@
    "caption": "Güney Afrika çöllerinin altı gözlü kum örümceği, ağ örmek yerine kuma gömülüp tüyleriyle çevresine karışarak avını bekli",
    "permalink": "https://www.instagram.com/p/Dfodp3dlnnu/",
    "insights": {
-    "reach": 106,
-    "views": 157,
+    "reach": 108,
+    "views": 160,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -5013,8 +5223,8 @@
    "caption": "Sarkıklı jakananın dişisi aynı anda dört beş erkekle harem kurarken yüzen yuvadaki yumurtalara erkek kuluçkaya yatıyor. ",
    "permalink": "https://www.instagram.com/p/DfnQ16TCTJE/",
    "insights": {
-    "reach": 109,
-    "views": 169,
+    "reach": 111,
+    "views": 172,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -5034,15 +5244,15 @@
    "caption": "Avrupa'dan üç yüz yıldan uzun süre önce kaybolan kelaynak, bugün Fas ve Türkiye'de korunmaya çalışılan çıplak başlı, kır",
    "permalink": "https://www.instagram.com/reel/DfnAWMvGomG/",
    "insights": {
-    "reach": 640,
-    "views": 710,
+    "reach": 641,
+    "views": 711,
     "likes": 9,
     "comments": 0,
     "saved": 1,
     "shares": 6,
     "total_interactions": 16,
-    "ig_reels_avg_watch_time": 20350,
-    "ig_reels_video_view_total_time": 12983486
+    "ig_reels_avg_watch_time": 20319,
+    "ig_reels_video_view_total_time": 12984099
    }
   },
   {
@@ -5055,8 +5265,8 @@
    "caption": "Dünyanın en büyük eşek arısı olan Asya dev eşek arısı, 6 mm'lik iğnesiyle 50'den az bireyle on binlerce arılık bir kolon",
    "permalink": "https://www.instagram.com/p/Dfm1ab0FAOV/",
    "insights": {
-    "reach": 151,
-    "views": 216,
+    "reach": 152,
+    "views": 217,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5076,8 +5286,8 @@
    "caption": "Hint-Pasifik resiflerinde yaşayan coğrafya konisi, insülin içeren zehriyle balığı şoka sokup yutuyor ve zehri insanı da ",
    "permalink": "https://www.instagram.com/p/DfmnB20G2Nx/",
    "insights": {
-    "reach": 95,
-    "views": 147,
+    "reach": 96,
+    "views": 148,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5118,8 +5328,8 @@
    "caption": "Avustralya'nın kırmızı sırtlı örümceği, avını önce süper yapıştırıcıya benzeyen bir sıvıyla yapıştırıp ipekle sararak ze",
    "permalink": "https://www.instagram.com/p/DfmMwOIkUgn/",
    "insights": {
-    "reach": 103,
-    "views": 169,
+    "reach": 104,
+    "views": 170,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -5160,8 +5370,8 @@
    "caption": "Yeni Gine'nin başlıklı pitohuisi, derisinde ve tüylerinde zehirli kurbağalarda bulunan zehir ailesinden bir sinir zehri ",
    "permalink": "https://www.instagram.com/p/Dfl4kVWG2R5/",
    "insights": {
-    "reach": 165,
-    "views": 231,
+    "reach": 167,
+    "views": 232,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -5181,8 +5391,8 @@
    "caption": "Dünyanın en uzun yılanı ağ pitonu, mükemmel bir yüzücü olup açık denizde bile görülmüş ve küçük adalara yerleşmiş. 🐍🌊\n\n#",
    "permalink": "https://www.instagram.com/p/DfkrR_hGBTN/",
    "insights": {
-    "reach": 244,
-    "views": 431,
+    "reach": 245,
+    "views": 432,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -5223,8 +5433,8 @@
    "caption": "Kurşun karınca, böcek sokmaları arasında en yüksek acı derecesi olan 4.0+ ile anılıyor ve Venezuela'da \"24 saatlik karın",
    "permalink": "https://www.instagram.com/p/DfkQS_6FiMH/",
    "insights": {
-    "reach": 121,
-    "views": 177,
+    "reach": 123,
+    "views": 178,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -5244,8 +5454,8 @@
    "caption": "Çizgili kurbağa balığı başındaki yem gibi sallanan oltasıyla avı kendine çekiyor ve geniş ağzıyla kendi boyundaki avı bi",
    "permalink": "https://www.instagram.com/p/DfkBWw4HBvl/",
    "insights": {
-    "reach": 109,
-    "views": 178,
+    "reach": 110,
+    "views": 179,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5286,8 +5496,8 @@
    "caption": "İran ve Irak çöllerinde yaşayan Gadim akrebinin zehri kan hücrelerini ve dokuyu yok ediyor; Buthidae ailesi dışında insa",
    "permalink": "https://www.instagram.com/p/Dfjn1t5FaMb/",
    "insights": {
-    "reach": 115,
-    "views": 185,
+    "reach": 116,
+    "views": 186,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5307,15 +5517,15 @@
    "caption": "Bir mors iki ton ağırlığa ve bir metrelik dişlere ulaşabiliyor; bıyıklarıyla deniz dibindeki yumuşakçaları buluyor. 🦭❄️\n",
    "permalink": "https://www.instagram.com/reel/DfjbEx8DT9k/",
    "insights": {
-    "reach": 2882,
-    "views": 3148,
+    "reach": 2883,
+    "views": 3149,
     "likes": 24,
     "comments": 2,
     "saved": 4,
     "shares": 49,
     "total_interactions": 79,
-    "ig_reels_avg_watch_time": 19021,
-    "ig_reels_video_view_total_time": 54402070
+    "ig_reels_avg_watch_time": 19015,
+    "ig_reels_video_view_total_time": 54402815
    }
   },
   {
@@ -5328,8 +5538,8 @@
    "caption": "Antik çağda gemileri durdurduğuna inanılan vantuz balığı, başındaki yassı vantuzla köpekbalığı, manta ve kaplumbağa gibi",
    "permalink": "https://www.instagram.com/p/DfjTUaCkdtJ/",
    "insights": {
-    "reach": 151,
-    "views": 236,
+    "reach": 152,
+    "views": 237,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5349,8 +5559,8 @@
    "caption": "Sidney çevresinde yaşayan Sidney huni ağlı örümceğinin ısırığı ciddi hastalığa yol açabiliyor, ancak 1981'de panzehir ge",
    "permalink": "https://www.instagram.com/p/DfiHGjAmPTf/",
    "insights": {
-    "reach": 125,
-    "views": 205,
+    "reach": 127,
+    "views": 207,
     "likes": 4,
     "comments": 0,
     "saved": 1,
@@ -5391,8 +5601,8 @@
    "caption": "Malezya ormanlarının dev yaprak böceği, vücudunu solmuş bir yaprağa benzetip gizlenirken dişileri neredeyse 12 cm'ye ula",
    "permalink": "https://www.instagram.com/p/Dfhs7V-EZpu/",
    "insights": {
-    "reach": 84,
-    "views": 136,
+    "reach": 86,
+    "views": 138,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -5412,8 +5622,8 @@
    "caption": "Galápagos'ın kuru ovalarında yaşayan kara iguanası, besinin yaklaşık %80'ini oluşturan dikenli armut kaktüsünden hem yiy",
    "permalink": "https://www.instagram.com/p/DfhdrUDFqml/",
    "insights": {
-    "reach": 82,
-    "views": 123,
+    "reach": 83,
+    "views": 124,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5454,8 +5664,8 @@
    "caption": "Amazon yağmur ormanlarının dev böceği titan böceği 17 cm'yi aşan boyuyla yaşıyor, ama yetişkinken yemek yemeyip yalnızca",
    "permalink": "https://www.instagram.com/p/DfhEQdwm80N/",
    "insights": {
-    "reach": 99,
-    "views": 166,
+    "reach": 100,
+    "views": 167,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -5496,8 +5706,8 @@
    "caption": "Yılan avlayıp saatte 32 kilometreye varan hızla koşabilen büyük yol koşucusu, uçmaktan çok yerde koşmayı tercih eden bir",
    "permalink": "https://www.instagram.com/p/DfgwVTIlr_4/",
    "insights": {
-    "reach": 87,
-    "views": 132,
+    "reach": 88,
+    "views": 134,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5517,8 +5727,8 @@
    "caption": "Bombardıman böcekleri, karınlarında depoladıkları kimyasalları karıştırarak yaklaşık 100 °C'ye yaklaşan kaynar bir sprey",
    "permalink": "https://www.instagram.com/p/DffgmEzj2fM/",
    "insights": {
-    "reach": 95,
-    "views": 155,
+    "reach": 96,
+    "views": 157,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5559,8 +5769,8 @@
    "caption": "Güneydoğu Asya ormanlarının uçan ejderha kertenkelesi, uzayan kaburgalarının oluşturduğu deri kanatlarla ağaçtan ağaca s",
    "permalink": "https://www.instagram.com/p/DffFOBGFaVr/",
    "insights": {
-    "reach": 88,
-    "views": 152,
+    "reach": 89,
+    "views": 153,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5580,8 +5790,8 @@
    "caption": "Yalnızca 5 milimetrelik Avustralya tavus örümceği, erkeğinin renkli karın kanatlarını yelpaze gibi açıp dişinin önünde d",
    "permalink": "https://www.instagram.com/p/Dfe2hZZjiJs/",
    "insights": {
-    "reach": 80,
-    "views": 147,
+    "reach": 81,
+    "views": 148,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5622,8 +5832,8 @@
    "caption": "Kolombiya yağmur ormanlarının yalnızca 6 santimlik altın ok kurbağası, derisinde taşıdığı yaklaşık 1 miligram batrakotok",
    "permalink": "https://www.instagram.com/p/DfedCX_EWO-/",
    "insights": {
-    "reach": 82,
-    "views": 137,
+    "reach": 83,
+    "views": 138,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5664,8 +5874,8 @@
    "caption": "Toko tukanının 20 santimetreye varan dev gagası dışarıdan ağır görünse de içi büyük oranda boş olduğu için şaşırtıcı der",
    "permalink": "https://www.instagram.com/p/DfeI2lRgMDB/",
    "insights": {
-    "reach": 81,
-    "views": 129,
+    "reach": 82,
+    "views": 130,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -5685,8 +5895,8 @@
    "caption": "Madagaskar'ın şarkıcı lemuru indri, ağaç tepelerinden attığı şarkılarla 4 km öteden duyulabiliyor ve ömür boyu tek eşli ",
    "permalink": "https://www.instagram.com/p/Dfc71P0Gb4i/",
    "insights": {
-    "reach": 76,
-    "views": 133,
+    "reach": 78,
+    "views": 134,
     "likes": 1,
     "comments": 0,
     "saved": 1,
@@ -5727,8 +5937,8 @@
    "caption": "Solomon Adaları iskinki, bilinen en büyük iskink türü olmasının yanında kuyruğunu beşinci bir uzuv gibi kullanıp ağaçlar",
    "permalink": "https://www.instagram.com/p/DfcgsGplWsu/",
    "insights": {
-    "reach": 93,
-    "views": 147,
+    "reach": 94,
+    "views": 148,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -5748,8 +5958,8 @@
    "caption": "Dünyanın en büyük çift kabuklusu dev midye 200 kilodan ağır olabiliyor, 100 yıldan fazla yaşıyor ve besininin büyük kısm",
    "permalink": "https://www.instagram.com/p/DfcRyhyIGam/",
    "insights": {
-    "reach": 110,
-    "views": 176,
+    "reach": 111,
+    "views": 177,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -5769,15 +5979,15 @@
    "caption": "Dünyanın en küçük ayısı güneş ayısı, 2019'da yayımlanan bir çalışmaya göre yüz ifadelerini gorillerle ve insanlarla kıya",
    "permalink": "https://www.instagram.com/reel/Dfb9v46jtEk/",
    "insights": {
-    "reach": 1091,
-    "views": 1191,
+    "reach": 1093,
+    "views": 1192,
     "likes": 12,
     "comments": 0,
     "saved": 3,
     "shares": 3,
     "total_interactions": 20,
-    "ig_reels_avg_watch_time": 12987,
-    "ig_reels_video_view_total_time": 14454537
+    "ig_reels_avg_watch_time": 12980,
+    "ig_reels_video_view_total_time": 14460530
    }
   },
   {
@@ -5790,8 +6000,8 @@
    "caption": "Andlar'ın kılıç gagalı kolibrisi, gagası kuyruk hariç gövdesinden uzun olan bilinen tek kuş ve bu yüzden tüylerini ayakl",
    "permalink": "https://www.instagram.com/p/Dfb4TawnDl_/",
    "insights": {
-    "reach": 70,
-    "views": 114,
+    "reach": 72,
+    "views": 115,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -5832,8 +6042,8 @@
    "caption": "Doğu Avustralya'nın saten çardak kuşu, eşini etkilemek için dallardan çardak yapıp onu mavi eşyalar, meyveler ve hatta p",
    "permalink": "https://www.instagram.com/p/Dfbj4doFf8V/",
    "insights": {
-    "reach": 142,
-    "views": 168,
+    "reach": 143,
+    "views": 169,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -5853,8 +6063,8 @@
    "caption": "Tropik Afrika ormanlarının devi goliat böceğinin larvası 25 santimetreye ve 100 gramın üzerine çıkabiliyor, yetişkini is",
    "permalink": "https://www.instagram.com/p/DfaYP7KFgMw/",
    "insights": {
-    "reach": 91,
-    "views": 145,
+    "reach": 92,
+    "views": 146,
     "likes": 0,
     "comments": 0,
     "saved": 0,
@@ -5895,8 +6105,8 @@
    "caption": "Avustralya'nın ücra çöllerinde yaşayan iç taypanın tek bir ısırığındaki zehir, 100'den fazla yetişkin insanı öldürecek k",
    "permalink": "https://www.instagram.com/p/DfZ9XdLGycV/",
    "insights": {
-    "reach": 204,
-    "views": 334,
+    "reach": 205,
+    "views": 335,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -5916,8 +6126,8 @@
    "caption": "Boynuzuyla birlikte 173 milimetreye ulaşabilen Herkül böceği, bilinen en uzun böcek türü ve erkekler rakiplerini boynuzl",
    "permalink": "https://www.instagram.com/p/DfZuxeTEWUf/",
    "insights": {
-    "reach": 83,
-    "views": 131,
+    "reach": 84,
+    "views": 132,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -5958,8 +6168,8 @@
    "caption": "Kol açıklığı bir metreyi bulan ayçiçeği deniz yıldızı, yaklaşık 15 bin tüp ayağıyla dakikada bir metre ilerleyip deniz k",
    "permalink": "https://www.instagram.com/p/DfZVOlyEbxG/",
    "insights": {
-    "reach": 65,
-    "views": 106,
+    "reach": 66,
+    "views": 107,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -6000,8 +6210,8 @@
    "caption": "Sırtından kuyruğuna uzanan yelkeni andıran tarağıyla dikkat çeken Filipin yelkenli kertenkelesinin yavruları suyun üzeri",
    "permalink": "https://www.instagram.com/p/DfZAy9FFXHn/",
    "insights": {
-    "reach": 74,
-    "views": 128,
+    "reach": 75,
+    "views": 129,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -6021,8 +6231,8 @@
    "caption": "Burnu domuz burnuna benzeyen ve ayakları deniz kaplumbağalarınınki gibi yüzgeç olan domuz burunlu kaplumbağa, tatlı sula",
    "permalink": "https://www.instagram.com/p/DfXzeMaj-wu/",
    "insights": {
-    "reach": 92,
-    "views": 153,
+    "reach": 93,
+    "views": 154,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -6043,14 +6253,14 @@
    "permalink": "https://www.instagram.com/reel/DfXknDlAO9i/",
    "insights": {
     "reach": 10159,
-    "views": 11254,
+    "views": 11259,
     "likes": 142,
     "comments": 1,
     "saved": 23,
     "shares": 10,
     "total_interactions": 180,
-    "ig_reels_avg_watch_time": 17983,
-    "ig_reels_video_view_total_time": 185387761
+    "ig_reels_avg_watch_time": 17984,
+    "ig_reels_video_view_total_time": 185496923
    }
   },
   {
@@ -6063,8 +6273,8 @@
    "caption": "Palmiye kakadusu erkekleri koparıp aldıkları dalla ağaca vurarak yüz metreden duyulan davul sesi çıkarıyor, neden davul ",
    "permalink": "https://www.instagram.com/p/DfXZnZHm9cn/",
    "insights": {
-    "reach": 123,
-    "views": 193,
+    "reach": 124,
+    "views": 194,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -6084,8 +6294,8 @@
    "caption": "Hint-Pasifik resiflerinde yaşayan ve 25 santime kadar büyüyen İspanyol dansçısı, rahatsız edilince mantosunu açıp vücudu",
    "permalink": "https://www.instagram.com/p/DfXKgfaEcMX/",
    "insights": {
-    "reach": 95,
-    "views": 172,
+    "reach": 96,
+    "views": 173,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -6126,8 +6336,8 @@
    "caption": "Fransızca'da \"sokak sanatçısı\" anlamına gelen adını havadaki gösterişli uçuşundan alan bateleur kartalı, yetişkinliğe ul",
    "permalink": "https://www.instagram.com/p/DfWwMPKG-2V/",
    "insights": {
-    "reach": 82,
-    "views": 144,
+    "reach": 83,
+    "views": 145,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -6168,8 +6378,8 @@
    "caption": "Titicaca Gölü'nün derinliklerinde yaşayan bu dev kurbağa, küçük akciğerlerini bol kıvrımlı derisiyle destekleyip suyun o",
    "permalink": "https://www.instagram.com/p/DfWcFOykaWL/",
    "insights": {
-    "reach": 76,
-    "views": 129,
+    "reach": 77,
+    "views": 130,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -6189,8 +6399,8 @@
    "caption": "Güneydoğu Çin ve Vietnam ormanlarının nesli tehlikedeki sakini Çin timsah kertenkelesi, fosil kayıtları 120 milyon yıl ö",
    "permalink": "https://www.instagram.com/p/DfVPMouFIHm/",
    "insights": {
-    "reach": 85,
-    "views": 144,
+    "reach": 86,
+    "views": 145,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -6231,8 +6441,8 @@
    "caption": "Dünyanın en büyük kırkayağı Peru dev kırkayağı, mağara tavanına tutunup birkaç bacağıyla yarasaları yakalayabiliyor ve z",
    "permalink": "https://www.instagram.com/p/DfU0dYiIO_q/",
    "insights": {
-    "reach": 91,
-    "views": 159,
+    "reach": 92,
+    "views": 161,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -6252,8 +6462,8 @@
    "caption": "Orta ve Güney Amerika'nın gece avcısı yaygın potu, dal kütüğü gibi görünerek günü hareketsiz geçiriyor ve göz kapağındak",
    "permalink": "https://www.instagram.com/p/DfT3A-MFWbI/",
    "insights": {
-    "reach": 78,
-    "views": 128,
+    "reach": 79,
+    "views": 129,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -6273,8 +6483,8 @@
    "caption": "Aslında tek bir hayvan değil, zooid denen birimlerden oluşan bir koloni olan Portekiz savaş gemisinin dokunaçları 30 met",
    "permalink": "https://www.instagram.com/p/DfSps2eH_AB/",
    "insights": {
-    "reach": 96,
-    "views": 158,
+    "reach": 97,
+    "views": 160,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -6315,8 +6525,8 @@
    "caption": "Güney Amerika'nın sulak ormanlarında yaşayan timsah kertenkelesi, sırtındaki zırh gibi pullarla timsaha benzerken güçlü ",
    "permalink": "https://www.instagram.com/p/DfSO_jQlAmA/",
    "insights": {
-    "reach": 82,
-    "views": 134,
+    "reach": 83,
+    "views": 135,
     "likes": 4,
     "comments": 0,
     "saved": 0,
@@ -6336,8 +6546,8 @@
    "caption": "Batı Papua'nın ormanlarındaki Wilson cennet kuşunun başındaki parlak mavi renk tüy değil, çıplak deri ve bu renk başka h",
    "permalink": "https://www.instagram.com/p/DfRRypgFhyp/",
    "insights": {
-    "reach": 95,
-    "views": 166,
+    "reach": 96,
+    "views": 167,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -6357,8 +6567,8 @@
    "caption": "Uzun boynuzlu sandık balığı, altıgen plakalarının kaynaşmasıyla oluşan kutu biçimli zırhı ve boynuzlarıyla avcılara karş",
    "permalink": "https://www.instagram.com/p/DfQFNm3CXLR/",
    "insights": {
-    "reach": 88,
-    "views": 179,
+    "reach": 89,
+    "views": 180,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -6399,8 +6609,8 @@
    "caption": "Güney yer boynuzgagası, yavrularına bir ile iki yıl boyunca bakarak bunu başka hiçbir kuştan daha uzun süre yapıyor. 🐦🌍\n",
    "permalink": "https://www.instagram.com/p/DfPrSEroFhJ/",
    "insights": {
-    "reach": 85,
-    "views": 146,
+    "reach": 86,
+    "views": 147,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -6420,8 +6630,8 @@
    "caption": "Sokması böcekler arasında en acı vericilerden sayılan tarantula şahini, tarantulayı felç edip yuvasına sürükleyerek yavr",
    "permalink": "https://www.instagram.com/p/DfOuB4LkUQC/",
    "insights": {
-    "reach": 143,
-    "views": 204,
+    "reach": 144,
+    "views": 205,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -6441,8 +6651,8 @@
    "caption": "Dünyanın yaşayan en büyük kaplumbağası olan deri sırtlı kaplumbağanın kabuğu sert plakalar yerine yağlı, deri gibi esnek",
    "permalink": "https://www.instagram.com/p/DfNeyGJlM12/",
    "insights": {
-    "reach": 114,
-    "views": 200,
+    "reach": 115,
+    "views": 201,
     "likes": 5,
     "comments": 0,
     "saved": 1,
@@ -6483,8 +6693,8 @@
    "caption": "Okyanusun derinliklerinde yaşayan opah, tüm vücudunu çevresindeki sudan daha sıcak tutabilen bilinen tek balık olarak ka",
    "permalink": "https://www.instagram.com/p/DfNDmtTkauk/",
    "insights": {
-    "reach": 94,
-    "views": 154,
+    "reach": 95,
+    "views": 155,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -6504,8 +6714,8 @@
    "caption": "Kuzey Amerika'nın en büyük semenderi olan cehennem semenderi, yanlarındaki gevşek deri kıvrımları sayesinde oksijeni doğ",
    "permalink": "https://www.instagram.com/p/DfMG84eFOgr/",
    "insights": {
-    "reach": 88,
-    "views": 151,
+    "reach": 89,
+    "views": 152,
     "likes": 2,
     "comments": 0,
     "saved": 0,
@@ -6525,8 +6735,8 @@
    "caption": "Güney Amerika mağaralarında yaşayan yağ kuşu, yarasalar gibi ekolokasyonla karanlıkta yönünü bulabilen nadir kuşlardan b",
    "permalink": "https://www.instagram.com/p/DfK5_FzD56v/",
    "insights": {
-    "reach": 75,
-    "views": 130,
+    "reach": 76,
+    "views": 131,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -6567,8 +6777,8 @@
    "caption": "Hint-Pasifik resiflerinin dikenli yıkıcısı taç dikenli deniz yıldızı, 21 kola kadar çıkan gövdesi ve 4-5 cm'lik zehirli ",
    "permalink": "https://www.instagram.com/p/DfKe2XGG5JU/",
    "insights": {
-    "reach": 84,
-    "views": 143,
+    "reach": 85,
+    "views": 144,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -6588,8 +6798,8 @@
    "caption": "Güney Amerika yağmur ormanlarının dev avcısı Goliat kuşyiyen örümceği, 175 grama kadar çıkan ağırlığıyla dünyanın en ağı",
    "permalink": "https://www.instagram.com/p/DfJy4wQmwnV/",
    "insights": {
-    "reach": 116,
-    "views": 186,
+    "reach": 117,
+    "views": 187,
     "likes": 6,
     "comments": 0,
     "saved": 2,
@@ -6609,8 +6819,8 @@
    "caption": "Kuzey Pasifik'in dev yumuşakçası dev Pasifik ahtapotu, vücudunu yalnızca 5 santimlik aralıklardan geçecek kadar sıkıştır",
    "permalink": "https://www.instagram.com/p/DfIWBX0n4MZ/",
    "insights": {
-    "reach": 70,
-    "views": 130,
+    "reach": 71,
+    "views": 131,
     "likes": 1,
     "comments": 0,
     "saved": 0,
@@ -6651,8 +6861,8 @@
    "caption": "Afrika savanlarının uzun bacaklı avcısı katip kuşu, saldırısında vücut ağırlığının beş katı güçle tekme atıp avını daha ",
    "permalink": "https://www.instagram.com/p/DfH7x2-ln1U/",
    "insights": {
-    "reach": 92,
-    "views": 154,
+    "reach": 93,
+    "views": 155,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -6672,8 +6882,8 @@
    "caption": "Afrika bozkırlarının dev kulaklı avcısı yarasa kulaklı tilki, 46-50 diş sayısıyla kara memeleri arasında bir rekora sahi",
    "permalink": "https://www.instagram.com/p/DfG85D5lG_m/",
    "insights": {
-    "reach": 97,
-    "views": 178,
+    "reach": 98,
+    "views": 179,
     "likes": 3,
     "comments": 0,
     "saved": 0,
@@ -6693,8 +6903,8 @@
    "caption": "And Dağları'nın turuncu tüylü Andlar kaya horozu, erkeklerin dişiyi etkilemek için toplanıp zıplayarak gösteri yapmasıyl",
    "permalink": "https://www.instagram.com/p/DfFxZU3Gepi/",
    "insights": {
-    "reach": 81,
-    "views": 143,
+    "reach": 82,
+    "views": 144,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -6735,8 +6945,8 @@
    "caption": "Asya ormanlarının dev ipek güvesi atlas güvesinin kanat uçları yılan başına benziyor ve yetişkini hiç yemek yemeden yaln",
    "permalink": "https://www.instagram.com/p/DfFXWqskWge/",
    "insights": {
-    "reach": 99,
-    "views": 172,
+    "reach": 101,
+    "views": 173,
     "likes": 2,
     "comments": 0,
     "saved": 2,
@@ -6756,8 +6966,8 @@
    "caption": "Batı Avustralya'nın çizgili sembolü numbat, gün boyu uzun yapışkan diliyle termit toplayıp günde 20.000'e kadar termit y",
    "permalink": "https://www.instagram.com/p/DfEYCc7FaQ1/",
    "insights": {
-    "reach": 90,
-    "views": 168,
+    "reach": 92,
+    "views": 169,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -6777,8 +6987,8 @@
    "caption": "Amazon'un dev balığı arapaima, kan damarlarıyla dolu özel bir organı sayesinde havadan nefes aldığı için sık sık yüzeye ",
    "permalink": "https://www.instagram.com/p/DfDMZetAY2z/",
    "insights": {
-    "reach": 120,
-    "views": 197,
+    "reach": 121,
+    "views": 198,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -6819,8 +7029,8 @@
    "caption": "Yeni Zelanda adalarının tuatarası, başının üstündeki parietal gözle yaşayan canlılar arasında bu üçüncü gözü en belirgin",
    "permalink": "https://www.instagram.com/p/DfCyTRAkaun/",
    "insights": {
-    "reach": 96,
-    "views": 184,
+    "reach": 97,
+    "views": 185,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -6840,8 +7050,8 @@
    "caption": "Güney Okyanusu'nun dev avcısı güney fil foku, balina olmayan nefes alan canlılar arasında en derin dalgıç olarak 2.388 m",
    "permalink": "https://www.instagram.com/p/DfBy73nlqMD/",
    "insights": {
-    "reach": 107,
-    "views": 182,
+    "reach": 108,
+    "views": 183,
     "likes": 3,
     "comments": 0,
     "saved": 1,
@@ -6861,8 +7071,8 @@
    "caption": "Güney Pasifik'in nautilusunun gözünde mercek yok, bu yüzden dünyayı iğne delikli bir kamera gibi görüyor ve yaklaşık 90 ",
    "permalink": "https://www.instagram.com/p/DfAnTyZlC89/",
    "insights": {
-    "reach": 138,
-    "views": 225,
+    "reach": 139,
+    "views": 226,
     "likes": 4,
     "comments": 0,
     "saved": 3,
@@ -6903,8 +7113,8 @@
    "caption": "Amerika'nın tek zehirli yerli kertenkelesi Gila canavarının zehrindeki exendin-4 maddesi, tip 2 diyabet ve obezite tedav",
    "permalink": "https://www.instagram.com/p/DfANHzDlLqA/",
    "insights": {
-    "reach": 108,
-    "views": 194,
+    "reach": 109,
+    "views": 195,
     "likes": 4,
     "comments": 0,
     "saved": 2,
@@ -6924,8 +7134,8 @@
    "caption": "Doğu Afrika'nın Rüppell akbabası, 1973'te Fildişi Sahili üzerinde 11.300 metre irtifada bir uçağın motoruna girerek kayı",
    "permalink": "https://www.instagram.com/p/De_NqbxFt8y/",
    "insights": {
-    "reach": 190,
-    "views": 301,
+    "reach": 191,
+    "views": 302,
     "likes": 2,
     "comments": 0,
     "saved": 1,
@@ -6943,18 +7153,7 @@
    "like_count": 3,
    "comments_count": 0,
    "caption": "Çin'in dağ derelerinde yaşayan dev semender, çocuk ağlamasına benzeyen sesler çıkardığı için Çincede 'bebek balığı' diye",
-   "permalink": "https://www.instagram.com/p/De-Cc1MiS_6/",
-   "insights": {
-    "reach": 159,
-    "views": 242,
-    "likes": 3,
-    "comments": 0,
-    "saved": 3,
-    "shares": 0,
-    "total_interactions": 6,
-    "follows": 0,
-    "profile_visits": 0
-   }
+   "permalink": "https://www.instagram.com/p/De-Cc1MiS_6/"
   },
   {
    "id": "17881309476547941",
@@ -6964,18 +7163,7 @@
    "like_count": 30,
    "comments_count": 0,
    "caption": "Deniz kızı efsanelerine ilham verdiği düşünülen dugong, tamamen denizde yaşayan tek otçul memeli ve akrabalık bakımından",
-   "permalink": "https://www.instagram.com/reel/De9x0OtAFyw/",
-   "insights": {
-    "reach": 4003,
-    "views": 4345,
-    "likes": 30,
-    "comments": 0,
-    "saved": 4,
-    "shares": 1,
-    "total_interactions": 36,
-    "ig_reels_avg_watch_time": 15700,
-    "ig_reels_video_view_total_time": 63414151
-   }
+   "permalink": "https://www.instagram.com/reel/De9x0OtAFyw/"
   },
   {
    "id": "18499507309100623",
@@ -6985,18 +7173,7 @@
    "like_count": 2,
    "comments_count": 0,
    "caption": "Mercan resiflerinin devi napolyon balığı 229 santimetreye ve 191 kiloya kadar büyüyebiliyor, zehirli deniz yıldızlarını ",
-   "permalink": "https://www.instagram.com/p/De9qT6noC3k/",
-   "insights": {
-    "reach": 136,
-    "views": 201,
-    "likes": 2,
-    "comments": 0,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 3,
-    "follows": 0,
-    "profile_visits": 0
-   }
+   "permalink": "https://www.instagram.com/p/De9qT6noC3k/"
   },
   {
    "id": "18137080348679357",
@@ -7006,18 +7183,7 @@
    "like_count": 4,
    "comments_count": 0,
    "caption": "Güneydoğu Asya ormanlarının siyah beyaz devi Malay tapirinin bölünmüş rengi siluetini bozuyor ve yatarken avcıların onu ",
-   "permalink": "https://www.instagram.com/p/De8o89_FT0x/",
-   "insights": {
-    "reach": 190,
-    "views": 351,
-    "likes": 4,
-    "comments": 0,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 5,
-    "follows": 0,
-    "profile_visits": 1
-   }
+   "permalink": "https://www.instagram.com/p/De8o89_FT0x/"
   },
   {
    "id": "18440690761194912",
