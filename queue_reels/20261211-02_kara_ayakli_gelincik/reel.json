@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kara Ayaklı Gelincik",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Gone_Beyond.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.72,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "NESLİ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "TÜKENDİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DENDİ AMA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GERİ DÖNDÜ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Nesli Tükendi Denilen Kara Ayaklı Gelincik",
+ "en": {
+  "title": "Declared Extinct, Then Found Alive: Black-Footed Ferret",
+  "description": "The black-footed ferret was declared extinct in 1979, but a small wild population was found in Wyoming in 1981. It hunts prairie dogs at night, and a captive-breeding program has since returned it to the wild."
+ },
+ "caption": "1979'da nesli tükendi denilen kara ayaklı gelincik, 1981'de Wyoming'de yeniden bulundu ve esir üretimle doğaya geri döndü. 🦦🌾\n\n#terrawildnature #karaayaklıgelincik\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Endangered Black-Footed Ferret - 26003368476.jpg",
+  "p2.jpg": "File:Endangered Black-Footed Ferret.jpg",
+  "p3.jpg": "File:Black footed ferret or american polecat or prairie dog hunter animal mustela nigripes.jpg",
+  "p4.jpg": "File:Black Footed Ferret (49701817623).jpg",
+  "p5.jpg": "File:Black footed ferret picture.jpg",
+  "p6.jpg": "File:Endangered Black-Footed Ferrets - 26003376186.jpg",
+  "p7.jpg": "File:Black-footed Ferret (52715768025).jpg",
+  "p8.jpg": "File:Black footed ferret mustela nigripes known as american polecat.jpg",
+  "p9.jpg": "File:Elisa Dahlberg- Ferret- Chigger (2) (48804673756).jpg"
+ },
+ "segments": [
+  {
+   "text": "Nesli tükendi denilen bu hayvan, 1981'de Wyoming'de yeniden bulundu.",
+   "image": "p1.jpg",
+   "cx": 0.75,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kara ayaklı gelincik, Kuzey Amerika bozkırlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.52,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Geceleri avlanır ve çoğunlukla yalnız yaşar.",
+   "image": "p3.jpg",
+   "cx": 0.36,
+   "cy": 0.42,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Besininin yüzde doksanına varan kısmı bozkır köpeklerinden oluşur.",
+   "image": "p4.jpg",
+   "cx": 0.48,
+   "cy": 0.42,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Uyuyan avlarını kendi yuvalarında yakalar.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.42,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yavruları mayıs ve haziranda, bozkır köpeği yuvalarında doğar.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Esir üretim programı sayesinde sekiz eyalete, Kanada'ya ve Meksika'ya geri salındı.",
+   "image": "p7.jpg",
+   "cx": 0.62,
+   "cy": 0.32,
+   "motion": "pan_left"
+  },
+  {
+   "text": "2021'de ilk klonlanan kara ayaklı gelincik tanıtıldı.",
+   "image": "p8.jpg",
+   "cx": 0.66,
+   "cy": 0.42,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.7,
+   "cy": 0.22,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Endangered Black-Footed Ferret - 26003368476.jpg",
+   "author": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Endangered Black-Footed Ferret.jpg",
+   "author": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black footed ferret or american polecat or prairie dog hunter animal mustela nigripes.jpg",
+   "author": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black Footed Ferret (49701817623).jpg",
+   "author": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black footed ferret picture.jpg",
+   "author": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Endangered Black-Footed Ferrets - 26003376186.jpg",
+   "author": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black-footed Ferret (52715768025).jpg",
+   "author": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Black footed ferret mustela nigripes known as american polecat.jpg",
+   "author": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Elisa Dahlberg- Ferret- Chigger (2) (48804673756).jpg",
+   "author": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "public_domain": true
+  }
+ ]
+}

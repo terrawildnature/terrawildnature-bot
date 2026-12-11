@@ -743,3 +743,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,24) güçlü; tuhaf yetenek/görünüm, balık/amfibi zayıf. Reels'te tuhaf görünüm (1,21) güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 14→15: rinkhals (sürüngen, tehlike: 3 m zehir tükürür). Reels 8→9: Güney Amerika deniz samuru (memeli, gizem: "deniz kedisi" denmesi; süperlatif kancadan kaçınıldı).
 - Sonra kontrol et: Rinkhals (tehlike) içerik ≥1,0 mı; deniz samuru Reels'i izlenme süresi. Sürüngen sıklığı artmasın (kuyrukta kaplan yılanı, kobra, timsah var).
+
+## 2026-12-11 (öğleden sonra)
+- Rapordan öğrenilen: Gönderide tehlike (1,24) güçlü, balık/amfibi/deniz omurgasızı zayıf; Reels'te süperlatif zayıf (0,70), gizem/tuhaf görünüm iyi.
+- Bugün uygulanan: Gönderi: kara akbaba (kuş, sayı), kara kayman (sürüngen, sayı/tehlike). Reels: kara ayaklı gelincik (memeli, gizem: nesli tükendi denip geri bulundu). Deve, solenodon fotoğraf kalitesi yüzünden elendi.
+- Sonra kontrol et: Gelincik Reels'inin izlenme süresi; sürüngen payı kuyrukta yüksek, sonraki gönderilerde memeli/kuş tercih et.

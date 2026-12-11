@@ -569,5 +569,6 @@ devekuşu | Struthio camelus
 borneo orangutanı | Pongo pygmaeus
 rinkhals | Hemachatus haemachatus
 deniz samuru (Reels) | Lontra felina
-kara akbaba
-kara kayman
+kara akbaba | Aegypius monachus
+kara kayman | Melanosuchus niger
+kara ayaklı gelincik (Reels) | Mustela nigripes
