@@ -1,0 +1,112 @@
+{
+ "name": "beyaz dudaklı pekari",
+ "group": "memeli",
+ "hook_style": "tehlike",
+ "title": [
+  [
+   [
+    "BU SÜRÜ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "JAGUARI BİLE",
+    "R"
+   ],
+   [
+    " SESİYLE",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KOVABİLİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "BEYAZ DUDAKLI PEKARİ",
+ "card_top": [
+  "Orta ve Güney Amerika'da",
+  "yaşayan, domuza benzeyen tür."
+ ],
+ "card_bottom": [
+  "Sürüler 5 ile 300 arasında",
+  "değişir. Dişlerini çatırdatır;",
+  "haberleşir, caydırabilir."
+ ],
+ "right": [
+  "Ağırlığı 27-40 kg kadardır.",
+  "Çoğunlukla meyve yer; 140'tan",
+  "fazla bitki türü tüketir.",
+  "Yavrular doğumdan saatler",
+  "sonra sürüye yetişebilir."
+ ],
+ "loc": "Orta ve Güney Amerika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "zoom": 1.6
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:White-lipped peccary (Tayassu pecari) Rio Negro.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Cerda y su cría.jpg",
+   "author": "Fabian Horacio Salinas Zamorano",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/430249362/original.jpeg",
+   "author": "Chris Wyse",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Meksika'dan Arjantin'e uzanan ormanlarda 300 bireye varan sürülerle dolaşan beyaz dudaklı pekari, dişlerini çatırdatarak sürüsünü bir arada tutuyor ve kalabalık olunca jaguarı bile sesiyle püskürtebiliyor. 🐗🌿\n\n#terrawildnature #ilginçbilgiler #pekari\n\n📷 Charles J. Sharp (CC BY-SA 4.0), Fabian Horacio Salinas Zamorano (CC BY-SA 4.0) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu Sürü Jaguarı Bile Püskürtebiliyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "300'LÜK SÜRÜ",
+    "text": "Gruplar beş ile üç yüz bireye kadar çıkabiliyor."
+   },
+   {
+    "title": "ÇATIRDAYAN DİŞLER",
+    "text": "Yürürken dişlerini çatırdatıyor, sesi yüzlerce metre öteden duyulabiliyor."
+   },
+   {
+    "title": "JAGUARA KARŞI",
+    "text": "Kalabalık sürüler yüksek sesleriyle jaguar gibi avcıları püskürtebiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Herd Can Drive Off a Jaguar. Know It?",
+   "description": "This forest herd animal travels in groups of 5 to 300 and clacks its teeth loudly enough to be heard hundreds of metres away. Large herds can drive off jaguars with their loud vocalizations."
+  }
+ }
+}
