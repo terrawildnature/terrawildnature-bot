@@ -738,3 +738,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı (hedef dolu).
 - Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur; tehlike/gizem kancalarına öncelik ver.
+
+## 2026-12-11 (sabah çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike (1,24) güçlü; tuhaf yetenek/görünüm, balık/amfibi zayıf. Reels'te tuhaf görünüm (1,21) güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 14→15: rinkhals (sürüngen, tehlike: 3 m zehir tükürür). Reels 8→9: Güney Amerika deniz samuru (memeli, gizem: "deniz kedisi" denmesi; süperlatif kancadan kaçınıldı).
+- Sonra kontrol et: Rinkhals (tehlike) içerik ≥1,0 mı; deniz samuru Reels'i izlenme süresi. Sürüngen sıklığı artmasın (kuyrukta kaplan yılanı, kobra, timsah var).
