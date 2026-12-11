@@ -733,3 +733,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,24) güçlü; tuhaf yetenek/görünüm, balık/amfibi zayıf. Reels'te tuhaf görünüm (1,21) ve gizem güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 13→15: devekuşu (kuş, tehlike: tekmesi aslanı öldürebilir) ve Borneo orangutanı (memeli, sayı: 1,5 m kol). Reels 8→9: patas maymunu (memeli, sayı: 55 km/s). Elenen: hayalet yarasa (iNat'ta tek foto, Commons'ta sadece müze örneği).
 - Sonra kontrol et: Devekuşu (tehlike) içerik ≥1,0 mı; orangutan/patas sayı kancaları. Kapakta cx/cy: hayvanın başı fotoğraf yüksekliğinin ~üst yarısında kalacak şekilde ayarla (patas'ta ilk iki deneme başı yazının altına düşürdü).
+
+## 2026-12-11 (gece çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı (hedef dolu).
+- Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur; tehlike/gizem kancalarına öncelik ver.
