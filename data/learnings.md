@@ -748,3 +748,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,24) güçlü, balık/amfibi/deniz omurgasızı zayıf; Reels'te süperlatif zayıf (0,70), gizem/tuhaf görünüm iyi.
 - Bugün uygulanan: Gönderi: kara akbaba (kuş, sayı), kara kayman (sürüngen, sayı/tehlike). Reels: kara ayaklı gelincik (memeli, gizem: nesli tükendi denip geri bulundu). Deve, solenodon fotoğraf kalitesi yüzünden elendi.
 - Sonra kontrol et: Gelincik Reels'inin izlenme süresi; sürüngen payı kuyrukta yüksek, sonraki gönderilerde memeli/kuş tercih et.
+
+## 2026-12-11 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike (1,23) ve gizem (1,22) güçlü; tuhaf görünüm/yetenek, balık/amfibi zayıf. Reels'te tuhaf görünüm (1,22) güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 13→15: beyaz dudaklı pekari (memeli, tehlike: sürü sesiyle jaguarı kovabilir) ve muhteşem cennet kuşu (kuş, tuhaf görünüm = keşif). Reels 8→9: kayık gagalı balıkçıl (kuş, tuhaf görünüm, Deep_Haze). Elenen: vaquita (sadece sırt yüzgeci fotoğrafı).
+- Sonra kontrol et: Pekari (tehlike) içerik ≥1,0 mı; balıkçıl Reels'inin izlenme süresi. Aday havuzu daralıyor: önce bilimsel adı used.txt'te ara, iNat'ta tek gözlemcinin seri fotoğrafı olan türlerde foto kalitesini kontrol et.
