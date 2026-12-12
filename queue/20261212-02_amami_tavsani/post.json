@@ -1,0 +1,108 @@
+{
+ "name": "Amami tavşanı",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU TAVŞAN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "YAŞAYAN FOSİL",
+    "R"
+   ]
+  ],
+  [
+   [
+    "SADECE 2 ADADA",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "AMAMİ TAVŞANI",
+ "card_top": [
+  "Sadece iki Japon adasında",
+  "yaşayan koyu tüylü tavşan."
+ ],
+ "card_bottom": [
+  "Kulakları ötekilerden küçük,",
+  "pençeleri uzun ve güçlüdür.",
+  "Yerde kazar, bazen tırmanır."
+ ],
+ "right": [
+  "Amami ile Tokunoshima'da",
+  "yaşar. Geceleri aktiftir.",
+  "Anne, yavruyu çukura gizler",
+  "ve girişi toprakla kapatır.",
+  "Sesi pika'ya benzer."
+ ],
+ "loc": "Japonya, Amami adaları",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "zoom": 1.1
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.45,
+   "cy": 0.6,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Pentalagus furnessi - James Eaton - 725746683.jpeg",
+   "author": "James Eaton",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "File:Pentalagus furnessi - James Eaton - 725746717.jpeg",
+   "author": "James Eaton",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "File:Pentalagus furnessi - James Eaton - 725746685.jpeg",
+   "author": "James Eaton",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Sadece Japonya'daki Amami ve Tokunoshima adalarında yaşayan Amami tavşanı, 'yaşayan fosil' olarak anılıyor ve yavrusunu sakladığı çukurun girişini toprakla kapatıyor. 🐇🌿\n\n#terrawildnature #ilginçbilgiler #amamitavşanı",
+ "quiz": {
+  "yt_title": "Bu Tavşan Yaşayan Bir Fosil. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "YAŞAYAN FOSİL",
+    "text": "Anakarada soyu tükenen eski tavşanların son temsilcisi sayılıyor."
+   },
+   {
+    "title": "KÜÇÜK KULAKLAR",
+    "text": "Kulakları ve gözleri öteki tavşanlardan küçük, pençeleri uzun ve güçlü."
+   },
+   {
+    "title": "ÇUKURA SAKLAR",
+    "text": "Anne yavrusunu çukura saklayıp girişi toprakla kapatıyor."
+   }
+  ],
+  "en": {
+   "title": "This Rabbit Is a Living Fossil. Can You Name It?",
+   "description": "This rabbit lives only on two small Japanese islands and is often called a living fossil. The mother hides her young in a burrow and seals the entrance with soil."
+  }
+ }
+}
