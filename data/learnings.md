@@ -768,3 +768,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,23) ve gizem (1,22) güçlü; tuhaf yetenek/görünüm, balık/amfibi zayıf. Reels'te süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 14→15: Hawai keşiş foku (memeli, sayı kancası: 20 dk nefes, 550 m dalış). Reels 9/9 dolu. Elenen: misk geyiği (iNat'ta sadece dışkı fotoğrafı), mermer kedi (sadece kamera tuzağı karesi).
 - Sonra kontrol et: Keşiş foku (sayı) içerik ≥1,0 mı. iNat'ta tek gözlemcinin seri fotoğrafı olan türleri indirmeden önce küçük resimle kontrol et (dışkı/kamera tuzağı çıkabiliyor).
+
+## 2026-12-12 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem (1,21) ve tehlike (1,13) güçlü; balık/amfibi/deniz omurgasızı zayıf. Reels'te tuhaf görünüm (içerik 1,68, 4 adet) güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 13→15: anakara serowu (memeli, sayı), adi potoo (kuş, gizem). Reels 8→9: güney kırmızı muntjak (memeli, sayı kancası: 6-7 kromozom). Elenen: solenodon (iNat'ta tek foto ölü hayvan), altın burunlu maymun (zaten kullanılmış).
+- Sonra kontrol et: Potoo (gizem) içerik ≥1,0 mı; muntjak Reels'i (sayı) izlenme süresi. iNat'ta tek gözlemcinin seri fotoğrafında önce küçük resim kontrol et (ölü hayvan, arkadan/bulanık kare çıkabiliyor).

@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Güney Kırmızı Muntjak",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Not_As_It_Seems.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p3.jpg",
+  "cx": 0.5,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "6 YA DA 7",
+     "R"
+    ]
+   ],
+   [
+    [
+     "KROMOZOMU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "OLAN BİR",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GEYİK",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Sadece 7 Kromozomlu Geyik: Güney Kırmızı Muntjak",
+ "en": {
+  "title": "The Deer With Only 6 or 7 Chromosomes",
+  "description": "The southern red muntjac holds the record for the lowest chromosome number in any mammal: males have 7 and females 6. Males also have downward-pointing canine tusks, and the deer is known as the barking deer for its alarm calls."
+ },
+ "caption": "Güney kırmızı muntjak, erkeklerinde yedi, dişilerinde altı kromozomla memeliler arasında kayıtlı en düşük kromozom sayısına sahip. 🦌🧬\n\n#terrawildnature #muntjak\n\n📷 Mark Bolnik (CC BY), ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ (CC BY), Forest Botial-Jarvis (CC BY), Ben Costamagna (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/50960266/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/50960281/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/166222459/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/166222391/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/128759091/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/288317764/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/585873277/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/80950596/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu geyiğin her hücresinde yalnızca altı ya da yedi kromozom var.",
+   "image": "p1.jpg",
+   "cx": 0.25,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı güney kırmızı muntjak.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Memeliler arasında kayıtlı en düşük kromozom sayısı ona ait.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkeklerin aşağıya bakan köpek dişleri bölge kavgalarında kullanılır.",
+   "image": "p4.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Tehlike anında köpek gibi havlayan sesler çıkarır; bu yüzden havlayan geyik de denir.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Gözlerinin altındaki koku bezlerini dışarı çıkarabilir, yavrular bile bunu yapar.",
+   "image": "p6.jpg",
+   "cx": 0.6,
+   "cy": 0.65,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Güney ve Güneydoğu Asya'nın yoğun ormanlarında, genellikle su kenarında yaşar.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.6,
+   "cy": 0.55,
+   "motion": "pan_left"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/50960266/original.jpeg",
+   "author": "Richard Fuller",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/50960281/original.jpeg",
+   "author": "Richard Fuller",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/166222459/original.jpeg",
+   "author": "Mark Bolnik",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/166222391/original.jpeg",
+   "author": "Mark Bolnik",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/128759091/original.jpeg",
+   "author": "ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/288317764/original.jpg",
+   "author": "Forest Botial-Jarvis",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/585873277/original.jpg",
+   "author": "Ben Costamagna",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/80950596/original.jpeg",
+   "author": "ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
