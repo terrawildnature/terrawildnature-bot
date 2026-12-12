@@ -1,0 +1,36 @@
+{
+  "name": "Hawai keşiş foku",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [["BU FOK NEFESİNİ", "W"]],
+    [["20 DAKİKA", "R"], ["TUTUP", "W"]],
+    [["550 M DALIYOR", "R"]]
+  ],
+  "card_title": "HAWAİ KEŞİŞ FOKU",
+  "card_top": ["Sadece Hawai adalarında", "yaşayan nadir bir fok."],
+  "card_bottom": ["Nefesini 20 dakika tutabilir,", "550 metreden derine dalabilir.", "Ahtapot, yılan balığı yer."],
+  "right": ["Nüfusu yaklaşık 1.400 birey.", "Zamanın üçte ikisini denizde", "geçirir. Her yıl tüyünü ve", "derisinin üst katmanını döker,", "bu sırada sahilde bekler."],
+  "loc": "Hawai Adaları",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.5, "cy": 0.4, "zoom": 1.2},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.5, "cy": 0.5, "zoom": 1.1},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.46, "cy": 0.52, "zoom": 1.9}
+  },
+  "credits": [
+    {"use": "cover", "title": "File:PMNM - Hawaiian Monk Seal (33268604736).jpg", "author": "Megan Nagel/U.S. Fish and Wildlife Service", "license": "Public domain", "public_domain": true},
+    {"use": "top", "title": "File:Hawaiian Monk Seal (44913696701).jpg", "author": "National Marine Sanctuaries", "license": "Public domain", "public_domain": true},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/579968890/original.jpg", "author": "Damien Wallace", "license": "CC0", "public_domain": true}
+  ],
+  "caption": "Hawai keşiş foku nefesini 20 dakika tutabiliyor ve 550 metreden daha derine dalabiliyor. 🦭🌊\n\n#terrawildnature #ilginçbilgiler #keşişfoku",
+  "quiz": {
+    "yt_title": "Bu Fok Nefesini 20 Dakika Tutuyor. Adını Biliyor musun?",
+    "facts": [
+      {"title": "20 DAKİKA NEFES", "text": "Nefesini yirmi dakikaya kadar tutabiliyor."},
+      {"title": "550 METRE DALIŞ", "text": "Beş yüz elli metreden daha derine dalabiliyor."},
+      {"title": "SADECE 1.400 KALDI", "text": "Dünyada yalnızca yaklaşık bin dört yüz birey var."}
+    ],
+    "en": {"title": "This Seal Holds Its Breath 20 Minutes. Name It?",
+           "description": "This seal can hold its breath for up to 20 minutes and dive deeper than 550 meters. Only about 1,400 individuals remain, all living in the Hawaiian Islands."}
+  }
+}

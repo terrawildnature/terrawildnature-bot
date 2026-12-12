@@ -763,3 +763,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,23) ve gizem (1,22) güçlü; tuhaf yetenek (0,71), balık/amfibi zayıf. Reels'te tuhaf görünüm (1,22) güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 13→15: siyah makasgaga (kuş, benzetme: kedi gibi göz bebeği), Amami tavşanı (memeli, gizem). Reels 7→9: Amerikan porsuğu (memeli, gizem: koyotla ortak av), bantlı krait (sürüngen, tehlike: zehirli yılan yiyor). Elenen: Filipin kartalı (sadece kafes fotoğrafı), deniz yılanı (karaya vurmuş örnekler), dev armadillo (iNat'ta yalnız yuva fotoğrafı), dolarkuşu (kaynak kısa).
 - Sonra kontrol et: Makasgaga (benzetme) ve Amami (gizem) içerik ≥1,0 mı; porsuk/krait Reels izlenme süresi. Kapakta yatay fotoğrafta cy etkisizdir (tam yükseklik kullanılıyor); hayvanın başı yazının üstünde kalacak dikey/başı yüksek fotoğraf seç.
+
+## 2026-12-12 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Gönderide tehlike (1,23) ve gizem (1,22) güçlü; tuhaf yetenek/görünüm, balık/amfibi zayıf. Reels'te süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 14→15: Hawai keşiş foku (memeli, sayı kancası: 20 dk nefes, 550 m dalış). Reels 9/9 dolu. Elenen: misk geyiği (iNat'ta sadece dışkı fotoğrafı), mermer kedi (sadece kamera tuzağı karesi).
+- Sonra kontrol et: Keşiş foku (sayı) içerik ≥1,0 mı. iNat'ta tek gözlemcinin seri fotoğrafı olan türleri indirmeden önce küçük resimle kontrol et (dışkı/kamera tuzağı çıkabiliyor).
