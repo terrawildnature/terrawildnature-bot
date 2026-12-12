@@ -1,0 +1,160 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Amerikan Porsuğu",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Tempting_Secrets.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.42,
+  "cy": 0.62,
+  "title": [
+   [
+    [
+     "KOYOTLA",
+     "R"
+    ]
+   ],
+   [
+    [
+     "TAKIM KURUP",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BİRLİKTE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "AVLANIYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Koyotla Takım Kuran Avcı: Amerikan Porsuğu",
+ "en": {
+  "title": "The Badger That Hunts in Teams With Coyotes",
+  "description": "The American badger has been seen hunting in tandem with coyotes. A ground squirrel hides from a coyote but bolts from a badger, so together they catch more prey, and the coyote's catch rate rises by about 33%."
+ },
+ "caption": "Kuzey Amerika'nın çayırlarında yaşayan Amerikan porsuğu, koyotla birlikte avlanarak koyotun av yakalama oranını yaklaşık yüzde 33 artırıyor. 🦡🌾\n\n#terrawildnature #amerikanporsuğu\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:American badger in southern Oregon (45342676042).jpg",
+  "p2.jpg": "File:Burrowing Badger (15019494502).jpg",
+  "p3.jpg": "File:American Badger on Seedskadee National Wildlife Refuge (28250885435).jpg",
+  "p4.jpg": "File:Taxidea taxus.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/271231937/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/366733/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu hayvan, avlanırken koyotla takım kuruyor.",
+   "image": "p2.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı Amerikan porsuğu.",
+   "image": "p3.jpg",
+   "cx": 0.61,
+   "cy": 0.52,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Koyotu görünce yer sincabı deliğine saklanır; porsuğu görünce dışarı fırlar.",
+   "image": "p1.jpg",
+   "cx": 0.57,
+   "cy": 0.47,
+   "motion": "pan_right"
+  },
+  {
+   "text": "İkisi birlikte avlandığında koyotun av yakalama oranı yaklaşık yüzde otuz üç artar.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Porsuğun ön pençeleri beş santimetreye varan uzunluktadır.",
+   "image": "p7.jpg",
+   "cx": 0.57,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bu pençelerle toprağı kazıp avını yuvasına kadar kovalar.",
+   "image": "p6.jpg",
+   "cx": 0.35,
+   "cy": 0.62,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Çıngıraklı yılanlar dahil birçok yılanı da avlar.",
+   "image": "p2.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Kuzey Amerika'nın çayırlık ve açık alanlarında yaşar.",
+   "image": "p1.jpg",
+   "cx": 0.57,
+   "cy": 0.47,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p3.jpg",
+   "cx": 0.61,
+   "cy": 0.52,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:American badger in southern Oregon (45342676042).jpg",
+   "author": "BLM Oregon & Washington",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Burrowing Badger (15019494502).jpg",
+   "author": "USFWS Mountain-Prairie",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:American Badger on Seedskadee National Wildlife Refuge (28250885435).jpg",
+   "author": "USFWS Mountain-Prairie",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Taxidea taxus.jpg",
+   "author": "Gary M. Stolz, USFWS",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/271231937/original.jpeg",
+   "author": "Ellyne Geurts",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/366733/original.jpg",
+   "author": "Mark Wilson",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
