@@ -1,0 +1,105 @@
+{
+ "name": "serow",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU DAĞ HAYVANI",
+    "W"
+   ]
+  ],
+  [
+   [
+    "3.500 METRE",
+    "R"
+   ],
+   [
+    "YÜKSEKTE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "YAŞAYABİLİR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "ANAKARA SEROWU",
+ "card_top": [
+  "Omuzda yaklaşık 91 cm boyunda,",
+  "yaklaşık 91 kiloluk bir dağ keçisi."
+ ],
+ "card_bottom": [
+  "Boynundan sırtının ortasına",
+  "kadar sert tüylerden bir yele",
+  "uzanır. Tek yavru doğurur."
+ ],
+ "right": [
+  "Himalayalar'dan Sumatra'ya",
+  "dağlık ormanlarda yaşar.",
+  "Nepal'de 2.500-3.500 m'yi",
+  "sever. Tek başına ya da",
+  "küçük gruplarla gezer."
+ ],
+ "loc": "Himalayalar, Asya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.78,
+   "cy": 0.55,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Himalayan Serow the silent mountain guardian watching over the hidden forests of the Himalayas.jpg",
+   "author": "Shiv's fotografia",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Serow Capricornis sumatraensis.JPG",
+   "author": "Melanochromis",
+   "license": "Public domain",
+   "public_domain": true
+  }
+ ],
+ "caption": "Himalayalar'dan Sumatra'ya uzanan dağlık ormanlarda yaşayan anakara serowu, omuzda yaklaşık 91 cm boyunda ve yaklaşık 91 kilo ağırlığında; Nepal Himalayaları'nda 2.500-3.500 metre yükseklikleri tercih ediyor. 🏔️🐐\n\n#terrawildnature #ilginçbilgiler #serow\n\n📷 Shiv's fotografia (CC BY-SA 4.0) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu Dağ Hayvanı 3.500 Metrede Yaşıyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "YÜKSEK DAĞLAR",
+    "text": "Nepal Himalayaları'nda 2.500 ile 3.500 metre arasındaki yükseklikleri tercih ediyor."
+   },
+   {
+    "title": "SERT TÜYLÜ YELE",
+    "text": "Boynundan sırtının ortasına kadar uzanan sert tüylerden bir yelesi var."
+   },
+   {
+    "title": "SEKİZ AYLIK HAMİLELİK",
+    "text": "Dişi, yaklaşık sekiz ay süren gebelikten sonra tek yavru doğuruyor."
+   }
+  ],
+  "en": {
+   "title": "This Mountain Animal Lives at 3,500 Meters. Name It?",
+   "description": "It prefers 2,500-3,500 meters in the Nepal Himalayas, has a mane of coarse hair down its back, and carries one young for about eight months. It's the mainland serow."
+  }
+ }
+}
