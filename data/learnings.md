@@ -753,3 +753,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide tehlike (1,23) ve gizem (1,22) güçlü; tuhaf görünüm/yetenek, balık/amfibi zayıf. Reels'te tuhaf görünüm (1,22) güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 13→15: beyaz dudaklı pekari (memeli, tehlike: sürü sesiyle jaguarı kovabilir) ve muhteşem cennet kuşu (kuş, tuhaf görünüm = keşif). Reels 8→9: kayık gagalı balıkçıl (kuş, tuhaf görünüm, Deep_Haze). Elenen: vaquita (sadece sırt yüzgeci fotoğrafı).
 - Sonra kontrol et: Pekari (tehlike) içerik ≥1,0 mı; balıkçıl Reels'inin izlenme süresi. Aday havuzu daralıyor: önce bilimsel adı used.txt'te ara, iNat'ta tek gözlemcinin seri fotoğrafı olan türlerde foto kalitesini kontrol et.
+
+## 2026-12-12 (gece çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı (hedef dolu).
+- Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur; tehlike/gizem kancalarına öncelik ver.
