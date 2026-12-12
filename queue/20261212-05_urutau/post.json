@@ -1,0 +1,112 @@
+{
+ "name": "urutau",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU KUŞ GÖZLERİ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KAPALIYKEN",
+    "R"
+   ],
+   [
+    "BİLE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "GÖREBİLİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "ADİ POTOO (URUTAU)",
+ "card_top": [
+  "Göz kapağındaki ince yarıklar",
+  "kapalıyken görmesini sağlar."
+ ],
+ "card_bottom": [
+  "Tehlikede gagasını yukarı",
+  "kaldırıp dümdüz donar ve",
+  "kuru bir dal kütüğüne benzer."
+ ],
+ "right": [
+  "Trinidad ve Güney Amerika'nın",
+  "açık ormanlarında yaşar.",
+  "Boyu 34-38 cm'dir; sinek,",
+  "güve ve termit yakalar.",
+  "Tek yumurtayı kütüğe bırakır."
+ ],
+ "loc": "Güney Amerika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.58,
+   "cy": 0.18,
+   "zoom": 1.6
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.6,
+   "cy": 0.35,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.48,
+   "cy": 0.32,
+   "zoom": 3.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Urutaú (Nyctibius griseus).jpg",
+   "author": "Gmmv1980",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Urutau dia.jpg",
+   "author": "Ikarenn",
+   "license": "CC BY 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "File:Common Potoo (Nyctibius griseus) (9499701976).jpg",
+   "author": "Dominic Sherony",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  }
+ ],
+ "caption": "Güney Amerika'nın açık ormanlarında yaşan adi potoo, göz kapaklarındaki iki üç ince yarık sayesinde gözleri kapalıyken bile görebiliyor ve tehlikede gagasını yukarı kaldırıp kuru bir dal kütüğü gibi donuyor. 🦉🌳\n\n#terrawildnature #ilginçbilgiler #potoo\n\n📷 Gmmv1980 (CC BY-SA 4.0), Ikarenn (CC BY 4.0), Dominic Sherony (CC BY-SA 2.0) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu Kuş Gözleri Kapalıyken de Görüyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "KAPALI GÖZLE GÖRÜŞ",
+    "text": "Göz kapaklarındaki ince yarıklar sayesinde gözleri kapalıyken bile çevresini görebiliyor."
+   },
+   {
+    "title": "DAL KÜTÜĞÜ TAKLİDİ",
+    "text": "Tehlikede gagasını yukarı kaldırıp hiç kıpırdamadan bir kütük gibi duruyor."
+   },
+   {
+    "title": "TEK YUMURTA",
+    "text": "Yuva yapmaz, tek yumurtasını doğrudan bir dal kütüğünün üstüne bırakır."
+   }
+  ],
+  "en": {
+   "title": "This Bird Can See With Its Eyes Closed. Name It?",
+   "description": "Slits in its eyelids let it see with its eyes closed, it freezes beak-up to look like a broken branch, and it lays its single egg right on a stump. It's the common potoo."
+  }
+ }
+}
