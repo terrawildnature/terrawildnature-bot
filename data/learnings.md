@@ -778,3 +778,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı (hedef dolu).
 - Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur.
+
+## 2026-12-13 (sabah çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem (1,21) ve tehlike (1,13) güçlü; balık/amfibi/deniz omurgasızı zayıf. Reels'te tuhaf görünüm (içerik 1,68) güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 14→15: hirola (memeli, gizem: 300-500 birey kaldı). Reels 8→9: gavyal (sürüngen, tuhaf görünüm: burun topuzu, Rites müziği). Elenen: büyük bilbi, yarasa kulaklı tilki, narval (zaten kullanılmış).
+- Sonra kontrol et: Hirola (gizem) içerik ≥1,0 mı; gavyal Reels'i (tuhaf görünüm) izlenme süresi. Aday havuzu daraldı: önce used.txt'te Türkçe+bilimsel ad ara (bilbi gibi kullanılmışlar çıkıyor).
