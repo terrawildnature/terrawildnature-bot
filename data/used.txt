@@ -585,3 +585,4 @@ adi potoo (urutau) | Nyctibius griseus
 güney kırmızı muntjak (Reels) | Muntiacus muntjak
 hirola | Beatragus hunteri
 gavyal (Reels) | Gavialis gangeticus
+Sıçrayan tavşan (Reels) | Pedetes capensis

@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Sıçrayan tavşan",
+ "group": "memeli",
+ "hook_style": "benzetme",
+ "music": {
+  "file": "assets/music/Comfortable_Mystery_2.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "BU KEMİRGEN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "KANGURU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GİBİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ZIPLIYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Kanguru Gibi Zıplayan Kemirgen: Sıçrayan Tavşan",
+ "en": {
+  "title": "The Rodent That Hops Like a Kangaroo: Springhare",
+  "description": "The springhare looks like a tiny kangaroo, but it is a rodent, not a hare. It leaps up to 2 meters, sleeps standing up in its burrow, and at least 21 species prey on it in the Kalahari."
+ },
+ "caption": "Sıçrayan tavşan küçük bir kanguru gibi iki metrelik sıçramalar yapıyor ama aslında tavşan değil, bir kemirgen. 🦘🌙\n\n#terrawildnature #sıçrayantavşan\n\n📷 Bernard DUPONT (CC BY), Christiaan Viljoen (CC BY), Jan Ebr & Ivana Ebrová (CC BY), Justin Ponder (CC BY), Matt Muir (CC BY), Susan Murphy (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/252268407/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/98358560/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/40261157/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/114160651/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/113188169/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/53911648/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/98350793/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/640800978/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu hayvan küçük bir kanguru gibi zıplıyor ama kanguru değil.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı sıçrayan tavşan ama tavşanla akrabalığı yok, bir kemirgen.",
+   "image": "p2.jpg",
+   "cx": 0.75,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Uzun arka bacaklarıyla iki metrelik sıçramalar yapabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Kuyruğu vücut uzunluğunun yarısı kadar ve dengesini sağlıyor.",
+   "image": "p6.jpg",
+   "cx": 0.6,
+   "cy": 0.6,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Gündüzleri yer altındaki yuvasında, ayakta uyuyor.",
+   "image": "p3.jpg",
+   "cx": 0.65,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Kalahari'de en az yirmi bir tür onu avlıyor.",
+   "image": "p5.jpg",
+   "cx": 0.4,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Kürkünün biyofloresan olduğu belgelenmiş.",
+   "image": "p8.jpg",
+   "cx": 0.65,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Beslenirken yuvasından yüz elli ile dört yüz metre uzağa gidiyor.",
+   "image": "p7.jpg",
+   "cx": 0.4,
+   "cy": 0.6,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p2.jpg",
+   "cx": 0.3,
+   "cy": 0.55,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/252268407/original.jpg",
+   "author": "Bernard DUPONT",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98358560/original.jpeg",
+   "author": "Christiaan Viljoen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/40261157/original.jpeg",
+   "author": "Christiaan Viljoen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/114160651/original.jpeg",
+   "author": "Jan Ebr & Ivana Ebrová",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/113188169/original.jpeg",
+   "author": "Justin Ponder",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/53911648/original.jpeg",
+   "author": "Matt Muir",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98350793/original.jpeg",
+   "author": "Christiaan Viljoen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/640800978/original.jpg",
+   "author": "Susan Murphy",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
