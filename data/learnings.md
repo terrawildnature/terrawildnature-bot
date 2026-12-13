@@ -788,3 +788,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem (1,21) ve tehlike (1,13) güçlü; kuş/balık/amfibi zayıf, tuhaf yetenek/görünüm zayıf. Reels'te tuhaf görünüm güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 13→15: hayalet yarasa (memeli, tehlike), timsah kuşu (kuş, gizem: timsah temizleme efsanesi, belgelenmemiş). Reels 8→9: sıçrayan tavşan (memeli, benzetme: kanguru gibi zıplayan kemirgen, Comfortable_Mystery_2). Elenen: Pireneler desmanı (sadece doldurulmuş örnek fotoğrafı).
 - Sonra kontrol et: Timsah kuşu (gizem) ve hayalet yarasa (tehlike) içerik ≥1,0 mı. Aday havuzu çok daraldı: Commons/iNat'ta aramadan önce used.txt'te bilimsel+Türkçe adı ara; yarasa, kemirgen, kaplumbağa, yılan cinsleri hâlâ az kullanıldı.
+
+## 2026-12-13 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem (1,22) güçlü, tuhaf yetenek/görünüm zayıf (0,77/0,76); sürüngen ve memeli en iyi gruplar. Reels'te tuhaf görünüm güçlü (1,24), süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 13→15: yabani deve (memeli, gizem: ~950 birey), chuckwalla (sürüngen, tuhaf yetenek, keşif). Reels 8→9: sheltopusik (sürüngen, tuhaf görünüm: yılana benzeyen kertenkele, The_Descent). Elenen: Filipin kartalı (fotoğraflar çok uzak/doldurulmuş), Platysternon (iNat'ta 1 foto).
+- Sonra kontrol et: Yabani deve (gizem) içerik ≥1,0 mı; sheltopusik Reels'i izlenme süresi. Aday havuzu çok dar: bilimsel adı used.txt'te grep'le; az kullanılanlar: Lanthanotus, Acrochordus, Pogona, Chelydra, Moschus, Tragulus, Orcaella.
