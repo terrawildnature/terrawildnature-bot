@@ -1,0 +1,109 @@
+{
+ "name": "dev panda",
+ "doc": "20261213_en_guclu_isirik",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU BAMBU YİYİCİ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "1.299 NEWTON",
+    "R"
+   ]
+  ],
+  [
+   [
+    "ISIRIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "DEV PANDA",
+ "card_top": [
+  "Köpek dişlerinde 1.299",
+  "newton ısırık ölçüldü."
+ ],
+ "card_bottom": [
+  "Bu, bir kaplanın ortalama",
+  "ısırığından bile fazla.",
+  "Azı dişlerinde 1.816 N."
+ ],
+ "right": [
+  "Çin'in dağlık ormanlarında",
+  "yaşar. Besininin yaklaşık",
+  "%99'u bambudur. Bambuyu",
+  "başparmak gibi çalışan",
+  "özel bir kemikle tutar."
+ ],
+ "loc": "Çin",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.25,
+   "cy": 0.55,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Panda géant - tête (Ailuropoda melanoleuca) (1).jpg",
+   "author": "Gzen92",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Ailuropoda melanoleuca Zoo Schönbrunn 2018 d.jpg",
+   "author": "Manfred Werner",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "File:Panda géant - tête (Ailuropoda melanoleuca) (1).jpg",
+   "author": "Gzen92",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ],
+ "quiz": {
+  "yt_title": "Bu Bambu Yiyicinin Isırığı Bir Kaplanınkini Geçiyor",
+  "facts": [
+   {
+    "title": "1.299 NEWTON ISIRIK",
+    "text": "Köpek dişlerinde bin iki yüz doksan dokuz newton ısırık kuvveti ölçüldü."
+   },
+   {
+    "title": "NEREDEYSE SADECE BAMBU",
+    "text": "Besininin yaklaşık yüzde doksan dokuzu bambudan oluşuyor."
+   },
+   {
+    "title": "SAHTE BAŞPARMAK",
+    "text": "Bambuyu tutmak için başparmak gibi çalışan özel bir kemik kullanıyor."
+   }
+  ],
+  "en": {
+   "title": "This Bamboo Eater Bites Harder Than a Tiger",
+   "description": "The giant panda bites with 1,299 newtons at its canine teeth, more than a tiger's average bite; about 99 percent of its diet is bamboo, which it holds with a special thumb-like bone."
+  }
+ },
+ "caption": "Bambu yiyen dev pandanın köpek dişlerinde 1.299 newton ısırık kuvveti ölçüldü; bu, bir kaplanın ortalama ısırığından bile fazla. Bu güç, sert bambuyu ezmek için. 🐼🎋\n\n📷 Gzen92 (CC BY-SA 4.0), Manfred Werner (CC BY-SA 4.0) / Wikimedia Commons\n\n#hayvanlar #devpanda"
+}

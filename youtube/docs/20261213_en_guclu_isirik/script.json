@@ -1,0 +1,265 @@
+{
+ "title": "DÜNYANIN EN GÜÇLÜ ISIRIKLARI",
+ "subtitle": "564 newtondan 182.200 newtona",
+ "mechanic": "strength_tower",
+ "journey": {
+  "meter": false,
+  "label": "ISIRIK",
+  "unit": "N",
+  "scale": "log",
+  "min": 300,
+  "max": 200000,
+  "direction": "up",
+  "zones": [
+   [
+    300,
+    1000,
+    "İNSAN LİGİ"
+   ],
+   [
+    1000,
+    2500,
+    "AVCILAR LİGİ"
+   ],
+   [
+    2500,
+    15000,
+    "TİMSAH LİGİ"
+   ],
+   [
+    15000,
+    200000,
+    "DEVLER ÇAĞI"
+   ]
+  ],
+  "stats": [],
+  "range_label": "ISIRIK",
+  "palette": [
+   [
+    0,
+    [
+     22,
+     24,
+     30
+    ]
+   ],
+   [
+    200000,
+    [
+     30,
+     20,
+     18
+    ]
+   ]
+  ],
+  "rays": 0,
+  "particles": null,
+  "glow": null,
+  "card": [
+   40,
+   110,
+   1120,
+   630
+  ],
+  "sub_cx": 960,
+  "dec": 0,
+  "music": [
+   "Earth_Prelude.mp3",
+   "Deep_Haze.mp3"
+  ]
+ },
+ "intro_photos": [
+  "14_0",
+  "06_0",
+  "05_0",
+  "13_0"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "depth": 300,
+   "text": "Bir Amerika aligatorunun ısırığı laboratuvarda on üç bin yüz yetmiş iki newton olarak ölçüldü. Bu kuvvet, yaklaşık bin üç yüz kırk kilogramlık bir ağırlığın tek bir anda çenelerin arasına binmesine denk. Ama listenin en sonundaki ısırığı duyunca şaşıracaksınız. Bugün dünyanın en güçlü ısırığına sahip hayvanlarını en zayıftan en güçlüye doğru tek tek tanıyoruz. Her hayvan sağdaki çene sensörünü ısıracak ve kuvveti güç kulesinde yükselecek. Kuleyi ve rekor tablosunu takip edin.",
+   "text_en": "An American alligator's bite was measured in the laboratory at 13,172 newtons. That force is equal to a weight of about 1,340 kilograms pressing down between the jaws in a single instant. But you will be amazed when you hear about the bite at the very end of the list. Today we meet the animals with the strongest bites in the world one by one, from the weakest to the strongest. Each animal will bite the jaw sensor on the right, and its force will climb up the strength tower. Follow the tower and the record table."
+  },
+  {
+   "type": "zone",
+   "depth": 300,
+   "name": "İNSAN LİGİ",
+   "name_en": "HUMAN LEAGUE",
+   "range": "300 – 1.000 newton",
+   "range_en": "300 – 1,000 newtons",
+   "text": "İlk durağımız insan ligi. Isırık kuvveti newton ile ölçülür. Bir newton, avucumuzdaki yüz gramlık bir elmanın yaptığı baskıya yakındır. Bu ligdeki hayvanlar, bizim çenemize yakın bir güçle ısırıyor. Ölçümlerin bir kısmı hayvanın ısırdığı özel bir sensörle yapılıyor, bir kısmı da kafatası ve çene kaslarından hesaplanıyor. Şimdi ilk sensörümüzü bir kaplumbağaya uzatıyoruz.",
+   "text_en": "Our first stop is the human league. Bite force is measured in newtons. One newton is close to the pressure of a 100 gram apple resting in the palm of your hand. The animals in this league bite with a force close to that of our own jaws. Some measurements are made with a special sensor that the animal bites, and others are calculated from the skull and the jaw muscles. Now we hold out our first sensor to a turtle."
+  },
+  {
+   "type": "creature",
+   "depth": 564,
+   "name": "Kapan Kaplumbağası",
+   "latin": "Chelydra serpentina",
+   "name_en": "Common Snapping Turtle",
+   "range": "564 N",
+   "text": "Listemiz Kuzey Amerika'nın tatlı sularında yaşayan kapan kaplumbağasıyla başlıyor. Bir araştırmada bu türün ısırık kuvveti altmış iki ile beş yüz altmış dört newton arasında ölçüldü. Ağzında hiç diş yok, ama çeneleri keskin bir gaga gibi. Bilimsel adı serpentina, yani yılan gibi demek, çünkü başı ve boynu son derece hareketli. Karada geçimsiz ve kavgacı görünür, suda ise genellikle kaçıp çamura gömülür. Uzun süreli işaretleme çalışmaları, bazı bireylerin yüz yaşını geçebildiğini gösteriyor.",
+   "text_en": "Our list begins with the common snapping turtle, which lives in the fresh waters of North America. In one study, this species' bite force was measured at between 62 and 564 newtons. It has no teeth at all, but its jaws work like a sharp beak. Its scientific name, serpentina, means snake-like, because its head and neck are extremely mobile. On land it looks bad-tempered and combative, but in water it usually flees and buries itself in the mud. Long-term marking studies suggest that some individuals can live past 100 years."
+  },
+  {
+   "type": "landmark",
+   "depth": 700,
+   "name": "İnsan Isırığı",
+   "name_en": "Human Bite",
+   "value": "300 – 700 N",
+   "value_en": "300 – 700 N",
+   "text": "Şimdi kendi çenemize bakalım. Bir insanın azı dişleriyle ısırma kuvveti ortalama üç yüz ile yedi yüz newton arasında. Yani kapan kaplumbağası tam bizim ligimizde ısırıyor. Ama listenin geri kalanı için aynı şeyi söyleyemeyiz.",
+   "text_en": "Now let's look at our own jaws. The average bite force of a human at the molars is between 300 and 700 newtons. So the snapping turtle bites right in our league. But we cannot say the same for the rest of the list."
+  },
+  {
+   "type": "zone",
+   "depth": 1000,
+   "name": "AVCILAR LİGİ",
+   "name_en": "HUNTERS' LEAGUE",
+   "range": "1.000 – 2.500 newton",
+   "range_en": "1,000 – 2,500 newtons",
+   "text": "İkinci ligde kuvvet bin newtonu aşıyor. Burada büyük kediler, ayılar, iri kaplumbağalar ve ilk timsahlar var. Bu ligin hayvanları avlarını çoğu zaman tek bir güçlü ısırıkla etkisiz hale getiriyor. Ama bu ligde bir de hiç beklemediğiniz bir bitki yiyici var. Gösterge şimdi bizim çenemizin iki, hatta üç katına çıkacak.",
+   "text_en": "In the second league the force goes above 1,000 newtons. Here we find big cats, bears, large turtles and the first crocodilians. The animals in this league often subdue their prey with a single powerful bite. But this league also has a plant eater you would never expect. The gauge is about to climb to two or even three times the force of our own jaws."
+  },
+  {
+   "type": "creature",
+   "depth": 1234.3,
+   "name": "Kaplan",
+   "latin": "Panthera tigris",
+   "name_en": "Tiger",
+   "range": "1.234 N",
+   "text": "Avcılar liginin ilk adı kaplan. Köpek dişlerinin ucundaki ortalama ısırık kuvveti bin iki yüz otuz dört newton olarak hesaplandı. Kaplan avını genellikle pusudan yakalar ve boğazından ısırarak, hayvan ölene kadar bırakmaz. Ne yazık ki kaplanlar yirminci yüzyılın başından bu yana eski yayılış alanlarının en az yüzde doksan üçünü kaybetti. Listenin devamı daha da şaşırtıcı; bu tür belgeselleri kaçırmamak için kanala abone olabilirsiniz.",
+   "text_en": "The first name in the hunters' league is the tiger. The average bite force at the tips of its canine teeth was calculated at 1,234 newtons. The tiger usually catches its prey from ambush and bites its throat, not letting go until the animal dies. Sadly, since the early 20th century tigers have lost at least 93 percent of their historic range. The rest of the list is even more surprising; subscribe to the channel so you don't miss documentaries like this."
+  },
+  {
+   "type": "creature",
+   "depth": 1298.9,
+   "name": "Dev Panda",
+   "latin": "Ailuropoda melanoleuca",
+   "name_en": "Giant Panda",
+   "range": "1.299 N",
+   "text": "Sırada hiç beklemediğiniz bir isim var: dev panda. Yüz on yedi buçuk kilogramlık bir pandanın köpek dişlerinde bin iki yüz doksan dokuz newton ölçüldü. Bu, kaplan için hesaplanan ortalamadan bile fazla. Azı dişlerinde ise kuvvet bin sekiz yüz on altı newtona çıkıyor. Peki bu güç ne için? Pandanın besininin yaklaşık yüzde doksan dokuzu bambu. Sert bambuyu ezmek için iri azı dişleri ve çene kaslarına yer açan geniş kafatası yuvaları var. Bambuyu tutmak için de başparmak gibi çalışan özel bir kemik kullanıyor.",
+   "text_en": "Next comes a name you would never expect: the giant panda. In a 117.5 kilogram panda, 1,299 newtons were measured at the canine teeth. That is even more than the average calculated for the tiger. At the carnassial teeth the force rises to 1,816 newtons. So what is all this power for? About 99 percent of the panda's diet is bamboo. To crush tough bamboo it has large molar teeth and wide skull hollows that make room for its jaw muscles. To hold the bamboo it uses a special bone that works like a thumb."
+  },
+  {
+   "type": "creature",
+   "depth": 1593.8,
+   "name": "Aslan",
+   "latin": "Panthera leo",
+   "name_en": "Lion",
+   "range": "1.594 N",
+   "text": "Afrika savanlarının kralı aslan, ama burada sahne dişilerin. Bir dişi aslanın köpek dişlerindeki ısırık kuvveti bin beş yüz doksan dört newton olarak ölçüldü. Bu, yaklaşık yüz altmış iki kilogramlık bir baskıya eşit. Sürüdeki dişiler genellikle birlikte avlanır. Aslan avını hızlı bir koşu ve son bir sıçrayışla yakalar, sonra boğazına ya da burnuna kenetlenir. Bu ısırığı on üç dakikaya kadar hiç gevşetmeden tutabiliyor.",
+   "text_en": "The lion is the king of the African savanna, but here the stage belongs to the females. The bite force at a lioness's canine teeth was measured at 1,594 newtons. That is equal to the pressure of about 162 kilograms. The females of a pride usually hunt together. A lion catches its prey with a fast rush and a final leap, then clamps onto its throat or muzzle. It can hold this bite without loosening it for up to 13 minutes."
+  },
+  {
+   "type": "creature",
+   "depth": 1872,
+   "name": "Aligator Kaplumbağası",
+   "latin": "Macrochelys temminckii",
+   "name_en": "Alligator Snapping Turtle",
+   "range": "1.872 N",
+   "text": "Aligator kaplumbağası Kuzey Amerika'nın en büyük tatlı su kaplumbağası ve dünyanın en ağır tatlı su kaplumbağalarından biri. İki bin yirmi üç yılında yapılan bir çalışmada ısırık kuvvetinin sekiz ile bin sekiz yüz yetmiş iki newton arasında değiştiği bulundu. En ilginç silahı ise dilinde. Dilinin ucunda solucana benzeyen pembe bir çıkıntı var. Bulanık suyun dibinde ağzını açıp hareketsiz bekliyor ve bu sahte solucanı kıpırdatıyor. Yem sandığı şeye yaklaşan balık, bir anda bu çenelerin arasında kalıyor.",
+   "text_en": "The alligator snapping turtle is the largest freshwater turtle in North America and one of the heaviest freshwater turtles in the world. A 2023 study found that its bite force ranges between 8 and 1,872 newtons. But its most interesting weapon is on its tongue. At the tip of its tongue is a pink, worm-like appendage. It waits motionless at the bottom of murky water with its mouth open and wiggles this fake worm. A fish that comes close to what it thinks is food suddenly finds itself between these jaws."
+  },
+  {
+   "type": "creature",
+   "depth": 2006,
+   "name": "Gavyal",
+   "latin": "Gavialis gangeticus",
+   "name_en": "Gharial",
+   "range": "2.006 N",
+   "text": "Hindistan yarımadasının nehirlerinde yaşayan gavyal, en uzun timsahlardan biri. Uzun ve ince burnunda birbirine geçen yüz on keskin diş var ve bu çene balık yakalamak için mükemmel. Ağırlıkları yüz üç ile yüz yirmi bir kilogram arasındaki iki bireyde ölçüm yapıldı. Ortalama ısırık kuvvetleri bin yedi yüz seksen dört ile iki bin altı newton çıktı. Yetişkin erkeklerin burnunun ucunda toprak bir çömleğe benzeyen bir şişkinlik bulunur ve tür adını çömlek anlamına gelen gara kelimesinden alır.",
+   "text_en": "The gharial, which lives in the rivers of the Indian subcontinent, is one of the longest crocodilians. Its long, narrow snout holds 110 sharp, interlocking teeth, perfect for catching fish. Two individuals weighing 103 to 121 kilograms were measured. Their average bite forces came out at 1,784 to 2,006 newtons. Adult males have a bulge at the tip of the snout that resembles an earthen pot, and the species takes its name from the word ghara, meaning pot."
+  },
+  {
+   "type": "creature",
+   "depth": 2020.6,
+   "name": "Güneş Ayısı",
+   "latin": "Helarctos malayanus",
+   "name_en": "Sun Bear",
+   "range": "2.021 N",
+   "text": "Güneydoğu Asya ormanlarının güneş ayısı, dünyanın en küçük ayısı. Omuz yüksekliği yaklaşık yetmiş santimetre, ağırlığı yirmi beş ile altmış beş kilogram arasında. Ama bu küçük ayı boyuna göre inanılmaz güçlü ısırıyor. Elli kilogramlık bir güneş ayısının arka azı dişlerinde yaklaşık iki bin yirmi bir newtona kadar kuvvet ölçüldü. Bütün ayılar içinde ağaçlarda en çok vakit geçiren tür. Petekteki balı çok sevdiği için Malay dilinde bal ayısı diye anılıyor.",
+   "text_en": "The sun bear of the forests of Southeast Asia is the smallest bear in the world. It stands about 70 centimetres at the shoulder and weighs between 25 and 65 kilograms. Yet this small bear bites incredibly hard for its size. In a 50 kilogram sun bear, a force of up to about 2,021 newtons was measured at the rear molars. It is the most tree-dwelling of all bears. Because it loves honey from honeycombs, it is called the honey bear in Malay."
+  },
+  {
+   "type": "zone",
+   "depth": 2500,
+   "name": "TİMSAH LİGİ",
+   "name_en": "CROCODILE LEAGUE",
+   "range": "2.500 – 15.000 newton",
+   "range_en": "2,500 – 15,000 newtons",
+   "music_switch": true,
+   "text": "Ve şimdi en ağır lige giriyoruz: timsah ligi. Burada kuvvet iki bin beş yüz newtondan başlayıp on beş bin newtona kadar çıkıyor. Listemizin bu bölümünde yalnızca timsahlar var. Bilim insanları bugün yaşayan hayvanların en güçlü ısırıklarını, timsahların ısırdığı özel kuvvet ölçerlerle kaydetti. Gösterge şimdi hızla yükselecek. Sensörümüzü sıkıca tutun.",
+   "text_en": "And now we enter the heaviest league: the crocodile league. Here the force starts at 2,500 newtons and rises up to 15,000 newtons. In this part of our list there are only crocodilians. Scientists recorded the strongest bites of living animals with special force meters bitten by crocodilians. The gauge is about to climb fast. Hold on tight to our sensor."
+  },
+  {
+   "type": "creature",
+   "depth": 4310,
+   "name": "Kara Kayman",
+   "latin": "Melanosuchus niger",
+   "name_en": "Black Caiman",
+   "range": "4.310 N",
+   "text": "Amazon havzasının en büyük avcısı kara kayman. Kaymanlar arasında en büyük tür. Boyu beş metreyi, ağırlığı dört yüz elli kilogramı aşabiliyor. Üç metre boyunda ve yüz üç kilogram ağırlığındaki bir kara kaymanın ısırık kuvveti dört bin üç yüz on newton olarak ölçüldü. Bu, listedeki güneş ayısının iki katından fazla. Üstelik bu birey, türün en büyüklerinin yanında oldukça küçüktü. Kara kayman, yaşadığı yerdeki neredeyse her hayvanı avlayabilen bir tepe avcısı.",
+   "text_en": "The largest predator in the Amazon basin is the black caiman. It is the largest of all caimans. It can grow longer than five metres and heavier than 450 kilograms. A black caiman three metres long and weighing 103 kilograms was found to have a bite force of 4,310 newtons. That is more than twice the sun bear on our list. And this individual was quite small next to the largest of its kind. The black caiman is an apex predator able to take almost any animal within its range."
+  },
+  {
+   "type": "creature",
+   "depth": 7295,
+   "name": "Bataklık Timsahı",
+   "latin": "Crocodylus palustris",
+   "name_en": "Mugger Crocodile",
+   "range": "7.295 N",
+   "text": "Hindistan ve Sri Lanka'nın bataklık timsahı. İki yüz yedi kilogram ağırlığındaki bir bireyin ısırık kuvveti yedi bin iki yüz doksan beş newton olarak ölçüldü. Ama onu asıl ünlü yapan zekâsı. Kuşların yuva yaptığı mevsimde başının üzerinde dal ve çubuk dengeleyerek bekliyor. Yuvası için dal arayan kuş yaklaşınca tuzak kapanıyor. Bu yüzden alet kullandığı kaydedilen ilk sürüngenlerden biri sayılıyor. Hava çok soğuduğunda ya da çok ısındığında, altı metreye kadar derinleşen yuvalara çekiliyor.",
+   "text_en": "Next is the mugger crocodile of India and Sri Lanka. An individual weighing 207 kilograms had a measured bite force of 7,295 newtons. But what really makes it famous is its cunning. During the birds' nesting season it waits with sticks and branches balanced on its head. When a bird looking for nesting material comes close, the trap snaps shut. That is why it is considered one of the first reptiles recorded using tools. When the weather gets too cold or too hot, it retreats into burrows up to six metres deep."
+  },
+  {
+   "type": "creature",
+   "depth": 13172,
+   "name": "Amerika Aligatoru",
+   "latin": "Alligator mississippiensis",
+   "name_en": "American Alligator",
+   "range": "13.172 N",
+   "text": "Ve canlı hayvanların zirvesine yaklaşıyoruz: Amerika aligatoru. Yetişkin bir aligatorun ısırığı laboratuvarda on üç bin yüz yetmiş iki newtona kadar ölçüldü. Uzun süre bu, laboratuvarda ölçülmüş en güçlü ısırık rekoruydu. İşin ilginç yanı, çeneyi açan kasları oldukça zayıf. Ağzı kapalıyken çeneleri elle ya da bir bantla bile kapalı tutulabiliyor. Ağzında yetmiş dört ile seksen diş var ve dişlerini yaklaşık her yıl yeniliyor. Uzun ömrü boyunca iki binden fazla diş eskitebiliyor.",
+   "text_en": "And we are approaching the top among living animals: the American alligator. The bite of an adult alligator was measured in the laboratory at up to 13,172 newtons. For a long time this was the record for the strongest bite ever measured in a laboratory. Interestingly, the muscles that open its jaws are quite weak. When its mouth is closed, the jaws can be held shut by hand or even with tape. It has 74 to 80 teeth and replaces them about once a year. Over its long life it can go through more than 2,000 teeth."
+  },
+  {
+   "type": "landmark",
+   "depth": 16414,
+   "name": "Tuzlu Su Timsahı",
+   "latin": "Crocodylus porosus",
+   "name_en": "Saltwater Crocodile",
+   "value": "16.414 N",
+   "value_en": "16,414 N",
+   "chapter": true,
+   "text": "Ama aynı ölçümlerde daha büyük bir rakam da çıktı. Dört metre altmış santimetre boyunda, beş yüz otuz bir kilogramlık bir tuzlu su timsahının ısırığı on altı bin dört yüz on dört newton ölçüldü. Bugün yaşayan hayvanlar arasında bilinen en güçlü ısırık bu.",
+   "text_en": "But the same measurements produced an even bigger number. A saltwater crocodile 4.6 metres long and weighing 531 kilograms bit with a force of 16,414 newtons. This is the strongest known bite of any living animal."
+  },
+  {
+   "type": "landmark",
+   "depth": 57000,
+   "name": "Tyrannosaurus rex",
+   "name_en": "Tyrannosaurus rex",
+   "value": "57.000 N",
+   "value_en": "57,000 N",
+   "text": "Peki ya geçmişte? İki bin on iki yılında bir bilgisayar modeli hazırlandı. Buna göre yetişkin bir Tyrannosaurus rex, arka dişleriyle otuz beş bin ile elli yedi bin newton uygulayabiliyordu. Bu, karada yaşamış herhangi bir hayvanın en güçlü ısırığı.",
+   "text_en": "And what about the past? In 2012 a computer model was built. According to it, an adult Tyrannosaurus rex could exert 35,000 to 57,000 newtons with its back teeth. That is the most powerful bite of any land animal that has ever lived."
+  },
+  {
+   "type": "landmark",
+   "depth": 182200,
+   "name": "Megalodon",
+   "name_en": "Megalodon",
+   "value": "182.200 N",
+   "value_en": "182,200 N",
+   "chapter": true,
+   "text": "Ve güç kulesinin zili çalıyor. Dev köpekbalığı megalodon, yaklaşık yirmi üç milyon ile üç buçuk milyon yıl önce okyanuslarda yaşadı. Isırık kuvvetinin yüz sekiz bin beş yüz ile yüz seksen iki bin iki yüz newton arasında olduğu tahmin ediliyor. Ağzında beş sıra halinde iki yüz elliden fazla diş vardı.",
+   "text_en": "And the bell of the strength tower rings. The giant shark megalodon lived in the oceans from about 23 to 3.6 million years ago. Its bite force is estimated at between 108,500 and 182,200 newtons. Its jaws held more than 250 teeth in five rows."
+  },
+  {
+   "type": "outro",
+   "depth": 182200,
+   "text": "Kapan kaplumbağasının beş yüz altmış dört newtonundan megalodonun tahmini yüz seksen iki bin newtonuna kadar uzun bir yol geldik. Bugün yaşayan en güçlü çeneler timsahlara ait. Ama listenin en şaşırtıcı ismi belki de bambu yiyen dev pandaydı. Siz hangisini beklemiyordunuz? Yorumlarda yazın. Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere.",
+   "text_en": "We have come a long way, from the snapping turtle's 564 newtons to the megalodon's estimated 182,000 newtons. Today the strongest jaws alive belong to crocodilians. But perhaps the most surprising name on the list was the bamboo-eating giant panda. Which one did you not expect? Tell us in the comments. If you enjoyed this journey, don't forget to subscribe to the channel and like the video. See you in the next documentary."
+  }
+ ]
+}
