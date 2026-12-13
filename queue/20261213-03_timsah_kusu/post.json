@@ -1,0 +1,108 @@
+{
+  "name": "timsah kuşu",
+  "group": "kuş",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "TİMSAHIN AĞZINI",
+        "W"
+      ]
+    ],
+    [
+      [
+        "TEMİZLEDİĞİ",
+        "R"
+      ]
+    ],
+    [
+      [
+        "SÖYLENEN KUŞ",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "TİMSAH KUŞU",
+  "card_top": [
+    "19-21 cm boyunda, siyah",
+    "beyaz maskeli bir kıyı kuşu."
+  ],
+  "card_bottom": [
+    "Timsahın ağzını temizlediği",
+    "efsanesi Herodot'a dayanır,",
+    "ama hiç belgelenmedi."
+  ],
+  "right": [
+    "Senegal'den Etiyopya'ya uzanan",
+    "Afrika nehirlerinde yaşar.",
+    "Mısır adını taşır, orada yok.",
+    "Yumurtalarını kuma gömer ve",
+    "ıslak tüyleriyle serinletir."
+  ],
+  "loc": "Sahra Altı Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.4,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.55,
+      "cy": 0.45,
+      "zoom": 1.5
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.6,
+      "cy": 0.5,
+      "zoom": 2.2
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/247311753/original.jpeg",
+      "author": "Don Wellmann",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/456949110/original.jpeg",
+      "author": "Don Wellmann",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/451992989/original.jpeg",
+      "author": "AJ Beavan",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "quiz": {
+    "yt_title": "Bu Kuşun Meşhur Bir Efsanesi Var. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "EFSANE KUŞ",
+        "text": "Bir efsane, onun dev sürüngenlerin ağzını temizlediğini anlatır; hiç belgelenmedi."
+      },
+      {
+        "title": "KUMA GÖMÜYOR",
+        "text": "Yumurtalarını kuma gömüyor, ayrılırken üzerlerini kumla örtüyor."
+      },
+      {
+        "title": "ISLAK KARIN",
+        "text": "Sıcakta karın tüylerini ıslatıp yumurtaları serinletiyor."
+      }
+    ],
+    "en": {
+      "title": "This Bird Has a Famous Legend. Can You Name It?",
+      "description": "The Egyptian plover, or crocodile bird, is said to clean crocodile mouths, but that was never documented. What is true: it buries its eggs in sand and soaks them with water from its wet belly feathers to cool them."
+    }
+  },
+  "caption": "Timsahların ağzını temizlediği anlatılan timsah kuşunun bu efsanesi hiç belgelenmedi ama sıcakta ıslak karın tüyleriyle yumurtalarını serinlettiği doğru. 🐦💧\n\n#terrawildnature #ilginçbilgiler #timsahkuşu"
+}

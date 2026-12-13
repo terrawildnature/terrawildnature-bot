@@ -783,3 +783,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem (1,21) ve tehlike (1,13) güçlü; balık/amfibi/deniz omurgasızı zayıf. Reels'te tuhaf görünüm (içerik 1,68) güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 14→15: hirola (memeli, gizem: 300-500 birey kaldı). Reels 8→9: gavyal (sürüngen, tuhaf görünüm: burun topuzu, Rites müziği). Elenen: büyük bilbi, yarasa kulaklı tilki, narval (zaten kullanılmış).
 - Sonra kontrol et: Hirola (gizem) içerik ≥1,0 mı; gavyal Reels'i (tuhaf görünüm) izlenme süresi. Aday havuzu daraldı: önce used.txt'te Türkçe+bilimsel ad ara (bilbi gibi kullanılmışlar çıkıyor).
+
+## 2026-12-13 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem (1,21) ve tehlike (1,13) güçlü; kuş/balık/amfibi zayıf, tuhaf yetenek/görünüm zayıf. Reels'te tuhaf görünüm güçlü, süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 13→15: hayalet yarasa (memeli, tehlike), timsah kuşu (kuş, gizem: timsah temizleme efsanesi, belgelenmemiş). Reels 8→9: sıçrayan tavşan (memeli, benzetme: kanguru gibi zıplayan kemirgen, Comfortable_Mystery_2). Elenen: Pireneler desmanı (sadece doldurulmuş örnek fotoğrafı).
+- Sonra kontrol et: Timsah kuşu (gizem) ve hayalet yarasa (tehlike) içerik ≥1,0 mı. Aday havuzu çok daraldı: Commons/iNat'ta aramadan önce used.txt'te bilimsel+Türkçe adı ara; yarasa, kemirgen, kaplumbağa, yılan cinsleri hâlâ az kullanıldı.

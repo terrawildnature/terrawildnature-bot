@@ -586,3 +586,5 @@ güney kırmızı muntjak (Reels) | Muntiacus muntjak
 hirola | Beatragus hunteri
 gavyal (Reels) | Gavialis gangeticus
 Sıçrayan tavşan (Reels) | Pedetes capensis
+hayalet yarasa | Vampyrum spectrum
+timsah kuşu | Pluvianus aegyptius
