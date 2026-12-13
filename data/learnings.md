@@ -773,3 +773,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem (1,21) ve tehlike (1,13) güçlü; balık/amfibi/deniz omurgasızı zayıf. Reels'te tuhaf görünüm (içerik 1,68, 4 adet) güçlü, süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 13→15: anakara serowu (memeli, sayı), adi potoo (kuş, gizem). Reels 8→9: güney kırmızı muntjak (memeli, sayı kancası: 6-7 kromozom). Elenen: solenodon (iNat'ta tek foto ölü hayvan), altın burunlu maymun (zaten kullanılmış).
 - Sonra kontrol et: Potoo (gizem) içerik ≥1,0 mı; muntjak Reels'i (sayı) izlenme süresi. iNat'ta tek gözlemcinin seri fotoğrafında önce küçük resim kontrol et (ölü hayvan, arkadan/bulanık kare çıkabiliyor).
+
+## 2026-12-13 (gece çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı (hedef dolu).
+- Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur.
