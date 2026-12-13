@@ -1,0 +1,36 @@
+{
+  "name": "hirola",
+  "group": "memeli",
+  "hook_style": "gizem",
+  "title": [
+    [["BU ANTİLOP DÜNYADA", "W"]],
+    [["SADECE 300-500", "R"]],
+    [["TANE KALDI", "R"]]
+  ],
+  "card_title": "HİROLA",
+  "card_top": ["Omuzda 99-125 cm boyunda,", "73-118 kiloluk bir antilop."],
+  "card_bottom": ["Gözlerinin altındaki koyu", "bezler yüzünden 'dört gözlü", "antilop' diye anılır."],
+  "right": ["Kenya-Somali sınırında en", "çok 1.500 km²'lik alanda", "yaşar. 1970'lerde 10.000-", "15.000 kadardı. Yüzeyde su", "olmadan da yaşayabilir."],
+  "loc": "Kenya, Somali",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.55, "cy": 0.3, "zoom": 1.1},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.55, "cy": 0.5, "zoom": 1.3},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.55, "cy": 0.45, "zoom": 1.6}
+  },
+  "credits": [
+    {"use": "cover", "title": "File:Hirola head with sub-orbital glands.jpg", "author": "JRProbert", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "top", "title": "File:Bachelor herd.jpg", "author": "JRProbert", "license": "CC BY-SA 4.0", "public_domain": false},
+    {"use": "inner", "title": "File:Beatragus hunteri 176040791.jpg", "author": "Jan Ebr", "license": "CC BY 4.0", "public_domain": false}
+  ],
+  "quiz": {
+    "yt_title": "Bu Antilobun Dünyada 500'den Az Kaldı. Adını Biliyor musun?",
+    "facts": [
+      {"title": "DÖRT GÖZLÜ", "text": "Gözlerinin altındaki koyu bezler yüzünden ona dört gözlü antilop denir."},
+      {"title": "ÇOK AZ KALDI", "text": "Doğada yalnızca üç yüz ile beş yüz kadarı yaşıyor."},
+      {"title": "SUSUZ YAŞAR", "text": "Yüzeyde su bulunmayan kurak bölgelerde de hayatta kalabilir."}
+    ],
+    "en": {"title": "This Antelope Has Fewer Than 500 Left. Name It?",
+           "description": "Only 300-500 of these antelopes remain in the wild. Dark glands under their eyes earn them the nickname four-eyed antelope, and they can live without surface water. It is the hirola."}
+  },
+  "caption": "Kenya-Somali sınırında yaşayan hirola, doğada yalnızca 300-500 bireyi kalmış ve gözlerinin altındaki koyu bezler yüzünden 'dört gözlü antilop' diye anılan nadir bir antilop. 🦌👀\n\n#terrawildnature #ilginçbilgiler #hirola\n\n📷 JRProbert (CC BY-SA 4.0), Jan Ebr (CC BY 4.0) / Wikimedia Commons"
+}
