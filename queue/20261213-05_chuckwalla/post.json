@@ -1,0 +1,94 @@
+{
+ "name": "chuckwalla",
+ "group": "sürüngen",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU KERTENKELE",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KENDİNİ ŞİŞİRİP",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KAYAYA SIKIŞIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "CHUCKWALLA",
+ "card_top": [
+  "Kaya çatlağına girip akciğerlerini",
+  "şişiriyor ve oraya kilitleniyor."
+ ],
+ "card_bottom": [
+  "Şişen gövdesi onu çatlakta sıkıca",
+  "tutuyor. İnsanlara zararsız, tehlike",
+  "anında koşup saklanıyor."
+ ],
+ "right": [
+  "Amerika'nın çöllerinde yaşar.",
+  "Boyu 51 cm'ye, ağırlığı",
+  "0,9 kg'a ulaşabilir.",
+  "Çoğunlukla bitki yer:",
+  "kreozot çalısı çiçeklerini sever."
+ ],
+ "loc": "ABD, Meksika çölleri",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.62,
+   "cy": 0.3,
+   "zoom": 1.6
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.3,
+   "cy": 0.55,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Common Chuckwalla (Sauromalus ater) (52368665837).jpg",
+   "author": "Joshua Tree National Park",
+   "license": "Public domain",
+   "public_domain": true
+  }
+ ],
+ "caption": "Amerika çöllerinin yassı gövdeli kertenkelesi chuckwalla, tehlikede kaya çatlağına girip akciğerlerini şişirerek oraya kilitleniyor. 🦎🪨\n\n#terrawildnature #ilginçbilgiler #chuckwalla",
+ "quiz": {
+  "yt_title": "Bu Kertenkele Kendini Şişirip Kayaya Kilitleniyor. Adı Ne?",
+  "facts": [
+   {
+    "title": "KENDİNİ ŞİŞİRİR",
+    "text": "Tehlikede kaya çatlağına girip akciğerlerini şişirerek oraya kilitleniyor."
+   },
+   {
+    "title": "BİTKİ OBURU",
+    "text": "Çoğunlukla kreozot çalısının çiçeklerini, yapraklarını ve meyvelerini yiyor."
+   },
+   {
+    "title": "YARIM METRE",
+    "text": "Toplam boyu yaklaşık elli bir santimetreye ulaşabiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Lizard Inflates Itself to Lock Into Rocks. Name It?",
+   "description": "When threatened, this desert lizard squeezes into a rock crevice and inflates its lungs to wedge itself in place. It mostly eats plants and grows up to 51 cm."
+  }
+ }
+}

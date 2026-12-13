@@ -588,3 +588,5 @@ gavyal (Reels) | Gavialis gangeticus
 Sıçrayan tavşan (Reels) | Pedetes capensis
 hayalet yarasa | Vampyrum spectrum
 timsah kuşu | Pluvianus aegyptius
+yabani deve | Camelus ferus
+chuckwalla | Sauromalus ater

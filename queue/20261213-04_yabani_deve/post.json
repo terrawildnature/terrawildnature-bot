@@ -1,0 +1,101 @@
+{
+ "name": "yabani deve",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU DEVEDEN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "DÜNYADA SADECE",
+    "W"
+   ]
+  ],
+  [
+   [
+    "950 TANE KALDI",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "YABANİ DEVE",
+ "card_top": [
+  "Deniz suyundan bile tuzlu suyu",
+  "içebiliyor, kışın kar yiyor."
+ ],
+ "card_bottom": [
+  "Evcil develerden genetik olarak",
+  "ayrı bir tür. Hörgüçleri daha",
+  "küçük ve konik biçimli."
+ ],
+ "right": [
+  "Çin'in kuzeybatısında ve",
+  "Moğolistan'ın güneybatısında",
+  "yaşar. Kum fırtınalarına karşı",
+  "dar burun delikleri ve uzun",
+  "kirpikleri vardır."
+ ],
+ "loc": "Çin, Moğolistan",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.6,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_top.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Camelus ferus Bactianus face closeup.JPG",
+   "author": "LadyofHats",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "File:Camelus ferus Bactianus hamburg.JPG",
+   "author": "LadyofHats",
+   "license": "Public domain",
+   "public_domain": true
+  }
+ ],
+ "caption": "Çin ve Moğolistan'ın çöllerinde yaşayan yabani deve, denizden bile tuzlu suyu içebiliyor ama dünyada yalnızca yaklaşık 950 tanesi kaldı. 🐪🏜️\n\n#terrawildnature #ilginçbilgiler #yabanideve",
+ "quiz": {
+  "yt_title": "Bu Deveden Dünyada Sadece 950 Tane Kaldı. Bil Bakalım!",
+  "facts": [
+   {
+    "title": "TUZLU SU İÇER",
+    "text": "Deniz suyundan bile daha tuzlu suyu içip yaşayabiliyor."
+   },
+   {
+    "title": "KAR YİYOR",
+    "text": "Kışın susuzluğunu gidermek için dağ yamaçlarındaki karı yiyor."
+   },
+   {
+    "title": "AYRI BİR TÜR",
+    "text": "Evcil develerin atası değil, genetik olarak tamamen ayrı bir tür."
+   }
+  ],
+  "en": {
+   "title": "Only 950 of These Camels Are Left. Can You Name It?",
+   "description": "This desert animal can drink water saltier than seawater, eats snow in winter, and is a separate species from domestic camels. Only about 950 remain."
+  }
+ }
+}
