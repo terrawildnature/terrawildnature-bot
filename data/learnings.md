@@ -793,3 +793,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem (1,22) güçlü, tuhaf yetenek/görünüm zayıf (0,77/0,76); sürüngen ve memeli en iyi gruplar. Reels'te tuhaf görünüm güçlü (1,24), süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 13→15: yabani deve (memeli, gizem: ~950 birey), chuckwalla (sürüngen, tuhaf yetenek, keşif). Reels 8→9: sheltopusik (sürüngen, tuhaf görünüm: yılana benzeyen kertenkele, The_Descent). Elenen: Filipin kartalı (fotoğraflar çok uzak/doldurulmuş), Platysternon (iNat'ta 1 foto).
 - Sonra kontrol et: Yabani deve (gizem) içerik ≥1,0 mı; sheltopusik Reels'i izlenme süresi. Aday havuzu çok dar: bilimsel adı used.txt'te grep'le; az kullanılanlar: Lanthanotus, Acrochordus, Pogona, Chelydra, Moschus, Tragulus, Orcaella.
+
+## 2026-12-14 (gece çalıştırması)
+- Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
+- Bugün uygulanan: Üretim yapılmadı (hedef dolu).
+- Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur.
