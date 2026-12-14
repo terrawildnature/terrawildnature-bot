@@ -1,9 +1,9 @@
-# YouTube büyüme raporu — 2026-12-14 00:32 (TR)
+# YouTube büyüme raporu — 2026-12-14 06:33 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **106**, toplam izlenme 148352, video 183
-- Abone değişimi: son 1 gün 1, son 7 gün 15 (None = henüz yeterli ölçüm yok)
+- Abone: **106**, toplam izlenme 151481, video 183
+- Abone değişimi: son 1 gün 0, son 7 gün 14 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **936** (takılma eşiği 250).
 İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.42). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
@@ -109,7 +109,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **936** (takılma eşiği 250).
 | Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |
 |---|---|---|---|---|---|---|---|
 | 2026-11-02 | 41 | 995 | 0.0 | 30 | 4.2 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
-| 2026-11-07 | 36 | 408 | 0.2 | 29 | 6.3 dk (%21) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
+| 2026-11-07 | 36 | 408 | 0.0 | 29 | 6.3 dk (%21) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
 | 2026-11-11 | 32 | 122 | 0.0 | 30 | 4.7 dk (%15) | 0 | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
 | 2026-11-14 | 29 | 329 | 1.5 | 28 | 4.9 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 25 | 135 | 0.2 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
@@ -117,9 +117,9 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **936** (takılma eşiği 250).
 | 2026-11-25 | 18 | 160 | 0.7 | 31 | 3.9 dk (%12) | 1 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
 | 2026-11-28 | 15 | 161 | 0.2 | 29 | 4.1 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 | 2026-12-02 | 11 | 278 | 0.2 | 27 | 4.5 dk (%17) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 8 | 329 | 22.5 | 29 | 4.0 dk (%14) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-05 | 8 | 330 | 21.5 | 29 | 4.0 dk (%14) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 | 2026-12-09 | 4 | 17 | 4.2 | 30 | 1.6 dk (%5) | 0 | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
-| 2026-12-12 | 1 | 41 | 41.0 | 11 |  |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
+| 2026-12-12 | 1 | 66 | 66.0 | 11 |  |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
 
 ## Geçmiş kararlar
 
@@ -131,3 +131,4 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **936** (takılma eşiği 250).
 - 2026-12-02 17:17 format kaldırıldı: kart (2026-12-02 17:17: medyan 421 (genel 859), takılma %40)
 - 2026-12-03 GROWTH: yeni format gercek (GERÇEK Mİ?) trial 1.2: 7 günlük medyan yerinde sayıyor (859→~900), iddia+oylama kancası yorum/abone getiriyor mu?
 - 2026-12-10 GROWTH: yakindan kanca kadrajı düzeltildi (focus): kral akbaba Short'unun ilk 2,4 sn'si boş gökyüzüydü (17 izl.); yeni format yok (7 gün medyanı 899→930)
+- 2026-12-14 GROWTH: yeni format yok (7 gün medyanı 934→1004, abone +15/7 gün); mini/top3 başlığında parantezli ad düzeltildi ('Pekan (fısher)' → 'Pekan'); belgesel: Türkiye/dünya dönüşüm kuralı
