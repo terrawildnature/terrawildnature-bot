@@ -18,11 +18,11 @@
   },
   "piksel": {
    "status": "active",
-   "weight": 0.71
+   "weight": 0.66
   },
   "yakindan": {
    "status": "active",
-   "weight": 0.91
+   "weight": 0.58
   },
   "kart": {
    "status": "retired",
@@ -56,17 +56,17 @@
   },
   "reels": {
    "status": "active",
-   "weight": 0.57,
+   "weight": 0.53,
    "reason": "2026-11-30: Analytics: Reels-kopya Shorts 1.20 abone/1000 izlenme, yeni kurgular 0.12 (10 kat fark)"
   },
   "mini": {
    "status": "active",
-   "weight": 1.99,
+   "weight": 2.16,
    "reason": "2026-11-30: reels anlatımı (abone/1000 1.21) + yakindan açılışı (en yüksek medyan 1034)"
   },
   "gercek": {
    "status": "active",
-   "weight": 2.02,
+   "weight": 1.85,
    "reason": "2026-12-03: postun doğrulanmış başlığı ilk saniyede iddia olarak + GERÇEK/YALAN oylaması (soru başlıkları 859 vs düz 421; mini'nin başlık kancası 895-946)"
   },
   "docmini": {
@@ -85,7 +85,7 @@
   "2026-12-10 GROWTH: yakindan kanca kadrajı düzeltildi (focus): kral akbaba Short'unun ilk 2,4 sn'si boş gökyüzüydü (17 izl.); yeni format yok (7 gün medyanı 899→930)",
   "2026-12-14 GROWTH: yeni format yok (7 gün medyanı 934→1004, abone +15/7 gün); mini/top3 başlığında parantezli ad düzeltildi ('Pekan (fısher)' → 'Pekan'); belgesel: Türkiye/dünya dönüşüm kuralı"
  ],
- "updated": "2026-12-14 06:33",
+ "updated": "2026-12-14 12:34",
  "baseline_48h": 935.5,
  "skip_groups": [
   "deniz omurgasızı"
