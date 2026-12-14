@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-13T16:38+00:00",
+ "checked": "2026-12-14T05:18+00:00",
  "adset_status": "ACTIVE",
- "spend_try": 7605.09,
- "reach": 116157,
- "impressions": 176463,
- "frequency": 1.52,
+ "spend_try": 0.0,
+ "reach": 0,
+ "impressions": 0,
+ "frequency": 0.0,
  "thruplays": 0,
  "followers": {
   "start": 1342,
@@ -16,8 +16,8 @@
   "window": {
    "since": "2026-12-10",
    "gained": 139,
-   "spend": 1168.87
+   "spend": 0.0
   }
  },
- "cost_per_extra_follower": 8.41
+ "cost_per_extra_follower": null
 }
