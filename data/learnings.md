@@ -803,3 +803,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem (1,22) güçlü; tuhaf yetenek/görünüm zayıf (0,77/0,76), balık/amfibi zayıf. Reels'te tuhaf görünüm güçlü (1,24), süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 14→15: fil hortumlu yılan (sürüngen, sayı: 40 dk suda). Reels 8→9: kanchil (memeli, tuhaf görünüm: 2 kilo + köpek dişi, Lost_Frontier). Elenen: misk geyiği/Lanthanotus (iNat'ta yetersiz/gizli foto).
 - Sonra kontrol et: Kanchil Reels'i (tuhaf görünüm) izlenme süresi. iNat'ta aynı gözlemcinin kamera tuzağı/boş orman karelerini ele; önce küçük resim sayfası (contact sheet) çıkar. Az kullanılanlar: Acrochordus granulatus, Orcaella, Chelydra, Pogona, Tarsius.
+
+## 2026-12-14 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem (1,21) güçlü, tuhaf yetenek/görünüm zayıf; Reels'te tuhaf görünüm güçlü, süperlatif zayıf (0,70); Dreamlike müziği güçlü (1,44).
+- Bugün uygulanan: Gönderi 13→15: gri tilki (memeli, benzetme), sakallı ejderha (sürüngen, gizem: sıcaklıkla cinsiyet değişimi). Reels 8→9: çizgili kokarca (memeli, tehlike, Dreamlike). Elenen: Orcaella, Tetrao (iNat'ta kötü foto, Commons araması boş döndü), genet/misk kedisi/Francois languru (kamera tuzağı/uzak kareler).
+- Sonra kontrol et: Sakallı ejderha (gizem) içerik ≥1,0 mı; kokarca Reels'i (tehlike) izlenme süresi. Reels kapağında tools/reel.py cover tam yükseklik kırpıp yakınlaştırıyor: hayvanın başı fotoğrafın üst yarısında olan kareler seç. Commons araması şu an boş dönüyor, iNat çalışıyor. Aday havuzu çok dar.
