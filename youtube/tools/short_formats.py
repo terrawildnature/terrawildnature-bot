@@ -1132,7 +1132,9 @@ def build(d):
 
 # ---------------- recipe, titles ----------------
 def name_title(name):
-    return " ".join(w[:1] + tr_lower(w[1:]) for w in name.split())
+    """'PEKAN (FISHER)' -> 'Pekan': the bracketed alias lost its capital and turned I into ı ('Pekan (fısher)')."""
+    core = name.split("(")[0].strip() or name
+    return " ".join(w[:1] + tr_lower(w[1:]) for w in core.split())
 
 
 def headline(post):
