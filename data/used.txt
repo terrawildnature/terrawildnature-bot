@@ -591,3 +591,4 @@ timsah kuşu | Pluvianus aegyptius
 yabani deve | Camelus ferus
 chuckwalla | Sauromalus ater
 sheltopusik (Reels) | Pseudopus apodus
+kanchil (Reels) | Tragulus kanchil
