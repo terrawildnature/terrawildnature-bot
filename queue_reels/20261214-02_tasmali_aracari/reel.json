@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Tasmalı araçari",
+ "group": "kuş",
+ "hook_style": "tuhaf görünüm",
+ "music": {
+  "file": "assets/music/Magic_Forest.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p4.jpg",
+  "cx": 0.5,
+  "cy": 0.38,
+  "title": [
+   [
+    [
+     "BU KUŞUN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "GAGASINDA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TIRTIKLAR",
+     "W"
+    ]
+   ],
+   [
+    [
+     "VAR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Gagası Tırtıklı Tasmalı Araçari Kuşu",
+ "en": {
+  "title": "The Serrated-Billed Collared Aracari",
+  "description": "The collared aracari is a small toucan with a notched, two-toned bill. Up to seven birds can sleep together in one tree cavity, and these birds even regurgitate large fruit seeds that often remain viable."
+ },
+ "caption": "Tasmalı araçari, gagasındaki tırtıklar ve ağaç kovuğunda yedi kuşa kadar birlikte uyumasıyla ormanın en sıra dışı tukan akrabalarından biri. 🐦🌴\n\n#terrawildnature #tasmalıaraçari\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/290343489/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/106836904/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/240423560/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/174874317/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/695420484/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/429463536/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/456535100/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/290343405/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/456535088/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuşun gagasının kenarında siyah ve sarımsı beyaz tırtıklar var.",
+   "image": "p1.jpg",
+   "cx": 0.65,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı tasmalı araçari; Meksika'dan Kolombiya ve Venezuela'ya kadar yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.3,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Ensesindeki dar kızıl şerit ona bu adı kazandırmış.",
+   "image": "p3.jpg",
+   "cx": 0.6,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Altı ile on beş kuş birlikte dolaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.35,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Geceleri yedi kuşa kadar tek bir ağaç kovuğunda uyuyabiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Meyve yemek için dalda baş aşağı bile sarkabiliyor.",
+   "image": "p6.jpg",
+   "cx": 0.35,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yavrulara ebeveynlerin yanı sıra üç yetişkin daha yiyecek taşıyabiliyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Büyük meyve çekirdeklerini geri çıkarıyor ve çoğu yeniden çimlenebiliyor.",
+   "image": "p8.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/290343489/original.jpg",
+   "author": "Irene",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/106836904/original.jpg",
+   "author": "Dan Fitzgerald (Fitz)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/240423560/original.jpeg",
+   "author": "Dario Taraborelli",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/174874317/original.jpeg",
+   "author": "Dario Taraborelli",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/695420484/original.jpg",
+   "author": "Dan Fitzgerald (Fitz)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/429463536/original.jpeg",
+   "author": "Sobeida Morales",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/456535100/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/290343405/original.jpg",
+   "author": "Irene",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/456535088/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
