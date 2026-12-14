@@ -1,0 +1,112 @@
+{
+  "name": "goral",
+  "group": "memeli",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "BU KEÇİ KAYALARDA",
+        "W"
+      ]
+    ],
+    [
+      [
+        "NEREDEYSE",
+        "W"
+      ],
+      [
+        "GÖRÜNMEZ",
+        "R"
+      ]
+    ],
+    [
+      [
+        "OLUYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "HİMALAYA GORALİ",
+  "card_top": [
+    "Gri-kahve tüyü kayalara",
+    "karışıp kamuflaj sağlıyor."
+  ],
+  "card_bottom": [
+    "Gün boyu kaya çıkıntısında",
+    "hareketsiz yatınca bulmak",
+    "çok zor, avcıları şaşırtıyor."
+  ],
+  "right": [
+    "Himalayalar'da 900-2750 m",
+    "arası yamaçlarda yaşar.",
+    "4-12 kişilik küçük sürüler",
+    "kurar; yaşlı erkekler tek gezer.",
+    "Doğada Yakın Tehdit altında."
+  ],
+  "loc": "Himalayalar",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.55,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.0
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.82,
+      "cy": 0.2,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/440297513/original.jpg",
+      "author": "Nicolás Tamargo",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/666290474/original.jpg",
+      "author": "SUBHASHGHULE",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/580165687/original.jpg",
+      "author": "Akshay",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Himalayalar'ın dik yamaçlarında yaşayan Himalaya goralinin gri-kahve tüyü kayalara öyle iyi karışıyor ki gün boyu hareketsiz yattığında bulmak çok zor. 🏔️🐐\n\n#terrawildnature #ilginçbilgiler #goral",
+  "quiz": {
+    "yt_title": "Bu Keçi Kayalarda Neredeyse Görünmez. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "USTA KAMUFLAJ",
+        "text": "Tüyü o kadar iyi karışıyor ki gün boyu yatarken bulmak çok zor."
+      },
+      {
+        "title": "YÜKSEKLERDE YAŞAM",
+        "text": "Himalaya yamaçlarında binlerce metre yükseklikte, dik kayalıklarda yaşıyor."
+      },
+      {
+        "title": "KÜÇÜK SÜRÜLER",
+        "text": "Dört ila on iki kişilik gruplar kuruyor, yaşlı erkekler yalnız geziyor."
+      }
+    ],
+    "en": {
+      "title": "This Goat Is Nearly Invisible on Rocks. Can You Name It?",
+      "description": "The Himalayan goral rests on rock ledges during the day, and its gray-brown coat is such good camouflage that it is extremely hard to spot. It lives high in the Himalayas in small groups of four to twelve, while older males travel alone."
+    }
+  }
+}

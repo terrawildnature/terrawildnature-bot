@@ -593,3 +593,5 @@ chuckwalla | Sauromalus ater
 sheltopusik (Reels) | Pseudopus apodus
 kanchil (Reels) | Tragulus kanchil
 fil hortumlu yılan | Acrochordus javanicus
+himalaya goralı | Naemorhedus goral
+kırmızı kuyruklu yılan | Gonyosoma oxycephalum

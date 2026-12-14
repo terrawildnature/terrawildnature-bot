@@ -1,0 +1,112 @@
+{
+  "name": "kırmızı kuyruklu yılan",
+  "group": "sürüngen",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU YILAN ASILARAK",
+        "W"
+      ]
+    ],
+    [
+      [
+        "HAVADAKİ",
+        "W"
+      ],
+      [
+        "KUŞU",
+        "R"
+      ]
+    ],
+    [
+      [
+        "KAPIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "KIRMIZI KUYRUKLU YILAN",
+  "card_top": [
+    "Ağaçlarda yaşar, nadiren",
+    "yere iner."
+  ],
+  "card_bottom": [
+    "Dallarda sarkarak kuşları,",
+    "yarasaları ve kertenkeleleri",
+    "havada yakalıyor."
+  ],
+  "right": [
+    "Güneydoğu Asya'da yaşar.",
+    "Dişiler 2,4 metreye ulaşır.",
+    "Korkunca boynunu hava",
+    "ile şişirip büyük görünür.",
+    "Esaret altında 20 yıl yaşar."
+  ],
+  "loc": "Güneydoğu Asya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.65,
+      "cy": 0.35,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.55,
+      "cy": 0.4,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.75,
+      "cy": 0.4,
+      "zoom": 1.4
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/463728238/original.jpg",
+      "author": "Philipp Hoenle",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "File:Gonyosoma oxycephalum, Red-tailed racer (in situ) - Huai Yang Waterfall National Park (29841538262).jpg",
+      "author": "Rushen",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "File:Red Tailed Racer (Gonyosoma oxycephalum) head and tail (22572953194).jpg",
+      "author": "Bernard DUPONT",
+      "license": "CC BY-SA 2.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Güneydoğu Asya ormanlarının kırmızı kuyruklu yılanı, ağaç dallarında asılı durup kuşları ve yarasaları havada yakalıyor. 🐍🌿\n\n#terrawildnature #ilginçbilgiler #kirmizikuyrukluyilan\n\n📷 Rushen (CC BY-SA 2.0), Bernard DUPONT (CC BY-SA 2.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Yılan Havadaki Kuşları Kapıyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "HAVADA AVCI",
+        "text": "Dallarda asılı durup kuşları ve yarasaları havada yakalıyor."
+      },
+      {
+        "title": "BOYNUNU ŞİŞİRİYOR",
+        "text": "Korktuğunda boynunu havayla şişirip kendini daha büyük gösteriyor."
+      },
+      {
+        "title": "2,4 METRE",
+        "text": "Dişileri neredeyse iki buçuk metreye kadar uzayabiliyor."
+      }
+    ],
+    "en": {
+      "title": "This Snake Snatches Birds Mid-Air. Can You Name It?",
+      "description": "The red-tailed green ratsnake lives in the trees of Southeast Asia and catches birds and bats in mid-air while hanging among branches. When stressed it inflates its neck with air to look larger, and females can reach 2.4 metres."
+    }
+  }
+}
