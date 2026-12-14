@@ -798,3 +798,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Rapor okunmadı; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörü yok.
 - Bugün uygulanan: Üretim yapılmadı (hedef dolu).
 - Sonra kontrol et: Sabah çalıştırmasında kuyruk azalmışsa önce Reels (<4), sonra gönderi doldur.
+
+## 2026-12-14 (sabah çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem (1,22) güçlü; tuhaf yetenek/görünüm zayıf (0,77/0,76), balık/amfibi zayıf. Reels'te tuhaf görünüm güçlü (1,24), süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 14→15: fil hortumlu yılan (sürüngen, sayı: 40 dk suda). Reels 8→9: kanchil (memeli, tuhaf görünüm: 2 kilo + köpek dişi, Lost_Frontier). Elenen: misk geyiği/Lanthanotus (iNat'ta yetersiz/gizli foto).
+- Sonra kontrol et: Kanchil Reels'i (tuhaf görünüm) izlenme süresi. iNat'ta aynı gözlemcinin kamera tuzağı/boş orman karelerini ele; önce küçük resim sayfası (contact sheet) çıkar. Az kullanılanlar: Acrochordus granulatus, Orcaella, Chelydra, Pogona, Tarsius.
