@@ -823,3 +823,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem güçlü, tuhaf yetenek/görünüm ve balık/amfibi/böcek zayıf; Reels'te tuhaf görünüm güçlü (1,24), süperlatif zayıf (0,70).
 - Bugün uygulanan: Gönderi 13→15: madagaskar gündüz gekosu (sürüngen, tuhaf yetenek: göz kapağı yok), sarı gözlü penguen (kuş, sayı: yuvaya 1 km). Reels 8→9: benekli hindi (kuş, tuhaf görünüm: tavus gibi göz benekleri, Shamanistic). Elenen: Mydaus, büyük grison, hoiho'nun ilk fotoğrafları (ölü/yol kazası fotoğrafı).
 - Sonra kontrol et: Hindi Reels'i (tuhaf görünüm) izlenme süresi. iNat'ta az gözlemli türlerde fotoğrafların çoğu yol kazası/ölü hayvan olabiliyor; önce küçük resim sayfası çıkar. Aday havuzu dar; kullanılmamışlar: Desmana, Solenodon, Neotragus, Orcinus (çok bilinen), Rhinoceros hornbill, Trogon, Crax.
+
+## 2026-12-15 (akşam çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem güçlü (1,21), tuhaf yetenek/görünüm, balık/amfibi/böcek zayıf; Reels'te tuhaf görünüm güçlü (1,24), süperlatif zayıf.
+- Bugün uygulanan: Gönderi 13→15: vikunya (memeli, gizem: yünü yalnızca krallar giyerdi), pankek kaplumbağası (sürüngen, tuhaf yetenek: kayaya sıkışır; iNat'ta tek iyi foto, aynı foto 3 kırpma). Reels 8→9: kısa gagalı ekidna (memeli, tuhaf görünüm, Floating_Cities). Elenen: solenodon (tek foto ölü hayvan), Pireneler desmanı (su altı bulanık), Nasua narica (uzak/zayıf kareler).
+- Sonra kontrol et: Vikunya gizem içeriği ≥1,0 mı; ekidna Reels'i (tuhaf görünüm) izlenme süresi. Reels kapağı için hayvanın başı görünen yatay fotoğraf seçmek zor: kapak tam yükseklik kırpıyor, dikenli/kürklü hayvanlarda gövde yakın planı kullandım. Az fotoğraflı türler (solenodon, desman) elenmeli; aday havuzu dar.
