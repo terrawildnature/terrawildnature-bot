@@ -1,0 +1,112 @@
+{
+ "name": "vikunya",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU HAYVANIN YÜNÜNÜ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "YALNIZCA ",
+    "W"
+   ],
+   [
+    "KRALLAR",
+    "R"
+   ]
+  ],
+  [
+   [
+    "GİYEBİLİRDİ",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "VİKUNYA",
+ "card_top": [
+  "Yünü yalnızca 12 mikron kalın;",
+  "en ince hayvan liflerinden."
+ ],
+ "card_bottom": [
+  "Ancak 3 yılda bir kırkılabilir.",
+  "İnka döneminde bu yünü",
+  "yalnızca krallar giyebilirdi."
+ ],
+ "right": [
+  "Peru, Bolivya, Arjantin ve",
+  "Şili'nin Andlar'ında yaşar.",
+  "3.200-4.800 m yükseklikte.",
+  "1974'te sayısı yaklaşık 6.000",
+  "iken bugün 350.000 kadardır."
+ ],
+ "loc": "Andlar",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.55,
+   "cy": 0.35,
+   "zoom": 1.0
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.6,
+   "cy": 0.8,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98120135/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98120859/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/321219041/original.jpeg",
+   "author": "formicacid",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Andlar'ın 4.800 metreye varan yüksekliklerinde yaşayan vikunya, yalnızca 12 mikron inceliğindeki yünüyle bir zamanlar sadece İnka krallarına ayrılmıştı. 🦙🏔️\n\n#terrawildnature #ilginçbilgiler #vikunya",
+ "quiz": {
+  "yt_title": "Yünü Sadece Krallara Aitti: Bu Hayvanı Biliyor musun?",
+  "facts": [
+   {
+    "title": "ÇOK İNCE YÜN",
+    "text": "Yünü yaklaşık on iki mikron inceliğinde, en ince hayvan liflerinden biri."
+   },
+   {
+    "title": "KRALLARIN GİYSİSİ",
+    "text": "İnka döneminde bu yünden yapılan giysileri yalnızca krallar giyebiliyordu."
+   },
+   {
+    "title": "3 YILDA BİR",
+    "text": "Bir hayvan ancak üç yılda bir kırkılabiliyor."
+   }
+  ],
+  "en": {
+   "title": "Only Royalty Could Wear This Animal's Wool. Know It?",
+   "description": "Its wool is about 12 microns thick, among the finest animal fibers; under the Incas only royalty could wear garments made from it, and each animal can be shorn only once every three years."
+  }
+ }
+}
