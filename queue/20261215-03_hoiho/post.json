@@ -1,0 +1,112 @@
+{
+ "name": "sarı gözlü penguen",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU PENGUEN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "YUVASINA",
+    "W"
+   ],
+   [
+    "1 KM'YE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "KADAR YÜRÜYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "SARI GÖZLÜ PENGUEN",
+ "card_top": [
+  "Yuvasına giderken kıyıdan",
+  "1 km içeriye kadar yürür."
+ ],
+ "card_bottom": [
+  "Çoğu penguenin aksine koloni",
+  "kurmaz; yuvalar birbirini",
+  "görmeyecek kadar gizlidir."
+ ],
+ "right": [
+  "Yalnızca Yeni Zelanda'da",
+  "yaşar; yerel adı hoiho.",
+  "Boyu 62-79 cm, ağırlığı",
+  "3-8,5 kg arasında değişir.",
+  "En nadir penguenlerden biri."
+ ],
+ "loc": "Yeni Zelanda",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.62,
+   "cy": 0.3,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.62,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/7532678/original.jpeg",
+   "author": "Adriana Nelly Correa Sandoval",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/347092096/original.jpeg",
+   "author": "Christopher Stephens",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/610924281/original.jpg",
+   "author": "Jacob Littlejohn",
+   "license": "CC BY-SA",
+   "public_domain": false
+  }
+ ],
+ "quiz": {
+  "yt_title": "Bu Penguen Yuvasına 1 Km Yürüyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "YUVAYA 1 KM",
+    "text": "Karaya çıktıktan sonra yuvasına kadar bir kilometre içeriye yürüyebiliyor."
+   },
+   {
+    "title": "KOLONİ SEVMİYOR",
+    "text": "Yuvaları birbirini görmeyecek kadar gizli, çoğu zaman yalnız çiftler halinde."
+   },
+   {
+    "title": "240 METRE DALIŞ",
+    "text": "Deniz tabanında avlanıyor ve yüzeyin 240 metre altına kadar inebiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Penguin Walks 1 km to Its Nest. Name It?",
+   "description": "This penguin can walk up to a kilometre inland to reach its nest. It rarely nests in colonies, hiding its nest from its neighbours, and it hunts on the seafloor, diving as deep as 240 metres."
+  }
+ },
+ "caption": "Yeni Zelanda kıyılarının hoihosu sarı gözlü penguen, yuvasını görünmez kılmak için kıyıdan bir kilometre içeriye kadar yürüyen ve diğer penguenlerin aksine koloni kurmayı sevmeyen çok nadir bir tür. 🐧🌿\n\n#terrawildnature #ilginçbilgiler #sarıgözlüpenguen\n\n📷 Adriana Nelly Correa Sandoval (CC BY), Christopher Stephens (CC BY-SA), Jacob Littlejohn (CC BY-SA) / iNaturalist"
+}

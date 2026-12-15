@@ -601,3 +601,5 @@ gri tilki | Urocyon cinereoargenteus
 sakallı ejderha | Pogona vitticeps
 ısıran kaplumbağa (Reels) | Chelydra serpentina
 ibisbill | Ibidorhyncha struthersii
+madagaskar gündüz gekosu | Phelsuma madagascariensis
+sarı gözlü penguen | Megadyptes antipodes
