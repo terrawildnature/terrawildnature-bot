@@ -1,0 +1,161 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Benekli hindi",
+ "group": "kuş",
+ "hook_style": "tuhaf görünüm",
+ "music": {
+  "file": "assets/music/Shamanistic.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.52,
+  "cy": 0.2,
+  "title": [
+   [
+    [
+     "BU HİNDİNİN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "KUYRUĞUNDA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TAVUS GİBİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GÖZLER VAR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Kuyruğunda Tavus Kuşu Gibi Gözler Olan Hindi",
+ "en": {
+  "title": "The Turkey With Peacock-Like Eyes on Its Tail",
+  "description": "The ocellated turkey lives only in the Yucatan Peninsula, Belize and northern Guatemala; its tail carries eye-shaped spots like a peacock's, and its song starts with bongo-like bass thumps."
+ },
+ "caption": "Yalnızca Yucatan Yarımadası'nda ve çevresinde yaşayan benekli hindinin kuyruğunda tavus kuşunu andıran göz biçimli benekler var, şarkısı ise bongo gibi alçak vuruşlarla başlıyor. 🦃✨\n\n#terrawildnature #beneklihindi\n\n📷 Christoph Moning (CC BY), Bernard DUPONT (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/102472253/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/477553802/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/254272166/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/611100023/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/102472214/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/254272203/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/132124028/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/102472253/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu hindinin kuyruğunda tavus kuşunu andıran gözler var.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı benekli hindi; yalnızca Yucatan Yarımadası'nda, Belize'nin ve Guatemala'nın kuzeyinde yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Mavi başı turuncu ve kırmızı yumrularla, gözünün çevresi parlak kırmızı deriyle çevrili.",
+   "image": "p3.jpg",
+   "cx": 0.62,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Tüyleri bronz ve yeşil yansımalarla parlıyor.",
+   "image": "p4.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Erkeklerin bacaklarındaki mahmuzlar ortalama dört santim, bazen altı santimden uzun.",
+   "image": "p5.jpg",
+   "cx": 0.55,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Şarkısı da şaşırtıcı: bongo gibi alçak vuruşlarla başlayıp hızlanıyor.",
+   "image": "p6.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Tehlikede genellikle koşmayı seçiyor, geceleri jaguarlardan korunmak için yüksek ağaçlarda tüneyor.",
+   "image": "p7.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/102472253/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/477553802/original.jpeg",
+   "author": "Diego Blanco",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/254272166/original.jpeg",
+   "author": "Anna Stalcup",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/611100023/original.jpg",
+   "author": "Zygy",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/102472214/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/254272203/original.jpeg",
+   "author": "Anna Stalcup",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/132124028/original.jpg",
+   "author": "Bernard DUPONT",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}

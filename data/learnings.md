@@ -818,3 +818,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem güçlü, balık/amfibi/böcek zayıf; Reels'te tuhaf görünüm güçlü, süperlatif zayıf; Lost_Frontier ve Dreamlike müzikleri güçlü.
 - Bugün uygulanan: Gönderi 14→15: ibisbill (kuş, benzetme). Reels 8→9: ısıran kaplumbağa (sürüngen, sayı, Tectonic).
 - Sonra kontrol et: Ibisbill benzetme gönderisi ve kaplumbağa Reels'i içerik ≥1,0 mı; Tectonic müziği denendi, skoruna bak.
+
+## 2026-12-15 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem güçlü, tuhaf yetenek/görünüm ve balık/amfibi/böcek zayıf; Reels'te tuhaf görünüm güçlü (1,24), süperlatif zayıf (0,70).
+- Bugün uygulanan: Gönderi 13→15: madagaskar gündüz gekosu (sürüngen, tuhaf yetenek: göz kapağı yok), sarı gözlü penguen (kuş, sayı: yuvaya 1 km). Reels 8→9: benekli hindi (kuş, tuhaf görünüm: tavus gibi göz benekleri, Shamanistic). Elenen: Mydaus, büyük grison, hoiho'nun ilk fotoğrafları (ölü/yol kazası fotoğrafı).
+- Sonra kontrol et: Hindi Reels'i (tuhaf görünüm) izlenme süresi. iNat'ta az gözlemli türlerde fotoğrafların çoğu yol kazası/ölü hayvan olabiliyor; önce küçük resim sayfası çıkar. Aday havuzu dar; kullanılmamışlar: Desmana, Solenodon, Neotragus, Orcinus (çok bilinen), Rhinoceros hornbill, Trogon, Crax.
