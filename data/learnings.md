@@ -808,3 +808,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem (1,21) güçlü, tuhaf yetenek/görünüm zayıf; Reels'te tuhaf görünüm güçlü, süperlatif zayıf (0,70); Dreamlike müziği güçlü (1,44).
 - Bugün uygulanan: Gönderi 13→15: gri tilki (memeli, benzetme), sakallı ejderha (sürüngen, gizem: sıcaklıkla cinsiyet değişimi). Reels 8→9: çizgili kokarca (memeli, tehlike, Dreamlike). Elenen: Orcaella, Tetrao (iNat'ta kötü foto, Commons araması boş döndü), genet/misk kedisi/Francois languru (kamera tuzağı/uzak kareler).
 - Sonra kontrol et: Sakallı ejderha (gizem) içerik ≥1,0 mı; kokarca Reels'i (tehlike) izlenme süresi. Reels kapağında tools/reel.py cover tam yükseklik kırpıp yakınlaştırıyor: hayvanın başı fotoğrafın üst yarısında olan kareler seç. Commons araması şu an boş dönüyor, iNat çalışıyor. Aday havuzu çok dar.
+
+## 2026-12-15 (gece çalıştırması)
+- Rapordan öğrenilen: Bu çalıştırmada rapor incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörleri yok.
+- Bugün uygulanan: Üretim yapılmadı, hedef zaten karşılanmış.
+- Sonra kontrol et: Bir önceki girdideki notlar (sakallı ejderha gizem içeriği, kokarca Reels tehlike) geçerli.
