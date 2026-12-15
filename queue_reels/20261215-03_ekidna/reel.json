@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kısa gagalı ekidna",
+ "group": "memeli",
+ "hook_style": "tuhaf görünüm",
+ "music": {
+  "file": "assets/music/Floating_Cities.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.5,
+  "cy": 0.45,
+  "title": [
+   [
+    [
+     "BU MEMELİ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YUMURTA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BIRAKIYOR",
+     "W"
+    ]
+   ],
+   [
+    [
+     "VE DİKENLİ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Yumurta Bırakan Dikenli Memeli: Kısa Gagalı Ekidna",
+ "en": {
+  "title": "The Spiny Mammal That Lays Eggs: Short-Beaked Echidna",
+  "description": "The short-beaked echidna of Australia is a mammal that lays eggs; its snout senses electric fields about a thousand times more sensitively than humans can, and its spines reach 5 centimeters."
+ },
+ "caption": "Avustralya'da yaşayan kısa gagalı ekidna memeli olduğu halde yumurta bırakıyor, gagasıyla elektrik alanlarını algılayıp dikenleriyle kendini koruyor. 🦔🥚\n\n#terrawildnature #ekidna\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/478541534/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/115626196/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/416862708/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/115626202/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/14939394/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/181522617/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/460385809/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/115626191/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu hayvan memeli olduğu halde yumurta bırakıyor ve vücudu dikenlerle kaplı.",
+   "image": "p1.jpg",
+   "cx": 0.18,
+   "cy": 0.62,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı kısa gagalı ekidna; Avustralya'da yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.52,
+   "cy": 0.72,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Dikenleri beş santimi buluyor; tehlikede top gibi kıvrılıyor ya da toprağa gömülüyor.",
+   "image": "p3.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Gagasındaki sensörler elektrik alanlarını insandan yaklaşık bin kat hassas algılıyor.",
+   "image": "p4.jpg",
+   "cx": 0.22,
+   "cy": 0.62,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Dili on sekiz santime uzanıyor, dakikada yüz kez içeri dışarı oynuyor.",
+   "image": "p5.jpg",
+   "cx": 0.65,
+   "cy": 0.75,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Termit yiyor, on üç buçuk kiloluk taşı yerinden oynatabiliyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Tek yumurta bırakıyor; yavru on gün sonra, bir buçuk santimlik boyla çıkıyor.",
+   "image": "p7.jpg",
+   "cx": 0.3,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.7,
+   "cy": 0.55,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/478541534/original.jpeg",
+   "author": "marsyd",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/115626196/original.jpeg",
+   "author": "Joe Carmichael",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/416862708/original.jpg",
+   "author": "Joshua S. Martin",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/115626202/original.jpeg",
+   "author": "Joe Carmichael",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/14939394/original.jpg",
+   "author": "neotrigonia",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/181522617/original.jpeg",
+   "author": "Cowirrie",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/460385809/original.jpg",
+   "author": "Richard Fuller",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/115626191/original.jpeg",
+   "author": "Joe Carmichael",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
