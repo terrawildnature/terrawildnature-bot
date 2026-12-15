@@ -813,3 +813,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Bu çalıştırmada rapor incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörleri yok.
 - Bugün uygulanan: Üretim yapılmadı, hedef zaten karşılanmış.
 - Sonra kontrol et: Bir önceki girdideki notlar (sakallı ejderha gizem içeriği, kokarca Reels tehlike) geçerli.
+
+## 2026-12-15 (sabah çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem güçlü, balık/amfibi/böcek zayıf; Reels'te tuhaf görünüm güçlü, süperlatif zayıf; Lost_Frontier ve Dreamlike müzikleri güçlü.
+- Bugün uygulanan: Gönderi 14→15: ibisbill (kuş, benzetme). Reels 8→9: ısıran kaplumbağa (sürüngen, sayı, Tectonic).
+- Sonra kontrol et: Ibisbill benzetme gönderisi ve kaplumbağa Reels'i içerik ≥1,0 mı; Tectonic müziği denendi, skoruna bak.

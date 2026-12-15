@@ -1,0 +1,112 @@
+{
+ "name": "ibisbill",
+ "group": "kuş",
+ "hook_style": "benzetme",
+ "title": [
+  [
+   [
+    "İBİS GİBİ GAGALI",
+    "W"
+   ]
+  ],
+  [
+   [
+    "BU KUŞUN",
+    "W"
+   ],
+   [
+    "AİLESİNDE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "TEK ÜYE VAR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "İBİSBİL",
+ "card_top": [
+  "Kıvrık kırmızı gagası ibise",
+  "benzer ama ibis akrabası değil."
+ ],
+ "card_bottom": [
+  "Kendi familyasının tek türü.",
+  "Gagası 7-8 cm uzunluğunda,",
+  "taşların altını karıştırır."
+ ],
+ "right": [
+  "Orta Asya ve Himalaya'nın",
+  "çakıllı nehir yataklarında",
+  "1.700-4.400 m'de ürer.",
+  "Nehri uçmak yerine",
+  "yüzerek geçmeyi tercih eder."
+ ],
+ "loc": "Himalayalar, Orta Asya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.62,
+   "cy": 0.5,
+   "zoom": 1.6
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.3,
+   "cy": 0.4,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.38,
+   "cy": 0.5,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/377189511/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/502354968/original.jpg",
+   "author": "Лариса Артемьева",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/377189646/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "quiz": {
+  "yt_title": "Bu Kuş İbise Benziyor Ama Değil. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "İBİS GİBİ GAGA",
+    "text": "Uzun, aşağı kıvrık kırmızı gagası ibisinkine benziyor ama akrabası değil."
+   },
+   {
+    "title": "TEK TÜR",
+    "text": "Kendi familyasının bilinen tek türü olarak sınıflandırılıyor."
+   },
+   {
+    "title": "YÜZEREK GEÇER",
+    "text": "Nehirleri uçmak yerine çoğunlukla yüzerek karşıdan karşıya geçiyor."
+   }
+  ],
+  "en": {
+   "title": "This Bird Looks Like an Ibis. It Isn't. Name It?",
+   "description": "This bird's long, curved red bill looks like an ibis's, but it is not related to ibises. It is the only species in its own family, and it often prefers to swim across rivers rather than fly."
+  }
+ },
+ "caption": "Himalayaların çakıllı nehir yataklarında yaşayan ibisbil, ibise benzeyen kıvrık kırmızı gagasıyla taşların altındaki böcekleri arıyor ama kendi familyasının tek türü. 🐦🏔️\n\n#terrawildnature #ilginçbilgiler #ibisbil"
+}
