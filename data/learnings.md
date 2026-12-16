@@ -833,3 +833,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Bu çalıştırmada rapor incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörleri yok.
 - Bugün uygulanan: Üretim yapılmadı, hedef zaten karşılanmış.
 - Sonra kontrol et: Önceki girdilerdeki notlar (vikunya gizem, ekidna Reels tuhaf görünüm) geçerli.
+
+## 2026-12-16 (sabah çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem güçlü (1,20), balık/amfibi/böcek ve tuhaf yetenek/görünüm zayıf; Reels'te tuhaf görünüm güçlü (1,23), süperlatif zayıf (0,70); Lost_Frontier (1,51) ve Dreamlike (1,48) müzikleri güçlü.
+- Bugün uygulanan: Gönderi 14→15: Saksonya cennet kuşu (kuş, gizem: ilk örnek sahte sanıldı). Reels 8→9: alaca sansar (memeli, tuhaf görünüm, Lost_Frontier). Elenen: bal porsuğu (zaten kullanılmış; önce used.txt'te Türkçe adı ara), Pteridophora'nın CC0 fotoğrafları (ağaç tepesinde çok uzak).
+- Sonra kontrol et: Alaca sansar Reels'i (tuhaf görünüm) ve Saksonya kuşu (gizem) içerik ≥1,0 mı. Wikipedia API 429 verebiliyor; WebFetch ile sayfa okunabildi. Aday havuzu dar; kullanılmamışlar: Priodontes (dev armadillo), Chinchilla, Psophia, Lagothrix.
