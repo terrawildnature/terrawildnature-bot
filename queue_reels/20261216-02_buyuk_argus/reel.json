@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Büyük argus",
+ "group": "kuş",
+ "hook_style": "tuhaf görünüm",
+ "music": {
+  "file": "assets/music/Frozen_Star.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.2,
+  "cy": 0.35,
+  "title": [
+   [
+    [
+     "YÜZLERCE GÖZ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "GİBİ DESENİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "OLAN BU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUŞ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Kanatlarında Yüzlerce Göz Olan Kuş: Büyük Argus",
+ "en": {
+  "title": "Great Argus: The Bird With Hundreds of Eyes",
+  "description": "The great argus of Borneo, Sumatra and the Malay Peninsula is named after a hundred-eyed giant of Greek myth; the male clears a dancing ground and spreads his wings like two huge fans covered in eye-like markings."
+ },
+ "caption": "Borneo, Sumatra ve Malay Yarımadası ormanlarında yaşayan büyük argus, adını yüz gözlü Yunan devinden alıyor; erkek kanatlarını göz benzeri desenlerle dolu iki dev yelpaze gibi açıp dans ediyor. 🦚🌿\n\n#terrawildnature #büyükargus\n\n📷 Forest Botial-Jarvis (CC BY), Павлик Лисицын (CC BY), CaracalShan (CC BY), Christoph Moning (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/289851708/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/499141721/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/289851693/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/581207542/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/289851280/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/608726544/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/102413581/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/289851316/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/581207553/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuşun kanatlarında yüzlerce göz gibi desen var.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı büyük argus; Borneo, Sumatra ve Malay Yarımadası ormanlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Adını Yunan mitolojisindeki yüz gözlü dev Argus'tan almış.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Erkeğin kuyruk ve kanat tüyleri son derece uzun ve geniş.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Erkek ormanda açık bir alan temizleyip kendine dans pisti hazırlıyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Sonra kanatlarını iki dev yelpaze gibi açıp dans ediyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Dişi yalnızca iki yumurta yumurtluyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Habitat kaybı ve avlanma yüzünden türü Hassas olarak listeleniyor.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/289851708/original.jpg",
+   "author": "Forest Botial-Jarvis",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/499141721/original.jpg",
+   "author": "Павлик Лисицын",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/289851693/original.jpg",
+   "author": "Forest Botial-Jarvis",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/581207542/original.jpg",
+   "author": "Павлик Лисицын",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/289851280/original.jpg",
+   "author": "Forest Botial-Jarvis",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/608726544/original.jpg",
+   "author": "CaracalShan",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/102413581/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/289851316/original.jpg",
+   "author": "Forest Botial-Jarvis",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/581207553/original.jpg",
+   "author": "Павлик Лисицын",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
