@@ -1,0 +1,112 @@
+{
+  "name": "saksonya kralı cennet kuşu",
+  "group": "kuş",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "AVRUPA'YA GELEN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "İLK ÖRNEĞİ",
+        "R"
+      ],
+      [
+        "SAHTE",
+        "R"
+      ]
+    ],
+    [
+      [
+        "SANILDI",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "SAKSONYA CENNET KUŞU",
+  "card_top": [
+    "Başındaki iki tüy 50 cm'ye",
+    "kadar uzar, vücuttan uzundur."
+  ],
+  "card_bottom": [
+    "Mavi, mineli görünümlü bu",
+    "tüyleri istediği gibi dikip",
+    "oynatabiliyor."
+  ],
+  "right": [
+    "Yeni Gine dağ ormanlarında",
+    "1.300-2.850 m arasında yaşar.",
+    "Erkek yüksek dallardan ötüp",
+    "bölgesini korur. Yaklaşık 22 cm",
+    "boyundadır; dişisi sadedir."
+  ],
+  "loc": "Yeni Gine",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.6
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.45,
+      "cy": 0.55,
+      "zoom": 1.0
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.66,
+      "cy": 0.3,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/706413511/original.jpg",
+      "author": "avocat",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/706413507/original.jpg",
+      "author": "avocat",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/706413509/original.jpg",
+      "author": "avocat",
+      "license": "CC BY",
+      "public_domain": false
+    }
+  ],
+  "caption": "Yeni Gine dağ ormanlarında yaşayan Saksonya cennet kuşunun başındaki 50 cm'lik mavi tüyler o kadar tuhaf ki, Avrupa'ya gelen ilk örnek sahte sanılmış. 🪶🌿\n\n#terrawildnature #ilginçbilgiler #saksonyacennetkuşu\n\n📷 avocat (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Başında Mavi Teller Olan Bu Kuşu Tanıyor musun?",
+    "facts": [
+      {
+        "title": "50 CM'LİK TÜYLER",
+        "text": "Başındaki iki uzun tüy vücudundan bile uzun olabiliyor."
+      },
+      {
+        "title": "SAHTE SANILDI",
+        "text": "Avrupa'ya getirilen ilk örnek o kadar tuhaftı ki sahte sanıldı."
+      },
+      {
+        "title": "TÜYLERİ OYNATIYOR",
+        "text": "Ötüşürken başındaki tüyleri istediği gibi dikip oynatabiliyor."
+      }
+    ],
+    "en": {
+      "title": "A Bird With Blue Wires on Its Head. Name It?",
+      "description": "The male has two enamel-blue head plumes up to 50 cm long, longer than his body. The first specimen brought to Europe was thought to be a fake, and he can raise the plumes independently while singing."
+    }
+  }
+}
