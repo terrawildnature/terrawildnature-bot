@@ -838,3 +838,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem güçlü (1,20), balık/amfibi/böcek ve tuhaf yetenek/görünüm zayıf; Reels'te tuhaf görünüm güçlü (1,23), süperlatif zayıf (0,70); Lost_Frontier (1,51) ve Dreamlike (1,48) müzikleri güçlü.
 - Bugün uygulanan: Gönderi 14→15: Saksonya cennet kuşu (kuş, gizem: ilk örnek sahte sanıldı). Reels 8→9: alaca sansar (memeli, tuhaf görünüm, Lost_Frontier). Elenen: bal porsuğu (zaten kullanılmış; önce used.txt'te Türkçe adı ara), Pteridophora'nın CC0 fotoğrafları (ağaç tepesinde çok uzak).
 - Sonra kontrol et: Alaca sansar Reels'i (tuhaf görünüm) ve Saksonya kuşu (gizem) içerik ≥1,0 mı. Wikipedia API 429 verebiliyor; WebFetch ile sayfa okunabildi. Aday havuzu dar; kullanılmamışlar: Priodontes (dev armadillo), Chinchilla, Psophia, Lagothrix.
+
+## 2026-12-16 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Gönderide gizem güçlü, balık/amfibi/böcek zayıf; Reels'te tuhaf görünüm güçlü (1,23), süperlatif zayıf; Frozen_Star (1,49) ve Dreamlike müzikleri güçlü.
+- Bugün uygulanan: Gönderi 13→15: sahte gavyal (sürüngen, süperlatif), tepeli siyah makak (memeli, sayı: kuyruk 2 cm). Reels 8→9: büyük argus (kuş, tuhaf görünüm, Frozen_Star). Elenen: dev armadillo (iNat'ta yalnız yuva/kamera tuzağı), Lagothrix ve Macaca silenus (uzak/karanlık foto), Eulemur flavifrons (foto yok).
+- Sonra kontrol et: Argus Reels'i (tuhaf görünüm) ve gavyal süperlatif gönderisi içerik ≥1,0 mı. Commons search boş dönüyor; iNat çalışıyor. Önce kontakt sayfası çıkar; iNat'ta bazı fotoğraflar uygunsuz detay içerebilir (makak). Kullanılmamış adaylar: Psophia, Chinchilla (az foto), Platysternon (iNat'ta yok), Lanthanotus, Chiropotes.

@@ -1,0 +1,112 @@
+{
+ "name": "tepeli siyah makak",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU MAYMUNUN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KUYRUĞU",
+    "W"
+   ],
+   [
+    "2 CM'LİK",
+    "R"
+   ]
+  ],
+  [
+   [
+    "KÜÇÜK BİR İZ",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "TEPELİ SİYAH MAKAK",
+ "card_top": [
+  "Teni simsiyah, gözleri kızıl",
+  "kahverengi; primatta nadir."
+ ],
+ "card_bottom": [
+  "Makaklar içinde yalnızca",
+  "erkeklerde ve genç dişilerde",
+  "kalça yastığı kalp biçimli."
+ ],
+ "right": [
+  "Kuzey Sulawesi ormanlarında",
+  "yaşar. Gününün çoğunu yerde",
+  "geçirir, besini %70 meyvedir.",
+  "Nesli kritik tehlikede (CR);",
+  "bölgede 4-6 bin birey kaldı."
+ ],
+ "loc": "Sulawesi",
+ "caption": "Sulawesi'nin kritik tehlikedeki tepeli siyah makağının kuyruğu yalnızca yaklaşık 2 cm'lik bir kalıntı; üstelik kızıl kahverengi gözleri primatlar arasında nadir görülür. 🐒🌴\n\n#terrawildnature #ilginçbilgiler #tepelisiyahmakak",
+ "quiz": {
+  "yt_title": "Kuyruğu Neredeyse Hiç Olmayan Bu Siyah Maymun Kim?",
+  "facts": [
+   {
+    "title": "KALP BİÇİMLİ PED",
+    "text": "Makaklar arasında yalnızca bunda kalçada kalp biçimli bir deri yastık var."
+   },
+   {
+    "title": "KUYRUĞU NEREDEYSE YOK",
+    "text": "Kuyruğu, yalnızca yaklaşık iki santimetrelik görünmez bir kalıntı."
+   },
+   {
+    "title": "KIZIL GÖZLER",
+    "text": "Primatlar arasında nadir görülen kızıl kahverengi gözleri var."
+   }
+  ],
+  "en": {
+   "title": "This Black Monkey Has Almost No Tail. Name It?",
+   "description": "Unique among macaques, males and young females have a heart-shaped skin pad on the rump. The tail is a vestigial stub of about 2 cm, and the reddish-brown eyes are unusual for a primate."
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/617901692/original.jpg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/617901933/original.jpg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/477467432/original.jpg",
+   "author": "Justin Philbois",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.3,
+   "zoom": 1.4
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.3,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ }
+}
