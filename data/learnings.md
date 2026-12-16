@@ -828,3 +828,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem güçlü (1,21), tuhaf yetenek/görünüm, balık/amfibi/böcek zayıf; Reels'te tuhaf görünüm güçlü (1,24), süperlatif zayıf.
 - Bugün uygulanan: Gönderi 13→15: vikunya (memeli, gizem: yünü yalnızca krallar giyerdi), pankek kaplumbağası (sürüngen, tuhaf yetenek: kayaya sıkışır; iNat'ta tek iyi foto, aynı foto 3 kırpma). Reels 8→9: kısa gagalı ekidna (memeli, tuhaf görünüm, Floating_Cities). Elenen: solenodon (tek foto ölü hayvan), Pireneler desmanı (su altı bulanık), Nasua narica (uzak/zayıf kareler).
 - Sonra kontrol et: Vikunya gizem içeriği ≥1,0 mı; ekidna Reels'i (tuhaf görünüm) izlenme süresi. Reels kapağı için hayvanın başı görünen yatay fotoğraf seçmek zor: kapak tam yükseklik kırpıyor, dikenli/kürklü hayvanlarda gövde yakın planı kullandım. Az fotoğraflı türler (solenodon, desman) elenmeli; aday havuzu dar.
+
+## 2026-12-16 (gece çalıştırması)
+- Rapordan öğrenilen: Bu çalıştırmada rapor incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9), failed klasörleri yok.
+- Bugün uygulanan: Üretim yapılmadı, hedef zaten karşılanmış.
+- Sonra kontrol et: Önceki girdilerdeki notlar (vikunya gizem, ekidna Reels tuhaf görünüm) geçerli.
