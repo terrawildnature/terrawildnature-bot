@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2026-12-16 00:40 (TR)
+# YouTube büyüme raporu — 2026-12-16 06:41 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **111**, toplam izlenme 157523, video 193
+- Abone: **111**, toplam izlenme 161483, video 193
 - Abone değişimi: son 1 gün 2, son 7 gün 16 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **989** (takılma eşiği 250).
@@ -25,7 +25,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **989** (takılma eşiği 250).
 | yakindan | 7 | 1012 | %29 | %36 | 0.38 | active |
 | mini | 11 | 1004 | %9 | %33 | 0.92 | active |
 | tahmin | 6 | 970 | %0 | %40 | 0.71 | active |
-| reels | 7 | 946 | %0 | %35 | 0.29 | active |
+| reels | 7 | 946 | %0 | %35 | 0.30 | active |
 | docmini | 3 | 938 | %33 | %38 | 0.46 | trial |
 | piksel | 9 | 932 | %11 | %36 | 0.26 | active |
 | top3 | 4 | 833 | %25 | %41 | 0.00 | active |
@@ -111,9 +111,9 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **989** (takılma eşiği 250).
 | 2026-11-25 | 20 | 161 | 0.7 | 31 | 4.5 dk (%14) | 1 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
 | 2026-11-28 | 17 | 161 | 0.2 | 29 | 4.1 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 | 2026-12-02 | 13 | 278 | 0.2 | 27 | 4.5 dk (%17) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 10 | 333 | 4.5 | 29 | 4.0 dk (%14) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-05 | 10 | 334 | 3.2 | 29 | 4.0 dk (%14) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 | 2026-12-09 | 6 | 17 | 2.8 | 30 | 4.5 dk (%15) | 0 | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
-| 2026-12-12 | 3 | 87 | 29.0 | 11 | 1.1 dk (%10) | 0 | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
+| 2026-12-12 | 3 | 92 | 30.7 | 11 | 1.1 dk (%10) | 0 | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
 
 ## Geçmiş kararlar
 
