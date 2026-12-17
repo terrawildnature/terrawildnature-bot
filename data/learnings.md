@@ -863,3 +863,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te gizem (1,25) ve tuhaf görünüm (1,22) güçlü, Dreamlike müziği güçlü (1,68); gönderide gizem güçlü, balık/böcek/amfibi ve tuhaf yetenek zayıf.
 - Bugün uygulanan: Gönderi 13→15: beyaz kulaklı sülün (kuş, tuhaf yetenek), dokuz bantlı armadillo (memeli, sayı: 4 özdeş yavru). Reels 8→9: gümüş sülün (kuş, gizem: "imparator sülünü" aslında melez, Dreamlike). Elenen: bal kılavuzu, Filipin uçan lemuru, kral cennet kuşu, şeker sincabı, turako (iNat fotoğrafları uzak/karanlık/yapraklı).
 - Sonra kontrol et: Gümüş sülün Reels'i (gizem) ve armadillo (sayı) içerik ≥1,0 mı. Commons araması çoğu zaman boş dönüyor, iNat çalışıyor. Aday havuzu daralıyor; Lophura/Crossoptilon gibi çok fotoğraflı sülünler işe yaradı.
+
+## 2026-12-17 (gece çalıştırması)
+- Rapordan öğrenilen: Reels müziği Dreamlike (1,68), Feral_Chase (1,44), Lost_Frontier (1,42) güçlü; gönderide balık/böcek/amfibi ve "tuhaf yetenek" kancası zayıf (0,74).
+- Bugün uygulanan: Gönderi 13→15: tupaya (memeli, anne yavrusunu 2 günde bir emziriyor), gillemot (kuş, sayı: 180 m dalış). Reels 8→9: gökkuşağı boası (sürüngen, tuhaf görünüm, Not_As_It_Seems müziği). Elenen: boobook baykuşu (gece/flaşlı, filigranlı fotoğraf).
+- Sonra kontrol et: Gillemot (sayı) ve boa Reels'i içerik ≥1,0 mı. Aday havuzu çok daraldı; used.txt'de Latince cins adıyla kontrol şart, iNat'ta çok fotoğraflı türleri seç.
