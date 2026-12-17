@@ -858,3 +858,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels müziği Dreamlike/Feral_Chase/Lost_Frontier güçlü (skor 1,4-1,7); gönderide balık/böcek/amfibi ve "tuhaf yetenek" kancası zayıf (0,6-0,74).
 - Bugün uygulanan: Gönderi: sürüngen + "tuhaf görünüm" (dikenli şeytan). Reels: memeli, "gizem" kancası (Alp dağ keçisi), son 6'da kullanılmayan Majestic_Hills müziği. Not: used.txt'de Latince adlarla arama yapmak şart; ayı-ayı, toko tukanı, gavyal, pabuç gagalı leylek zaten kullanılmıştı (Türkçe ad grep'i yetmedi).
 - Sonra kontrol et: Dikenli şeytan gönderisinin skoru; kuyruk 15/9'da kalmalı. Aday havuzu daralıyor, yeni türleri bilimsel adla used.txt'de kontrol et. Gece/flaşlı fotoğraflar (ayı-ayı gibi) kapakta işe yaramıyor.
+
+## 2026-12-17 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Reels'te gizem (1,25) ve tuhaf görünüm (1,22) güçlü, Dreamlike müziği güçlü (1,68); gönderide gizem güçlü, balık/böcek/amfibi ve tuhaf yetenek zayıf.
+- Bugün uygulanan: Gönderi 13→15: beyaz kulaklı sülün (kuş, tuhaf yetenek), dokuz bantlı armadillo (memeli, sayı: 4 özdeş yavru). Reels 8→9: gümüş sülün (kuş, gizem: "imparator sülünü" aslında melez, Dreamlike). Elenen: bal kılavuzu, Filipin uçan lemuru, kral cennet kuşu, şeker sincabı, turako (iNat fotoğrafları uzak/karanlık/yapraklı).
+- Sonra kontrol et: Gümüş sülün Reels'i (gizem) ve armadillo (sayı) içerik ≥1,0 mı. Commons araması çoğu zaman boş dönüyor, iNat çalışıyor. Aday havuzu daralıyor; Lophura/Crossoptilon gibi çok fotoğraflı sülünler işe yaradı.
