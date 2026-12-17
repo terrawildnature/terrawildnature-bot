@@ -1,0 +1,112 @@
+{
+ "name": "tupaya",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU ANNE YAVRUSUNU",
+    "W"
+   ]
+  ],
+  [
+   [
+    "SADECE",
+    "W"
+   ],
+   [
+    "2 GÜNDE BİR",
+    "R"
+   ]
+  ],
+  [
+   [
+    "EMZİRİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "TUPAYA",
+ "card_top": [
+  "Anne yavrusunu iki günde bir",
+  "emziriyor, ilgiyi en aza indiriyor."
+ ],
+ "card_bottom": [
+  "Yavrularını koku izleriyle",
+  "tanıyor. Yavrular 25-35 günde",
+  "yuvadan ayrılıyor."
+ ],
+ "right": [
+  "Güneydoğu Asya ormanlarında",
+  "yaşar; gündüz aktiftir.",
+  "Boyu 16-21 cm, ağırlığı",
+  "yaklaşık 190 gramdır.",
+  "60 cm'ye kadar zıplayabilir."
+ ],
+ "loc": "Güneydoğu Asya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.4,
+   "cy": 0.55,
+   "zoom": 1.5
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "zoom": 1.4
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.35,
+   "cy": 0.22,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/49988950/original.jpeg",
+   "author": "Richard Fuller",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/49988963/original.jpeg",
+   "author": "Richard Fuller",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/746357033/original.jpg",
+   "author": "Ben Keen",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Güneydoğu Asya ormanlarının tupayası yavrusunu yalnızca iki günde bir emziriyor ve ilgisini elinden geldiğince az tutuyor. 🌿🐾\n\n#terrawildnature #ilginçbilgiler #tupaya",
+ "quiz": {
+  "yt_title": "Bu Hayvan Yavrusunu 2 Günde Bir Emziriyor. Bildin mi?",
+  "facts": [
+   {
+    "title": "İKİ GÜNDE BİR",
+    "text": "Anne yavrularını yalnızca iki günde bir emziriyor."
+   },
+   {
+    "title": "KOKUYLA TANIMA",
+    "text": "Anne yavrularını koku izlerinden tanıyor."
+   },
+   {
+    "title": "60 CM ZIPLAMA",
+    "text": "Genç ağaçlar arasında altmış santimetreye kadar zıplayabiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Animal Nurses Its Young Every 2 Days",
+   "description": "The common tree shrew nurses its young only every other day and neglects them as much as possible. Mothers recognize their offspring by scent marks, and the animals can jump up to 60 cm between young trees."
+  }
+ }
+}
