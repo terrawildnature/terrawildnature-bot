@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Gökkuşağı boası",
+ "group": "sürüngen",
+ "hook_style": "tuhaf görünüm",
+ "music": {
+  "file": "assets/music/Not_As_It_Seems.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.2,
+  "title": [
+   [
+    [
+     "BU YILANIN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "PULLARI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GÖKKUŞAĞI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GİBİ PARLAR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Gökkuşağı Boası: Rengi Boyadan Değil, Pullarından",
+ "en": {
+  "title": "Rainbow Boa: Its Colors Aren't Pigment",
+  "description": "The rainbow boa's scales shimmer like a rainbow, but the sheen comes from structural coloration rather than pigment."
+ },
+ "caption": "Güney Amerika'nın gökkuşağı boası, pullarındaki yapısal renklenme sayesinde boya olmadan gökkuşağı gibi parlıyor. 🐍🌈\n\n#terrawildnature #gökkuşağıboası\n\n📷 Sebastian Doak (CC BY), Samuel GUIRAUDOU (CC BY), Gustavo Sandres (CC BY-SA) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/590641659/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/636969288/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604890/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/616701813/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/616702162/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/255128126/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/255128025/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/537816147/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/616702224/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu yılanın pulları, gökkuşağı gibi parlıyor.",
+   "image": "p1.jpg",
+   "cx": 0.25,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Ama bu renk, bir boyadan gelmiyor.",
+   "image": "p2.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Parıltıyı pulların yapısı oluşturuyor; buna yapısal renklenme deniyor.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Gökkuşağı boası, Güney Amerika'da And Dağları'nın doğusunda yaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.75,
+   "cy": 0.35,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Nemli ormanlarda ve açık savanlarda da görülüyor.",
+   "image": "p5.jpg",
+   "cx": 0.2,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Boyu yaklaşık 1,2 ile 1,8 metre arasında değişiyor.",
+   "image": "p6.jpg",
+   "cx": 0.65,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Gece aktif oluyor; tırmanıyor, hatta iyi yüzüyor.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Beş alt türü var ve nesli tükenme tehlikesinde değil.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.25,
+   "cy": 0.55,
+   "motion": "pan_right"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/590641659/original.jpg",
+   "author": "Sebastian Doak",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/636969288/original.jpg",
+   "author": "Samuel GUIRAUDOU",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/442604890/original.jpeg",
+   "author": "Gustavo Sandres",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/616701813/original.jpg",
+   "author": "Rafael Duarte",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/616702162/original.jpg",
+   "author": "Rafael Duarte",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/255128126/original.jpg",
+   "author": "Whaldener Endo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/255128025/original.jpg",
+   "author": "Whaldener Endo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/537816147/original.jpg",
+   "author": "Carlos Ceballos",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/616702224/original.jpg",
+   "author": "Rafael Duarte",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
