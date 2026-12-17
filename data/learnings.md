@@ -853,3 +853,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni bulgu işlenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9), üretim yapılmadı.
 - Bugün uygulanan: Hiçbir şey; yedek yeterli, queue_failed/queue_reels_failed yok.
 - Sonra kontrol et: Önceki notlar geçerli (borazankuşu gizem gönderisi, rakun köpeği Reels'i); aday havuzu tükeniyor, yeni türler iNat'ta çok fotoğraflı olanlardan seçilmeli.
+
+## 2026-12-17 (öğle çalıştırması)
+- Rapordan öğrenilen: Reels müziği Dreamlike/Feral_Chase/Lost_Frontier güçlü (skor 1,4-1,7); gönderide balık/böcek/amfibi ve "tuhaf yetenek" kancası zayıf (0,6-0,74).
+- Bugün uygulanan: Gönderi: sürüngen + "tuhaf görünüm" (dikenli şeytan). Reels: memeli, "gizem" kancası (Alp dağ keçisi), son 6'da kullanılmayan Majestic_Hills müziği. Not: used.txt'de Latince adlarla arama yapmak şart; ayı-ayı, toko tukanı, gavyal, pabuç gagalı leylek zaten kullanılmıştı (Türkçe ad grep'i yetmedi).
+- Sonra kontrol et: Dikenli şeytan gönderisinin skoru; kuyruk 15/9'da kalmalı. Aday havuzu daralıyor, yeni türleri bilimsel adla used.txt'de kontrol et. Gece/flaşlı fotoğraflar (ayı-ayı gibi) kapakta işe yaramıyor.

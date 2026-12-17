@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Alp dağ keçisi",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Majestic_Hills.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.57,
+  "cy": 0.38,
+  "title": [
+   [
+    [
+     "NEREDEYSE",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YOK OLAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DAĞ KEÇİSİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GERİ DÖNDÜ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Neredeyse Yok Olan Dağ Keçisi: Alp Dağ Keçisi",
+ "en": {
+  "title": "The Near-Extinct Mountain Goat: Alpine Ibex",
+  "description": "The Alpine ibex was hunted to near extinction in the 19th century, with fewer than 100 left around Gran Paradiso in Italy, but protection and reintroductions brought it back to over 55,000 animals by 2015."
+ },
+ "caption": "19. yüzyılda yüzden az bireyle neredeyse yok olan Alp dağ keçisi, korumalar sayesinde 2015'te 55 binden fazlaya ulaştı. 🐐⛰️\n\n#terrawildnature #alpdağkeçisi\n\n📷 Gergely Nigg (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220922/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/392393970/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220912/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/156320547/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220915/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220911/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220919/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/156320524/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/156320582/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu dağ keçisi 19. yüzyılda neredeyse yok oluyordu.",
+   "image": "p1.jpg",
+   "cx": 0.57,
+   "cy": 0.38,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Geriye yüzden az hayvan kalmıştı; hepsi İtalya'daki Gran Paradiso çevresindeydi.",
+   "image": "p2.jpg",
+   "cx": 0.49,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Korumalar ve yeniden salımlarla sayıları 2015'te elli beş bini aştı.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Adı Alp dağ keçisi; 1800 ile 3300 metre arasındaki yamaçlarda yaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Erkeklerin boynuzları 69 ile 98 santimetreye kadar uzuyor.",
+   "image": "p5.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boynuzdaki halkalara bakılarak yaşı tahmin edilebiliyor.",
+   "image": "p6.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Bir grup, tuz yalamak için 57 derecelik bir baraj duvarına tırmandı.",
+   "image": "p7.jpg",
+   "cx": 0.52,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkekler ve dişiler yılın çoğunu ayrı geçiriyor.",
+   "image": "p8.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.57,
+   "cy": 0.45,
+   "motion": "pan_left"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220922/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/392393970/original.jpg",
+   "author": "Stuart",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220912/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/156320547/original.jpg",
+   "author": "Gergely Nigg",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220915/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220911/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/108220919/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/156320524/original.jpg",
+   "author": "Gergely Nigg",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/156320582/original.jpg",
+   "author": "Gergely Nigg",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
