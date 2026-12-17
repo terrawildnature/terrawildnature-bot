@@ -1,0 +1,36 @@
+{
+ "name": "dikenli şeytan",
+ "group": "sürüngen",
+ "hook_style": "tuhaf görünüm",
+ "title": [
+  [["BU SÜRÜNGENİN", "W"]],
+  [["ENSESİNDE", "W"], ["SAHTE", "R"]],
+  [["BİR KAFA VAR", "R"]]
+ ],
+ "card_title": "DİKENLİ ŞEYTAN",
+ "card_top": ["Tehdit altında gerçek kafasını", "bacaklarının arasına saklar."],
+ "card_bottom": ["Ensesindeki yumuşak doku sahte", "kafa gibi durur. Dikenleri de", "yutulmasını zorlaştırır."],
+ "right": ["Orta Avustralya'nın çöl ve", "çalılıklarında yaşar. Pullarındaki", "oluklar çiy ve nemli kumdaki", "suyu ağzına taşır. Çoğunlukla", "karınca yer. En çok 21 cm olur."],
+ "loc": "Avustralya çölleri",
+ "photos": {
+  "cover": {"file": "photo_cover.jpg", "cx": 0.5, "cy": 0.5, "zoom": 1.2},
+  "top":   {"file": "photo_top.jpg",   "cx": 0.6, "cy": 0.5, "zoom": 1.3},
+  "inner": {"file": "photo_inner.jpg", "cx": 0.7, "cy": 0.45, "zoom": 2.0}
+ },
+ "credits": [
+  {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/506726513/original.jpg", "author": "Connor Margetts", "license": "CC0", "public_domain": true},
+  {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/355568253/original.jpeg", "author": "Astrid Osborne", "license": "CC0", "public_domain": true},
+  {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/77894454/original.jpeg", "author": "Richard Fuller", "license": "CC0", "public_domain": true}
+ ],
+ "caption": "Avustralya çöllerinin dikenli şeytanı, tehlike anında gerçek kafasını bacaklarının arasına saklayıp ensesindeki sahte kafayı öne çıkararak avcıları şaşırtıyor. 🦎🏜️\n\n#terrawildnature #ilginçbilgiler #dikenlişeytan",
+ "quiz": {
+  "yt_title": "Bu Çöl Kertenkelesinin Sahte Bir Kafası Var. Bildin mi?",
+  "facts": [
+   {"title": "SAHTE KAFA", "text": "Ensesindeki yumuşak doku kafa gibi durur, tehdit altında gerçek kafasını saklar."},
+   {"title": "SUYU DERİSİYLE İÇER", "text": "Pullarındaki oluklar çiy ve nemli kumdaki suyu doğrudan ağzına taşır."},
+   {"title": "BİNLERCE KARINCA", "text": "Çoğunlukla karınca yer ve bir günde binlercesini yiyebilir."}
+  ],
+  "en": {"title": "This Desert Lizard Has a Fake Head. Know It?",
+         "description": "The thorny devil has a soft false head on its neck and tucks its real head between its legs when threatened. Grooved scales channel dew and damp-sand water straight to its mouth, and it often eats thousands of ants a day."}
+ }
+}
