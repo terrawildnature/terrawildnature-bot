@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Gümüş sülün",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Dreamlike.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p4.jpg",
+  "cx": 0.5,
+  "cy": 0.15,
+  "title": [
+   [
+    [
+     "NADİR",
+     "R"
+    ]
+   ],
+   [
+    [
+     "SANILAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUŞ MELEZ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÇIKTI",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Gümüş Sülün: Nadir Sanılan Kuş Aslında Melez",
+ "en": {
+  "title": "Silver Pheasant: The 'Rare Species' That Was a Hybrid",
+  "description": "The imperial pheasant, once considered a very rare species, is actually a natural hybrid between the silver pheasant and Edward's pheasant."
+ },
+ "caption": "Gümüş sülün ile Edwards sülününün doğal melezi olan imparator sülünü, uzun süre çok nadir bir tür sanıldı. 🦚🌿\n\n#terrawildnature #gümüşsülün\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/753274447/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/471580863/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/599787565/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/753274453/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/592808153/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/753274441/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/753274417/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/731524048/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/731524038/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Çok nadir sanılan bir kuş türü aslında doğal bir melez çıktı.",
+   "image": "p1.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "İmparator sülünü, gümüş sülün ile Edwards sülününün doğal melezi.",
+   "image": "p2.jpg",
+   "cx": 0.35,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Gümüş sülün Güneydoğu Asya ve Çin'in dağ ormanlarında yaşıyor.",
+   "image": "p3.jpg",
+   "cx": 0.2,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Erkeği siyah beyaz, dişisi ise kahverengi.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "İkisinin de çıplak yüzü ve bacakları kırmızı.",
+   "image": "p5.jpg",
+   "cx": 0.75,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Bazı erkeklerin kuyruğu 75 santimetreye kadar uzuyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "On beş alt türü var; bazıları nadir ve tehdit altında.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "İnsanlar onu Kanada'daki Vancouver Adası'na da götürmüş.",
+   "image": "p8.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.35,
+   "cy": 0.45,
+   "motion": "pan_left"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/753274447/original.jpg",
+   "author": "Lihai Song",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/471580863/original.jpeg",
+   "author": "Don Wellmann",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/599787565/original.jpg",
+   "author": "Sunny Zhang 张迎新",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/753274453/original.jpg",
+   "author": "Lihai Song",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/592808153/original.jpg",
+   "author": "observe-syz",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/753274441/original.jpg",
+   "author": "Lihai Song",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/753274417/original.jpg",
+   "author": "Lihai Song",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/731524048/original.jpg",
+   "author": "Tero Linjama",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/731524038/original.jpg",
+   "author": "Tero Linjama",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
