@@ -848,3 +848,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Gönderide gizem güçlü (1,19), balık/amfibi/böcek zayıf; Reels'te tuhaf görünüm güçlü (1,23), süperlatif zayıf; Dreamlike, Frozen_Star, Lost_Frontier, Feral_Chase müzikleri güçlü.
 - Bugün uygulanan: Gönderi 13→15: gri kanatlı borazankuşu (kuş, gizem: yerliler bekçi olarak evcilleştiriyor), Sulawesi ayı kuskusu (memeli, sayı: günün %63'ü dinlenme). Reels 8→9: rakun köpeği (memeli, tuhaf yetenek: kış uykusu, Feral_Chase). Elenen: Chiropotes (uzak/karanlık foto), Pithecophaga (uzak foto), Lanthanotus/Chinchilla (iNat'ta yok/az).
 - Sonra kontrol et: Borazankuşu gizem gönderisi içerik ≥1,0 mı; rakun köpeği Reels'i. Wikipedia API 429 verdi, WebFetch (Common_raccoon_dog) çalıştı. Reels kapağı tam yükseklik kırpıyor: cy etkisiz, hayvanı küçük gösteren geniş plan fotoğraf seç. Kullanılmamış adaylar tükeniyor; yeni havuz gerek (Nyctereutes/Ailurops gibi iNat'ta çok fotoğraflı türler çalıştı).
+
+## 2026-12-17 (sabah çalıştırması)
+- Rapordan öğrenilen: Yeni bulgu işlenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9), üretim yapılmadı.
+- Bugün uygulanan: Hiçbir şey; yedek yeterli, queue_failed/queue_reels_failed yok.
+- Sonra kontrol et: Önceki notlar geçerli (borazankuşu gizem gönderisi, rakun köpeği Reels'i); aday havuzu tükeniyor, yeni türler iNat'ta çok fotoğraflı olanlardan seçilmeli.
