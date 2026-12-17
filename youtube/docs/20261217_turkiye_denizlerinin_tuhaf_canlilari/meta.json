@@ -1,0 +1,61 @@
+{
+ "title": "Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar",
+ "description": "Türkiye'nin denizlerinde, kıyılarımızın hemen açığında yaşayan en tuhaf canlıları bir akvaryum gezisi gibi tank tank tanıyoruz. Kumun altında yetmiş seksen volt elektrik üreten torpil balığı, başında oltayla avlanan fener balığı, yumurtalarını erkeğin taşıdığı denizatı, cinsiyet değiştiren gelin balığı ve bir metreyi aşan dev midye pina bu belgeselde. Listenin sonunda ise üç kalbi olan bir deniz dahisi var.",
+ "sources": "İngilizce Wikipedia (tür sayfaları: Marbled electric ray, Atlantic stargazer, Lophius piscatorius, John Dory, Flying gurnard, Mediterranean moray, Hippocampus guttulatus, Coris julis, Pinna nobilis, Common cuttlefish, Common octopus; AA battery, Human brain) ve bu sayfalarda kaynak gösterilen bilimsel yayınlar; Türkiye kayıtları için iNaturalist araştırma düzeyindeki gözlemler.",
+ "hashtags": [
+  "#belgesel",
+  "#hayvanlar",
+  "#türkiye",
+  "#denizcanlıları",
+  "#terrawildnature"
+ ],
+ "tags": [
+  "belgesel",
+  "hayvan belgeseli",
+  "türkiye denizleri",
+  "türkiye'deki deniz canlıları",
+  "tuhaf deniz canlıları",
+  "akdeniz canlıları",
+  "karadeniz canlıları",
+  "torpil balığı",
+  "fener balığı",
+  "denizatı",
+  "ahtapot",
+  "mürekkep balığı",
+  "pina",
+  "müren",
+  "dülger balığı",
+  "gelin balığı",
+  "türkçe belgesel",
+  "doğa belgeseli",
+  "vahşi yaşam"
+ ],
+ "thumb": {
+  "lines": [
+   "BAŞINDA",
+   "OLTA TAŞIYOR",
+   "TÜRKİYE'DE!"
+  ],
+  "photo": "05_1",
+  "cx": 0.5,
+  "cy": 0.45,
+  "zoom": 1.0
+ },
+ "story": {
+  "lines": [
+   "TÜRKİYE",
+   "DENİZLERİ",
+   "TUHAFLARI"
+  ],
+  "info": "11 canlı · 3 salon · 2 kıyas"
+ },
+ "teaser": {
+  "seg": 5,
+  "title": "Başında Olta Taşıyan Bu Balık Denizlerimizde Yaşıyor"
+ },
+ "en": {
+  "title": "The Strangest Creatures Living in Turkey's Seas",
+  "description": "We tour the strangest animals living just off Turkey's coasts, tank by tank, like a visit to an aquarium. An electric ray that makes 70 to 80 volts under the sand, an angler that hunts with a fishing rod on its head, a seahorse whose eggs are carried by the male, a wrasse that changes sex and the noble pen shell, a giant mussel over a metre long. And at the end of the list waits a three-hearted genius of the sea.",
+  "sources": "English Wikipedia (species pages: Marbled electric ray, Atlantic stargazer, Lophius piscatorius, John Dory, Flying gurnard, Mediterranean moray, Hippocampus guttulatus, Coris julis, Pinna nobilis, Common cuttlefish, Common octopus; AA battery, Human brain), the publications cited there, and research-grade iNaturalist observations for Turkish records."
+ }
+}

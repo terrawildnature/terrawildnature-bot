@@ -1,0 +1,113 @@
+{
+ "name": "fener balığı",
+ "doc": "20261217_turkiye_denizlerinin_tuhaf_canlilari",
+ "group": "balık",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU BALIK BAŞINDA",
+    "W"
+   ]
+  ],
+  [
+   [
+    "OLTA İLE",
+    "W"
+   ],
+   [
+    "AVLANIYOR",
+    "R"
+   ]
+  ],
+  [
+   [
+    "TÜRKİYE'DE",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "FENER BALIĞI",
+ "card_top": [
+  "Sırt yüzgecinin ilk dikeni",
+  "yemli bir oltaya dönüşmüş."
+ ],
+ "card_bottom": [
+  "Yeme dokunan balığı dev",
+  "ağzıyla anında yutar. Kendi",
+  "boyunda avı bile yutabilir."
+ ],
+ "right": [
+  "Karadeniz'de ve Akdeniz'de",
+  "yaşar, 1.000 m derine iner.",
+  "Yüzgeçleriyle deniz",
+  "tabanında yürüyebilir. Bir",
+  "midesinden martı çıkmış."
+ ],
+ "loc": "Karadeniz, Akdeniz",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.55,
+   "cy": 0.55,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/699563695/original.jpg",
+   "author": "Libby Keatley",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/269401100/original.jpg",
+   "author": "Donald Davesne",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/224565731/original.jpg",
+   "author": "Daniel Benák",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "quiz": {
+  "yt_title": "Bu Balık Başındaki Oltayla Avlanıyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "BAŞINDA OLTA",
+    "text": "Sırt yüzgecinin ilk dikeni ucunda yem olan bir oltaya dönüşmüş."
+   },
+   {
+    "title": "KENDİ BOYUNDA AV",
+    "text": "Midesi o kadar genişliyor ki kendi boyunda bir avı yutabiliyor."
+   },
+   {
+    "title": "DENİZ TABANINDA YÜRÜYOR",
+    "text": "Yüzgeçlerini ayak gibi kullanıp deniz tabanında yürüyebiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Fish Hunts With a Fishing Rod on Its Head",
+   "description": "The angler's first dorsal spine has become a fishing rod with a lure; it can swallow prey as large as itself and walk on the seabed with its fins. It lives in the Black Sea and the Mediterranean."
+  }
+ },
+ "caption": "Karadeniz'de ve Akdeniz'de yaşayan fener balığı, sırt yüzgecinin oltaya dönüşmüş ilk dikeniyle avını kandırıyor ve kendi boyunda bir avı bile yutabiliyor. 🎣🐟\n\n📷 Libby Keatley (CC BY), Donald Davesne (CC BY), Daniel Benák (CC BY) / iNaturalist\n\n#hayvanlar #fenerbalığı"
+}

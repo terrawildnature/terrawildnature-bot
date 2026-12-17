@@ -1,0 +1,450 @@
+{
+ "title": "TÜRKİYE DENİZLERİNİN TUHAF CANLILARI",
+ "subtitle": "11 tank · 3 salon · bizim sularımız",
+ "mechanic": "aquarium_hall",
+ "journey": {
+  "meter": false,
+  "stats": [],
+  "zones": [
+   [
+    0,
+    1,
+    "-"
+   ]
+  ],
+  "max": 1,
+  "palette": [
+   [
+    0,
+    [
+     8,
+     40,
+     56
+    ]
+   ],
+   [
+    1,
+    [
+     8,
+     40,
+     56
+    ]
+   ]
+  ],
+  "rays": 0,
+  "particles": "marine",
+  "glow": null,
+  "range_label": "YAŞAM ALANI",
+  "card": [
+   764,
+   104,
+   1116,
+   628
+  ],
+  "sub_cx": 960,
+  "music": [
+   "Shores_of_Avalon.mp3",
+   "Enchanted_Valley.mp3"
+  ]
+ },
+ "intro_photos": [
+  "02_0",
+  "04_0",
+  "13_0",
+  "05_1"
+ ],
+ "outro_photos": [
+  "15_0",
+  "10_0",
+  "08_0",
+  "07_0",
+  "12_0",
+  "05_1"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "text": "Akdeniz kıyılarımızda kumun altına gömülü bir balık, yetmiş ila seksen volt elektrik üretebiliyor. Aynı sularda boyu bir metre yirmi santimetreye ulaşan dev bir midye ve gözleri başının tepesinde bir balık yaşıyor. Listenin sonundaki canlının zekâsını görünce şaşıracaksınız. Hadi ilk tanka bakalım.",
+   "text_en": "Along our Mediterranean coasts, a fish buried under the sand can produce 70 to 80 volts of electricity. In the same waters live a giant mussel that grows to 1.2 metres and a fish with its eyes on top of its head. You will be amazed by the intelligence of the last animal on the list. Let's look at the first tank.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "name": "GİZLİ AVCILAR",
+   "name_en": "HIDDEN HUNTERS",
+   "range": "1. salon · pusu ustaları",
+   "range_en": "Hall 1 · ambush masters",
+   "text": "İlk salonumuzda pusu kuran avcılar var. Hepsi deniz tabanında saklanıyor ve avlarının yaklaşmasını bekliyor.",
+   "text_en": "In our first hall are hunters that lie in ambush. All of them hide on the seabed and wait for their prey to come close.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Torpil Balığı",
+   "latin": "Torpedo marmorata",
+   "name_en": "Marbled Electric Ray",
+   "range": "Akdeniz",
+   "facts": [
+    [
+     "ELEKTRİK",
+     "70–80 volt"
+    ],
+    [
+     "BOY",
+     "1 m'ye kadar"
+    ],
+    [
+     "ÖMÜR",
+     "20 yıla kadar"
+    ]
+   ],
+   "cls": "BALIK",
+   "portrait": [
+    0.45,
+    0.6
+   ],
+   "text": "İlk tankımızda canlı bir pil yatıyor: torpil balığı. Vücudundaki bir çift elektrik organı, ölçümlerde yetmiş ila seksen volt elektrik üretti. Bilim insanları en yüksek gücün iki yüz volta kadar çıkabileceğini tahmin ediyor. Gündüz kumun içine gömülüp yalnızca gözlerini dışarıda bırakıyor. Gece avlanıyor. Yanından geçen küçük bir balığa doğru sıçrıyor ve kısa bir elektrik atışıyla onu felç ediyor. Antik çağda baş ağrılarını tedavi etmek için bile kullanılmış. Yavruları doğar doğmaz elektrikle avlanabiliyor.",
+   "text_en": "In our first tank lies a living battery: the marbled electric ray. A pair of electric organs in its body has been measured producing 70 to 80 volts. Scientists estimate that its maximum output may reach as high as 200 volts. By day it buries itself in the sand, leaving only its eyes exposed. It hunts at night. It jumps towards a small fish swimming past and paralyses it with a short electric burst. In ancient times it was even used to treat headaches. Its pups can hunt with electricity as soon as they are born.",
+   "depth": 0
+  },
+  {
+   "type": "landmark",
+   "name": "Kalem Pil",
+   "name_en": "AA Battery",
+   "value": "1,5 V",
+   "value_en": "1.5 V",
+   "tag": "KIYAS",
+   "text": "Bunu tanıdık bir şeyle kıyaslayalım. Evdeki bir kalem pilin gerilimi bir buçuk volt. Torpil balığının ürettiği yetmiş beş voltluk bir atış, uç uca dizilmiş elli kalem pile denk geliyor.",
+   "text_en": "Let's compare this with something familiar. An AA battery at home gives 1.5 volts. A 75-volt shock from the electric ray equals 50 AA batteries placed end to end.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Kurbağa Balığı",
+   "latin": "Uranoscopus scaber",
+   "name_en": "Atlantic Stargazer",
+   "range": "Karadeniz, Akdeniz",
+   "facts": [
+    [
+     "GÖZLER",
+     "Başın tepesinde"
+    ],
+    [
+     "SALDIRI",
+     "30 milisaniye"
+    ],
+    [
+     "DERİNLİK",
+     "14–400 m"
+    ]
+   ],
+   "cls": "BALIK",
+   "portrait": [
+    0.5,
+    0.55
+   ],
+   "text": "Şimdi kuma daha dikkatli bakın. Gözleri başının tam tepesinde olan bir balık var: kurbağa balığı. Kumun içine gömülüyor ve yalnızca gözlerini dışarıda bırakıyor. Alt çenesinden sarkan küçük bir deri parçasını solucan gibi oynatıp avını çağırıyor. Av yaklaştığında saldırısı otuz milisaniyeden kısa sürüyor. Üstelik bu balığın da bir elektrik organı var. Beslenirken ve rahatsız edildiğinde elektrik atımları üretiyor. Karadeniz'de ve Akdeniz'de yaygın, on dört ile dört yüz metre arasında yaşıyor. Listenin devamı daha da şaşırtıcı; bu tür belgeselleri kaçırmamak için kanala abone olabilirsiniz.",
+   "text_en": "Now look at the sand more carefully. There is a fish whose eyes sit right on top of its head: the Atlantic stargazer. It buries itself in the sand, leaving only its eyes exposed. It wiggles a small strip of skin hanging from its lower jaw like a worm to lure prey. When prey comes close, its strike takes less than 30 milliseconds. This fish also has an electric organ. It produces electric pulses when feeding and when disturbed. It is common in the Black Sea and the Mediterranean, living between 14 and 400 metres deep. The rest of the list is even more surprising; subscribe to the channel so you don't miss documentaries like this.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Fener Balığı",
+   "latin": "Lophius piscatorius",
+   "name_en": "Angler",
+   "range": "Karadeniz, Akdeniz",
+   "facts": [
+    [
+     "YEM",
+     "Başında olta"
+    ],
+    [
+     "DERİNLİK",
+     "1.000 m'ye kadar"
+    ],
+    [
+     "MİDE",
+     "Kendi boyunda av"
+    ]
+   ],
+   "cls": "BALIK",
+   "portrait": [
+    0.5,
+    0.45
+   ],
+   "text": "Salonun son tankında Karadeniz'den Akdeniz'e kadar yaşayan bir pusu ustası var: fener balığı. Başı o kadar büyük ki vücudunun geri kalanı sanki ona eklenmiş gibi duruyor. Sırt yüzgecinin ilk dikeni bir olta kamışına dönüşmüş, ucunda da yem gibi sallanan bir parça var. Küçük balıklar bu yeme dokununca dev ağız bir anda kapanıyor. Midesi o kadar genişleyebiliyor ki kendi boyunda bir avı bile yutabiliyor. Bir keresinde midesinden bütün bir martı çıkmış. Yüzgeçlerini ayak gibi kullanıp deniz tabanında yürüyebiliyor ve bin metre derinliğe kadar yaşıyor.",
+   "text_en": "In the last tank of this hall is an ambush master that lives from the Black Sea to the Mediterranean: the angler. Its head is so large that the rest of its body looks like a mere appendage. The first spine of its dorsal fin has turned into a fishing rod, tipped with a flap that dangles like bait. When small fish touch this lure, the huge mouth snaps shut in an instant. Its stomach can expand so much that it can swallow prey as large as itself. One was once found with a whole gull in its stomach. It can walk along the seabed using its fins like feet, and it lives down to 1,000 metres.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "name": "TUHAF BEDENLER",
+   "name_en": "STRANGE BODIES",
+   "range": "2. salon · garip şekiller",
+   "range_en": "Hall 2 · strange shapes",
+   "text": "İkinci salona geçiyoruz. Burada vücudu tuhaf şekillere bürünmüş balıklar var. Hepsi Akdeniz'de yaşıyor ama çoğumuz onları hiç görmedik.",
+   "text_en": "We move on to the second hall. Here are fish whose bodies have taken strange shapes. All of them live in the Mediterranean, yet most of us have never seen them.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Dülger Balığı",
+   "latin": "Zeus faber",
+   "name_en": "John Dory",
+   "range": "Akdeniz",
+   "facts": [
+    [
+     "SAHTE GÖZ",
+     "Yanında siyah leke"
+    ],
+    [
+     "BOY",
+     "90 cm'ye kadar"
+    ],
+    [
+     "DERİNLİK",
+     "5–360 m"
+    ]
+   ],
+   "cls": "BALIK",
+   "portrait": [
+    0.55,
+    0.55
+   ],
+   "text": "İlk tankta dülger balığı var. Gövdesi yanlardan o kadar basık ki önden bakınca neredeyse hiç görünmüyor. Avına bu ince profille sessizce sokuluyor. Yanındaki büyük siyah leke ise sahte bir göz gibi çalışıyor ve avını şaşırtıyor. Av yeterince yaklaşınca çenesini bir boru gibi ileri uzatıyor ve avını içine çekiyor. Sırt yüzgecinde dokuz ila on bir uzun diken var. Boyu doksan santimetreye, ağırlığı sekiz kilograma ulaşabiliyor. Beş ile üç yüz altmış metre derinlikte yaşıyor ve iyi bir yüzücü değil.",
+   "text_en": "In the first tank is the John Dory. Its body is so flattened from side to side that it can hardly be seen from the front. It creeps up on its prey with this thin profile. The large dark spot on its side works like a false eye and confuses its prey. When the prey is close enough, it shoots its jaw forward like a tube and sucks the prey in. Its dorsal fin carries 9 to 11 long spines. It can reach 90 centimetres in length and 8 kilograms in weight. It lives 5 to 360 metres deep and is a poor swimmer.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Uçan Kırlangıç Balığı",
+   "latin": "Dactylopterus volitans",
+   "name_en": "Flying Gurnard",
+   "range": "Akdeniz, Atlantik",
+   "facts": [
+    [
+     "KANAT",
+     "Mavi uçlu yüzgeç"
+    ],
+    [
+     "BOY",
+     "50 cm'ye kadar"
+    ],
+    [
+     "SES",
+     "İki tür homurtu"
+    ]
+   ],
+   "cls": "BALIK",
+   "portrait": [
+    0.5,
+    0.5
+   ],
+   "text": "Sıradaki tankta uçan kırlangıç balığı var. Heyecanlandığında göğüs yüzgeçlerini iki büyük kanat gibi açıyor. Bu yarı saydam kanatların uçları parlak mavi renkte. Adında uçan kelimesi geçse de bu balık deniz tabanında yaşıyor. Yüzgecinin sert ön kenarını bir kürek gibi kullanıp kumu eşeliyor ve saklanan küçük canlıları ortaya çıkarıyor. Üstelik konuşkan bir balık. İki farklı homurtu sesi çıkarıyor ve bunları sırayla tekrarlıyor. Elli santimetreye kadar uzayabiliyor, Atlantik'in iki yakasında ve Akdeniz'de yaşıyor.",
+   "text_en": "In the next tank is the flying gurnard. When excited, it spreads its pectoral fins like two large wings. The tips of these semi-transparent wings are bright blue. Although its name says flying, this fish lives on the seabed. It uses the stiff front edge of its fin like a shovel to dig through the sand and uncover small hidden animals. It is also a talkative fish. It makes two different grunting sounds and repeats them in turn. It can grow up to 50 centimetres and lives on both sides of the Atlantic and in the Mediterranean.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Akdeniz Müreni",
+   "latin": "Muraena helena",
+   "name_en": "Mediterranean Moray",
+   "range": "Akdeniz, Atlantik",
+   "facts": [
+    [
+     "BOY",
+     "1,5 m'ye kadar"
+    ],
+    [
+     "AĞIRLIK",
+     "15 kg'ı aşar"
+    ],
+    [
+     "DERİNLİK",
+     "1–801 m"
+    ]
+   ],
+   "cls": "BALIK",
+   "portrait": [
+    0.8,
+    0.6
+   ],
+   "text": "Bu tankın kayalıklarında bir yılan saklanıyor gibi görünüyor ama bu bir balık: Akdeniz müreni. Boyu bir buçuk metreye ulaşabiliyor, ağırlığı on beş kilogramı aşabiliyor. Pulları yok, derisi kaygan bir mukusla kaplı. Gündüzü kaya oyuklarında geçiriyor, gece daha hareketli oluyor. Balık, yengeç ve kafadanbacaklıları avlıyor. Isırığı tehlikeli olabiliyor ve bunun başlıca sebebi derisindeki hafif zehirli mukus. Bir ile sekiz yüz bir metre arasında yaşıyor. Sardinya'da bir orfoz balığıyla birlikte avlandığı bile gözlemlendi.",
+   "text_en": "Among the rocks of this tank something looks like a hiding snake, but it is a fish: the Mediterranean moray. It can reach 1.5 metres in length and weigh over 15 kilograms. It has no scales, and its skin is covered with slippery slime. It spends the day in rock crevices and is more active at night. It hunts fish, crabs and cephalopods. Its bite can be dangerous, mainly because of the mildly toxic slime on its skin. It lives between 1 and 801 metres deep. In Sardinia it has even been seen hunting together with a dusky grouper.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Uzun Burunlu Denizatı",
+   "latin": "Hippocampus guttulatus",
+   "name_en": "Long-snouted Seahorse",
+   "range": "Akdeniz, Atlantik",
+   "facts": [
+    [
+     "YAVRULAR",
+     "Babası taşır"
+    ],
+    [
+     "BOY",
+     "21,5 cm'ye kadar"
+    ],
+    [
+     "DERİNLİK",
+     "1–20 m"
+    ]
+   ],
+   "cls": "BALIK",
+   "portrait": [
+    0.5,
+    0.4
+   ],
+   "text": "Salonun son tankındaki canlı bir at başına benziyor ama o da bir balık: uzun burunlu denizatı. Boyu ortalama on iki santimetre, en fazla yirmi bir buçuk santimetreye ulaşıyor. Dik duruyor ve kıvrık kuyruğuyla tutunuyor. Asıl tuhaf olan ise üreme şekli. Yumurtaları dişi değil erkek taşıyor. Erkeğin karnındaki kesede her yumurtanın etrafını kılcal damarlar sarıyor ve yavruları bir tür plasenta gibi besliyor. Yavrular büyüyünce keseden dışarı bırakılıyor. Bir ile yirmi metre derinlikteki deniz çayırlarında yaşıyor.",
+   "text_en": "The animal in the last tank of this hall looks like a horse's head, but it is also a fish: the long-snouted seahorse. It is about 12 centimetres long on average and reaches 21.5 centimetres at most. It swims upright and holds on with its curled tail. The really strange part is how it reproduces. The eggs are carried not by the female but by the male. In the pouch on the male's belly, capillaries surround each egg and nourish the young like a kind of placenta. When the young are fully grown, they are released from the pouch. It lives in seagrass meadows 1 to 20 metres deep.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "name": "ŞAŞIRTAN YETENEKLER",
+   "name_en": "SURPRISING SKILLS",
+   "range": "3. salon · akıl ve dönüşüm",
+   "range_en": "Hall 3 · brains and transformation",
+   "music_switch": true,
+   "text": "Son salona geldik. Burada cinsiyet değiştiren bir balık, dev bir midye ve rengini saniyeler içinde değiştiren yumuşakçalar var. Bu salondaki canlılar, denizde hayatta kalmanın en şaşırtıcı yollarını bulmuş.",
+   "text_en": "We have reached the last hall. Here are a fish that changes sex, a giant mussel and molluscs that change colour in seconds. The animals in this hall have found the most surprising ways to survive in the sea.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Gelin Balığı",
+   "latin": "Coris julis",
+   "name_en": "Mediterranean Rainbow Wrasse",
+   "range": "Akdeniz",
+   "facts": [
+    [
+     "DÖNÜŞÜM",
+     "Dişiden erkeğe"
+    ],
+    [
+     "GECE",
+     "Kuma gömülür"
+    ],
+    [
+     "DERİNLİK",
+     "0–50 m"
+    ]
+   ],
+   "cls": "BALIK",
+   "portrait": [
+    0.55,
+    0.5
+   ],
+   "text": "İlk tankta Akdeniz'in rengârenk küçük balıklarından gelin balığı yüzüyor. Bu balığın en büyük sırrı, hayatı boyunca cinsiyet değiştirebilmesi. Bazı bireyler dişi olarak başlıyor ve daha sonra erkeğe dönüşüyor. Bu değişimle birlikte renkleri de değişiyor. Turuncu kahverengi sırtlı bireyler, ikincil erkeğe dönüştüğünde mavimsi griye ya da yeşilimsi kahverengiye bürünüyor. On sekiz santimetreden uzun olanların hepsi bu ikincil erkekler. Gün batımından gün doğumuna kadar kumun içine gömülüp saklanıyor. Genellikle sıfır ile elli metre arasında yaşıyor.",
+   "text_en": "In the first tank swims one of the Mediterranean's small colourful fish, the rainbow wrasse. Its greatest secret is that it can change sex during its life. Some individuals start as females and later turn into males. Their colours change along with this transformation. Individuals with an orange-brown back turn bluish grey or greenish brown when they become secondary males. All individuals longer than 18 centimetres are these secondary males. From sunset to sunrise it buries itself in the sand. It usually lives between 0 and 50 metres deep.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Pina",
+   "latin": "Pinna nobilis",
+   "name_en": "Noble Pen Shell",
+   "range": "Akdeniz",
+   "facts": [
+    [
+     "BOY",
+     "120 cm'ye kadar"
+    ],
+    [
+     "DERİNLİK",
+     "0,5–60 m"
+    ],
+    [
+     "DURUM",
+     "Kritik tehlikede"
+    ]
+   ],
+   "cls": "YUMUŞAKÇA",
+   "portrait": [
+    0.5,
+    0.5
+   ],
+   "text": "Şimdi dev bir midyeye bakıyoruz: pina. Akdeniz'e özgü bu midyenin kabuğu genellikle otuz ila elli santimetre, ama bir metre yirmi santimetreye kadar uzayabiliyor. Kumlu ve çamurlu zeminlere gömülerek yaşıyor ve ipek gibi ince ipliklerle tutunuyor. Altı santimetreye kadar uzayan bu iplikler, eskiden deniz ipeği denen nadir bir kumaşa dönüştürülüyordu. Ne yazık ki iki bin on altıda ortaya çıkan bir hastalık bu türü yok olmanın eşiğine getirdi. İki bin on dokuza kadar Türkiye'de de toplu ölümler görüldü. Bugün kritik tehlikede.",
+   "text_en": "Now we are looking at a giant mussel: the noble pen shell. Found only in the Mediterranean, its shell is usually 30 to 50 centimetres long but can reach 1.2 metres. It lives buried in sandy and muddy seabeds and anchors itself with fine, silk-like threads. These threads, up to 6 centimetres long, were once turned into a rare fabric called sea silk. Sadly, a disease that appeared in 2016 has pushed this species to the brink of extinction. By 2019, mass deaths had been seen in Turkey too. Today it is critically endangered.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Mürekkep Balığı",
+   "latin": "Sepia officinalis",
+   "name_en": "Common Cuttlefish",
+   "range": "Akdeniz",
+   "facts": [
+    [
+     "RENK",
+     "Saniyede değişir"
+    ],
+    [
+     "AĞIRLIK",
+     "4 kg'a kadar"
+    ],
+    [
+     "ÖMÜR",
+     "2 yıla kadar"
+    ]
+   ],
+   "cls": "YUMUŞAKÇA",
+   "portrait": [
+    0.45,
+    0.55
+   ],
+   "text": "Sıradaki tankta rengini adeta bir ekran gibi değiştiren bir canlı var: mürekkep balığı. Derisindeki özel hücreler sayesinde rengini ve desenini hızla değiştirebiliyor. Bu yeteneği daha yumurtadan çıkmadan kullanıyor; yavru, şeffaf yumurtasının içindeyken renk hücrelerini oynatabiliyor. Üreme döneminde erkekler siyah beyaz zebra desenine bürünüyor. Tehlikede mürekkep püskürtüp jet gibi uzaklaşıyor. Sepya rengi de adını bu hayvanın mürekkebinden alıyor. Manto uzunluğu kırk dokuz santimetreye, ağırlığı dört kilograma ulaşabiliyor ve en fazla iki yıl yaşıyor.",
+   "text_en": "In the next tank is an animal that changes colour almost like a screen: the common cuttlefish. Thanks to special cells in its skin, it can quickly change its colour and pattern. It uses this ability before it even hatches; the young can move its colour cells while still inside its clear egg. In the breeding season, males display a black and white zebra pattern. When in danger, it squirts ink and jets away. The colour sepia is named after this animal's ink. Its mantle can reach 49 centimetres, it can weigh 4 kilograms, and it lives for up to 2 years.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Ahtapot",
+   "latin": "Octopus vulgaris",
+   "name_en": "Common Octopus",
+   "range": "Karadeniz, Akdeniz",
+   "facts": [
+    [
+     "KALP",
+     "3 kalp"
+    ],
+    [
+     "NÖRON",
+     "500 milyon"
+    ],
+    [
+     "AĞIRLIK",
+     "9 kg'a kadar"
+    ]
+   ],
+   "cls": "YUMUŞAKÇA",
+   "portrait": [
+    0.45,
+    0.4
+   ],
+   "text": "Ve son tankımızda Karadeniz'den Akdeniz'e kadar yaşayan bir dahi var: ahtapot. Tam üç kalbi var. Biri kanı vücuda pompalıyor, diğer ikisi solungaçlara. Kanında oksijeni demir yerine bakır içeren bir protein taşıyor. Vücudunda yaklaşık beş yüz milyon nöron bulunuyor, bu sayı bir köpeğinkine yakın. Labirentten çıkış yolunu bulabiliyor, insanları tek tek tanıyabiliyor ve bir kavanozun kapağını açmayı öğrenebiliyor. Bazıları deniz bitkilerini, kabukları ve taşları toplayıp kendine bir bahçe kuruyor. Kolları bir metreye kadar uzayabiliyor, ağırlığı dokuz kilograma ulaşabiliyor. Ama ömrü çok kısa, sadece bir ila iki yıl.",
+   "text_en": "And in our last tank lives a genius found from the Black Sea to the Mediterranean: the common octopus. It has three hearts. One pumps blood to the body, the other two pump it through the gills. Its blood carries oxygen with a copper-rich protein instead of iron. Its body contains about 500 million neurons, a number close to that of a dog. It can find its way through a maze, recognise individual people and learn to unscrew a jar. Some collect marine plants, shells and rocks to keep a garden. Its arms can grow up to 1 metre long and it can weigh up to 9 kilograms. But its life is very short, only 1 to 2 years.",
+   "depth": 0
+  },
+  {
+   "type": "landmark",
+   "name": "İnsan Beyni",
+   "name_en": "Human Brain",
+   "value": "86 milyar",
+   "value_en": "86 billion",
+   "tag": "KIYAS",
+   "text": "Peki bizim beynimiz nerede duruyor? Bir insan beyninde seksen altı milyardan fazla nöron var. Yani bizim nöronlarımız, bir ahtapotunkinin yaklaşık yüz yetmiş katı. Buna rağmen bir yumuşakçanın kavanoz kapağı açmayı öğrenebilmesi gerçekten şaşırtıcı.",
+   "text_en": "So where does our own brain stand? A human brain has more than 86 billion neurons. That means we have about 170 times as many neurons as an octopus. Even so, it is truly amazing that a mollusc can learn to open a jar lid.",
+   "depth": 0
+  },
+  {
+   "type": "outro",
+   "text": "Elektrik üreten torpil balığından yürüyen fener balığına, yavrularını babasının taşıdığı denizatından üç kalpli ahtapota kadar on bir tuhaf canlıyla tanıştık. Hepsi Türkiye'nin kıyılarını çevreleyen denizlerde yaşıyor. Bir dahaki denize girişinizde, kumun altında sizi izleyen gözler olabileceğini unutmayın. Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere.",
+   "text_en": "From the electric ray that makes electricity to the walking angler, from the seahorse whose father carries the young to the three-hearted octopus, we have met eleven strange animals. All of them live in the seas around Turkey's coasts. Next time you go into the sea, remember that there may be eyes watching you from under the sand. If you enjoyed this journey, don't forget to subscribe to the channel and like the video. See you in the next documentary.",
+   "depth": 0
+  }
+ ]
+}
