@@ -1,0 +1,36 @@
+{
+ "name": "dokuz bantlı armadillo",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [["BU ZIRHLI HAYVAN", "W"]],
+  [["HEP AYNI", "W"], ["4 YAVRUYU", "R"]],
+  [["DOĞURUYOR", "R"]]
+ ],
+ "card_title": "DOKUZ BANTLI ARMADİLLO",
+ "card_top": ["Tek bir döllenmiş yumurta", "dört özdeş embriyoya bölünür."],
+ "card_bottom": ["Yavrular doğduktan sonra", "yaklaşık üç ay anne sütüyle", "yuvada beslenir."],
+ "right": ["Güney Amerika'da ormandan", "çalılığa kadar yaşar.", "Nehri geçerken bağırsağını", "şişirip yüzer ya da dibinde", "yürür; 6 dakika nefes tutar."],
+ "loc": "Güney Amerika",
+ "photos": {
+  "cover": {"file": "photo_cover.jpg", "cx": 0.5, "cy": 0.4, "zoom": 1.2},
+  "top":   {"file": "photo_top.jpg",   "cx": 0.35, "cy": 0.45, "zoom": 1.3},
+  "inner": {"file": "photo_inner.jpg", "cx": 0.6, "cy": 0.5, "zoom": 1.6}
+ },
+ "credits": [
+  {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/436655911/original.jpeg", "author": "Hugo Hulsberg", "license": "CC0", "public_domain": true},
+  {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/205431830/original.jpg", "author": "Whaldener Endo", "license": "CC0", "public_domain": true},
+  {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/108442190/original.jpeg", "author": "Kahio Tiberio Mazon", "license": "CC0", "public_domain": true}
+ ],
+ "caption": "Güney Amerika'nın dokuz bantlı armadillosu, tek bir döllenmiş yumurtanın dört özdeş embriyoya bölünmesi sayesinde her seferinde dört aynı yavru dünyaya getiriyor. 🛡️🌿\n\n#terrawildnature #ilginçbilgiler #dokuzbantlıarmadillo",
+ "quiz": {
+  "yt_title": "Bu Zırhlı Hayvanın Dört Yavrusu Hep Birbirinin Aynısı. Bildin mi?",
+  "facts": [
+   {"title": "DÖRT ÖZDEŞ YAVRU", "text": "Tek bir döllenmiş yumurta dört özdeş embriyoya bölünüyor."},
+   {"title": "NEFES TUTUCU", "text": "Nehir dibinde yürümek için nefesini altı dakikaya kadar tutabiliyor."},
+   {"title": "BAĞIRSAKLA YÜZME", "text": "Nehri geçerken bağırsaklarını şişirip suyun üstünde yüzebiliyor."}
+  ],
+  "en": {"title": "This Armored Animal Always Has 4 Identical Pups",
+         "description": "The nine-banded armadillo's single fertilized egg splits into four identical embryos. It can hold its breath for up to six minutes to walk across a riverbed, or inflate its intestines to float across."}
+ }
+}
