@@ -878,3 +878,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen (1,21) ve gizem kancası (içerik 1,48) güçlü; Dreamlike/Feral_Chase/Lost_Frontier müzikleri güçlü; gönderide balık/böcek/amfibi zayıf.
 - Bugün uygulanan: Gönderi 14→15: güney vizkaşası (memeli, benzetme: tavşana benziyor ama şinşilla akrabası). Reels 8→9: ölüm engereği (sürüngen, gizem: kuyruk yemi, Deep_Haze). Elenen: Commons'ta filigranlı vizkaşası fotoğrafı; Hyemoschus (iNat/Commons'ta yok).
 - Sonra kontrol et: Ölüm engereği Reels'i (sürüngen+gizem) içerik ≥1,2 mi; vizkaşası (benzetme) ≥1,0 mı. Reels kapağı için hayvanın başı yatay ortada olan fotoğraf seç (cx etkili değil, tam yükseklik kırpılıyor). Kullanılmamış adaylar: Hydromys, Candoia, Platysternon, Draco-dışı Ctenophorus.
+
+## 2026-12-18 (akşam çalıştırması)
+- Rapordan öğrenilen: Reels'te sürüngen (1,21) ve gizem kancası (içerik 1,48) güçlü; gönderide gizem 1,21 güçlü, tuhaf yetenek/görünüm zayıf (0,74).
+- Bugün uygulanan: Reels 8→9: çöl kaplumbağası (sürüngen, gizem, Peaceful_Desolation). Gönderi 13→15: rakali (memeli, tehlike) ve ışınlı kaplumbağa (sürüngen, sayı). Commons 429/takılma yüzünden tüm fotoğraflar iNaturalist'ten alındı. Elenenler: Candoia (kötü foto), Filipin kartalı (kafes/uzak foto).
+- Sonra kontrol et: Çöl kaplumbağası Reels'i (sürüngen+gizem) içerik ≥1,2 mi; ışınlı kaplumbağa (sayı, 10.000) gönderisi ≥1,0 mı. Kullanılmamış adaylar: Gopherus dışı Testudinidae, Solenodon, Hydromys-dışı.
