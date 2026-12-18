@@ -873,3 +873,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni bulgu işlenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9), üretim yapılmadı.
 - Bugün uygulanan: Hiçbir şey; yedek yeterli, queue_failed/queue_reels_failed yok.
 - Sonra kontrol et: Gillemot (sayı) ve gökkuşağı boası Reels'i içerik ≥1,0 mı; aday havuzu dar, yeni türleri bilimsel adla used.txt'de kontrol et.
+
+## 2026-12-18 (öğle çalıştırması)
+- Rapordan öğrenilen: Reels'te sürüngen (1,21) ve gizem kancası (içerik 1,48) güçlü; Dreamlike/Feral_Chase/Lost_Frontier müzikleri güçlü; gönderide balık/böcek/amfibi zayıf.
+- Bugün uygulanan: Gönderi 14→15: güney vizkaşası (memeli, benzetme: tavşana benziyor ama şinşilla akrabası). Reels 8→9: ölüm engereği (sürüngen, gizem: kuyruk yemi, Deep_Haze). Elenen: Commons'ta filigranlı vizkaşası fotoğrafı; Hyemoschus (iNat/Commons'ta yok).
+- Sonra kontrol et: Ölüm engereği Reels'i (sürüngen+gizem) içerik ≥1,2 mi; vizkaşası (benzetme) ≥1,0 mı. Reels kapağı için hayvanın başı yatay ortada olan fotoğraf seç (cx etkili değil, tam yükseklik kırpılıyor). Kullanılmamış adaylar: Hydromys, Candoia, Platysternon, Draco-dışı Ctenophorus.

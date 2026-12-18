@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Ölüm engereği",
+ "group": "sürüngen",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Deep_Haze.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.5,
+  "title": [
+   [
+    [
+     "KUYRUĞUYLA",
+     "R"
+    ]
+   ],
+   [
+    [
+     "AVINI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KANDIRAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YILAN",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Ölüm Engereği: Kuyruğuyla Avını Kandırıyor",
+ "en": {
+  "title": "Common Death Adder: It Lures Prey With Its Tail",
+  "description": "The common death adder twitches its grub-like tail near its head to lure prey, then strikes from ambush."
+ },
+ "caption": "Avustralya'nın ölüm engereği, kuyruğunu tırtıl gibi oynatarak avını kandırıyor ve pusudan saldırıyor. 🐍🪱\n\n#terrawildnature #ölümengereği\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/438506445/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/681955563/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/762209260/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/761902029/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/341089629/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/359228216/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/615182145/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/615182495/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/615182896/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu yılan kuyruğunu, avını kandıran bir yem gibi kullanıyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Ölüm engereği, kuyruğunu kafasının yakınında tırtıl gibi kıvırıp oynatıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yemi sanan küçük hayvan yaklaşınca, yılan ani bir hamleyle saldırıyor.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yaprak yığınlarının altında kamufle olup günlerce pusuda bekleyebiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.75,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Avustralya'da yaşayan bu yılan, dünyanın en zehirli kara yılanlarından biri sayılıyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Çoğu yılanın aksine yumurtlamıyor, canlı yavru doğuruyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Bir batında üç ile yirmi yavru doğuyor; bazen sayı otuzu geçiyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Gövdesi yaklaşık yetmiş ile yüz santimetre uzunluğunda.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/438506445/original.jpg",
+   "author": "Jun MATSUI",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/681955563/original.jpg",
+   "author": "wilmotsenaratne",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/762209260/original.jpg",
+   "author": "Matthew Collette",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/761902029/original.jpg",
+   "author": "tom rundle",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/341089629/original.jpeg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/359228216/original.jpeg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/615182145/original.jpg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/615182495/original.jpg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/615182896/original.jpg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
