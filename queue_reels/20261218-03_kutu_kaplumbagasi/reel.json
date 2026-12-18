@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Yaygın kutu kaplumbağası",
+ "group": "sürüngen",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Tempting_Secrets.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p6.jpg",
+  "cx": 0.55,
+  "cy": 0.45,
+  "title": [
+   [
+    [
+     "138 YIL",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YAŞADIĞI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "SÖYLENEN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KAPLUMBAĞA",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Yaygın Kutu Kaplumbağası: 138 Yıl Yaşadığı Söylendi",
+ "en": {
+  "title": "Common Box Turtle: Said to Live 138 Years",
+  "description": "The common box turtle has been reported to live at least 138 years, and it can seal itself inside a hinged shell; males usually have red eyes while females have yellowish-brown ones."
+ },
+ "caption": "Yaygın kutu kaplumbağası, menteşeli kabuğuyla kendini tamamen kapatabiliyor ve bir bireyin en az 138 yıl yaşadığı bildirildi. 🐢🍂\n\n#terrawildnature #kutukaplumbağası\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/24613862/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/145488791/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/145488834/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/145488873/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/73811113/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/24670376/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/145488724/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/197111359/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/197111818/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kaplumbağanın 138 yıl yaşadığı bildirildi.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yaygın kutu kaplumbağası, Amerika'nın doğusundaki ormanlarda yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.65,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Alt kabuğu menteşeli; kafasını ve bacaklarını içeri çekip kabuğunu kapatabiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Erkeklerin gözleri genellikle kırmızı, dişilerin gözleri sarımsı kahverengi.",
+   "image": "p6.jpg",
+   "cx": 0.58,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Dişiler spermi dört yıla kadar saklayabiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.6,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Bir seferde bir ile on bir arasında yumurta bırakıyor.",
+   "image": "p4.jpg",
+   "cx": 0.7,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yumurtalar yetmiş ile seksen gün sonra çatlıyor.",
+   "image": "p7.jpg",
+   "cx": 0.4,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kuzeyde ekim ya da kasımda kış uykusuna yatıyor.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/24613862/original.jpeg",
+   "author": "Brian Dickerson",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/145488791/original.jpg",
+   "author": "Daniel Estabrooks",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/145488834/original.jpg",
+   "author": "Daniel Estabrooks",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/145488873/original.jpg",
+   "author": "Daniel Estabrooks",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/73811113/original.jpg",
+   "author": "Matt Neidert",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/24670376/original.jpg",
+   "author": "Andy Wilson",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/145488724/original.jpg",
+   "author": "Daniel Estabrooks",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/197111359/original.jpg",
+   "author": "swords",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/197111818/original.jpg",
+   "author": "swords",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
