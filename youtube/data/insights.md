@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2026-12-18 00:48 (TR)
+# YouTube büyüme raporu — 2026-12-18 06:49 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **114**, toplam izlenme 168581, video 204
+- Abone: **114**, toplam izlenme 172208, video 204
 - Abone değişimi: son 1 gün 0, son 7 gün 16 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **1004** (takılma eşiği 250).
@@ -113,7 +113,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1004** (takılma eşiği 250).
 | 2026-12-05 | 12 | 340 | 3.7 | 29 | 4.0 dk (%13) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 | 2026-12-09 | 8 | 17 | 2.2 | 30 | 4.5 dk (%15) | 0 | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
 | 2026-12-12 | 5 | 92 | 18.4 | 11 | 0.9 dk (%8) | 0 | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 1 | 5 | 5.0 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
+| 2026-12-16 | 1 | 6 | 6.0 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
 
 ## Geçmiş kararlar
 
