@@ -1,0 +1,112 @@
+{
+ "name": "kahverengi yün maymunu",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU MAYMUN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "70'E KADAR",
+    "W"
+   ],
+   [
+    "SÜRÜYLE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "GEZİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "YÜN MAYMUNU",
+ "card_top": [
+  "Sürüleri 70 bireye kadar",
+  "çıkar, sık sık bölünür."
+ ],
+ "card_bottom": [
+  "Günde yaklaşık 2 km dolaşıp",
+  "meyve arar; tohum yaymada",
+  "örümcek maymunundan iyidir."
+ ],
+ "right": [
+  "Yukarı Amazon havzasında,",
+  "Brezilya'dan Kolombiya'ya",
+  "dek yaşar. 5,5-10,8 kg gelir.",
+  "Kuyruğu gövdesinden uzun.",
+  "IUCN'de Hassas (VU) sınıfı."
+ ],
+ "loc": "Amazon",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.68,
+   "cy": 0.5,
+   "zoom": 1.25
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.62,
+   "cy": 0.3,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.68,
+   "cy": 0.55,
+   "zoom": 2.4
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98385005/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/596097558/original.jpg",
+   "author": "Wouter Koch",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98385005/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Amazon'un kahverengi yün maymunu 70 bireye varan sürüler halinde yaşıyor ve her gün yaklaşık 2 kilometre dolaşıp meyve ararken tohumları ormana yayıyor. 🐒🌿\n\n#terrawildnature #ilginçbilgiler #kahverengiyünmaymunu",
+ "quiz": {
+  "yt_title": "Bu Maymun 70'e Kadar Sürüyle Geziyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "70 BİREYLİK SÜRÜ",
+    "text": "Gruplar iki ile yetmiş birey arasında değişiyor, sık sık bölünüyor."
+   },
+   {
+    "title": "GÜNLÜK YÜRÜYÜŞ",
+    "text": "Meyve ararken günde yaklaşık iki kilometre dolaşıyor."
+   },
+   {
+    "title": "ORMANIN BAHÇIVANI",
+    "text": "Tohumları örümcek maymunundan daha iyi yayıyor."
+   }
+  ],
+  "en": {
+   "title": "This Monkey Roams in Groups of Up to 70. Can You Name It?",
+   "description": "The brown woolly monkey lives in groups of 2 to 70 that often split up, covers about 2 km a day looking for fruit, and spreads seeds more effectively than the spider monkey."
+  }
+ }
+}

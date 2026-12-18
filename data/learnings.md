@@ -883,3 +883,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen (1,21) ve gizem kancası (içerik 1,48) güçlü; gönderide gizem 1,21 güçlü, tuhaf yetenek/görünüm zayıf (0,74).
 - Bugün uygulanan: Reels 8→9: çöl kaplumbağası (sürüngen, gizem, Peaceful_Desolation). Gönderi 13→15: rakali (memeli, tehlike) ve ışınlı kaplumbağa (sürüngen, sayı). Commons 429/takılma yüzünden tüm fotoğraflar iNaturalist'ten alındı. Elenenler: Candoia (kötü foto), Filipin kartalı (kafes/uzak foto).
 - Sonra kontrol et: Çöl kaplumbağası Reels'i (sürüngen+gizem) içerik ≥1,2 mi; ışınlı kaplumbağa (sayı, 10.000) gönderisi ≥1,0 mı. Kullanılmamış adaylar: Gopherus dışı Testudinidae, Solenodon, Hydromys-dışı.
+
+## 2026-12-18 (gece çalıştırması)
+- Rapordan öğrenilen: Reels'te sürüngen (1,21) ve gizem kancası (içerik 1,48) güçlü, Dreamlike/Feral_Chase/Lost_Frontier müzikleri güçlü; gönderide balık/böcek/amfibi ve tuhaf görünüm zayıf (0,64-0,74).
+- Bugün uygulanan: Reels 8→9: yaygın kutu kaplumbağası (sürüngen, gizem, Tempting_Secrets; son 6'da kullanılmayan müzik). Gönderi 13→15: muhteşem meyve güvercini (kuş, tuhaf yetenek: vardiyalı kuluçka), kahverengi yün maymunu (memeli, sayı: 70'lik sürü). Elenenler: solenodon (tek foto, ölü hayvan), Pyrenean desman (iNat fotoları bulanık/sualtı), Platysternon (1 foto).
+- Sonra kontrol et: Kutu kaplumbağası Reels'i (sürüngen+gizem) içerik ≥1,2 mi; yün maymunu (sayı) ≥1,0 mı. Reels kapağında cx çalışıyor (düşük cx = kadraj sola, yüksek = sağa); yatay fotoğrafta baş sağdaysa cx'i düşür. Kullanılmamış adaylar: Terrapene dışı Chelodina, Trimeresurus, Vanellus, Dacelo.
