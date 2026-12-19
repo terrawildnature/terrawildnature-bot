@@ -1,0 +1,108 @@
+{
+ "name": "kookaburra",
+ "group": "kuş",
+ "hook_style": "tehlike",
+ "title": [
+  [
+   [
+    "BU KUŞ YAVRUSU",
+    "W"
+   ]
+  ],
+  [
+   [
+    "GAGA KANCASIYLA",
+    "R"
+   ]
+  ],
+  [
+   [
+    "KARDEŞİNE SALDIRIR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KAHKAHACI KOOKABURRA",
+ "card_top": [
+  "Dünyanın en büyük yalıçapkını.",
+  "Uzunluğu 41-47 cm'yi buluyor."
+ ],
+ "card_bottom": [
+  "Fare, kurbağa, kertenkele ve",
+  "yılan avlar. Yavruların gaga",
+  "ucunda kavga kancası var."
+ ],
+ "right": [
+  "Avustralya ormanlarında aile",
+  "gruplarıyla yaşar. Meşhur",
+  "kahkahası bölgesini işaretler.",
+  "En çok gün doğumunda ve",
+  "gün batımında öter."
+ ],
+ "loc": "Doğu Avustralya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.28,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.4,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "zoom": 1.2
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/457839712/original.jpg",
+   "author": "John Cull",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/140572619/original.jpg",
+   "author": "John Cull",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/457839676/original.jpg",
+   "author": "John Cull",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Kahkahacı kookaburra dünyanın en büyük yalıçapkını ve yavruları, yiyecek yetersizse gaga ucundaki kancayı kardeşleriyle kavga etmek için silah gibi kullanabiliyor. 🐦😂\n\n#terrawildnature #ilginçbilgiler #kookaburra",
+ "quiz": {
+  "yt_title": "Bu Kuşun Yavruları Gagalarıyla Dövüşüyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "EN BÜYÜK YALIÇAPKINI",
+    "text": "Yalıçapkınları arasında dünyanın en büyük türü olarak biliniyor."
+   },
+   {
+    "title": "GAGADA KANCA",
+    "text": "Yavruların gaga ucundaki kanca, yiyecek azsa kardeşlerle dövüşte silah oluyor."
+   },
+   {
+    "title": "YILAN AVCISI",
+    "text": "Kendinden uzun zehirli yılanları bile yakalayabiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Bird's Chicks Fight With Beak Hooks. Name It?",
+   "description": "It is the largest kingfisher, its chicks have a hook on the beak used as a weapon against siblings when food is scarce, and it can even take venomous snakes longer than its body."
+  }
+ }
+}
