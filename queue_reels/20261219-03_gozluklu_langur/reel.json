@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Gözlüklü langur",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Serpentine_Trek.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.42,
+  "cy": 0.45,
+  "title": [
+   [
+    [
+     "BU MAYMUN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "TURUNCU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DOĞUP RENK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DEĞİŞTİRİYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Gözlüklü Langur: Turuncu Doğan Maymun",
+ "en": {
+  "title": "Dusky Leaf Monkey: Born Orange, Then Changes",
+  "description": "The dusky leaf monkey, or spectacled langur, is born with an orange coat that changes as it grows up, and bright white rings around its eyes make it look like it wears glasses."
+ },
+ "caption": "Gözlüklü langur turuncu bir tüyle doğuyor, büyüdükçe rengi gri, kahverengi ya da siyaha dönüyor ve gözlerinin çevresindeki beyaz halkalar ona gözlük takmış gibi bir görünüm veriyor. 🐒👓\n\n#terrawildnature #gozluklulangur\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890739/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890209/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890670/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890742/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890738/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890623/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/473629091/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890798/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu maymun yavruları turuncu doğuyor, sonra rengi tamamen değişiyor.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Gözlüklü langur de denen bu primat, Malezya, Myanmar ve Tayland ormanlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.42,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Gözlerinin çevresindeki beyaz halkalar ona gözlük takmış gibi bir görünüm veriyor.",
+   "image": "p3.jpg",
+   "cx": 0.38,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Günün büyük bölümünü ağaçların tepesinde yaprak yiyerek geçiriyor.",
+   "image": "p4.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Sürü gün boyunca küçük gruplara ayrılıp yiyecek arıyor.",
+   "image": "p5.jpg",
+   "cx": 0.55,
+   "cy": 0.35,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Singapur'a yüzerek geçmiş olabilir; orada 11 langurluk bir grubu kovaladığı görüldü.",
+   "image": "p6.jpg",
+   "cx": 0.42,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Habitat kaybı ve avcılık yüzünden 2015'ten beri nesli tehlike altında.",
+   "image": "p7.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890739/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890209/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890670/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890742/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890738/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890623/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/473629091/original.jpeg",
+   "author": "Don Wellmann",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/265890798/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
