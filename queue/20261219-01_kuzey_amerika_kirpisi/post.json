@@ -1,0 +1,112 @@
+{
+ "name": "kuzey amerika kirpisi",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU HAYVANIN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "SIRTINDA",
+    "W"
+   ],
+   [
+    "30.000",
+    "R"
+   ]
+  ],
+  [
+   [
+    "İĞNE VAR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KUZEY AMERİKA KİRPİSİ",
+ "card_top": [
+  "Sırtında yaklaşık 30.000",
+  "iğneden oluşan bir zırh var."
+ ],
+ "card_bottom": [
+  "İğnelerini fırlatamaz ama",
+  "dokunana saplanan uçlarındaki",
+  "kancalar çıkarması zordur."
+ ],
+ "right": [
+  "Alaska'dan Meksika'nın kuzey",
+  "dağlarına kadar ormanlarda",
+  "yaşar. Gececidir, yaz günü",
+  "sıklıkla ağaçta dinlenir.",
+  "Kışın iğne yaprak, kabuk yer."
+ ],
+ "loc": "Kuzey Amerika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.6,
+   "cy": 0.55,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.75,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/76565008/original.jpeg",
+   "author": "Robert McLeod",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/149751485/original.jpeg",
+   "author": "jeffcherry",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/76558368/original.jpeg",
+   "author": "Robert McLeod",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Kuzey Amerika kirpisinin vücudunu yaklaşık 30.000 iğne kaplıyor ama bunları fırlatamıyor, yalnızca dokunan saldırganın etine saplanıyorlar. 🌲🦔\n\n#terrawildnature #ilginçbilgiler #kuzeyamerikakirpisi",
+ "quiz": {
+  "yt_title": "Bu Hayvanın Sırtında 30.000 İğne Var. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "30.000 İĞNE",
+    "text": "Yetişkin bir bireyin vücudunu yaklaşık otuz bin iğne kaplıyor."
+   },
+   {
+    "title": "İĞNE FIRLATMAZ",
+    "text": "İğnelerini fırlatamaz; kuyruğunu savurunca saldırganın etine saplanıyorlar."
+   },
+   {
+    "title": "ANTİBİYOTİK KAPLAMA",
+    "text": "İğnelerdeki yağ asidi kaplaması enfeksiyona karşı antibiyotik etki yapıyor."
+   }
+  ],
+  "en": {
+   "title": "This Animal Has 30,000 Quills. Can You Name It?",
+   "description": "An adult has about 30,000 quills, it cannot throw them, and their fatty acid coating has antibiotic properties that help prevent infection."
+  }
+ }
+}
