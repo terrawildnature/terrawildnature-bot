@@ -893,3 +893,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni bulgu incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9).
 - Bugün uygulanan: Üretim yapılmadı, seçimler değişmedi.
 - Sonra kontrol et: 12-18 notlarındaki kutu kaplumbağası (sürüngen+gizem) ve yün maymunu (sayı) sonuçlarına rapordan bak.
+
+## 2026-12-19 (öğle çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike kancası (skor 1,66; içerik 2,91) ve Lost_Frontier müziği (1,53) güçlü; gönderide balık/böcek/amfibi zayıf, gizem güçlü.
+- Bugün uygulanan: Reels 8→9: eyer gagalı leylek (kuş, tehlike: kobra yemiş, Lost_Frontier). Gönderi 14→15: Kuzey Amerika kirpisi (memeli, sayı: 30.000 iğne). Elenen: dev armadillo (iNat fotoğrafları yuva/kamera tuzağı), yağ kuşu (zaten kullanılmış).
+- Sonra kontrol et: Leylek Reels'i (tehlike) içerik ≥1,5 mi. Aday havuzu dar; iNat'ta canlı fotoğrafı bol türleri seç. Kullanılmamış adaylar: Ctenophorus, Tauraco, Cepphus, Petaurus.
