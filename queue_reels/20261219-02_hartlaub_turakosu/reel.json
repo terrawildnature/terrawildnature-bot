@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Hartlaub turakosu",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Myst_on_the_Moor.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p8.jpg",
+  "cx": 0.66,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "BU KUŞUN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YEŞİLİ BAŞKA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "HİÇBİR KUŞTA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YOK",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Hartlaub Turakosu: Başka Kuşlarda Olmayan Renk",
+ "en": {
+  "title": "Hartlaub's Turaco: A Green No Other Bird Has",
+  "description": "Hartlaub's turaco gets its green from turacoverdin, the only true green pigment known in birds, and its red wing feathers contain a unique pigment called turacin."
+ },
+ "caption": "Hartlaub turakosu yeşil rengini kuşlarda bilinen tek gerçek yeşil pigment olan turakoverdinden, kırmızı kanat tüylerini ise turasinden alıyor. 🦜🌿\n\n#terrawildnature #turako\n\n📷 Jiro Iguchi (CC BY), Adrien Jailloux (CC BY), Sara Navarro (CC BY), Tom Heijnen (CC BY), Samuel GUIRAUDOU (CC BY) / iNaturalist\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/332231081/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/465929718/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/538406708/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/476780309/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/476780342/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/327881199/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/584950536/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/598268049/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuşun kırmızı kanat tüyleri, kuşlarda nadir görülen özel bir pigmentten geliyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Hartlaub turakosu, Kenya, Tanzanya ve Uganda ormanlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yeşil rengini turakoverdin denen pigmentten alıyor; bilinen tek gerçek yeşil kuş pigmenti bu.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Kırmızı tüyleri ise turasin pigmentini taşıyor, diğer kuşlarda kırmızı karotenoidlerden gelir.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Zayıf uçuyor ama çok iyi tırmanıyor ve dallar arasında çevik hareket ediyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Dördüncü parmağını öne ya da arkaya çevirebiliyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkekler dişileri danslarıyla ve parlak renkleriyle etkilemeye çalışıyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/332231081/original.jpeg",
+   "author": "tilloo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/465929718/original.jpeg",
+   "author": "Adrien Jailloux",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/538406708/original.jpg",
+   "author": "Sara Navarro",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/476780309/original.jpeg",
+   "author": "Jiro Iguchi",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/476780342/original.jpeg",
+   "author": "Jiro Iguchi",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/327881199/original.jpeg",
+   "author": "Jiro Iguchi",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/584950536/original.jpg",
+   "author": "Tom Heijnen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/598268049/original.jpg",
+   "author": "Samuel GUIRAUDOU",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
