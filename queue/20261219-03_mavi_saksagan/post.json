@@ -1,0 +1,108 @@
+{
+ "name": "kırmızı gagalı mavi saksağan",
+ "group": "kuş",
+ "hook_style": "süperlatif",
+ "title": [
+  [
+   [
+    "BU KUŞUN KUYRUĞU",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KARGAGİLLERİN EN",
+    "R"
+   ]
+  ],
+  [
+   [
+    "UZUNLARINDAN",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "MAVİ SAKSAĞAN",
+ "card_top": [
+  "Kargagiller arasında en uzun",
+  "kuyruklardan birine sahip."
+ ],
+ "card_bottom": [
+  "Kuyruk ucu beyaz, gagası ve",
+  "bacakları parlak turuncu-",
+  "kırmızı. Başı ve göğsü siyah."
+ ],
+ "right": [
+  "Himalayalar'dan Çin'e kadar",
+  "dağlık ormanlarda yaşar,",
+  "Pekin ve Hong Kong gibi",
+  "şehirlerde de görülür.",
+  "Sesleri taklit edebilir."
+ ],
+ "loc": "Güney ve Doğu Asya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 2.2
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/440066234/original.jpg",
+   "author": "Nicolás Tamargo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/440066117/original.jpg",
+   "author": "Nicolás Tamargo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/440066117/original.jpg",
+   "author": "Nicolás Tamargo",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Kırmızı gagalı mavi saksağan, kargagiller arasında en uzun kuyruklardan birine sahip ve Pekin ile Hong Kong gibi büyük şehirlerde bile yaşayabiliyor. 🐦💙\n\n#terrawildnature #ilginçbilgiler #mavisaksağan",
+ "quiz": {
+  "yt_title": "Bu Kuşun Kuyruğu Gövdesinden Uzun. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "UZUN KUYRUK",
+    "text": "Kargagiller arasında en uzun kuyruklardan birine sahip."
+   },
+   {
+    "title": "ŞEHİRLİ KUŞ",
+    "text": "Pekin ve Hong Kong gibi büyük şehirlerde bile yaşayabiliyor."
+   },
+   {
+    "title": "SES TAKLİDİ",
+    "text": "Çok çeşitli sesleri taklit edebiliyor, flüt gibi ıslık çalıyor."
+   }
+  ],
+  "en": {
+   "title": "This Bird's Tail Is Longer Than Its Body. Name It?",
+   "description": "It has one of the longest tails of any corvid, lives even in big cities like Beijing and Hong Kong, and is a skilled vocal mimic."
+  }
+ }
+}

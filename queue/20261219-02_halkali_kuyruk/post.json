@@ -1,0 +1,112 @@
+{
+ "name": "halkalı kuyruk",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU RAKUN AKRABASININ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "BİLEĞİ",
+    "W"
+   ],
+   [
+    "180 DERECE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "DÖNÜYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "HALKALI KUYRUK",
+ "card_top": [
+  "Ayak bileği 180 dereceden",
+  "fazla dönebiliyor."
+ ],
+ "card_bottom": [
+  "Bu sayede dik kayalıklara",
+  "rahatça tırmanır. Kuyruğuyla",
+  "dengesini kurar."
+ ],
+ "right": [
+  "Kuzey Amerika'nın kayalık",
+  "çöllerinde yaşar, geceleri",
+  "aktiftir. Kuyruğunda 14-16",
+  "halka var. Madenciler fare",
+  "için onu evcilleştirirdi."
+ ],
+ "loc": "Kuzey Amerika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.35,
+   "cy": 0.4,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.7,
+   "cy": 0.35,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/266995852/original.jpg",
+   "author": "Dan Fitzgerald (Fitz)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/266995861/original.jpg",
+   "author": "Dan Fitzgerald (Fitz)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/222521937/original.jpg",
+   "author": "Lisa Redfern",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Kedi sanılan ama rakunun akrabası olan halkalı kuyruk, ayak bileğini 180 dereceden fazla döndürerek dik kayalıklarda rahatça tırmanıyor. 🌵🐾\n\n#terrawildnature #ilginçbilgiler #halkalıkuyruk",
+ "quiz": {
+  "yt_title": "Bu Kedi Değil! Ayak Bileğini 180° Döndürüyor. Kim Bu?",
+  "facts": [
+   {
+    "title": "180° DÖNEN BİLEK",
+    "text": "Ayak bileği yüz seksen dereceden fazla dönebildiği için dik duvarlarda rahatça tırmanıyor."
+   },
+   {
+    "title": "HEDEF KUYRUK",
+    "text": "Kuyruğundaki halkalar yırtıcıları oyalıyor; kuyruğundan yakalanırsa kaçma şansı artıyor."
+   },
+   {
+    "title": "SUSUZ YAŞAM",
+    "text": "Yalnızca yiyeceklerinden aldığı suyla uzun süre yaşayabiliyor."
+   }
+  ],
+  "en": {
+   "title": "This Cat-Like Animal Rotates Its Ankles 180°. Name It?",
+   "description": "Its ankles rotate over 180 degrees for climbing steep rock, its ringed tail distracts predators, and it can survive for long periods on water from food alone."
+  }
+ }
+}

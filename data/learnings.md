@@ -898,3 +898,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike kancası (skor 1,66; içerik 2,91) ve Lost_Frontier müziği (1,53) güçlü; gönderide balık/böcek/amfibi zayıf, gizem güçlü.
 - Bugün uygulanan: Reels 8→9: eyer gagalı leylek (kuş, tehlike: kobra yemiş, Lost_Frontier). Gönderi 14→15: Kuzey Amerika kirpisi (memeli, sayı: 30.000 iğne). Elenen: dev armadillo (iNat fotoğrafları yuva/kamera tuzağı), yağ kuşu (zaten kullanılmış).
 - Sonra kontrol et: Leylek Reels'i (tehlike) içerik ≥1,5 mi. Aday havuzu dar; iNat'ta canlı fotoğrafı bol türleri seç. Kullanılmamış adaylar: Ctenophorus, Tauraco, Cepphus, Petaurus.
+
+## 2026-12-19 (akşam çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike kancası (skor 1,66; içerik 2,91), gizem (1,26) ve memeli (1,21) güçlü; gönderide gizem (1,33) güçlü, balık/böcek/amfibi ve tuhaf yetenek/görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: Hartlaub turakosu (kuş, gizem: turakoverdin/turasin pigmentleri, Myst_on_the_Moor). Gönderi 13→15: halkalı kuyruk (memeli, gizem: 180° dönen bilek), kırmızı gagalı mavi saksağan (kuş, süperlatif: en uzun kuyruklardan). Elenenler: kızıl nehir domuzu (fotoğraflar uzak), benekli skunk/palmiye misk kedisi/şeker sincabı (gece kamera tuzağı), mirket (çok bilinen). Commons araması boş döndü, hepsi iNaturalist.
+- Sonra kontrol et: Turako Reels'i (kuş+gizem) içerik ≥1,2 mi; halkalı kuyruk (gizem) ≥1,0 mı. Gece aktif türlerin iNat fotoğrafları çoğunlukla kamera tuzağı; gündüz aktif, renkli türleri seç. Kullanılmamış adaylar: Coracias, Recurvirostra, Haematopus, Trogon, Polyplectron.
