@@ -1,0 +1,108 @@
+{
+ "name": "yakalı trogon",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU KUŞ YUVASINI",
+    "W"
+   ]
+  ],
+  [
+   [
+    "TERMİT EVLERİNDE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "YAPIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "YAKALI TROGON",
+ "card_top": [
+  "Yuvasını çürük odun ya da",
+  "termit yuvasına kurar."
+ ],
+ "card_bottom": [
+  "Erkeğin sırtı metalik yeşil,",
+  "karnı parlak kırmızı. Dişi",
+  "ise zeytin kahverengi."
+ ],
+ "right": [
+  "Meksika'dan Bolivya'ya kadar",
+  "nemli ormanlarda yaşar.",
+  "Meyve, tırtıl ve böceklerle",
+  "beslenir. Boyu 25-29 cm.",
+  "Kuluçkaya ikisi de yatar."
+ ],
+ "loc": "Orta ve Güney Amerika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.52,
+   "cy": 0.5,
+   "zoom": 1.4
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "zoom": 1.1
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.55,
+   "cy": 0.2,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/226515184/original.jpeg",
+   "author": "Charlie Farrell",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/587228150/original.jpg",
+   "author": "Dan Fitzgerald (Fitz)",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/345597597/original.jpg",
+   "author": "Irene",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Yakalı trogon yuvasını çürük odunun ya da ağaçtaki termit yuvasının içine kuruyor ve erkeği metalik yeşil sırtı ile parlak kırmızı karnıyla dişisinden kolayca ayrılıyor. 🐦🔴\n\n#terrawildnature #ilginçbilgiler #yakalıtrogon",
+ "quiz": {
+  "yt_title": "Bu Kuş Yuvasını Termit Evine Kuruyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "TERMİT EVİ YUVA",
+    "text": "Yuvasını çürük odunun ya da ağaçtaki termit yuvasının içine kuruyor."
+   },
+   {
+    "title": "İKİ FARKLI RENK",
+    "text": "Erkeği metalik yeşil ve kırmızı, dişisi ise zeytin kahverengi."
+   },
+   {
+    "title": "HAFİF AĞIRLIK",
+    "text": "Boyu yaklaşık 25-29 santim, ağırlığı sadece 41 ile 64 gram."
+   }
+  ],
+  "en": {
+   "title": "This Bird Nests Inside Termite Homes. Name It?",
+   "description": "It nests in decaying wood or arboreal termite nests, the male is metallic green with a red belly while the female is olive brown, and it weighs only 41 to 64 grams."
+  }
+ }
+}
