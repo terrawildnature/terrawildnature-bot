@@ -888,3 +888,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen (1,21) ve gizem kancası (içerik 1,48) güçlü, Dreamlike/Feral_Chase/Lost_Frontier müzikleri güçlü; gönderide balık/böcek/amfibi ve tuhaf görünüm zayıf (0,64-0,74).
 - Bugün uygulanan: Reels 8→9: yaygın kutu kaplumbağası (sürüngen, gizem, Tempting_Secrets; son 6'da kullanılmayan müzik). Gönderi 13→15: muhteşem meyve güvercini (kuş, tuhaf yetenek: vardiyalı kuluçka), kahverengi yün maymunu (memeli, sayı: 70'lik sürü). Elenenler: solenodon (tek foto, ölü hayvan), Pyrenean desman (iNat fotoları bulanık/sualtı), Platysternon (1 foto).
 - Sonra kontrol et: Kutu kaplumbağası Reels'i (sürüngen+gizem) içerik ≥1,2 mi; yün maymunu (sayı) ≥1,0 mı. Reels kapağında cx çalışıyor (düşük cx = kadraj sola, yüksek = sağa); yatay fotoğrafta baş sağdaysa cx'i düşür. Kullanılmamış adaylar: Terrapene dışı Chelodina, Trimeresurus, Vanellus, Dacelo.
+
+## 2026-12-19 (sabah çalıştırması)
+- Rapordan öğrenilen: Yeni bulgu incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9).
+- Bugün uygulanan: Üretim yapılmadı, seçimler değişmedi.
+- Sonra kontrol et: 12-18 notlarındaki kutu kaplumbağası (sürüngen+gizem) ve yün maymunu (sayı) sonuçlarına rapordan bak.
