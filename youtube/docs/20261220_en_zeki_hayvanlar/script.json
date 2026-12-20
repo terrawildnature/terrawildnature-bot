@@ -1,0 +1,390 @@
+{
+ "title": "DÜNYANIN EN ZEKİ HAYVANLARI",
+ "subtitle": "11 öğrenci · 3 ders · tek sınav",
+ "mechanic": "chalk_exam",
+ "journey": {
+  "meter": false,
+  "stats": [],
+  "zones": [
+   [
+    0,
+    1,
+    "-"
+   ]
+  ],
+  "max": 1,
+  "palette": [
+   [
+    0,
+    [
+     30,
+     62,
+     48
+    ]
+   ],
+   [
+    1,
+    [
+     30,
+     62,
+     48
+    ]
+   ]
+  ],
+  "rays": 0,
+  "particles": "dust",
+  "glow": null,
+  "range_label": "YAŞAM ALANI",
+  "card": [
+   40,
+   64,
+   1120,
+   630
+  ],
+  "sub_cx": 960,
+  "music": [
+   "Lasting_Hope.mp3",
+   "Ascending_the_Vale.mp3"
+  ]
+ },
+ "intro_photos": [
+  "07_0",
+  "16_0",
+  "11_0",
+  "04_0"
+ ],
+ "outro_photos": [
+  "16_1",
+  "13_0",
+  "10_0",
+  "09_0",
+  "04_0",
+  "02_0"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "text": "Alakarga büyüklüğünde bir kuş, tek bir mevsimde doksan sekiz bine kadar tohum saklıyor. Ve dokuz ay sonra bile bu tohumların yerini büyük bir isabetle buluyor. Sınıfın geri kalanı bundan da şaşırtıcı. Bugün dünyanın en zeki hayvanları sınava giriyor.",
+   "text_en": "A bird the size of a jay can hide up to 98,000 seeds in a single season. And even nine months later it finds them again with great accuracy. The rest of the class is even more surprising. Today the world's smartest animals sit an exam.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "name": "KÜÇÜK BEYİNLER",
+   "name_en": "SMALL BRAINS",
+   "range": "1. ders · örümcek ve balıklar",
+   "range_en": "Lesson 1 · a spider and fish",
+   "text": "İlk dersimiz küçük beyinler. Bir örümceğin ya da bir balığın düşünebileceğine inanmak zor. Ama bu öğrenciler bizi yanıltacak.",
+   "text_en": "Our first lesson is small brains. It is hard to believe a spider or a fish can think. But these students will prove us wrong.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Portia Örümceği",
+   "name_en": "Fringed Jumping Spider",
+   "latin": "Portia fimbriata",
+   "range": "Avustralya, Güney Asya",
+   "cls": "ÖRÜMCEK",
+   "skills": [
+    "PLANLAMA",
+    "SORUN ÇÖZME"
+   ],
+   "proof": [
+    "DOLAMBAÇLI AV ROTASI",
+    "1 SAATE KADAR"
+   ],
+   "portrait": [
+    0.5,
+    0.5
+   ],
+   "text": "Birinci öğrencimiz bir santimetreden bile küçük. Portia örümceği, dişilerinin boyu yedi ile on milimetre arasında olan bir zıplayan örümcek. Ama bilim insanları bu cinse sekiz bacaklı kediler diyor. Çünkü avlanırken plan yapıyor. Tehlikeli bir örümceği yakalamak için önce çevreyi inceliyor, sonra avını gözden kaybetmek pahasına dolambaçlı bir yola giriyor. Bu dolambaç bir saate kadar sürebiliyor ve örümcek çoğu zaman en doğru yolu seçiyor. Bir araştırmacıya göre insanlar ve maymunlar dışında hiçbir hayvan bu kadar çeşitli av taktiği kullanmıyor.",
+   "text_en": "Our first student is smaller than a centimetre. Portia is a jumping spider whose females are 7 to 10 millimetres long. Yet scientists call this genus eight-legged cats, because it plans while hunting. To catch a dangerous spider it first studies its surroundings, then takes a detour even if it loses sight of its prey. Such a detour can last up to an hour, and the spider usually picks the best route. According to one researcher, no animal except humans and other primates uses such a variety of hunting tactics.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Okçu Balığı",
+   "name_en": "Banded Archerfish",
+   "latin": "Toxotes jaculatrix",
+   "range": "Hint-Pasifik mangrovları",
+   "cls": "BALIK",
+   "skills": [
+    "ALET KULLANIMI",
+    "SORUN ÇÖZME"
+   ],
+   "proof": [
+    "SU OKUYLA ATIŞ",
+    "3 METREYE KADAR"
+   ],
+   "portrait": [
+    0.5,
+    0.55
+   ],
+   "text": "İkinci öğrencimiz bir nişancı. Okçu balığı, ağzından fışkırttığı su okuyla dallardaki böcekleri suya düşürüyor. İri bireyler üç metreye kadar uzaktaki avı vurabiliyor. Asıl zor olan nişan almak. Işık sudan havaya geçerken kırılıyor, yani balığın gördüğü yer avın gerçek yeri değil. Okçu balığı bu kırılmayı hesaba katıp farklı açılardan bile isabetle ateş ediyor. Suyu bir alet gibi şekillendirdiği için alet kullanan nadir hayvanlardan sayılıyor. Listenin devamı daha da şaşırtıcı; bu tür belgeselleri kaçırmamak için kanala abone olabilirsiniz.",
+   "text_en": "Our second student is a sharpshooter. The archerfish knocks insects off branches into the water with a jet of water spat from its mouth. Large individuals can hit prey up to 3 metres away. The hard part is aiming. Light bends as it passes from water into air, so where the fish sees its prey is not where the prey really is. The archerfish compensates for this refraction and fires accurately even from different angles. Because it shapes water like a tool, it counts among the rare tool-using animals. The rest of the list is even more surprising; subscribe to the channel so you don't miss documentaries like this.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Temizlikçi Balık",
+   "name_en": "Bluestreak Cleaner Wrasse",
+   "latin": "Labroides dimidiatus",
+   "range": "Kızıldeniz – Batı Pasifik",
+   "cls": "BALIK",
+   "skills": [
+    "AYNA TESTİ"
+   ],
+   "proof": [
+    "AYNA TESTİNİ GEÇEN İLK BALIK",
+    "2019"
+   ],
+   "portrait": [
+    0.45,
+    0.5
+   ],
+   "text": "Üçüncü öğrencimiz ortalama on santimetrelik bir balık. Mavi çizgili temizlikçi balık, Kızıldeniz'den Batı Pasifik'e kadar mercan resiflerindeki temizlik istasyonlarında yaşıyor. Büyük balıkların derisindeki parazitleri ve ölü dokuları temizliyor. İki bin on dokuz yılında bilim insanları ona ayna testini uyguladı. Derisine parazite benzeyen kahverengi bir iz kondu. Balık aynada izi görünce vücudunu sert bir yüzeye sürterek onu kazımaya çalıştı. Böylece ayna testini geçtiği gözlenen ilk balık oldu. Testin mucidi bu yorumu tartışmalı buldu, ama araştırmacılar daha büyük bir grupla yaptıkları yeni çalışmada sonuçlarına daha çok güvendiklerini açıkladı.",
+   "text_en": "Our third student is a fish about 10 centimetres long. The bluestreak cleaner wrasse lives at cleaning stations on coral reefs from the Red Sea to the western Pacific. It removes parasites and dead tissue from the skin of larger fish. In 2019 scientists gave it the mirror test. A brown mark resembling a parasite was placed on its skin. When the fish saw the mark in the mirror, it tried to scrape it off by rubbing its body on a hard surface. It became the first fish observed to pass the mirror test. The inventor of the test disputed this, but in a larger follow-up study the researchers said they were even more confident in their results.",
+   "depth": 0
+  },
+  {
+   "type": "landmark",
+   "name": "İnsan Bebeği",
+   "name_en": "Human Baby",
+   "value": "18 ay",
+   "value_en": "18 months",
+   "tag": "AYNA TESTİ",
+   "text": "Peki biz insanlar bu testi kaç yaşında geçiyoruz? Bir çalışmaya göre on sekiz aylık bebeklerin yarısı aynadaki yansımanın kendisi olduğunu anlıyor. Daha küçük bebekler ise aynada bir oyun arkadaşı görüyor.",
+   "text_en": "So at what age do we humans pass this test? According to one study, half of 18-month-old babies understand that the reflection in the mirror is themselves. Younger babies see a playmate in the mirror.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "name": "KUŞ BEYNİ",
+   "name_en": "BIRD BRAINS",
+   "range": "2. ders · kanatlı dahiler",
+   "range_en": "Lesson 2 · winged geniuses",
+   "text": "İkinci dersimiz kuşlar. Kuş beyinli sözü genellikle bir hakaret olarak kullanılır. Oysa birazdan tanışacağımız beş kuş bu sözü tamamen haksız çıkaracak.",
+   "text_en": "Our second lesson is birds. Calling someone bird-brained is usually an insult. Yet the five birds we are about to meet will prove that completely unfair.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Clark Fındıkkıranı",
+   "name_en": "Clark's Nutcracker",
+   "latin": "Nucifraga columbiana",
+   "range": "Batı Kuzey Amerika",
+   "cls": "KUŞ",
+   "skills": [
+    "HAFIZA",
+    "PLANLAMA"
+   ],
+   "proof": [
+    "BİR MEVSİMDE SAKLADIĞI TOHUM",
+    "98.000"
+   ],
+   "portrait": [
+    0.55,
+    0.45
+   ],
+   "text": "Dördüncü öğrencimiz, açılışta bahsettiğimiz hafıza şampiyonu. Clark fındıkkıranı, Kuzey Amerika'nın batısında, dokuz yüz ile üç bin dokuz yüz metre arasındaki iğne yapraklı dağ ormanlarında yaşıyor. Dilinin altındaki özel bir kesede bir seferde elli ile yüz elli tohum taşıyabiliyor. Bu tohumları birkaç tohumluk küçük zulalar halinde, çoğunlukla güneye bakan dik yamaçlara gömüyor. Bir mevsimde doksan sekiz bine kadar tohum saklayabiliyor. Sonra bu zulaları dokuz aya kadar büyük bir isabetle yeniden buluyor.",
+   "text_en": "Our fourth student is the memory champion we mentioned at the start. Clark's nutcracker lives in the conifer forests of western North America's mountains, between 900 and 3,900 metres. A special pouch under its tongue can carry 50 to 150 seeds at a time. It buries them in small caches of a few seeds, mostly on steep south-facing slopes. It can hide up to 98,000 seeds in one season. It then relocates those caches with great accuracy for up to nine months.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Saksağan",
+   "name_en": "Eurasian Magpie",
+   "latin": "Pica pica",
+   "range": "Avrasya, Türkiye",
+   "cls": "KUŞ",
+   "skills": [
+    "AYNA TESTİ",
+    "HAFIZA",
+    "ALET KULLANIMI"
+   ],
+   "proof": [
+    "AYNA TESTİ",
+    "2008"
+   ],
+   "portrait": [
+    0.6,
+    0.45
+   ],
+   "text": "Beşinci öğrencimizi Türkiye'de hemen herkes tanır: saksağan. İki bin sekiz yılında beş saksağanın boğazına, ancak aynada görebilecekleri renkli bir etiket yapıştırıldı. Kuşlar aynada kendilerini görünce boğazlarını kaşıyarak etiketi çıkarmaya çalıştı. Böylece saksağan ayna testini geçtiği bulunan ilk memeli olmayan hayvan oldu. İki bin yirmi yılındaki daha büyük bir tekrar çalışması aynı sonucu bulamadı, bu yüzden bilim insanları temkinli. Yine de saksağanın beyninin vücuduna oranı çoğu büyük maymununkine eşit. Yiyeceklerini mevsimler boyunca saklayıp yerini hatırlıyor ve esaret altında kafesini temizlemek için alet kullanıyor.",
+   "text_en": "Our fifth student is known to almost everyone in Turkey: the magpie. In 2008 a coloured sticker that they could only see in a mirror was put on the throats of five magpies. When the birds saw themselves, they scratched at their throats to remove it. So the magpie became the first non-mammal found to pass the mirror test. A larger repeat study in 2020 could not confirm the result, so scientists are cautious. Still, the magpie's brain-to-body ratio equals that of most great apes. It stores food across seasons and remembers where, and in captivity uses tools to clean its cage.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Jako Papağanı",
+   "name_en": "Grey Parrot",
+   "latin": "Psittacus erithacus",
+   "range": "Ekvator Afrikası",
+   "cls": "KUŞ",
+   "skills": [
+    "HAFIZA",
+    "SORUN ÇÖZME",
+    "İLETİŞİM"
+   ],
+   "proof": [
+    "ALEX'İN KELİME HAZİNESİ",
+    "100+ KELİME"
+   ],
+   "portrait": [
+    0.6,
+    0.45
+   ],
+   "text": "Altıncı öğrencimiz konuşuyor. Jako papağanı Ekvator Afrikası'nın sık ormanlarında yaşıyor ve en zeki kuşlardan biri sayılıyor. Bu türün en ünlü bireyi Alex adlı bir papağandı. Alex yüzden fazla kelime öğrendi. Yedi rengi, beş şekli ve elli farklı nesneyi ayırt edebiliyordu. Altıya kadar miktarları tanıyor, toplama yapabiliyor ve sıfıra benzer bir kavramı anlıyordu. Onu eğiten araştırmacı Irene Pepperberg'e göre bazı açılardan beş yaşındaki bir çocuğun zekâsını gösteriyordu. Alex her akşam laboratuvardan ayrılan araştırmacıya aynı cümleyi söylerdi: Uslu dur, seni seviyorum, yarın görüşürüz.",
+   "text_en": "Our sixth student talks. The grey parrot lives in the dense forests of equatorial Africa and is considered one of the most intelligent birds. The most famous member of the species was a parrot named Alex. Alex learned more than 100 words. He could tell apart seven colours, five shapes and 50 different objects. He recognised quantities up to six, could add, and grasped a zero-like concept. His trainer, researcher Irene Pepperberg, said that in some respects he showed the intelligence of a five-year-old child. Every evening, as the researcher left the lab, Alex said the same words: You be good, I love you, see you tomorrow.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Kuzgun",
+   "name_en": "Common Raven",
+   "latin": "Corvus corax",
+   "range": "Kuzey Yarımküre",
+   "cls": "KUŞ",
+   "skills": [
+    "HAFIZA",
+    "SORUN ÇÖZME",
+    "İLETİŞİM"
+   ],
+   "proof": [
+    "İP DENEYİNİ ÇÖZEN",
+    "5 KUZGUNDAN 4"
+   ],
+   "portrait": [
+    0.55,
+    0.4
+   ],
+   "text": "Yedinci öğrencimiz ötücü kuşların en ağırı: kuzgun. Kuzey Yarımküre'nin hemen her yerinde yaşıyor ve beyni kuşlar arasında en büyüklerden biri. Bir deneyde bir ipin ucuna et bağlandı. Ete ulaşmak için kuşun ipi gagasıyla biraz çekmesi, ayağıyla basıp tutması ve bunu tekrar etmesi gerekiyordu. Beş kuzgunun dördü sonunda başardı ve araştırmacılara göre deneme yanılmaya gerek kalmadan çözüme ulaştılar. Kuzgunlar başka kuzgunların yiyecek sakladığı yerleri izleyip ezberliyor ve sonra çalıyor. Bazen de saklıyormuş gibi yapıp izleyenleri kandırıyorlar. Kurtları leşlere çağırdıkları da gözlendi.",
+   "text_en": "Our seventh student is the heaviest of all songbirds: the common raven. It lives almost everywhere in the Northern Hemisphere, and its brain is among the largest of any bird. In one experiment, meat was tied to the end of a string. To reach it, the bird had to pull up the string a little with its beak, hold it down with its foot and repeat. Four of five ravens eventually succeeded, and according to the researchers they got there without trial-and-error learning. Ravens watch where other ravens hide food, memorise the spots and later steal from them. Sometimes they even pretend to cache it to fool onlookers. They have also been seen calling wolves to carcasses.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Yeni Kaledonya Kargası",
+   "name_en": "New Caledonian Crow",
+   "latin": "Corvus moneduloides",
+   "range": "Yeni Kaledonya",
+   "cls": "KUŞ",
+   "skills": [
+    "ALET KULLANIMI",
+    "PLANLAMA",
+    "SORUN ÇÖZME"
+   ],
+   "proof": [
+    "İLK DENEMEDE ÇÖZEN",
+    "7 KARGADAN 6"
+   ],
+   "portrait": [
+    0.45,
+    0.4
+   ],
+   "text": "Sekizinci öğrencimiz kuşların mühendisi: Yeni Kaledonya kargası. Pasifik Okyanusu'ndaki Yeni Kaledonya adalarında yaşıyor. Dallardan çubuklar koparıp düzeltiyor, pandanus yapraklarının dikenli kenarlarından şeritler kesiyor ve bu aletlerle kovuklardaki larvaları çıkarıyor. İki bin iki yılında Betty adlı bir karga, kancalı teli arkadaşı kapınca düz bir teli bükerek kanca yaptı ve bir borunun dibindeki yemek kovasını çekip aldı. Bir başka deneyde yemeğe yetişmeyen kısa bir çubukla önce daha uzun bir çubuğu aldılar, sonra onunla yemeğe ulaştılar. Yedi kargadan altısı bunu ilk denemede çözdü.",
+   "text_en": "Our eighth student is the engineer of the bird world: the New Caledonian crow. It lives on the islands of New Caledonia in the Pacific Ocean. It snaps twigs off bushes and trims them, tears strips from the barbed edges of pandanus leaves, and uses these tools to pull grubs out of holes. In 2002, when her partner took the hooked wire, a crow named Betty bent a straight wire into a hook and lifted a food bucket out of a tube. In another experiment they used a stick too short to reach the food to fetch a longer stick, then used that to get the food. Six of seven crows solved it on the first try.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "name": "MEMELİ DAHİLER",
+   "name_en": "MAMMAL GENIUSES",
+   "range": "3. ders · eller ve büyük beyinler",
+   "range_en": "Lesson 3 · hands and big brains",
+   "music_switch": true,
+   "text": "Son dersimiz memeliler. Burada hassas eller ve büyük beyinler devreye giriyor. Kilit açan maskeli bir hırsızla, taşla ceviz kıran bir maymunla ve listemizin zirvesindeki öğrenciyle tanışacağız.",
+   "text_en": "Our last lesson is mammals. Here sensitive hands and big brains come into play. We will meet a masked thief who opens locks, a monkey that cracks nuts with stones, and the student at the top of our list.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Rakun",
+   "name_en": "Raccoon",
+   "latin": "Procyon lotor",
+   "range": "Kuzey Amerika",
+   "cls": "MEMELİ",
+   "skills": [
+    "HAFIZA",
+    "SORUN ÇÖZME"
+   ],
+   "proof": [
+    "AÇTIĞI KARMAŞIK KİLİT",
+    "13'TEN 11"
+   ],
+   "portrait": [
+    0.4,
+    0.45
+   ],
+   "text": "Dokuzuncu öğrencimiz maskeli bir kilit ustası: rakun. Kuzey Amerika'nın yerlisi. Bin dokuz yüz sekiz yılındaki bir çalışmada rakunlar on üç karmaşık kilidin on birini, on denemeden daha az sürede açtı. Kilitler yeniden düzenlendiğinde ya da ters çevrildiğinde de zorlanmadılar. Sonraki çalışmalar, öğrendikleri çözümleri en az üç yıl hatırladıklarını gösterdi. Ön patileri o kadar hassas ki beyin kabuğundaki duyusal alanın neredeyse üçte ikisi dokunmaya ayrılmış. Bu oran incelenen bütün hayvanlardan fazla.",
+   "text_en": "Our ninth student is a masked lock-picker: the raccoon, native to North America. In a 1908 study, raccoons opened 11 of 13 complex locks in fewer than 10 tries. They had no trouble even when the locks were rearranged or turned upside down. Later studies showed they remember the solutions to tasks for at least three years. Their front paws are so sensitive that almost two-thirds of the sensory area of their cerebral cortex is devoted to touch, more than in any other animal studied.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Sakallı Kapuçin",
+   "name_en": "Bearded Capuchin",
+   "latin": "Sapajus libidinosus",
+   "range": "Brezilya",
+   "cls": "MEMELİ",
+   "skills": [
+    "ALET KULLANIMI",
+    "SORUN ÇÖZME"
+   ],
+   "proof": [
+    "TAŞ ALET GELENEĞİ",
+    "3.000+ YIL"
+   ],
+   "portrait": [
+    0.4,
+    0.35
+   ],
+   "text": "Onuncu öğrencimiz bir taş ustası. Sakallı kapuçin maymunu Brezilya'nın Cerrado, Caatinga ve Pantanal bölgelerindeki kuru ormanlarda ve savanlarda yaşıyor. Boyu otuz yedi santimetre civarında, erkekler yaklaşık üç buçuk kilo. Sert kabuklu cevizleri örs gibi kullandığı bir taşın üzerine koyuyor, başka bir taşla vurarak kırıyor. Bu taş alet geleneğinin izleri üç bin yıldan daha eskiye uzanıyor. Kapuçinler aletlerle toprağı kazıyor, taşları birbirine vurarak çıkardıkları sesle de yırtıcıları korkuttukları düşünülüyor.",
+   "text_en": "Our tenth student is a stone craftsman. The bearded capuchin lives in the dry forests and savannahs of Brazil's Cerrado, Caatinga and Pantanal. It stands about 37 centimetres tall, and males weigh around 3.5 kilograms. It places hard nuts on a stone used as an anvil and cracks them with another stone. Traces of this stone-tool tradition go back more than three thousand years. Capuchins also dig in the ground with tools, and the noise they make by banging stones is thought to intimidate predators.",
+   "depth": 0
+  },
+  {
+   "type": "landmark",
+   "name": "Rakam Testi",
+   "name_en": "Number Memory Test",
+   "value": "0,25 sn",
+   "value_en": "0.25 s",
+   "tag": "BELLEK TESTİ",
+   "text": "Listenin zirvesinden önce küçük bir test. Ekranda karışık rakamlar çeyrek saniyeden kısa bir süre görünüp kayboluyor. Siz bu rakamların yerlerini küçükten büyüğe doğru gösterebilir miydiniz?",
+   "text_en": "Before the top of the list, a little test. Jumbled digits flash on a screen for less than a quarter of a second. Could you point to where they were, from smallest to largest?",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Şempanze",
+   "name_en": "Chimpanzee",
+   "latin": "Pan troglodytes",
+   "range": "Tropikal Afrika",
+   "cls": "MEMELİ",
+   "skills": [
+    "ALET KULLANIMI",
+    "AYNA TESTİ",
+    "HAFIZA",
+    "PLANLAMA",
+    "SORUN ÇÖZME"
+   ],
+   "proof": [
+    "ALET YAPTIĞI İLK KEZ GÖRÜLDÜ",
+    "1960"
+   ],
+   "portrait": [
+    0.5,
+    0.35
+   ],
+   "text": "Ve listemizin zirvesinde şempanze var, insanın yaşayan en yakın akrabalarından biri. Kyoto Üniversitesi'nde yetişen Ayumu adlı genç bir şempanze, ekranda çeyrek saniyeden kısa süre görünen karışık rakamların yerlerini sırayla gösterdi ve aynı testte yetişkin insanlardan daha iyi sonuç aldı. Bazı araştırmacılar Ayumu'nun çok daha fazla pratik yaptığını söylüyor. Şempanzeler ayna testini geçiyor. Termitleri çıkarmak için dallardan alet yapıyor, taşlarla ceviz kırıyor ve bu aletleri önceden planlayarak topluyor. Bin dokuz yüz altmış yılında alet yaptığı bildirilen ilk insan dışı hayvan bir şempanzeydi.",
+   "text_en": "And at the top of our list is the chimpanzee, one of humanity's closest living relatives. Ayumu, a young chimpanzee at Kyoto University, pointed in order to where jumbled digits had appeared on a screen for less than a quarter of a second, and did better than adult humans on the same test. Some researchers say Ayumu had far more practice. Chimpanzees pass the mirror test. They make tools from twigs to fish out termites, crack nuts with stones and gather those tools with some pre-planning. In 1960 a chimpanzee was the first non-human animal reported making a tool.",
+   "depth": 0
+  },
+  {
+   "type": "outro",
+   "text": "Bugün sınıfta bir örümcek plan yaptı, bir balık aynada kendine baktı, bir kuş on binlerce tohumun yerini ezberledi, bir karga telden kanca büktü ve bir şempanze rakam testinde insanları geçti. Zekâ yalnızca büyük beyinlerin ayrıcalığı değil. Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere.",
+   "text_en": "Today in class a spider made a plan, a fish looked at itself in a mirror, a bird memorised the places of tens of thousands of seeds, a crow bent wire into a hook and a chimpanzee beat humans at a number test. Intelligence is not only the privilege of big brains. If you enjoyed this journey, don't forget to subscribe to the channel and like the video. See you in the next documentary.",
+   "depth": 0
+  }
+ ]
+}

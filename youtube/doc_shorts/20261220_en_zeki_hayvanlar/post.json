@@ -1,0 +1,113 @@
+{
+ "name": "yeni kaledonya kargası",
+ "doc": "20261220_en_zeki_hayvanlar",
+ "group": "kuş",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU KARGA DÜZ TELİ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "BÜKÜP",
+    "W"
+   ],
+   [
+    "KANCA YAPTI",
+    "R"
+   ]
+  ],
+  [
+   [
+    "İLK DENEMEDE",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "YENİ KALEDONYA KARGASI",
+ "card_top": [
+  "Daldan, yapraktan kendine",
+  "alet yapan nadir kuşlardan."
+ ],
+ "card_bottom": [
+  "Betty adlı karga düz teli",
+  "bükerek kanca yaptı ve dipteki",
+  "yemek kovasını çekip aldı."
+ ],
+ "right": [
+  "Pasifik'teki Yeni Kaledonya",
+  "adalarında yaşar. Kısa bir",
+  "çubukla uzun çubuğu alıp",
+  "yemeğe ulaşır: yedi kargadan",
+  "altısı ilk denemede çözdü."
+ ],
+ "loc": "Yeni Kaledonya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.4,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/718440887/original.jpg",
+   "author": "Donald Davesne",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/212163768/original.jpg",
+   "author": "FGK",
+   "license": "CC BY SA",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/212163787/original.jpg",
+   "author": "FGK",
+   "license": "CC BY SA",
+   "public_domain": false
+  }
+ ],
+ "caption": "Yeni Kaledonya kargası daldan ve yapraktan kendi aletlerini yapıyor; Betty adlı bir karga düz bir teli bükerek kanca yaptı ve bir borunun dibindeki yemeğe ulaştı. 🪝🐦‍⬛\n\n📷 Donald Davesne (CC BY), FGK (CC BY SA) / iNaturalist\n\n#hayvanlar #yenikaledonyakargası",
+ "quiz": {
+  "yt_title": "Bu Kuş Düz Teli Bükerek Kanca Yaptı. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "KENDİ ALETİNİ YAPIYOR",
+    "text": "Dalları koparıp düzeltiyor, yapraklardan dikenli şeritler kesip alet yapıyor."
+   },
+   {
+    "title": "TELDEN KANCA",
+    "text": "Betty adlı bir birey düz bir teli bükerek kanca yaptı ve yemeğe ulaştı."
+   },
+   {
+    "title": "ALETLE ALET ALIYOR",
+    "text": "Kısa bir çubukla uzun çubuğu alıp yemeğe ulaşıyor; yedi kuştan altısı ilk denemede çözdü."
+   }
+  ],
+  "en": {
+   "title": "This Bird Bent a Straight Wire Into a Hook. Name It?",
+   "description": "The New Caledonian crow makes its own tools from twigs and leaves; a crow named Betty bent a straight wire into a hook to reach food, and six of seven crows solved a stick-to-get-a-stick puzzle on their first try."
+  }
+ }
+}
