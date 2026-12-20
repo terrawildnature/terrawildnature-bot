@@ -1,0 +1,108 @@
+{
+ "name": "stiletto yılanı",
+ "group": "sürüngen",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "40 CM'LİK BU YILAN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "3. EN SIK CİDDİ",
+    "R"
+   ]
+  ],
+  [
+   [
+    "YILAN ISIRIĞI",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "GÜNEY STİLETTO YILANI",
+ "card_top": [
+  "Ortalama 30-40 cm boyunda,",
+  "küçük ama zehirli bir yılan."
+ ],
+ "card_bottom": [
+  "Zehri çok az ama doku",
+  "hasarı yapıyor. Boynundan",
+  "tutulsa bile ısırabiliyor."
+ ],
+ "right": [
+  "Namibya'dan Kenya kıyılarına",
+  "kadar uzanan bölgede yaşar.",
+  "Termit yuvalarındaki kazıcı",
+  "sürüngenleri avlar. Bilinen",
+  "ölümlü ısırığı yok."
+ ],
+ "loc": "Güney Afrika",
+ "caption": "Güney stiletto yılanı yalnızca 30-40 cm boyunda olmasına rağmen Güney Afrika'da ciddi yılan ısırıklarının en sık üçüncü nedeni ve boynundan tutulsa bile ısırabiliyor. 🐍⚠️\n\n#terrawildnature #ilginçbilgiler #stilettoyilani",
+ "quiz": {
+  "yt_title": "Boynundan Tutulsa Bile Isıran Yılan. Adı Ne?",
+  "facts": [
+   {
+    "title": "ÜÇÜNCÜ BÜYÜK TEHLİKE",
+    "text": "Güney Afrika'da ciddi yılan ısırıklarının en sık üçüncü nedeni."
+   },
+   {
+    "title": "BOYNUNDAN TUTULSA DA",
+    "text": "Boynundan tutulsa bile ısırabildiği için yılan yakalayıcıları bile yaralanıyor."
+   },
+   {
+    "title": "TERMİT YUVASI AVCISI",
+    "text": "Eski termit yuvalarında saklanan yeraltı sürüngenlerini avlıyor."
+   }
+  ],
+  "en": {
+   "title": "This Snake Bites Even Held by the Neck. Name It?",
+   "description": "It is the third most common cause of serious snakebites in South Africa, it can bite even when held by the neck, and it hunts burrowing reptiles inside old termite mounds."
+  }
+ },
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.68,
+   "cy": 0.34,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.6,
+   "cy": 0.55,
+   "zoom": 1.1
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.75,
+   "cy": 0.55,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/763882767/original.jpg",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/359870421/original.jpeg",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/359870425/original.jpeg",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

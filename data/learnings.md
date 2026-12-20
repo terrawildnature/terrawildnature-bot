@@ -918,3 +918,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike kancası (skor 1,65; içerik 2,89) ve Dreamlike/Serpentine_Trek/Feral_Chase müzikleri güçlü; gönderide gizem (1,22) güçlü, balık/böcek/amfibi ve tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: bakır başlı yılan (sürüngen, tehlike: yılan ısırıklarının yarısı, Feral_Chase). Gönderi 14→15: leylak göğüslü gökkuzgun (kuş, sayı: 144 m'ye çıkıp takla). Elenenler: Sunda kokarca porsuğu (fotoğrafların ikisi ölü hayvan), siyah makasgaga (iNat boş).
 - Sonra kontrol et: Bakır başlı yılan Reels'i (tehlike) içerik ≥1,5 mi. iNat'ta nadir türlerin fotoğrafı çoğunlukla ölü hayvan/gece; yaygın, gündüz aktif türleri seç. Kullanılmamış adaylar: Haematopus, Polyplectron, Pandinus, Atractaspis, Genetta.
+
+## 2026-12-20 (akşam çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike (skor 1,65), gizem (1,26), Dreamlike müziği (1,78) güçlü; gönderide gizem (1,22) güçlü, balık/böcek/amfibi ve tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: cüce mangust (memeli, süperlatif keşif, Dreamlike). Gönderi 13→15: stiletto yılanı (sürüngen, sayı/tehlike), gri tavus sülünü (kuş, gizem: cins adı "çok mahmuz"). Elenenler: Genetta (iNat fotoğrafları gece/kamera tuzağı/ölü).
+- Sonra kontrol et: Mangust Reels'i (memeli+süperlatif) içerik ≥1,0 mı. Gündüz aktif, sosyal türler iNat'ta iyi foto veriyor. Kullanılmamış adaylar: Haematopus, Cynomys, Pandinus, Recurvirostra, Cynictis.
