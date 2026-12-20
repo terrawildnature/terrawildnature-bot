@@ -10,7 +10,7 @@
  "formats": {
   "tahmin": {
    "status": "active",
-   "weight": 1.25
+   "weight": 1.18
   },
   "top3": {
    "status": "active",
@@ -22,7 +22,7 @@
   },
   "yakindan": {
    "status": "active",
-   "weight": 0.5
+   "weight": 0.51
   },
   "kart": {
    "status": "retired",
@@ -56,12 +56,12 @@
   },
   "reels": {
    "status": "active",
-   "weight": 0.78,
+   "weight": 0.88,
    "reason": "2026-11-30: Analytics: Reels-kopya Shorts 1.20 abone/1000 izlenme, yeni kurgular 0.12 (10 kat fark)"
   },
   "mini": {
    "status": "active",
-   "weight": 1.87,
+   "weight": 1.91,
    "reason": "2026-11-30: reels anlatımı (abone/1000 1.21) + yakindan açılışı (en yüksek medyan 1034)"
   },
   "gercek": {
@@ -86,8 +86,8 @@
   "2026-12-14 GROWTH: yeni format yok (7 gün medyanı 934→1004, abone +15/7 gün); mini/top3 başlığında parantezli ad düzeltildi ('Pekan (fısher)' → 'Pekan'); belgesel: Türkiye/dünya dönüşüm kuralı",
   "2026-12-17 GROWTH: yeni format yok (7 gün medyanı 903→1009, abone +19/7 gün); Pekan mini 3 izl. sebebi kanca karesinde hayvanın görünmemesi (kod değişmedi); belgesel: ilk canlı 30. saniyede kuralı (troNkjrFRkM ort. 52 sn izlendi)"
  ],
- "updated": "2026-12-20 06:58",
- "baseline_48h": 1004.0,
+ "updated": "2026-12-20 12:59",
+ "baseline_48h": 1004.5,
  "skip_groups": [
   "deniz omurgasızı"
  ],
