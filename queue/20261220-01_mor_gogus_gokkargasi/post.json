@@ -1,0 +1,108 @@
+{
+ "name": "leylak göğüslü gökkuzgun",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU KUŞ HAVADA",
+    "W"
+   ]
+  ],
+  [
+   [
+    "144 METREYE ÇIKIP",
+    "R"
+   ]
+  ],
+  [
+   [
+    "TAKLA ATIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "LEYLAK GÖKKUZGUNU",
+ "card_top": [
+  "Erkek üreme döneminde 69 ile",
+  "144 m'ye çıkıp dalışa geçer."
+ ],
+ "card_bottom": [
+  "İki ebeveyn de yuvasını sert",
+  "savunur; yırtıcı kuşlara bile",
+  "saldırırlar."
+ ],
+ "right": [
+  "Doğu ve Güney Afrika'nın",
+  "savanlarında yaşar.",
+  "Yüksekten böcek ve küçük",
+  "hayvanları kollar. Kenya'nın",
+  "gayriresmî ulusal kuşudur."
+ ],
+ "loc": "Doğu ve Güney Afrika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.42,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.52,
+   "cy": 0.32,
+   "zoom": 2.2
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/599508510/original.jpg",
+   "author": "Philipp Hoenle",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/432381726/original.jpeg",
+   "author": "Bud Lensing",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/599508510/original.jpg",
+   "author": "Philipp Hoenle",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Leylak göğüslü gökkuzgun, üreme döneminde erkeğin 69 ile 144 metre yüksekliğe çıkıp sert çığlıklar eşliğinde takla gibi dalışlarla indiği Afrika savanlarının rengârenk kuşu. 🐦🌈\n\n#terrawildnature #ilginçbilgiler #gokkuzgun",
+ "quiz": {
+  "yt_title": "Bu Rengârenk Kuş Havada Taklalar Atıyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "DEV TAKLALAR",
+    "text": "Erkek üreme döneminde 69 ile 144 metre yükselip dalışlarla iniyor."
+   },
+   {
+    "title": "YUVA BEKÇİSİ",
+    "text": "Yuvasını savunurken yırtıcı kuşlara bile saldırıyor."
+   },
+   {
+    "title": "KAYNAK PARMAKLAR",
+    "text": "İkinci ve üçüncü ayak parmakları birbirine kaynaşmış durumda."
+   }
+  ],
+  "en": {
+   "title": "This Colorful Bird Does Aerial Dives. Name It?",
+   "description": "The lilac-breasted roller is an African bird. During breeding season the male climbs 69 to 144 metres and dives back down with harsh cries, and both parents defend the nest aggressively, even against raptors. Its second and third toes are fused together."
+  }
+ }
+}

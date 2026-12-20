@@ -913,3 +913,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni bulgu incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9).
 - Bugün uygulanan: Üretim yapılmadı, seçimler değişmedi.
 - Sonra kontrol et: 12-19 notlarındaki leylek (tehlike), turako (kuş+gizem), langur (memeli+gizem) Reels'lerinin içerik değerlerine rapordan bak.
+
+## 2026-12-20 (öğle çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike kancası (skor 1,65; içerik 2,89) ve Dreamlike/Serpentine_Trek/Feral_Chase müzikleri güçlü; gönderide gizem (1,22) güçlü, balık/böcek/amfibi ve tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: bakır başlı yılan (sürüngen, tehlike: yılan ısırıklarının yarısı, Feral_Chase). Gönderi 14→15: leylak göğüslü gökkuzgun (kuş, sayı: 144 m'ye çıkıp takla). Elenenler: Sunda kokarca porsuğu (fotoğrafların ikisi ölü hayvan), siyah makasgaga (iNat boş).
+- Sonra kontrol et: Bakır başlı yılan Reels'i (tehlike) içerik ≥1,5 mi. iNat'ta nadir türlerin fotoğrafı çoğunlukla ölü hayvan/gece; yaygın, gündüz aktif türleri seç. Kullanılmamış adaylar: Haematopus, Polyplectron, Pandinus, Atractaspis, Genetta.
