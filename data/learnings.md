@@ -908,3 +908,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike (skor 1,66) ve gizem (1,26) kancaları, memeli grubu (1,21) güçlü; gönderide gizem güçlü, balık/böcek/amfibi ve tuhaf yetenek/görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: gözlüklü langur (memeli, gizem: turuncu doğan yavru, Serpentine_Trek). Gönderi 13→15: yakalı trogon (kuş, gizem: termit yuvası), kookaburra (kuş, tehlike: yavrularda gaga kancası). Elenenler: ova vizkaşası (gece flaş fotoğrafları), dev sengi (kamera tuzağı), oselo (kamera tuzağı/ölü), François langurı (uzak), Ctenophorus (uzak/küçük).
 - Sonra kontrol et: Langur Reels'i (memeli+gizem) içerik ≥1,2 mi; kookaburra (tehlike) ≥1,0 mı. Aday havuzu çok daraldı: gündüz aktif, iNat'ta net foto olan memeli bulmak zor; kullanılmamış adaylar: Coracias, Haematopus, Polyplectron, Recurvirostra, Capybara-dışı Hydrochoerus.
+
+## 2026-12-20 (sabah çalıştırması)
+- Rapordan öğrenilen: Yeni bulgu incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9).
+- Bugün uygulanan: Üretim yapılmadı, seçimler değişmedi.
+- Sonra kontrol et: 12-19 notlarındaki leylek (tehlike), turako (kuş+gizem), langur (memeli+gizem) Reels'lerinin içerik değerlerine rapordan bak.
