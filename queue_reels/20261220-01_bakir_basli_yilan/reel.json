@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Bakır başlı yılan",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Feral_Chase.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p5.jpg",
+  "cx": 0.5,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "ISIRIKLARIN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YARISI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BU YILANA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "AİT",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Bakır Başlı Yılan: Isırıkların Yarısı Ondan",
+ "en": {
+  "title": "Copperhead: Behind Half of US Snake Bites",
+  "description": "The copperhead freezes instead of fleeing and hides so well in dead leaves that people step on it, making it responsible for about half of treated snake bites in the United States."
+ },
+ "caption": "Bakır başlı yılan kuru yaprakların arasında o kadar iyi saklanıyor ki insanlar farkında olmadan üstüne basıyor ve Amerika'da tedavi edilen yılan ısırıklarının yarısı ona ait. 🐍🍂\n\n#terrawildnature #bakirbasliyilan\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/143295598/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/7459698/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/381133847/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/304182042/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/201119400/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/81534348/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/9650902/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/9650895/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Amerika'da tedavi edilen yılan ısırıklarının yarısı bu yılana ait.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Doğu Amerika ormanlarında yaşayan bu yılana bakır başlı yılan deniyor.",
+   "image": "p2.jpg",
+   "cx": 0.8,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Kaçmak yerine donup kalıyor ve insanlar farkında olmadan üstüne basınca ısırılıyor.",
+   "image": "p3.jpg",
+   "cx": 0.7,
+   "cy": 0.6,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yüzündeki çukur organlarla avının ısısını kızılötesi kamera gibi algılıyor.",
+   "image": "p4.jpg",
+   "cx": 0.3,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yeni çıkmış ağustos böceklerini yemek için yerden 12 metre yükseğe tırmandığı görülmüş.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yavruları parlak sarı kuyruk ucunu yem gibi oynatıp kurbağaları yaklaştırıyor.",
+   "image": "p6.jpg",
+   "cx": 0.15,
+   "cy": 0.85,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Isırığı nadiren ölümcül; çoğu zaman hiç zehir bile verilmiyor.",
+   "image": "p7.jpg",
+   "cx": 0.8,
+   "cy": 0.9,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.7,
+   "cy": 0.7,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/143295598/original.jpg",
+   "author": "Ken Carman",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/7459698/original.jpg",
+   "author": "Brady Reed",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/381133847/original.jpg",
+   "author": "Anne P",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/304182042/original.jpg",
+   "author": "Alan Weakley",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/201119400/original.jpeg",
+   "author": "Ken Carman",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/81534348/original.jpeg",
+   "author": "Ken Carman",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/9650902/original.jpg",
+   "author": "Brady Reed",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/9650895/original.jpg",
+   "author": "Brady Reed",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
