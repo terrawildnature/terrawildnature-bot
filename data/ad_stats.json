@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-20T08:43+00:00",
- "adset_status": "ACTIVE",
+ "checked": "2026-12-20T18:48+00:00",
+ "adset_status": "PAUSED",
  "spend_try": 9957.6,
  "reach": 136852,
- "impressions": 219026,
+ "impressions": 219027,
  "frequency": 1.6,
  "thruplays": 0,
  "followers": {
