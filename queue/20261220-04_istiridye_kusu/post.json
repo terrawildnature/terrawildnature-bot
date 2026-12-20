@@ -1,0 +1,108 @@
+{
+ "name": "istiridye kuşu",
+ "group": "kuş",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU KUŞ MİDYEYİ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "AÇMAYI AİLESİNDEN",
+    "R"
+   ]
+  ],
+  [
+   [
+    "ÖĞRENİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "İSTİRİDYE KUŞU",
+ "card_top": [
+  "Boyu 40-45 cm, gagası",
+  "8-9 cm uzunluğunda."
+ ],
+ "card_bottom": [
+  "Kimi bireyler kabuğu kırıp",
+  "açar, kimisi solucan kazar.",
+  "Tekniğini ailesinden öğrenir."
+ ],
+ "right": [
+  "Avrupa kıyılarında ve iç",
+  "bölgelerde çakıllı adalarda",
+  "yuva yapar. Siyah beyaz",
+  "tüyleri ve turuncu gagası var.",
+  "Çiftler yıllarca birlikte kalır."
+ ],
+ "loc": "Avrupa, Batı Asya",
+ "caption": "Avrupa'nın siyah beyaz sahil kuşu istiridye kuşu, midye kabuklarını kırarak ya da aralayarak açıyor ve bu tekniğini ailesinden öğreniyor. 🦪🐦\n\n#terrawildnature #ilginçbilgiler #istiridyekusu",
+ "quiz": {
+  "yt_title": "Bu Kuş Kabuk Açmayı Ailesinden Öğreniyor. Bildin mi?",
+  "facts": [
+   {
+    "title": "UZUN TURUNCU GAGA",
+    "text": "Gagası 8-9 santimetre uzunluğunda ve parlak turuncu-kırmızı renkte."
+   },
+   {
+    "title": "TEKNİĞİ MİRAS",
+    "text": "Kabuk açma ya da solucan kazma yöntemini ailesinden öğreniyor."
+   },
+   {
+    "title": "YILLARCA AYNI EŞ",
+    "text": "Çiftler genellikle uzun yıllar birlikte kalıyor."
+   }
+  ],
+  "en": {
+   "title": "This Bird Learns to Open Shells From Its Parents",
+   "description": "Its bill is 8-9 cm long, individuals specialise in either prising open shellfish or digging up worms, a technique learned from their parents, and pairs often stay together for many years."
+  }
+ },
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.55,
+   "cy": 0.42,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.34,
+   "cy": 0.4,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/300809637/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/713946287/original.jpg",
+   "author": "Patrascu Lucian-Marius",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/310737583/original.jpg",
+   "author": "Лариса Артемьева",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

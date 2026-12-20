@@ -923,3 +923,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike (skor 1,65), gizem (1,26), Dreamlike müziği (1,78) güçlü; gönderide gizem (1,22) güçlü, balık/böcek/amfibi ve tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: cüce mangust (memeli, süperlatif keşif, Dreamlike). Gönderi 13→15: stiletto yılanı (sürüngen, sayı/tehlike), gri tavus sülünü (kuş, gizem: cins adı "çok mahmuz"). Elenenler: Genetta (iNat fotoğrafları gece/kamera tuzağı/ölü).
 - Sonra kontrol et: Mangust Reels'i (memeli+süperlatif) içerik ≥1,0 mı. Gündüz aktif, sosyal türler iNat'ta iyi foto veriyor. Kullanılmamış adaylar: Haematopus, Cynomys, Pandinus, Recurvirostra, Cynictis.
+
+## 2026-12-20 (gece çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike (skor 1,65; içerik 2,89), gizem (1,26) ve Dreamlike/Serpentine_Trek müzikleri güçlü; gönderide gizem (1,22) güçlü, balık/böcek/amfibi ve tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: siyah kuyruklu çayır köpeği (memeli, sayı: 400 milyonluk kasaba, Intrepid). Gönderi 13→15: istiridye kuşu (kuş, tuhaf yetenek: kabuk açmayı ailesinden öğreniyor), imparator akrebi (böcek/örümcek, gizem: mor ötesi ışıkta parlıyor; zayıf grup ama gizem kancasıyla deneme). Elenen: yok (Genetta/Haematopus-dışı adaylarda PD foto azdı).
+- Sonra kontrol et: Akrep gönderisi (böcek+gizem) içerik ≥1,0 mı; çayır köpeği Reels'i (sayı) ≥1,0 mı. Kullanılmamış adaylar: Cynictis, Phacochoerus-dışı Mephitis, Hystrix-dışı Antilocapra, Pseudocheirus.

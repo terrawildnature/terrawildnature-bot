@@ -1,0 +1,108 @@
+{
+ "name": "imparator akrebi",
+ "group": "böcek/örümcek",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU KARA AKREP",
+    "W"
+   ]
+  ],
+  [
+   [
+    "MOR ÖTESİ IŞIKTA",
+    "R"
+   ]
+  ],
+  [
+   [
+    "PARLIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "İMPARATOR AKREBİ",
+ "card_top": [
+  "Dünyanın en büyük akrepleri",
+  "arasında, boyu ~20 cm."
+ ],
+ "card_bottom": [
+  "Vücudu siyah ama mor ötesi",
+  "ışıkta yeşilimsi mavi parlar.",
+  "Ortalama 6-8 yıl yaşar."
+ ],
+ "right": [
+  "Batı Afrika'nın yağmur",
+  "ormanlarında ve savanlarında",
+  "yaşar. Termit yuvalarını",
+  "kazar. Besinin büyük kısmı",
+  "termit ve böcektir."
+ ],
+ "loc": "Batı Afrika",
+ "caption": "Dünyanın en büyük akreplerinden biri olan imparator akrebi, siyah vücuduna rağmen mor ötesi ışık altında yeşilimsi mavi parlıyor. 🦂💡\n\n#terrawildnature #ilginçbilgiler #imparatorakrebi\n\n📷 Ryan van Huyssteen (CC BY), Jan Ebr & Ivana Ebrová (CC BY) / iNaturalist",
+ "quiz": {
+  "yt_title": "Bu Siyah Akrep Karanlıkta Parlıyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "MOR ÖTESİ PARLAMA",
+    "text": "Mor ötesi ışık altında yeşilimsi mavi renkte parlıyor."
+   },
+   {
+    "title": "DEVASA BOY",
+    "text": "Yetişkinleri ortalama yirmi santimetre uzunluğa ulaşıyor."
+   },
+   {
+    "title": "TERMİT AVCISI",
+    "text": "Termit yuvalarını derinlemesine kazıp orada avlanıyor."
+   }
+  ],
+  "en": {
+   "title": "This Black Scorpion Glows in the Dark. Know It?",
+   "description": "It is one of the largest scorpions in the world at about 20 cm, glows greenish-blue under ultraviolet light, and burrows through termite mounds to hunt."
+  }
+ },
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/539642635/original.jpg",
+   "author": "Ryan van Huyssteen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/344669761/original.jpeg",
+   "author": "Jan Ebr & Ivana Ebrová",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/344669760/original.jpeg",
+   "author": "Jan Ebr & Ivana Ebrová",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
