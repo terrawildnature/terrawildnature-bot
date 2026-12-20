@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Cüce mangust",
+ "group": "memeli",
+ "hook_style": "süperlatif",
+ "music": {
+  "file": "assets/music/Dreamlike.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.68,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "AFRİKA'NIN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "EN KÜÇÜK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ETOBURU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BU HAYVAN",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Cüce Mangust: Afrika'nın En Küçük Etoburu",
+ "en": {
+  "title": "Dwarf Mongoose: Africa's Smallest Carnivore",
+  "description": "Weighing no more than 341 grams, the common dwarf mongoose is Africa's smallest carnivore, living in packs with a single breeding pair and teaming up with hornbills to forage and watch for predators."
+ },
+ "caption": "Afrika'nın en küçük etoburu olan cüce mangust, her grupta yalnızca tek bir üreyen çiftle yaşıyor ve boynuzgaga kuşlarıyla birlikte avlanıp yırtıcılara karşı birbirini uyarıyor. 🦦🌍\n\n#terrawildnature #cucemangust\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/64794821/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/432495945/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/634415163/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/64794818/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/634415170/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/64794805/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/64794812/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/235256089/original.jpeg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/235256314/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Afrika'nın en küçük etoburu, en fazla 341 gram gelen bu cüce mangusttur.",
+   "image": "p1.jpg",
+   "cx": 0.68,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Doğu ve güney Afrika'nın kurak otlaklarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.47,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Gündüz aktif ve en sevdiği uyku yeri termit yuvaları.",
+   "image": "p3.jpg",
+   "cx": 0.35,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Ortalama on iki bireylik gruplarda yaşıyor, kalabalık sürüler otuzu geçebiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Her grupta yalnızca tek bir üreyen çift var ve en üstte dişiler yer alıyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Diğer üyeler üremez, yavruları besleyip büyütür.",
+   "image": "p6.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boynuzgaga kuşlarıyla birlikte avlanıp birbirlerini yırtıcılara karşı uyarıyorlar.",
+   "image": "p7.jpg",
+   "cx": 0.25,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Böcek larvaları, termit, akrep ve örümcek yiyor.",
+   "image": "p8.jpg",
+   "cx": 0.3,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.3,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/64794821/original.jpeg",
+   "author": "Andrew Deacon",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/432495945/original.jpeg",
+   "author": "Bud Lensing",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/634415163/original.jpg",
+   "author": "Paulo Caseirito",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/64794818/original.jpeg",
+   "author": "Andrew Deacon",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/634415170/original.jpg",
+   "author": "Paulo Caseirito",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/64794805/original.jpeg",
+   "author": "Andrew Deacon",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/64794812/original.jpeg",
+   "author": "Andrew Deacon",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/235256089/original.jpeg",
+   "author": "n_armstrong",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/235256314/original.jpeg",
+   "author": "n_armstrong",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
