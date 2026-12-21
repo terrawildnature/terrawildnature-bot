@@ -1,0 +1,108 @@
+{
+ "name": "halkalı kuyruklu possum",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU HAYVAN KENDİ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "DIŞKISINI TEKRAR",
+    "R"
+   ]
+  ],
+  [
+   [
+    "YİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "HALKALI POSSUM",
+ "card_top": [
+  "Gündüz dinlenirken özel bir",
+  "dışkı çıkarıp tekrar yiyor."
+ ],
+ "card_bottom": [
+  "Böylece yaprak diyetinden",
+  "daha çok protein alıyor. Aynı",
+  "yöntemi tavşanlar da kullanır."
+ ],
+ "right": [
+  "Avustralya'nın doğu kıyısında",
+  "ve Tasmanya'da yaşar.",
+  "Geceleri okaliptüs yaprağı,",
+  "çiçek ve meyve yer.",
+  "Tutucu kuyruğuyla tırmanır."
+ ],
+ "loc": "Doğu Avustralya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.4,
+   "cy": 0.35,
+   "zoom": 1.0
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.54,
+   "cy": 0.45,
+   "zoom": 2.2
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/520620917/original.jpg",
+   "author": "marsyd",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/520620853/original.jpg",
+   "author": "marsyd",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/452870678/original.jpeg",
+   "author": "John Cull",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Doğu Avustralya'nın halkalı kuyruklu possumu, gündüz dinlenirken çıkardığı özel dışkıyı tekrar yiyerek yaprak diyetinden daha fazla protein alıyor. 🐾🌿\n\n#terrawildnature #ilginçbilgiler #halkalıkuyruklupossum",
+ "quiz": {
+  "yt_title": "Bu Hayvan Kendi Dışkısını Yiyor. Bildin mi?",
+  "facts": [
+   {
+    "title": "DIŞKISINI YİYOR",
+    "text": "Gündüz çıkardığı özel dışkıyı yeniden yiyerek daha çok protein alıyor."
+   },
+   {
+    "title": "TAVŞAN GİBİ",
+    "text": "Aynı sindirim yöntemini tavşanlar ve pikalar da kullanır."
+   },
+   {
+    "title": "TUTUCU KUYRUK",
+    "text": "Ucu beyaz kuyruğuyla dallara tutunarak ağaçlarda rahatça tırmanır."
+   }
+  ],
+  "en": {
+   "title": "This Animal Eats Its Own Droppings. Know It?",
+   "description": "By re-eating special droppings produced while it rests by day, it gets more protein from its leaf diet, as rabbits do. It also grips branches with a prehensile white-tipped tail."
+  }
+ }
+}
