@@ -943,3 +943,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te Serpentine_Trek (1,62), Frozen_Star (1,31), Dreamlike (1,28) müzikleri ve 10:00 saati güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm kancası zayıf (0,64-0,73).
 - Bugün uygulanan: Reels 8→9: adi jartiyer yılanı (sürüngen, tehlike: öldürücü semenderi yiyor, Investigations). Gönderi 13→15: halkalı kuyruklu possum (memeli, tuhaf yetenek), sarı gagalı boynuzgaga (kuş, sayı: gaga 1/6 boy). Elenen: iki parmaklı tembel hayvan (iNat fotoğrafları uzak/gece).
 - Sonra kontrol et: Jartiyer Reels'i (sürüngen+tehlike) içerik ≥1,5 mi; boynuzgaga (sayı kancası) ve possum (tuhaf yetenek) içerik değerleri. iNat'ta yaygın, gündüz aktif türler iyi foto veriyor.
+
+## 2026-12-21 (akşam çalıştırması)
+- Rapordan öğrenilen: Reels'te Serpentine_Trek (1,62) ve 10:00 saati güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm kancası zayıf (0,64-0,73).
+- Bugün uygulanan: Reels 8→9: süslü boynuzlu kurbağa (amfibi, tuhaf yetenek, Serpentine_Trek müziği). Gönderi 13→15: hindi akbabası (kuş, tuhaf yetenek), mısır meyve yarasası (memeli, tuhaf yetenek). Elenen: sibirya misk geyiği (iNat fotoğrafları çoğunlukla dışkı).
+- Sonra kontrol et: Amfibi Reels'i (az verili grup) içerik değeri; koku/ekolokasyon gibi duyu temalı tuhaf yetenek başlıkları ortalamanın üstünde mi.
