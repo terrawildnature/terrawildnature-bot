@@ -1,0 +1,112 @@
+{
+ "name": "mısır meyve yarasası",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU YARASA",
+    "W"
+   ]
+  ],
+  [
+   [
+    "DİLİYLE",
+    "W"
+   ],
+   [
+    "TIKLAYARAK",
+    "R"
+   ]
+  ],
+  [
+   [
+    "YOL BULUYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "MISIR MEYVE YARASASI",
+ "card_top": [
+  "Meyve yarasalarının çoğundan",
+  "farklı olarak ekolokasyon yapar."
+ ],
+ "card_bottom": [
+  "Dilini şaklatıp çıkardığı",
+  "tıkırtılarla karanlıkta yönünü",
+  "bulur; nesneye yaklaşınca hızlanır."
+ ],
+ "right": [
+  "Afrika, Orta Doğu ve Akdeniz'de",
+  "yaşar. Genelde mağaralarda,",
+  "binlerce bireylik koloniler",
+  "kurar. Kanat açıklığı yaklaşık",
+  "60 cm, ağırlığı 80-170 gramdır."
+ ],
+ "loc": "Afrika, Orta Doğu",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.55,
+   "cy": 0.3,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.3,
+   "cy": 0.5,
+   "zoom": 1.1
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.75,
+   "cy": 0.45,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/58653607/original.jpeg",
+   "author": "Tom Heijnen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/603593251/original.jpg",
+   "author": "Mahomed Desai",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/55707974/original.jpg",
+   "author": "Natasha Haggard",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "caption": "Afrika'dan Orta Doğu'ya uzanan bölgede mağaralarda binlerce bireylik koloniler kuran mısır meyve yarasası, meyve yarasaları arasında nadir görülen ekolokasyonu dilini şaklatarak yapıyor. 🦇🍈\n\n#terrawildnature #ilginçbilgiler #meyveyarasası\n\n📷 Tom Heijnen (CC BY), Mahomed Desai (CC BY), Natasha Haggard (CC BY) / iNaturalist",
+ "quiz": {
+  "yt_title": "Bu Yarasa Dilini Şaklatarak Yol Buluyor. Adı Ne?",
+  "facts": [
+   {
+    "title": "DİLİYLE TIKLIYOR",
+    "text": "Dilini şaklatarak çıkardığı tıkırtılarla karanlıkta yönünü buluyor."
+   },
+   {
+    "title": "BİNLERCE KİŞİLİK KOLONİ",
+    "text": "Mağaralarda binlerce bireyden oluşan kalabalık kolonilerde yaşıyor."
+   },
+   {
+    "title": "HAFİF AMA GENİŞ KANATLI",
+    "text": "Sadece 80-170 gram ağırlığında ve kanat açıklığı yaklaşık 60 santim."
+   }
+  ],
+  "en": {
+   "title": "This Bat Clicks Its Tongue to Navigate. Name It?",
+   "description": "This fruit bat is one of the few that echolocate, using tongue clicks to navigate in the dark. It lives in colonies of thousands, mostly in caves, and weighs only 80 to 170 grams with a 60 cm wingspan."
+  }
+ }
+}
