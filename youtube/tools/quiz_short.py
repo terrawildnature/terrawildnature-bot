@@ -82,7 +82,7 @@ def shot_rects(img, cx, cy, motion, zoom=1.0):
     if zoom <= 1.0:
         return reel.shot_rects(img, cx, cy, motion)
     iw, ih = img.size
-    h_full = min(ih, iw * W / H)
+    h_full = min(ih, iw * H / W)        # the full-width 9:16 window (was iw * W / H: ~2x too tight, GROWTH 2026-12-21)
     w_full = h_full * W / H
 
     def rect(scale, fx, fy):

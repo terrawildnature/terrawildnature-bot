@@ -13,6 +13,7 @@ data (name, headline, the three quiz facts with titles, three photos, region, gr
   yalan     HANGİSİ YALAN?: three claims, countdown, twist: all three are true
   mini      MİNİ BELGESEL: close-up pulls out under the post headline, then a male narrator tells the post's card texts
   gercek    GERÇEK Mİ?: the post headline as a claim, 3 s GERÇEK/YALAN vote, GERÇEK! stamp, three facts as proof
+  bilmece   BU HAYVAN KİM?: mini's narrator tells the card texts as 3 clues, the name only at the end
 
   python youtube/tools/short_formats.py --from-post posted/<post_dir> <work_dir> <format>
   python youtube/tools/short_formats.py <work_dir>          re-render from <work_dir>/format.json
@@ -34,9 +35,9 @@ from quiz_short import (W, H, FPS, YELLOW, RED, WHITE, BLACK, ANTON, ROBOTO, SAF
 
 # rotation order: guessing edits alternate with edits that name the animal up front. haber, dosya and sohbet were
 # taken out of the rotation by the owner (2026-11-22); their code stays for a --format run.
-FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan", "mini", "gercek"]   # every format that can be picked; plan.json
+FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan", "mini", "gercek", "bilmece"]   # every format that can be picked; plan.json
 # (yt_analyze.py) decides how often. ipucu left on 2026-11-30: 4 of its 5 Shorts stayed under 50 views
-GUESS = {"tahmin", "ipucu", "piksel", "yakindan", "dosya"}
+GUESS = {"tahmin", "ipucu", "piksel", "yakindan", "dosya", "bilmece"}
 GREEN, GOLD, NAVY = (40, 200, 110), (212, 175, 55), (14, 40, 100)
 MALE = "tr-TR-AhmetNeural"
 NUM = q.NUMBERS
@@ -1042,9 +1043,105 @@ def f_gercek(sp, P):
     return segs, paint, 2.0, True
 
 
+def f_bilmece(sp, P):
+    """BU HAYVAN KİM?: mini's documentary narration (male narrator, the post's verified card texts: the best
+    subscriber rate) told as three clues about a nameless animal, with tahmin's pull (the second best subscriber rate):
+    the name comes only at the end. Unlike ipucu (retired) the photo is sharp from the first frame and the post's
+    red/white headline is the hook; the animal is shown whole (wide crop), never a blurred or empty close-up."""
+    name, k = sp["name"], sp["k"]
+    lines = spaced(sp.get("title_lines") or [[[reel.tr_upper(sp["headline"]), "W"]]])
+    texts = ["".join(t for t, _ in line).strip() for line in lines[:3]]
+    tsize = min(fit(t, ANTON, 140, SAFE_R - 80).size for t in texts)
+    keys = [w for w in tr_lower(name.split("(")[0]).replace("-", " ").split() if len(w) >= 4]
+
+    def hidden(sents):                          # a clue must not say the answer
+        return " ".join(x for x in sents if not any(w in tr_lower(x) for w in keys))
+    tops, bots, rights = (q.sentences(sp.get(x) or []) for x in ("card_top", "card_bottom", "right"))
+    clues = [(hidden(tops), "top", "zoom_in"), (hidden(bots), "inner", "zoom_out"), (hidden(rights), "cover", "pan_right")]
+    clues = [c for c in clues if c[0]]
+    sp["rate"] = "-2%"                         # documentary pace, as mini
+    hook = sp["headline"].rstrip(".!?") + ". " + pick(k, ["Sence bu hangi hayvan? Adını sonda söylüyorum.",
+                                                          "Bu hayvanı tanıyor musun? Cevap videonun sonunda."])
+    segs = [Seg("hook", hook, voice=MALE, pre=0.3, dur=3.0, sfx=[("whoosh", 0), ("thud", 0.25)])]
+    segs += [Seg("clue", text, voice=MALE, i=i, n=len(clues), key=key, mo=mo, pad=0.8, sfx=[("pop", 0)])
+             for i, (text, key, mo) in enumerate(clues)]
+    segs += [Seg("reveal", f"Cevap: bu bir {tr_lower(name.split('(')[0].strip())}!", voice=MALE, pre=0.3, pad=0.8,
+                 sfx=[("thud", 0), ("ding", 0.15)]),
+             Seg("end", pick(k, ["Bildin mi? Yorumlara yaz ve yeni hayvanlar için abone ol!",
+                                 "Kaçıncı ipucunda bildin? Yorumlara yaz ve abone ol!"]), voice=MALE, pad=1.4)]
+    cx, cy, z0 = P.at("cover")
+    z0 = max(1.0, z0)
+    img = P.img("cover")
+    shade = Image.new("L", (1, H))
+    for y in range(H):
+        shade.putpixel((0, y), int(225 * max(0.0, (y - H * 0.5) / (H * 0.5)) ** 1.3))
+    shade = shade.resize((W, H))
+    black = Image.new("RGB", (W, H), BLACK)
+
+    def darken(im):
+        return Image.composite(black, im, shade)
+
+    def mystery_tag(dr, lt, i, n):
+        f = font(ANTON, 96)
+        x = 70 - 700 * (1 - ease_out(lt / 0.35))
+        dr.rounded_rectangle([x, 220, x + 520, 220 + 150], radius=24, fill=(0, 0, 0))
+        dr.text((x + 34, 232), "???", font=f, fill=YELLOW)
+        for j in range(n):                      # one dot per clue: filled = heard
+            dx = x + 250 + j * 80
+            dr.ellipse([dx, 270, dx + 50, 320], fill=YELLOW if j <= i else (70, 70, 70), outline=WHITE, width=3)
+
+    def paint(s, now):
+        lt = now - s.start
+        if s.kind == "hook":
+            z = 1.12 - 0.12 * reel.ease(min(lt / 3.0, 1))       # widest: the whole animal from the first frame
+            im = darken(crop(img, cx, cy, z))
+            dr = ImageDraw.Draw(im)
+            pop = ease_out(lt / 0.25)
+            centred(dr, 230, "BU HAYVAN KİM?", font(ANTON, int(140 * (0.6 + 0.4 * pop))), YELLOW, 11)
+            y = 1180
+            for li, line in enumerate(lines[:3]):
+                p = ease_out((lt - 0.1 - li * 0.2) / 0.25)
+                if p <= 0:
+                    break
+                f = font(ANTON, tsize)
+                x = (W - f.getlength(texts[li])) / 2 - 280 * (1 - p) * (1 if li % 2 else -1)
+                for t, c in line:
+                    dr.text((x, y), t, font=f, fill=RED if c == "R" else WHITE, stroke_width=10, stroke_fill=BLACK)
+                    x += f.getlength(t)
+                y += f.size * 1.16
+            if lt > 0.8:
+                pill(dr, W / 2, y + 40, "CEVAP SONDA", font(ANTON, 64), WHITE, BLACK)
+            return im
+        if s.kind == "clue":
+            im = darken(P.move(s.key, s, now, s.mo))
+            dr = ImageDraw.Draw(im)
+            mystery_tag(dr, lt if s.i == 0 else 9, s.i, s.n)
+            lf = font(ROBOTO, 50)
+            lab = f"İPUCU {s.i + 1}/{s.n}"
+            x0 = 70 - 600 * (1 - ease_out(lt / 0.35))
+            dr.rounded_rectangle([x0, 1180, x0 + lf.getlength(lab) + 50, 1255], radius=14, fill=YELLOW)
+            dr.text((x0 + 25, 1188), lab, font=lf, fill=BLACK)
+            karaoke(dr, now, s.words, 1330, size=104)
+            return im
+        if s.kind == "reveal":
+            im = reveal_flash(darken(P.move("cover", s, now, "zoom_out", 1 / z0)), lt)
+            dr = ImageDraw.Draw(im)
+            up = ease_out((lt - 0.15) / 0.35)
+            f = fit(name, ANTON, 130, SAFE_R - 120)
+            by = 1180 + 140 * (1 - up)
+            dr.rectangle([0, by - 70, W, by + f.size * 1.3 + (70 if sp.get("loc") else 0)], fill=(10, 60, 30))
+            centred(dr, by - 60, "CEVAP", font(ROBOTO, 50), GREEN, 0)
+            centred(dr, by, name, f, WHITE, 0)
+            if sp.get("loc"):
+                centred(dr, by + f.size * 1.25, reel.tr_upper(sp["loc"]), font(ROBOTO, 50), YELLOW, 0)
+            return im
+        return end_card(P.move("top", s, now, "zoom_out"), lt, ["BİLDİN Mİ?"], ["YORUMLARA YAZ"])
+    return segs, paint, 1.0, True
+
+
 EDITS = {"ipucu": f_ipucu, "piksel": f_piksel, "yakindan": f_yakindan, "top3": f_top3, "haber": f_haber,
          "dosya": f_dosya, "kart": f_kart, "sohbet": f_sohbet, "yalan": f_yalan,
-         "mini": f_mini, "gercek": f_gercek}
+         "mini": f_mini, "gercek": f_gercek, "bilmece": f_bilmece}
 
 
 # ---------------- timeline, audio, encode ----------------
