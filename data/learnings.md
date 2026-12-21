@@ -928,3 +928,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike (skor 1,65; içerik 2,89), gizem (1,26) ve Dreamlike/Serpentine_Trek müzikleri güçlü; gönderide gizem (1,22) güçlü, balık/böcek/amfibi ve tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: siyah kuyruklu çayır köpeği (memeli, sayı: 400 milyonluk kasaba, Intrepid). Gönderi 13→15: istiridye kuşu (kuş, tuhaf yetenek: kabuk açmayı ailesinden öğreniyor), imparator akrebi (böcek/örümcek, gizem: mor ötesi ışıkta parlıyor; zayıf grup ama gizem kancasıyla deneme). Elenen: yok (Genetta/Haematopus-dışı adaylarda PD foto azdı).
 - Sonra kontrol et: Akrep gönderisi (böcek+gizem) içerik ≥1,0 mı; çayır köpeği Reels'i (sayı) ≥1,0 mı. Kullanılmamış adaylar: Cynictis, Phacochoerus-dışı Mephitis, Hystrix-dışı Antilocapra, Pseudocheirus.
+
+## 2026-12-21 (sabah çalıştırması)
+- Rapordan öğrenilen: Yeni bulgu incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9; zz_ klasörleri dahil).
+- Bugün uygulanan: Üretim yapılmadı, seçimler değişmedi.
+- Sonra kontrol et: 12-20 notlarındaki akrep (böcek+gizem), çayır köpeği (sayı) ve mangust (süperlatif) içerik değerlerine rapordan bak.
