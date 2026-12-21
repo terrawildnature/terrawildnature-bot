@@ -933,3 +933,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni bulgu incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9; zz_ klasörleri dahil).
 - Bugün uygulanan: Üretim yapılmadı, seçimler değişmedi.
 - Sonra kontrol et: 12-20 notlarındaki akrep (böcek+gizem), çayır köpeği (sayı) ve mangust (süperlatif) içerik değerlerine rapordan bak.
+
+## 2026-12-21 (sabah, 2. çalıştırma)
+- Rapordan öğrenilen: Reels'te tehlike kancası skor 1,65 (4 paylaşım, içerik 2,89); gönderide gizem 1,22; balık/böcek/amfibi gönderi grupları zayıf (0,58-0,66).
+- Bugün uygulanan: Reels'e tehlike kancalı sarı karınlı deniz yılanı (sürüngen), gönderiye memeli su samuru (tuhaf yetenek); zayıf gruplardan kaçınıldı.
+- Sonra kontrol et: deniz yılanı Reels'inin tehlike kancası içerik değerini (>1,5 mi) ve CC BY kaynaklı su samuru gönderisinin skorunu izle.

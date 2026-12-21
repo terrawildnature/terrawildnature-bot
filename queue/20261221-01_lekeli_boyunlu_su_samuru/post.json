@@ -1,0 +1,108 @@
+{
+ "name": "lekeli boyunlu su samuru",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU SU SAMURUNUN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "ÇENESİ YANA",
+    "R"
+   ]
+  ],
+  [
+   [
+    "KAYMIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "LEKELİ SU SAMURU",
+ "card_top": [
+  "Çene eklemi o kadar sıkı ki",
+  "alt çene yana oynamıyor."
+ ],
+ "card_bottom": [
+  "Bu sayede kaydırmadan balığı",
+  "sıkıca kavrıyor. Avını sadece",
+  "görerek yakaladığı sanılıyor."
+ ],
+ "right": [
+  "Afrika'nın göllerinde ve",
+  "büyük nehirlerinde yaşar.",
+  "Balık, kurbağa ve kabuklu",
+  "yer; tuzlu sudan kaçınır.",
+  "Aslan ve Nil timsahı avlar."
+ ],
+ "loc": "Sahra Altı Afrika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.3,
+   "zoom": 1.1
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.8,
+   "cy": 0.3,
+   "zoom": 1.4
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Spotted necked otter, Hydrictis maculicollis, at Marievale playing with a plastic bottle like a dog plays with a ball. (27806084687).jpg",
+   "author": "Derek Keats",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Spot-necked Otter (8379813628).jpg",
+   "author": "Chris Hunkeler",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "File:Spotted necked otter, Hydrictis maculicollis, at Marievale playing with a plastic bottle like a dog plays with a ball. (27806083477).jpg",
+   "author": "Derek Keats",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  }
+ ],
+ "caption": "Afrika'nın göl ve nehirlerinde yaşayan lekeli boyunlu su samurunun çene eklemi o kadar sıkı oturuyor ki alt çenesi yana hareket edemiyor, bu da avladığı balığı sıkıca kavramasına yardım ediyor. 🦦🐟\n\n#terrawildnature #ilginçbilgiler #lekeliboyunlususamuru\n\n📷 Derek Keats (CC BY 2.0), Chris Hunkeler (CC BY-SA 2.0) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu Su Samurunun Çenesi Yana Oynamıyor. Bildin mi?",
+  "facts": [
+   {
+    "title": "SIKI ÇENE",
+    "text": "Çene eklemi o kadar sıkı ki alt çene yana oynayamıyor."
+   },
+   {
+    "title": "BALIK AVCISI",
+    "text": "Yaşamının çoğunu balık yiyerek geçiriyor, kurbağa ve kabukluları da yiyor."
+   },
+   {
+    "title": "TUZLU SUDAN KAÇAR",
+    "text": "Tuzlu suya girmez, yalnızca tatlı su göllerinde ve nehirlerde yaşar."
+   }
+  ],
+  "en": {
+   "title": "This Otter's Jaw Can't Move Sideways. Know It?",
+   "description": "Its jaw joint fits so snugly that the lower jaw cannot move sideways, helping it grip fish. It lives in African lakes and rivers and avoids salt water."
+  }
+ }
+}
