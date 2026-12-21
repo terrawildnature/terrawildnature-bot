@@ -1,0 +1,112 @@
+{
+ "name": "sarı gagalı boynuzgaga",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU KUŞUN GAGASI",
+    "W"
+   ]
+  ],
+  [
+   [
+    "VÜCUDUNUN",
+    "W"
+   ],
+   [
+    "ALTIDA",
+    "R"
+   ]
+  ],
+  [
+   [
+    "BİRİ KADAR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "SARI GAGALI BOYNUZGAGA",
+ "card_top": [
+  "Dev gagası boyunun altıda",
+  "birine kadar uzayabiliyor."
+ ],
+ "card_bottom": [
+  "Boynundaki ilk iki omur kaynaşık.",
+  "Akrep, termit ve çekirgeyle",
+  "beslenir, yerde yiyecek arar."
+ ],
+ "right": [
+  "Güney Afrika'nın kuru",
+  "savanlarında yaşar.",
+  "Erkeğin gagası dişiden",
+  "daha uzundur.",
+  "Geceyi yüksek dalda geçirir."
+ ],
+ "loc": "Güney Afrika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.3,
+   "cy": 0.3,
+   "zoom": 1.0
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.4,
+   "cy": 0.45,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/599507867/original.jpg",
+   "author": "Philipp Hoenle",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/585656041/original.jpg",
+   "author": "Kelly Abram",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/552834323/original.jpg",
+   "author": "Лариса Артемьева",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Güney Afrika savanlarındaki sarı gagalı boynuzgaganın dev gagası vücut uzunluğunun altıda birine ulaşabiliyor, üstelik akrepleri bile avlayıp yiyebiliyor. 🦜🦂\n\n#terrawildnature #ilginçbilgiler #boynuzgaga",
+ "quiz": {
+  "yt_title": "Bu Kuşun Gagası Vücudunun Altıda Biri. Bildin mi?",
+  "facts": [
+   {
+    "title": "DEV GAGA",
+    "text": "Gagası vücut uzunluğunun altıda birine kadar çıkabiliyor."
+   },
+   {
+    "title": "KAYNAŞIK OMURLAR",
+    "text": "Boynundaki ilk iki omur birbirine kaynaşmış durumda."
+   },
+   {
+    "title": "AKREP YİYOR",
+    "text": "Yerde termit, böcek, örümcek ve akrep arayarak besleniyor."
+   }
+  ],
+  "en": {
+   "title": "This Bird's Beak Is 1/6 of Its Body. Know It?",
+   "description": "Its huge beak can make up to one sixth of its body length, its first two neck vertebrae are fused, and it forages on the ground for termites, spiders and even scorpions."
+  }
+ }
+}

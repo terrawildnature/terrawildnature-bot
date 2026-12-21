@@ -938,3 +938,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike kancası skor 1,65 (4 paylaşım, içerik 2,89); gönderide gizem 1,22; balık/böcek/amfibi gönderi grupları zayıf (0,58-0,66).
 - Bugün uygulanan: Reels'e tehlike kancalı sarı karınlı deniz yılanı (sürüngen), gönderiye memeli su samuru (tuhaf yetenek); zayıf gruplardan kaçınıldı.
 - Sonra kontrol et: deniz yılanı Reels'inin tehlike kancası içerik değerini (>1,5 mi) ve CC BY kaynaklı su samuru gönderisinin skorunu izle.
+
+## 2026-12-21 (öğle çalıştırması)
+- Rapordan öğrenilen: Reels'te Serpentine_Trek (1,62), Frozen_Star (1,31), Dreamlike (1,28) müzikleri ve 10:00 saati güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm kancası zayıf (0,64-0,73).
+- Bugün uygulanan: Reels 8→9: adi jartiyer yılanı (sürüngen, tehlike: öldürücü semenderi yiyor, Investigations). Gönderi 13→15: halkalı kuyruklu possum (memeli, tuhaf yetenek), sarı gagalı boynuzgaga (kuş, sayı: gaga 1/6 boy). Elenen: iki parmaklı tembel hayvan (iNat fotoğrafları uzak/gece).
+- Sonra kontrol et: Jartiyer Reels'i (sürüngen+tehlike) içerik ≥1,5 mi; boynuzgaga (sayı kancası) ve possum (tuhaf yetenek) içerik değerleri. iNat'ta yaygın, gündüz aktif türler iyi foto veriyor.
