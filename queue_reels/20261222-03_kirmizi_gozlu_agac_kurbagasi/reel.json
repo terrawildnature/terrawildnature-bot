@@ -1,0 +1,175 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kırmızı gözlü ağaç kurbağası",
+ "group": "amfibi",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Dreamlike.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.45,
+  "title": [
+   [
+    [
+     "YUMURTALARI",
+     "R"
+    ]
+   ],
+   [
+    [
+     "TEHLİKEYİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "HİSSEDİNCE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÇATLIYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Yumurtaları Tehlikeyi Hisseden Kurbağa: Kırmızı Gözlü Ağaç Kurbağası",
+ "en": {
+  "title": "The Frog Whose Eggs Hatch Early: Red-Eyed Tree Frog",
+  "description": "The red-eyed tree frog of Central America has eggs that can hatch early when they sense danger, and its bright colors startle predators long enough for it to escape."
+ },
+ "caption": "Yumurtaları tehlikeyi hissedince erken çatlayan kırmızı gözlü ağaç kurbağası, parlak renkleriyle Orta Amerika yağmur ormanlarının simgesi. 🐸👀\n\n#terrawildnature #kırmızıgözlüağaçkurbağası\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/390989400/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/660941932/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/249984730/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/249953355/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/660941987/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/286924280/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/618276481/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/44684369/original.jpeg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/44684367/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu kurbağanın yumurtaları, tehlikeyi hissedince erken çatlar.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı kırmızı gözlü ağaç kurbağası.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Orta Amerika'dan Kolombiya'ya uzanan yağmur ormanlarında yaşar.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Geceleri böcek avlar, vaktinin çoğunu yaprakların altında geçirir.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Gözleri kapalıyken kırmızı rengi saklanır ve yeşil yapraklara karışır.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Ürkütülünce kırmızı gözlerini, turuncu ayaklarını ve mavi yanlarını aniden gösterir.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Zehirli değildir; parlak renkleri avcıyı şaşırtıp kaçmasına zaman kazandırır.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Dişisi yaklaşık 7,5 santime, erkeği 5 santime kadar büyür.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/390989400/original.jpeg",
+   "author": "kbkash2",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/660941932/original.jpg",
+   "author": "Curtis Eckerman",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/249984730/original.jpg",
+   "author": "Scott Loarie",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/249953355/original.jpg",
+   "author": "Scott Loarie",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/660941987/original.jpg",
+   "author": "Curtis Eckerman",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/286924280/original.jpeg",
+   "author": "Andrew Quitmeyer",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/618276481/original.jpg",
+   "author": "Carter Dorscht",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/44684369/original.jpeg",
+   "author": "geralg",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
