@@ -963,3 +963,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te Serpentine_Trek/Frozen_Star/Dreamlike güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm kancası zayıf (0,64-0,70); gizem en iyi gönderi kancası.
 - Bugün uygulanan: Reels 8→9: Alp dağ sıçanı (memeli, sayı kancası: 9 aya kadar kış uykusu, Majestic_Hills). Gönderi 13→15: impala (memeli, sayı: 3 m sıçrama), sahte su kobrası (sürüngen, benzetme: kobra gibi boyun; keşif). Elenen: Asya palmiye misk kedisi (iNat fotoğrafları gece/kötü), sungazer (yeterli foto yok).
 - Sonra kontrol et: Alp dağ sıçanı Reels'inin sayı kancası içerik değeri; sahte su kobrası (benzetme) gönderisi ortalamanın üstünde mi. Commons indirmeleri yavaş; iNat'ta tür filtresi karışık olabilir (Marmota aramasında başka marmot türleri çıktı), Read ile türü doğrula.
+
+## 2026-12-22 (akşam çalıştırması)
+- Rapordan öğrenilen: Reels'te gizem kancası (içerik 1,47) ve Dreamlike/Serpentine_Trek/Frozen_Star müzikleri güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: kırmızı gözlü ağaç kurbağası (amfibi, gizem: yumurtalar tehlikede erken çatlar, Dreamlike). Gönderi 13→15: uçamayan karabatak (kuş, tuhaf yetenek), kızıl yakalı meyve kargası (kuş, süperlatif; ikisi de kuş çünkü iNat'ta diğer adayların fotoğrafı kötüydü). Elenen: bilby, solenodon, çinçilla, kolugo, çekiç başlı yarasa, Filipin kartalı (iNat fotoğrafları gece/uzak/ölü), penguen (uzak).
+- Sonra kontrol et: Kurbağa Reels'i (amfibi+gizem) içerik ≥1,2 mi; iki kuş gönderisi ortalama üstü mü. Commons aramaları bugün boş döndü (hız sınırı); iNat'ta yaygın, fotojenik türleri ara. Eski adlar used.txt'te çok; önce cins adını grep'le.

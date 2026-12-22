@@ -1,0 +1,108 @@
+{
+ "name": "kızıl yakalı meyve kargası",
+ "group": "kuş",
+ "hook_style": "süperlatif",
+ "title": [
+  [
+   [
+    "GÜNEY AMERİKA'NIN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "EN BÜYÜK ÖTÜCÜ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KUŞLARINDAN BİRİ",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KIZIL MEYVE KARGASI",
+ "card_top": [
+  "Güney Amerika'nın en büyük",
+  "ötücü kuşlarından biridir."
+ ],
+ "card_bottom": [
+  "Meyvenin yanı sıra böcek ve",
+  "kertenkele de yer. Erkekler",
+  "toplanıp öterek dişi çeker."
+ ],
+ "right": [
+  "Nemli ormanlarda, özellikle",
+  "yüksek bölgelerde yaşar.",
+  "Tek yumurta bırakır; tehdidi",
+  "yuvadan kovalayarak savar.",
+  "Meyve yiyerek tohum yayar."
+ ],
+ "loc": "Güney Amerika",
+ "caption": "Güney Amerika'nın en büyük ötücü kuşlarından biri olan kızıl yakalı meyve kargası, meyvenin yanı sıra böcek ve kertenkele de yiyor. 🐦🌿\n\n#terrawildnature #ilginçbilgiler #meyvekargası",
+ "quiz": {
+  "yt_title": "Boğazı Kıpkırmızı Bu Kuşun Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "DEV ÖTÜCÜ",
+    "text": "Güney Amerika'nın en büyük ötücü kuşlarından biri sayılır."
+   },
+   {
+    "title": "KERTENKELE MENÜSÜ",
+    "text": "Meyvenin yanı sıra böcek ve kertenkele de yiyor."
+   },
+   {
+    "title": "ERKEKLERİN KONSERİ",
+    "text": "Erkekler gruplar halinde toplanıp öterek dişileri çağırıyor."
+   }
+  ],
+  "en": {
+   "title": "Red-Throated Giant of the Forest. Can You Name It?",
+   "description": "One of the largest passerines in South America, this bird eats fruit, insects and even lizards, and males gather in loose groups to call and attract females."
+  }
+ },
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.45,
+   "cy": 0.45,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/112664829/original.jpeg",
+   "author": "Cristian Antonio Calderón López",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/591316066/original.jpg",
+   "author": "Adam Jackson",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/95382978/original.jpeg",
+   "author": "Cristian Antonio Calderón López",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
