@@ -1,0 +1,112 @@
+{
+ "name": "kara kuğu",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "KUĞULARIN HEPSİ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "BEYAZ",
+    "W"
+   ],
+   [
+    " SANILIYORDU",
+    "R"
+   ]
+  ],
+  [
+   [
+    "1697'YE KADAR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KARA KUĞU",
+ "card_top": [
+  "Avrupalılar ilk kez 1697'de",
+  "Batı Avustralya'da gördü."
+ ],
+ "card_bottom": [
+  "Kanat tüyleri beyaz; üreme",
+  "sonrası hepsini birden döküp",
+  "yaklaşık bir ay uçamaz."
+ ],
+ "right": [
+  "Avustralya'nın sulak",
+  "alanlarında yaşar.",
+  "Yağmura göre yer değiştirir.",
+  "Boyu 110-142 cm'ye ulaşır.",
+  "Boynu diğer kuğulardan uzun."
+ ],
+ "loc": "Avustralya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.3,
+   "cy": 0.38,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.58,
+   "cy": 0.6,
+   "zoom": 1.5
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.6,
+   "cy": 0.35,
+   "zoom": 1.7
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/520630124/original.jpg",
+   "author": "Barb",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/260098778/original.jpeg",
+   "author": "John Cull",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/310591138/original.jpg",
+   "author": "John Cull",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Avrupalıların 1697'ye kadar hiç görmediği kara kuğu, kanat tüyleri beyaz olmasına rağmen siyah görünüyor ve üreme sonrası tüm uçuş tüylerini birden dökerek yaklaşık bir ay uçamıyor. 🦢🖤\n\n#terrawildnature #ilginçbilgiler #karakuğu",
+ "quiz": {
+  "yt_title": "Bu Kuğu Siyah Ama Kanatları Beyaz. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "AVRUPA'DA YOKTU",
+    "text": "Avrupalılar bu kuşu ilk kez 1697'de Batı Avustralya'da gördü."
+   },
+   {
+    "title": "GİZLİ BEYAZ TÜYLER",
+    "text": "Siyah tüylerinin altında kanat uçlarındaki uçuş tüyleri beyazdır."
+   },
+   {
+    "title": "BİR AY UÇAMIYOR",
+    "text": "Üreme sonrası bütün uçuş tüylerini bir anda döker ve uçamaz."
+   }
+  ],
+  "en": {
+   "title": "This Swan Is Black With White Wings. Name It?",
+   "description": "Europeans first saw this bird in 1697 in Western Australia. Its flight feathers are white, and after breeding it loses all of them at once and cannot fly for about a month. It is the black swan."
+  }
+ }
+}

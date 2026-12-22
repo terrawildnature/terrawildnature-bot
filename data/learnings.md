@@ -953,3 +953,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Yeni bulgu incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9; zz_ klasörleri dahil).
 - Bugün uygulanan: Üretim yapılmadı, seçimler değişmedi.
 - Sonra kontrol et: 12-21 notlarındaki amfibi Reels'i, boynuzgaga (sayı) ve possum/yarasa (tuhaf yetenek) içerik değerlerine rapordan bak.
+
+## 2026-12-22 (sabah çalıştırması)
+- Rapordan öğrenilen: Reels'te gizem kancası skor 1,26 (içerik 1,47), tuhaf görünüm 1,21; Frozen_Star müziği 1,31. Gönderide gizem 1,19 en iyi kanca; böcek/balık/deniz omurgasızı zayıf.
+- Bugün uygulanan: Reels 8→9: büyük mavi turako (kuş, gizem kancası: okapileri uyardığına inanılan kuş, Frozen_Star). Gönderi 14→15: kara kuğu (kuş, gizem: 1697'ye kadar bilinmiyordu). Elenen: kunduz (iNat fotoğrafları gece kamerası/iskelet).
+- Sonra kontrol et: Turako Reels'i (kuş+gizem) içerik ≥1,2 mi; kara kuğu gönderisi gizem kancasıyla ≥1,0 mı. iNat'ta çoğu zaman ilk sıradaki fotoğraflar ölü hayvan olabiliyor, Read ile kontrol et.
