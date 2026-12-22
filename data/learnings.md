@@ -948,3 +948,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te Serpentine_Trek (1,62) ve 10:00 saati güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm kancası zayıf (0,64-0,73).
 - Bugün uygulanan: Reels 8→9: süslü boynuzlu kurbağa (amfibi, tuhaf yetenek, Serpentine_Trek müziği). Gönderi 13→15: hindi akbabası (kuş, tuhaf yetenek), mısır meyve yarasası (memeli, tuhaf yetenek). Elenen: sibirya misk geyiği (iNat fotoğrafları çoğunlukla dışkı).
 - Sonra kontrol et: Amfibi Reels'i (az verili grup) içerik değeri; koku/ekolokasyon gibi duyu temalı tuhaf yetenek başlıkları ortalamanın üstünde mi.
+
+## 2026-12-22 (gece çalıştırması)
+- Rapordan öğrenilen: Yeni bulgu incelenmedi; kuyruklar dolu (gönderi 15/15, Reels 9/9; zz_ klasörleri dahil).
+- Bugün uygulanan: Üretim yapılmadı, seçimler değişmedi.
+- Sonra kontrol et: 12-21 notlarındaki amfibi Reels'i, boynuzgaga (sayı) ve possum/yarasa (tuhaf yetenek) içerik değerlerine rapordan bak.
