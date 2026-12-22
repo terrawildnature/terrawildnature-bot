@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Büyük mavi turako",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Frozen_Star.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "OKAPİLERİ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "UYARDIĞINA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "İNANILAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUŞ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Okapileri Uyardığına İnanılan Kuş: Büyük Mavi Turako",
+ "en": {
+  "title": "The Bird Said to Warn Okapis: Great Blue Turaco",
+  "description": "The great blue turaco, the largest of the turacos at up to 76 cm long, wears a 10 cm crest, lives in small troops in African rainforests, and in Mbuti belief it warns okapis of danger."
+ },
+ "caption": "Afrika yağmur ormanlarının en büyük turakosu olan büyük mavi turako, başındaki tüy tacı ve küçük sürüleriyle tanınıyor; Mbuti halkı onun okapileri tehlikeye karşı uyardığına inanıyor. 🐦🌿\n\n#terrawildnature #büyükmaviturako\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/752365842/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/752365842/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/752365932/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/348830461/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/752365932/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/752366007/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/1949390/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/348830471/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/348830451/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Orman halkı bu kuşun, okapileri tehlikeye karşı uyardığına inanıyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Büyük mavi turako, Afrika yağmur ormanlarında yaşar.",
+   "image": "p2.jpg",
+   "cx": 0.7,
+   "cy": 0.15,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boyu yetmiş altı santimetreye ulaşır; turacoların en büyüğüdür.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Başında yaklaşık on santimetrelik dik bir tüy tacı taşır.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Altı yedi kuşluk küçük gruplar halinde yaşar.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.12,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Meyve, çiçek ve yaprak yer; dışkısıyla tohumları ormana yayar.",
+   "image": "p6.jpg",
+   "cx": 0.8,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yuvasını, yerden sekiz ile yirmi beş metre yükseğe dallardan kurar.",
+   "image": "p7.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Her iki ebeveyn de iki yumurtayı yaklaşık bir ay kuluçkada tutar.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/752365842/original.jpg",
+   "author": "Dag Endresen",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/111233/original.jpg",
+   "author": "Scott Loarie",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/752365932/original.jpg",
+   "author": "Dag Endresen",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348830461/original.jpg",
+   "author": "Chuck Wilson",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/111250/original.jpg",
+   "author": "Scott Loarie",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/752366007/original.jpg",
+   "author": "Dag Endresen",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/1949390/original.jpg",
+   "author": "Scott Loarie",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348830471/original.jpg",
+   "author": "Chuck Wilson",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348830451/original.jpg",
+   "author": "Chuck Wilson",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
