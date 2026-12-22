@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2026-12-22 01:05 (TR)
+# YouTube büyüme raporu — 2026-12-22 07:06 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **121**, toplam izlenme 188187, video 225
+- Abone: **121**, toplam izlenme 191679, video 225
 - Abone değişimi: son 1 gün 2, son 7 gün 12 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **1008** (takılma eşiği 250).
@@ -105,7 +105,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1008** (takılma eşiği 250).
 | 2026-12-02 | 19 | 280 | 0.3 | 27 | 4.5 dk (%17) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
 | 2026-12-05 | 16 | 345 | 2.2 | 29 | 4.1 dk (%14) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 | 2026-12-09 | 12 | 18 | 0.2 | 30 |  |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
-| 2026-12-12 | 9 | 92 | 2.3 | 11 | 0.9 dk (%8) | 0 | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
+| 2026-12-12 | 9 | 92 | 1.8 | 11 | 0.9 dk (%8) | 0 | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
 | 2026-12-16 | 5 | 23 | 4.6 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
 | 2026-12-19 | 2 | 2 | 0.5 | 11 |  |  | Dünyanın En Güçlü Isırığı Hangi Hayvanda? [a0qvy2sh8rc] |
 
