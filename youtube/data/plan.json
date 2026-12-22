@@ -10,7 +10,7 @@
  "formats": {
   "tahmin": {
    "status": "active",
-   "weight": 1.09
+   "weight": 1.03
   },
   "top3": {
    "status": "active",
@@ -18,11 +18,11 @@
   },
   "piksel": {
    "status": "active",
-   "weight": 0.48
+   "weight": 0.52
   },
   "yakindan": {
    "status": "active",
-   "weight": 0.5
+   "weight": 0.51
   },
   "kart": {
    "status": "retired",
@@ -56,12 +56,12 @@
   },
   "reels": {
    "status": "active",
-   "weight": 0.58,
+   "weight": 0.55,
    "reason": "2026-11-30: Analytics: Reels-kopya Shorts 1.20 abone/1000 izlenme, yeni kurgular 0.12 (10 kat fark)"
   },
   "mini": {
    "status": "active",
-   "weight": 1.91,
+   "weight": 1.79,
    "reason": "2026-11-30: reels anlatımı (abone/1000 1.21) + yakindan açılışı (en yüksek medyan 1034)"
   },
   "gercek": {
@@ -92,7 +92,7 @@
   "2026-12-17 GROWTH: yeni format yok (7 gün medyanı 903→1009, abone +19/7 gün); Pekan mini 3 izl. sebebi kanca karesinde hayvanın görünmemesi (kod değişmedi); belgesel: ilk canlı 30. saniyede kuralı (troNkjrFRkM ort. 52 sn izlendi)",
   "2026-12-21 GROWTH: yeni format bilmece (BU HAYVAN KİM?) trial 1.2: 7 gün medyanı yerinde (haftalık 1007→1007), abone +19→+13/7 gün; quiz_short.shot_rects zoom>1 kadraj hatası düzeltildi (9:16 pencere ~2 kat dardı; Gri borazankuşu top3 230 izl. kancasında baş yoktu)"
  ],
- "updated": "2026-12-22 13:07",
+ "updated": "2026-12-22 19:09",
  "baseline_48h": 1009.5,
  "skip_groups": [
   "deniz omurgasızı"
