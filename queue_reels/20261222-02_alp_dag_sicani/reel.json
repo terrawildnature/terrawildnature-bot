@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Alp dağ sıçanı",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Majestic_Hills.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.6,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "9 AYA KADAR",
+     "R"
+    ]
+   ],
+   [
+    [
+     "UYUYABİLEN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ALP DAĞ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "SIÇANI",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Yılın 9 Ayını Uyuyan Alp Dağ Sıçanı",
+ "en": {
+  "title": "The Alpine Marmot That Sleeps Up to 9 Months",
+  "description": "The Alpine marmot can hibernate for up to nine months a year, when its heart rate drops to 5 beats per minute and its body temperature falls to nearly the air temperature."
+ },
+ "caption": "Alpler'in yüksek yamaçlarında yaşayan Alp dağ sıçanı, yılın dokuz ayına kadarını kış uykusunda geçiriyor ve bu sırada kalp atışı dakikada beşe kadar düşüyor. 🏔️🐾\n\n#terrawildnature #alpdağsıçanı\n\n📷 Uoaei1 (CC BY-SA 4.0) / Wikimedia Commons\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Marmota marmota sp. 04.jpg",
+  "p2.jpg": "File:Marmota marmota Tauerntal 20220816 16.jpg",
+  "p3.jpg": "File:Marmota marmota Tauerntal 20220816 12.jpg",
+  "p4.jpg": "File:Marmota marmota Tauerntal 20220816 10.jpg",
+  "p5.jpg": "File:Marmota marmota Tauerntal 20220816 09.jpg",
+  "p6.jpg": "File:Marmota marmota Tauerntal 20220816 17.jpg",
+  "p7.jpg": "File:Marmota marmota Tauerntal 20220816 15.jpg",
+  "p8.jpg": "File:Marmota marmota Tauerntal 20220816 08.jpg",
+  "p9.jpg": "File:Marmota marmota Tauerntal 20160807 A03.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu hayvan yılın dokuz ayına kadarını uyuyarak geçirebiliyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Alp dağ sıçanı, Alpler, Karpatlar ve Tatralar'da yaşar.",
+   "image": "p2.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Deniz seviyesinden sekiz yüz ile üç bin iki yüz metre arasında görülür.",
+   "image": "p3.jpg",
+   "cx": 0.7,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kış uykusunda kalp atışı dakikada beş vuruşa kadar düşer.",
+   "image": "p4.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Nefesi dakikada bir ile üç soluğa iner.",
+   "image": "p5.jpg",
+   "cx": 0.6,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Vücut sıcaklığı neredeyse havanın sıcaklığına kadar düşer.",
+   "image": "p6.jpg",
+   "cx": 0.65,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Ağırlığı sonbaharda sekiz kiloya kadar çıkabilir.",
+   "image": "p7.jpg",
+   "cx": 0.65,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Tehlike görünce yüksek sesli ıslıklarla alarm verir.",
+   "image": "p8.jpg",
+   "cx": 0.45,
+   "cy": 0.65,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.45,
+   "cy": 0.65,
+   "motion": "pan_right"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Marmota marmota sp. 04.jpg",
+   "author": "Bernie",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Marmota marmota Tauerntal 20220816 16.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Marmota marmota Tauerntal 20220816 12.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Marmota marmota Tauerntal 20220816 10.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Marmota marmota Tauerntal 20220816 09.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Marmota marmota Tauerntal 20220816 17.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Marmota marmota Tauerntal 20220816 15.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Marmota marmota Tauerntal 20220816 08.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Marmota marmota Tauerntal 20160807 A03.jpg",
+   "author": "Uoaei1",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  }
+ ]
+}
