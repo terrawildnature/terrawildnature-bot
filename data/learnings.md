@@ -958,3 +958,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te gizem kancası skor 1,26 (içerik 1,47), tuhaf görünüm 1,21; Frozen_Star müziği 1,31. Gönderide gizem 1,19 en iyi kanca; böcek/balık/deniz omurgasızı zayıf.
 - Bugün uygulanan: Reels 8→9: büyük mavi turako (kuş, gizem kancası: okapileri uyardığına inanılan kuş, Frozen_Star). Gönderi 14→15: kara kuğu (kuş, gizem: 1697'ye kadar bilinmiyordu). Elenen: kunduz (iNat fotoğrafları gece kamerası/iskelet).
 - Sonra kontrol et: Turako Reels'i (kuş+gizem) içerik ≥1,2 mi; kara kuğu gönderisi gizem kancasıyla ≥1,0 mı. iNat'ta çoğu zaman ilk sıradaki fotoğraflar ölü hayvan olabiliyor, Read ile kontrol et.
+
+## 2026-12-22 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Reels'te Serpentine_Trek/Frozen_Star/Dreamlike güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm kancası zayıf (0,64-0,70); gizem en iyi gönderi kancası.
+- Bugün uygulanan: Reels 8→9: Alp dağ sıçanı (memeli, sayı kancası: 9 aya kadar kış uykusu, Majestic_Hills). Gönderi 13→15: impala (memeli, sayı: 3 m sıçrama), sahte su kobrası (sürüngen, benzetme: kobra gibi boyun; keşif). Elenen: Asya palmiye misk kedisi (iNat fotoğrafları gece/kötü), sungazer (yeterli foto yok).
+- Sonra kontrol et: Alp dağ sıçanı Reels'inin sayı kancası içerik değeri; sahte su kobrası (benzetme) gönderisi ortalamanın üstünde mi. Commons indirmeleri yavaş; iNat'ta tür filtresi karışık olabilir (Marmota aramasında başka marmot türleri çıktı), Read ile türü doğrula.

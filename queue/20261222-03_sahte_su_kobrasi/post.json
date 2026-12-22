@@ -1,0 +1,112 @@
+{
+ "name": "sahte su kobrası",
+ "group": "sürüngen",
+ "hook_style": "benzetme",
+ "title": [
+  [
+   [
+    "BU YILAN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KOBRA GİBİ",
+    "W"
+   ],
+   [
+    "BOYNUNU",
+    "R"
+   ]
+  ],
+  [
+   [
+    "YASSILAŞTIRIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "SAHTE SU KOBRASI",
+ "card_top": [
+  "Tehlikede kobra gibi boynunu",
+  "yassılatır, ama dikilmez."
+ ],
+ "card_bottom": [
+  "Hafif zehirlidir; çoğu ısırık",
+  "yalnızca hafif ağrı ve şişlik",
+  "bırakır."
+ ],
+ "right": [
+  "Bolivya'dan güney Brezilya,",
+  "Paraguay ve Arjantin'de",
+  "bataklıklarda yaşar. Çoğu 2 m",
+  "boyunda, bazısı 3 m'yi aşar.",
+  "Gündüz avlanır; balık yer."
+ ],
+ "loc": "Güney Amerika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.75,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.4,
+   "cy": 0.3,
+   "zoom": 1.1
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.12,
+   "cy": 0.35,
+   "zoom": 2.2
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348828125/original.jpg",
+   "author": "Sebastián Lovera",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/101638681/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/101638681/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Güney Amerika bataklıklarının sahte su kobrası, tehlike anında kobra gibi boynunu yassılaştırıyor ama kobranın aksine yerde yatay kalıyor. 🐍💢\n\n#terrawildnature #ilginçbilgiler #sahtesukobrası",
+ "quiz": {
+  "yt_title": "Bu Yılan Kobra Gibi Davranıyor. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "SAHTE KOBRA",
+    "text": "Tehlikede kobra gibi boynunu yassılaştırıyor ama yerde yatay kalıyor."
+   },
+   {
+    "title": "DEV BOY",
+    "text": "Çoğu yetişkin yaklaşık iki metre, bazıları üç metreyi aşıyor."
+   },
+   {
+    "title": "HAFİF ZEHİR",
+    "text": "Arka dişleriyle hafif zehir veriyor, ısırığı çoğunlukla hafif ağrı yapıyor."
+   }
+  ],
+  "en": {
+   "title": "This Snake Fakes a Cobra Hood. Can You Name It?",
+   "description": "This South American snake flattens its neck like a cobra but stays horizontal. Most adults reach about 2 meters, some exceed 3, and its mild venom usually causes only slight pain."
+  }
+ }
+}
