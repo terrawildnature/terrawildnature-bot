@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kızıl nehir domuzu",
+ "group": "memeli",
+ "hook_style": "tuhaf görünüm",
+ "music": {
+  "file": "assets/music/Shamanistic.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p5.jpg",
+  "cx": 0.12,
+  "cy": 0.7,
+  "title": [
+   [
+    [
+     "BU DOMUZUN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YÜZÜNDE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KEMİKTEN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÇIKINTI VAR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Yüzünde Kemik Çıkıntıları Olan Kızıl Nehir Domuzu",
+ "en": {
+  "title": "Red River Hog: The Pig With Bony Face Bumps",
+  "description": "The red river hog has bright orange fur, a white stripe along its back and bony bumps on its snout that probably protect the boar's facial tendons in fights."
+ },
+ "caption": "Afrika yağmur ormanlarının turuncu tüylü sakini kızıl nehir domuzunun erkeklerinde, burnun iki yanında büyük ihtimalle kavgada yüzü koruyan kemikten çıkıntılar bulunuyor. 🐗🌿\n\n#terrawildnature #kızılnehirdomuzu\n\n📷 Eric Kilby (CC BY-SA 2.0), Lennart Tange (CC BY 2.0), Mike Peel (CC BY-SA 4.0) / Wikimedia Commons\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "File:Potamochoerus porcus Beauval.jpg",
+  "p2.jpg": "File:Potamochoerus porcus Zoo Amneville 28092014 2.jpg",
+  "p3.jpg": "File:Potamochoerus porcus (1).jpg",
+  "p4.jpg": "File:Gfp-red-river-hog.jpg",
+  "p5.jpg": "File:Red River Hog (18199826973).jpg",
+  "p6.jpg": "File:Red River Hog (7973329356).jpg",
+  "p7.jpg": "File:Red River Hog at Chester Zoo 1.jpg",
+  "p8.jpg": "File:Red River Hog at Singapore Zoo.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu domuzun yüzünde kemikten koni şeklinde çıkıntılar var.",
+   "image": "p5.jpg",
+   "cx": 0.25,
+   "cy": 0.6,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Kızıl nehir domuzunun tüyleri turuncudan kırmızımsı kahverengiye değişir.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Sırtında boydan boya beyaz, püsküllü bir çizgi uzanır.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bu çıkıntılar büyük ihtimalle kavgada yüz tendonlarını korur.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Batı ve Orta Afrika'nın yağmur ormanlarında, nehir kıyılarında yaşar.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Genellikle tek erkeğin başında olduğu küçük gruplarda yaşar.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Burnuyla toprağı eşeleyip kök, yumru ve mantar arar.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yavrular koyu kahverengi, sarı çizgili doğar; kızıl rengi altı ayda alır.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p2.jpg",
+   "cx": 0.85,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "File:Potamochoerus porcus Beauval.jpg",
+   "author": "Pharma",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Potamochoerus porcus Zoo Amneville 28092014 2.jpg",
+   "author": "Vassil",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "File:Potamochoerus porcus (1).jpg",
+   "author": "TimVickers",
+   "license": "Public domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Gfp-red-river-hog.jpg",
+   "author": "Yinan Chen",
+   "license": "Public Domain",
+   "public_domain": true
+  },
+  {
+   "title": "File:Red River Hog (18199826973).jpg",
+   "author": "Eric Kilby",
+   "license": "CC BY-SA 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Red River Hog (7973329356).jpg",
+   "author": "Lennart Tange",
+   "license": "CC BY 2.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Red River Hog at Chester Zoo 1.jpg",
+   "author": "Mike Peel",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "title": "File:Red River Hog at Singapore Zoo.jpg",
+   "author": "Gameraquai",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

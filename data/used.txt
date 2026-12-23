@@ -663,3 +663,4 @@ sahte su kobrası (false water cobra) | Hydrodynastes gigas
 kırmızı gözlü ağaç kurbağası (Reels) | Agalychnis callidryas
 uçamayan karabatak | Nannopterum harrisi
 kızıl yakalı meyve kargası | Pyroderus scutatus
+kızıl nehir domuzu (Reels) | Potamochoerus porcus
