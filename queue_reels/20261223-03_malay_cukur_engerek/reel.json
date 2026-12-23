@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Malay çukur engereği",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Tectonic.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p9.jpg",
+  "cx": 0.5,
+  "cy": 0.62,
+  "title": [
+   [
+    [
+     "BU YILAN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "HUYSUZ VE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÇOK HIZLI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "SALDIRIR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Zehri İlaca Dönüşen Yılan: Malay Çukur Engereği",
+ "en": {
+  "title": "Malayan Pit Viper: Venom Turned Into Medicine",
+  "description": "The Malayan pit viper is a quick-striking snake of Southeast Asia, yet an enzyme from its venom, ancrod, is used in drugs that dissolve blood clots."
+ },
+ "caption": "Güneydoğu Asya'nın çabuk saldıran Malay çukur engereğinin zehrindeki ancrod enzimi, kan pıhtılarını çözen ilaçlarda kullanılıyor. 🐍🌿\n\n#terrawildnature #malayçukurengereği\n\n📷 Noah Kirkland (CC BY), Chris Oldnall (CC BY-SA), Gerard Chartier (CC BY), Utain Pummarin (CC BY) / iNaturalist\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/360955717/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/279969588/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/618953941/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/360955648/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/360956657/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/166752831/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/703367514/original.jpg",
+  "p11.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/423665400/original.jpg",
+  "p12.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/279969620/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu yılanın zehri hem tehlikeli hem de ilaç yapımında kullanılıyor.",
+   "image": "p7.jpg",
+   "cx": 0.2,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı Malay çukur engereğidir.",
+   "image": "p12.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Ortalama boyu yaklaşık yetmiş altı santimetredir.",
+   "image": "p9.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Nepal'den Cava'ya kadar Güneydoğu Asya ormanlarında ve tarlalarında yaşar.",
+   "image": "p4.jpg",
+   "cx": 0.6,
+   "cy": 0.65,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Huysuz olduğu ve çabuk saldırdığı söylenir.",
+   "image": "p5.jpg",
+   "cx": 0.85,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Kuzey Malezya'da yılda yaklaşık yedi yüz ısırık vakasına yol açar; ölüm oranı yüzde iki civarındadır.",
+   "image": "p1.jpg",
+   "cx": 0.7,
+   "cy": 0.6,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Çoğunlukla fare ve sıçanlarla beslenir; dişi yumurtalarının başında bekler.",
+   "image": "p8.jpg",
+   "cx": 0.3,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Zehrindeki ancrod enzimi, kan pıhtılarını çözen ilaçlarda kullanılır.",
+   "image": "p2.jpg",
+   "cx": 0.45,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p11.jpg",
+   "cx": 0.75,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/360955717/original.jpg",
+   "author": "Noah Kirkland",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/279969588/original.jpg",
+   "author": "Chris Oldnall",
+   "license": "CC BY SA",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/618953941/original.jpg",
+   "author": "Noah Kirkland",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/360955648/original.jpg",
+   "author": "Noah Kirkland",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/360956657/original.jpg",
+   "author": "Noah Kirkland",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/166752831/original.jpg",
+   "author": "Chris Oldnall",
+   "license": "CC BY SA",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/703367514/original.jpg",
+   "author": "Gerard Chartier",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/423665400/original.jpg",
+   "author": "Utain Pummarin",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/279969620/original.jpg",
+   "author": "Chris Oldnall",
+   "license": "CC BY SA",
+   "public_domain": false
+  }
+ ]
+}
