@@ -1,0 +1,108 @@
+{
+ "name": "avrasya kunduzu",
+ "group": "memeli",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU KEMİRGEN 1.200",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KALMIŞTI, ŞİMDİ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "1,5 MİLYON",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "AVRASYA KUNDUZU",
+ "card_top": [
+  "Dünyanın ikinci en ağır",
+  "kemirgeni, 11-30 kg gelir."
+ ],
+ "card_bottom": [
+  "Kürkü ve salgısı için avlandı;",
+  "20. yüzyıl başında sayısı",
+  "1.200'e kadar düşmüştü."
+ ],
+ "right": [
+  "Avrupa ve Asya'da nehir,",
+  "göl ve bataklıkta yaşar.",
+  "Koruma ve yeniden salımla",
+  "2020'ye gelindiğinde sayısı",
+  "en az 1,5 milyona çıktı."
+ ],
+ "loc": "Avrupa, Asya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.46,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.4,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.76,
+   "cy": 0.45,
+   "zoom": 1.5
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "File:Castor fiber (Bobr evropský), Prague, Rokytka river.jpg",
+   "author": "Skot",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "File:Castor fiber eating in Eskilstuna, Sweden.jpg",
+   "author": "Hangsna",
+   "license": "CC BY-SA 4.0",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "File:Castor fiber IMG 5971 03.jpg",
+   "author": "Sunny365days",
+   "license": "CC BY 4.0",
+   "public_domain": false
+  }
+ ],
+ "caption": "Dünyanın en ağır ikinci kemirgeni sayılan Avrasya kunduzu, kürkü ve salgısı için o kadar çok avlandı ki sayısı 20. yüzyıl başında 1.200'e kadar düşmüş, koruma programlarıyla bugün en az 1,5 milyona ulaşmış. 🦫🌊\n\n#terrawildnature #ilginçbilgiler #kunduz\n\n📷 Skot (CC BY-SA 4.0), Hangsna (CC BY-SA 4.0), Sunny365days (CC BY 4.0) / Wikimedia Commons",
+ "quiz": {
+  "yt_title": "Bu Kemirgen Yok Olmanın Eşiğinden Döndü. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "DEV KEMİRGEN",
+    "text": "Dünyanın en ağır ikinci kemirgeni olabilir, 30 kiloya kadar çıkıyor."
+   },
+   {
+    "title": "1.200'E DÜŞTÜ",
+    "text": "Yirminci yüzyıl başında sayısı yalnızca bin iki yüze kadar inmişti."
+   },
+   {
+    "title": "1,5 MİLYON",
+    "text": "Koruma programları sayesinde bugün sayısı en az bir buçuk milyona ulaştı."
+   }
+  ],
+  "en": {
+   "title": "This Rodent Nearly Vanished. Can You Name It?",
+   "description": "One of the heaviest rodents on Earth, this animal was hunted down to about 1,200 individuals in the early 20th century, but protection and reintroduction brought it back to at least 1.5 million by 2020."
+  }
+ }
+}

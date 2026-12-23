@@ -968,3 +968,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te gizem kancası (içerik 1,47) ve Dreamlike/Serpentine_Trek/Frozen_Star müzikleri güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: kırmızı gözlü ağaç kurbağası (amfibi, gizem: yumurtalar tehlikede erken çatlar, Dreamlike). Gönderi 13→15: uçamayan karabatak (kuş, tuhaf yetenek), kızıl yakalı meyve kargası (kuş, süperlatif; ikisi de kuş çünkü iNat'ta diğer adayların fotoğrafı kötüydü). Elenen: bilby, solenodon, çinçilla, kolugo, çekiç başlı yarasa, Filipin kartalı (iNat fotoğrafları gece/uzak/ölü), penguen (uzak).
 - Sonra kontrol et: Kurbağa Reels'i (amfibi+gizem) içerik ≥1,2 mi; iki kuş gönderisi ortalama üstü mü. Commons aramaları bugün boş döndü (hız sınırı); iNat'ta yaygın, fotojenik türleri ara. Eski adlar used.txt'te çok; önce cins adını grep'le.
+
+## 2026-12-23 (sabah çalıştırması)
+- Rapordan öğrenilen: Reels'te gizem kancası (içerik 1,47) ve Serpentine_Trek/Frozen_Star müzikleri güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: kızıl nehir domuzu (memeli, tuhaf görünüm, Shamanistic müziği; son 6'da kullanılmamış). Gönderi 14→15: avrasya kunduzu (memeli, sayı: 1.200→1,5 milyon). Elenen: monito del monte (iNat fotoğrafları kamera tuzağı/elde tutulan).
+- Sonra kontrol et: Kunduz gönderisinin sayı kancası içeriği; domuz Reels'inin tuhaf görünüm kancası. Commons büyük dosyalarda yavaş; indirme takılırsa dosyayı değiştir.
