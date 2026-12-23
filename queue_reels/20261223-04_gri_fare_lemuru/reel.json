@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Gri fare lemuru",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Floating_Cities.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p3.jpg",
+  "cx": 0.55,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "BU MİNİK",
+     "R"
+    ]
+   ],
+   [
+    [
+     "PRİMATIN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUYRUĞU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YAĞ DEPOSU",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Kuyruğunda Yağ Depolayan Minik Primat: Gri Fare Lemuru",
+ "en": {
+  "title": "Gray Mouse Lemur: The Tiny Primate With a Fat Tail",
+  "description": "The gray mouse lemur of Madagascar stores fat in its tail and hind legs and can fall into torpor in the cool dry season, with body temperature dropping as low as 7 °C."
+ },
+ "caption": "Madagaskar'ın minik gri fare lemuru kuru mevsim öncesi kuyruğunda ve arka bacaklarında yağ biriktirip soğuk aylarda uyuşukluğa geçerek vücut ısısını 7 dereceye kadar düşürebiliyor. 🌙🐾\n\n#terrawildnature #grifarelemuru\n\n📷 Guilherme Siniciato Terra Garbino (CC BY), Jack Forrester (CC BY), Tom Heijnen (CC BY), Jason Berger (CC BY), Rob Foster (CC BY) / iNaturalist\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/453758860/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/452184379/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/561799162/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/689809462/original.jpg",
+  "p19.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/769902175/original.jpg",
+  "p20.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/769902368/original.jpg",
+  "p21.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/769902376/original.jpg",
+  "p33.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/626618179/original.jpg",
+  "p35.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/455475556/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu minik primat, kuyruğunda yağ biriktirip uzun süreli uyuşukluğa geçebiliyor.",
+   "image": "p20.jpg",
+   "cx": 0.3,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Adı gri fare lemurudur.",
+   "image": "p3.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yalnızca Madagaskar'da yaşar ve geceleri aktiftir.",
+   "image": "p19.jpg",
+   "cx": 0.25,
+   "cy": 0.25,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Ağırlığı ortalama altmış gramdır; yine de fare lemurlarının en büyüğüdür.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Kuru mevsimden önce vücut ağırlığının yüzde otuz beşi yağdan oluşabilir.",
+   "image": "p5.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Soğuk ve kurak aylarda vücut ısısı yedi dereceye kadar düşebilir.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Meyve, böcek ve ağaç zamkıyla beslenir.",
+   "image": "p35.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Her yıl yaklaşık dörtte biri avcılara yem olur; bu oran primatlar arasında bilinen en yüksek orandır.",
+   "image": "p33.jpg",
+   "cx": 0.35,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p21.jpg",
+   "cx": 0.12,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/453758860/original.jpg",
+   "author": "Лариса Артемьева",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/452184379/original.jpg",
+   "author": "Лариса Артемьева",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/561799162/original.jpg",
+   "author": "Guilherme Siniciato Terra Garbino",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/689809462/original.jpg",
+   "author": "Jack Forrester",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/769902175/original.jpg",
+   "author": "Tom Heijnen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/769902368/original.jpg",
+   "author": "Tom Heijnen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/769902376/original.jpg",
+   "author": "Tom Heijnen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/626618179/original.jpg",
+   "author": "Jason Berger",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/455475556/original.jpeg",
+   "author": "Rob Foster",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
