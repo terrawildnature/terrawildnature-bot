@@ -1,0 +1,112 @@
+{
+ "name": "kaba derili semender",
+ "group": "amfibi",
+ "hook_style": "tehlike",
+ "title": [
+  [
+   [
+    "BU SEMENDERİN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "DERİSİNDE",
+    "W"
+   ],
+   [
+    "ÖLÜMCÜL",
+    "R"
+   ]
+  ],
+  [
+   [
+    "BİR ZEHİR VAR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KABA DERİLİ SEMENDER",
+ "card_top": [
+  "Derisinde tetrodotoksin adlı",
+  "güçlü bir sinir zehri var."
+ ],
+ "card_bottom": [
+  "1979'da Oregon'da bir adam",
+  "bu semenderi yedikten sonra",
+  "hayatını kaybetti."
+ ],
+ "right": [
+  "Kaliforniya'dan Alaska'ya",
+  "uzanan kuzeybatı kıyılarda",
+  "yaşar. Boyu 11-18 cm, karnı",
+  "turuncu. Bazı jartiyer",
+  "yılanları zehre dirençlidir."
+ ],
+ "loc": "Kuzey Amerika'nın batısı",
+ "caption": "Kuzey Amerika'nın batısında yaşayan kaba derili semenderin derisindeki tetrodotoksin o kadar güçlü ki 1979'da Oregon'da onu yiyen bir adam hayatını kaybetti. 🦎⚠️\n\n#terrawildnature #ilginçbilgiler #semender",
+ "quiz": {
+  "yt_title": "Bu Küçük Semender Yutulursa Ölümcül. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "SİNİR ZEHRİ",
+    "text": "Derisinde sinir hücrelerini felç eden güçlü bir zehir taşıyor."
+   },
+   {
+    "title": "YUMURTALARI DA",
+    "text": "Yumurtalarındaki zehir miktarı, annenin derisindekiyle paralel."
+   },
+   {
+    "title": "ZEHRE DİRENÇ",
+    "text": "Bazı jartiyer yılanları evrimle bu zehre dirençli hale geldi."
+   }
+  ],
+  "en": {
+   "title": "This Tiny Newt Is Deadly If Swallowed. Know It?",
+   "description": "The rough-skinned newt carries tetrodotoxin in its skin, and a man died in Oregon in 1979 after eating one. Its eggs carry the toxin too, and some garter snakes have evolved resistance to it."
+  }
+ },
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.1
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.3,
+   "cy": 0.3,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.15,
+   "cy": 0.3,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/65049924/original.jpg",
+   "author": "davidbroadland",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/197120553/original.jpeg",
+   "author": "Braden J. Judson",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/197120569/original.jpeg",
+   "author": "Braden J. Judson",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "name": "doğu mercan yılanı",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "title": [
+  [
+   [
+    "BU YILANIN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "5 MİLİGRAM",
+    "W"
+   ],
+   [
+    "ZEHRİ",
+    "R"
+   ]
+  ],
+  [
+   [
+    "İNSANI ÖLDÜREBİLİR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "DOĞU MERCAN YILANI",
+ "card_top": [
+  "Güçlü bir sinir zehri taşır.",
+  "Yaklaşık 5 mg ölümcül sayılır."
+ ],
+ "card_bottom": [
+  "Esas olarak yılan ve",
+  "kertenkele yer. İki zararsız",
+  "yılan türü onu taklit eder."
+ ],
+ "right": [
+  "ABD'nin güneydoğusunda,",
+  "Florida'nın tamamında yaşar.",
+  "Boyu genelde 80 cm'den kısa.",
+  "Haziranda 3-12 yumurta",
+  "bırakır, yavrulara bakmaz."
+ ],
+ "loc": "Güneydoğu ABD",
+ "caption": "Güneydoğu ABD'de yaşayan doğu mercan yılanının sinir zehrinden yaklaşık 5 miligramın bir insanı öldürebileceği tahmin ediliyor. 🐍⚠️\n\n#terrawildnature #ilginçbilgiler #mercanyılanı",
+ "quiz": {
+  "yt_title": "Bu Rengarenk Yılanın Zehri Bir İnsanı Öldürebilir. Kim Bu?",
+  "facts": [
+   {
+    "title": "SİNİR ZEHRİ",
+    "text": "Zehri sinir sistemini etkileyen çok güçlü bir nörotoksindir."
+   },
+   {
+    "title": "TAKLİTÇİLER VAR",
+    "text": "Zararsız iki yılan türü, renk deseniyle onu taklit eder."
+   },
+   {
+    "title": "YILAN YİYOR",
+    "text": "Esas olarak başka yılanları ve kertenkeleleri avlar."
+   }
+  ],
+  "en": {
+   "title": "This Colorful Snake's Venom Can Kill. Know It?",
+   "description": "The eastern coral snake carries a potent neurotoxin, and about 5 mg is estimated to be lethal to a human. Two harmless snakes mimic its pattern, and it feeds mainly on other snakes and lizards."
+  }
+ },
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.1
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/16256480/original.jpg",
+   "author": "Brady Reed",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/16256474/original.jpg",
+   "author": "Brady Reed",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/540220736/original.jpg",
+   "author": "macro_biologist",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "name": "dev yaprak kurbağası",
+ "group": "amfibi",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU KURBAĞANIN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "SALGISI",
+    "W"
+   ],
+   [
+    "İNSANLARI",
+    "R"
+   ]
+  ],
+  [
+   [
+    "ŞİDDETLE KUSTURUR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "DEV YAPRAK KURBAĞASI",
+ "card_top": [
+  "Derisinde dermorfin gibi",
+  "opioid peptitler bulunur."
+ ],
+ "card_bottom": [
+  "Salgısı 'Kambo' adıyla",
+  "ritüellerde kullanılır ve",
+  "şiddetli kusma yaptırır."
+ ],
+ "right": [
+  "Amazon havzasında, Brezilya,",
+  "Peru, Bolivya ve Kolombiya'da",
+  "yaşar. Geceleri ağaçta aktif.",
+  "Yumurtalarını havuz üstündeki",
+  "yapraklara bırakır."
+ ],
+ "loc": "Amazon",
+ "caption": "Amazon'un dev yaprak kurbağasının derisindeki opioid peptitler, 'Kambo' adlı ritüellerde şiddetli kusmaya yol açıyor. 🐸🌿\n\n#terrawildnature #ilginçbilgiler #yaprakkurbağası\n\n📷 jakeschneider00 (CC BY-SA), Henrique Nogueira (CC BY) / iNaturalist",
+ "quiz": {
+  "yt_title": "Bu Yeşil Kurbağanın Salgısı Ritüellerde Kullanılıyor. Kim Bu?",
+  "facts": [
+   {
+    "title": "OPİOİD PEPTİTLER",
+    "text": "Derisi, dermorfin gibi opioid peptitler içeren bir salgı üretiyor."
+   },
+   {
+    "title": "KAMBO RİTÜELİ",
+    "text": "Salgısı arınma ritüellerinde kullanılıyor ve şiddetli kusma yaptırıyor."
+   },
+   {
+    "title": "YAPRAKTA YUMURTA",
+    "text": "Yumurtalarını suyun yaklaşık yetmiş santim üstündeki yaprak yuvaya bırakıyor."
+   }
+  ],
+  "en": {
+   "title": "This Green Frog's Secretion Is Used in Rituals. Know It?",
+   "description": "The giant leaf frog of the Amazon produces skin secretions containing opioid peptides such as dermorphin. Known as Kambo, it is used in cleansing rituals that cause intense vomiting, and the frog lays eggs on leaves about 70 cm above pools."
+  }
+ },
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.1
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/455892821/original.jpeg",
+   "author": "jakeschneider00",
+   "license": "CC BY SA",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/531368014/original.jpg",
+   "author": "Paulo Mascaretti",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/322520239/original.jpeg",
+   "author": "Henrique Nogueira",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}

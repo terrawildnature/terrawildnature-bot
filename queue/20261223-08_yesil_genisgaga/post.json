@@ -1,0 +1,112 @@
+{
+ "name": "yeşil genişgaga",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "title": [
+  [
+   [
+    "BU KUŞUN RENGİ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "ORMANDA ONU",
+    "W"
+   ],
+   [
+    "GİZLİYOR",
+    "R"
+   ]
+  ],
+  [
+   [
+    "SAYISI AZALIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "YEŞİL GENİŞGAGA",
+ "card_top": [
+  "Boyu yaklaşık 17 cm; zümrüt",
+  "yeşili tüyleri onu gizler."
+ ],
+ "card_bottom": [
+  "Gagası zayıf ve geniş, tepe",
+  "tüyleri altında neredeyse",
+  "saklıdır. Dişi daha mat renklidir."
+ ],
+ "right": [
+  "Borneo, Sumatra ve Malay",
+  "Yarımadası'nın yağmur",
+  "ormanlarında yaşar. Daha çok",
+  "incirle beslenir, tohumlarını",
+  "yayar. Yakın tehdit altında."
+ ],
+ "loc": "Güneydoğu Asya",
+ "caption": "Güneydoğu Asya yağmur ormanlarının zümrüt yeşili yeşil genişgagası, tepede hareketsiz durarak yapraklar arasında neredeyse görünmez oluyor. 🐦🍃\n\n#terrawildnature #ilginçbilgiler #genişgaga\n\n📷 Zac Peterson (CC BY) / iNaturalist",
+ "quiz": {
+  "yt_title": "Bu Zümrüt Yeşili Kuş Ormanda Kaybolup Gidiyor. Kim Bu?",
+  "facts": [
+   {
+    "title": "KAMUFLAJ USTASI",
+    "text": "Hareketsiz durup yaprak yeşili tüyleriyle gözden kayboluyor."
+   },
+   {
+    "title": "İNCİR SEVER",
+    "text": "Beslenmesinin büyük kısmını yumuşak incirler oluşturuyor."
+   },
+   {
+    "title": "SAYISI AZALIYOR",
+    "text": "Yaşam alanı kaybı yüzünden yakın tehdit altında sayılıyor."
+   }
+  ],
+  "en": {
+   "title": "This Emerald Bird Vanishes in the Forest. Know It?",
+   "description": "The green broadbill is a brilliant green bird of Southeast Asian rainforests. It sits motionless in the canopy, nearly invisible, feeds mainly on soft figs, and is Near Threatened because of habitat loss."
+  }
+ },
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 1.1
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.55,
+   "cy": 0.52,
+   "zoom": 1.5
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/629283984/original.jpg",
+   "author": "Zac Peterson",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/739495509/original.jpg",
+   "author": "Tero Linjama",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/739495509/original.jpg",
+   "author": "Tero Linjama",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
