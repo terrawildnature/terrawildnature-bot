@@ -973,3 +973,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te gizem kancası (içerik 1,47) ve Serpentine_Trek/Frozen_Star müzikleri güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: kızıl nehir domuzu (memeli, tuhaf görünüm, Shamanistic müziği; son 6'da kullanılmamış). Gönderi 14→15: avrasya kunduzu (memeli, sayı: 1.200→1,5 milyon). Elenen: monito del monte (iNat fotoğrafları kamera tuzağı/elde tutulan).
 - Sonra kontrol et: Kunduz gönderisinin sayı kancası içeriği; domuz Reels'inin tuhaf görünüm kancası. Commons büyük dosyalarda yavaş; indirme takılırsa dosyayı değiştir.
+
+## 2026-12-23 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike kancası güçlü (içerik 2,33; 4 paylaşım), gizem 1,47; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm zayıf, gizem en iyi gönderi kancası.
+- Bugün uygulanan: Reels 8→9: beyaz dudaklı ağaç engereği (sürüngen, tehlike kancası, Feral_Chase müziği). Gönderi 13→15: arlekin kurbağası (amfibi, gizem: yok oldu sanıldı), kral cennet kuşu (kuş, tuhaf yetenek; keşif). Elenen: top python (iNat fotoğrafları ölü/evcil), Atelopus zeteki (iNat'ta foto yok).
+- Sonra kontrol et: engerek Reels'inin tehlike kancası içeriği ≥1,2 mi; arlekin kurbağası (amfibi+gizem) gönderisi ortalama üstü mü. Commons arama bugün hiç sonuç döndürmedi; iNat'ta kuş/yılan fotoğraflarını Read ile kontrol et (çoğu bulanık/ölü).

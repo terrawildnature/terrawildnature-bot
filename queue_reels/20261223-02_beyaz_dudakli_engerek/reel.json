@@ -1,0 +1,160 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Beyaz dudaklı ağaç engereği",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Feral_Chase.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p8.jpg",
+  "cx": 0.42,
+  "cy": 0.8,
+  "title": [
+   [
+    [
+     "BU YILANIN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "ISIRIĞI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÖLÜMLE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BİTEBİLİR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Isırığı Ölümle Sonuçlanabilen Beyaz Dudaklı Engerek",
+ "en": {
+  "title": "White-Lipped Pit Viper: A Bite That Can Kill",
+  "description": "The white-lipped pit viper is an emerald-green snake of Southeast Asia whose mostly hemotoxic venom can cause anything from mild envenoming to death."
+ },
+ "caption": "Güneydoğu Asya'nın zümrüt yeşili ağaç yılanı beyaz dudaklı engereğin kanı etkileyen zehri, ısırdığında hafif zehirlenmeden ölüme kadar değişen sonuçlar doğurabiliyor. 🐍🌿\n\n#terrawildnature #beyazdudaklıengerek\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/669343070/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/751277507/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/581687047/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/405215095/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/765698381/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/436155974/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu zümrüt yeşili yılanın ısırığı hafif zehirlenmeden ölüme kadar değişen sonuçlar doğurabilir.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.7,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı beyaz dudaklı ağaç engereğidir.",
+   "image": "p7.jpg",
+   "cx": 0.47,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Güneydoğu Asya'ya özgüdür; Nepal'den Endonezya'ya kadar geniş bir alanda yaşar.",
+   "image": "p1.jpg",
+   "cx": 0.47,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Gözlerinin altındaki yanak bölgesi sarı, beyaz ya da açık yeşildir.",
+   "image": "p8.jpg",
+   "cx": 0.38,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkeklerin yanlarında açık renkli bir şerit bulunur, dişilerde yoktur.",
+   "image": "p4.jpg",
+   "cx": 0.58,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kuşlar, küçük kurbağalar ve küçük memelilerle beslenir.",
+   "image": "p3.jpg",
+   "cx": 0.58,
+   "cy": 0.55,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Avını ısırıp bırakmaz, ölene kadar tutar.",
+   "image": "p5.jpg",
+   "cx": 0.6,
+   "cy": 0.8,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Zehri esas olarak kanı etkileyen hemotoksik bir zehirdir.",
+   "image": "p8.jpg",
+   "cx": 0.38,
+   "cy": 0.6,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p7.jpg",
+   "cx": 0.47,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/669343070/original.jpg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/751277507/original.jpg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/581687047/original.jpg",
+   "author": "observe-syz",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/405215095/original.jpeg",
+   "author": "Fajar Alfitrian",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/765698381/original.jpg",
+   "author": "John Kenrick Gibson",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/436155974/original.jpg",
+   "author": "Justin Philbois",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
