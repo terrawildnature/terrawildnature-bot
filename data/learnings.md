@@ -983,3 +983,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike kancası güçlü (içerik 2,33), gizem 1,47; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm zayıf, gizem en iyi gönderi kancası (1,18).
 - Bugün uygulanan: Reels 7→9: Malay çukur engereği (sürüngen, tehlike kancası, Tectonic müziği), gri fare lemuru (memeli, tuhaf yetenek, Floating_Cities). Gönderi 9→14: doğu mercan yılanı ve kaba derili semender (tehlike), büyük çardak kuşu (tuhaf yetenek), dev yaprak kurbağası ve yeşil genişgaga (gizem). Zayıf gruplar (balık, böcek, omurgasız) atlandı. Elenenler: dev armadillo, Hispaniola solenodonu, Filipin kartalı, zil kuşu, monito del monte, kırışık gagalı boynuzgaga (iNat'ta fotoğraflar ölü, uzak ya da gece kamera tuzağı). Not: kuyruktaki zz_ klasörleri (yeniden deneme bekleyenler) sayılmadı; gerçek kuyruk 9 gönderi / 7 Reels idi.
 - Sonra kontrol et: iki tehlike gönderisinin (mercan yılanı, semender) içerik değeri ≥1,0 mi; amfibi gönderileri (semender, yaprak kurbağası) grup olarak ortalamaya yaklaşıyor mu. Commons araması yine sonuç vermedi; Wikipedia API 429 verdi, WebFetch ile okundu.
+
+## 2026-12-24 (sabah çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike (içerik 2,33) ve gizem (1,47) kancaları güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 9/9 dolu, üretilmedi. Gönderi 14→15: ren geyiği (memeli, tuhaf yetenek: morötesi görüş; iNat CC0+CC BY). Elenen: kaya damanı, ağaç kangurusu (zaten kullanılmış).
+- Sonra kontrol et: ren geyiği gönderisinin (Noel arifesi) içerik değeri; used.txt'te memelilerin çoğu tükendi, yeni aday bulmak için bilinen kuzey/ılıman türleri de düşün.
