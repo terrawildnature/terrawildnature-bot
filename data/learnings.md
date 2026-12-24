@@ -998,3 +998,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike (içerik 2,31) ve gizem (1,45) kancaları güçlü; Serpentine_Trek/Dreamlike müzikleri güçlü; gönderide balık/böcek/omurgasız ve tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: gergedan engereği (sürüngen, tehlike kancası, Serpentine_Trek). Gönderi 13→15: Montezuma oropendolası (kuş, sayı: 172 asma yuva) ve Lawes cennet kuşu (kuş, sayı: gözün arkasında 3'er tel). Elenen: şeker uçan sincap (iNat'ta yalnız kızılötesi gece fotoğrafları), çıplak ağaç yılanı (az foto), Dustin Chen fotoğrafı (filigranlı).
 - Sonra kontrol et: engerek Reels'inin tehlike kancası içeriği ≥1,2 mi; iki kuş gönderisi ortalama üstü mü. used.txt'te memeli/sürüngenlerin çoğu tükendi; cins adıyla grep'le ve iNat'ta ≥7 fotoğraflı türleri seç.
+
+## 2026-12-24 (gece çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike (içerik 2,31) ve gizem (1,45) güçlü; Dreamlike/Serpentine_Trek müzikleri güçlü; gönderide balık/böcek/omurgasız ve tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: yağ kuşu (kuş, gizem: yankıyla yön bulur; Dreamlike müziği). Gönderi 13→15: sivri burunlu asma yılanı (sürüngen, tuhaf yetenek) ve dağ viskaşası (memeli, benzetme; keşif). Elenen: doğu quoll'u (iNat'ta yalnız ölü/gece/kamera tuzağı), yaban desmanı (ölü), tufted deer, benekli kedi, ocelot (kamera tuzağı/ölü).
+- Sonra kontrol et: yağ kuşu Reels'inin gizem kancası içeriği ≥1,2 mi. Memelilerin iNat fotoğrafları çoğunlukla kamera tuzağı/ölü: kuş, sürüngen ve kayalık/gündüz aktif memelilerde ≥7 foto bulmak daha kolay. Reels kapağında cx/cy kapağı çok yakınlaştırıyor; hayvanı başlığın üstünde tutmak için cy'yi baş konumundan ~0,2 büyük seç.

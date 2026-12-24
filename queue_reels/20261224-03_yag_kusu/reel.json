@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Yağ kuşu",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Dreamlike.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p3.jpg",
+  "cx": 0.6,
+  "cy": 0.6,
+  "title": [
+   [
+    [
+     "KARANLIKTA",
+     "R"
+    ]
+   ],
+   [
+    [
+     "TIKLAYARAK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YÖN BULAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUŞ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Karanlıkta Tıklayarak Yön Bulan Kuş: Yağ Kuşu",
+ "en": {
+  "title": "Oilbird: The Bird That Navigates by Clicking",
+  "description": "The oilbird finds its way through pitch-dark caves with echolocation clicks, is the only nocturnal flying fruit-eating bird, and has the best light-gathering eyes of any bird."
+ },
+ "caption": "Güney Amerika mağaralarında yaşayan yağ kuşu, zifiri karanlıkta tıklama seslerinin yankısıyla yönünü buluyor ve geceleri uçup meyve yiyen dünyadaki tek kuş olarak biliniyor. 🦇🌙\n\n#terrawildnature #yağkuşu\n\n📷 Christoph Moning (CC BY), Anthony Batista (CC BY) / iNaturalist\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822190/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822221/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822280/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822451/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822487/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822531/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822550/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/747135307/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/258573123/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuş zifiri karanlık mağarada yönünü tıklama sesleriyle buluyor.",
+   "image": "p3.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yankıyla yön bulabilen çok az kuş türünden biri.",
+   "image": "p6.jpg",
+   "cx": 0.77,
+   "cy": 0.52,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı yağ kuşu; çünkü yavruları eskiden kaynatılıp yağı çıkarılırdı.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Dünyada gece uçarak meyve yiyen tek kuş olarak bilinir.",
+   "image": "p8.jpg",
+   "cx": 0.7,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Gözleri, kuşlar arasında en yüksek ışık toplama kapasitesine sahip.",
+   "image": "p2.jpg",
+   "cx": 0.47,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yuvasını mağarada, dışkı yığınından yapar ve iki ila dört yumurta bırakır.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yavruları uçmadan önce yetişkinlerden yaklaşık üçte bir daha ağır olur.",
+   "image": "p7.jpg",
+   "cx": 0.15,
+   "cy": 0.8,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p9.jpg",
+   "cx": 0.15,
+   "cy": 0.55,
+   "motion": "pan_left"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822190/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822221/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822280/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822451/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822487/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822531/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/104822550/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/747135307/original.jpg",
+   "author": "Anthony Batista",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/258573123/original.jpeg",
+   "author": "Chrissy McClarren and Andy Reago",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
