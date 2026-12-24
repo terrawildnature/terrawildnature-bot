@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2026-12-24 01:14 (TR)
+# YouTube büyüme raporu — 2026-12-24 07:15 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **123**, toplam izlenme 196846, video 235
+- Abone: **123**, toplam izlenme 196846, video 236
 - Abone değişimi: son 1 gün 1, son 7 gün 9 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **1008** (takılma eşiği 250).
@@ -69,7 +69,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1008** (takılma eşiği 250).
 ## Plan (shorts.py bunu uyguluyor)
 
 - Yükleme saatleri: 10:05, 13:05, 16:05, 19:05, 23:05, en az 60 dk ara
-- Formatlar: tahmin (active, ağırlık 0.84), top3 (active, ağırlık 0.31), piksel (active, ağırlık 0.52), yakindan (active, ağırlık 0.51), reels (active, ağırlık 0.5), mini (active, ağırlık 1.99), gercek (active, ağırlık 0.5), docmini (trial, ağırlık 1.2), bilmece (trial, ağırlık 1.2)
+- Formatlar: tahmin (active, ağırlık 0.84), top3 (active, ağırlık 0.31), piksel (active, ağırlık 0.52), yakindan (active, ağırlık 0.51), reels (active, ağırlık 0.5), mini (active, ağırlık 1.99), gercek (active, ağırlık 0.5), docmini (trial, ağırlık 1.2), bilmece (trial, ağırlık 1.2), fragman (trial, ağırlık 1.2)
 - Short'a çevrilmeyen canlı grupları: deniz omurgasızı
 - Kaldırılanlar: kart — 2026-12-02 17:17: medyan 421 (genel 859), takılma %40, yalan — 2026-12-02 05:15: medyan 103 (genel 777), takılma %60, ipucu — 2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı
 
@@ -100,14 +100,14 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1008** (takılma eşiği 250).
 | 2026-11-14 | 39 | 330 | 0.0 | 28 | 4.9 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 35 | 135 | 0.0 | 29 | 3.5 dk (%12) | 0 | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
 | 2026-11-21 | 32 | 258 | 0.0 | 29 | 5.0 dk (%17) | 0 | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
-| 2026-11-25 | 28 | 168 | 0.8 | 31 | 4.8 dk (%15) | 1 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-25 | 28 | 168 | 0.7 | 31 | 4.8 dk (%15) | 1 | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
 | 2026-11-28 | 25 | 161 | 0.0 | 29 | 4.1 dk (%14) | 0 | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 | 2026-12-02 | 21 | 280 | 0.2 | 27 | 4.5 dk (%17) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
 | 2026-12-05 | 18 | 347 | 1.2 | 29 | 4.2 dk (%14) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 | 2026-12-09 | 14 | 18 | 0.2 | 30 |  |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
 | 2026-12-12 | 11 | 93 | 0.2 | 11 |  |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 7 | 25 | 4.2 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
-| 2026-12-19 | 4 | 5 | 1.0 | 11 |  |  | Dünyanın En Güçlü Isırığı Hangi Hayvanda? [a0qvy2sh8rc] |
+| 2026-12-16 | 7 | 25 | 4.0 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
+| 2026-12-19 | 4 | 6 | 1.2 | 11 |  |  | Dünyanın En Güçlü Isırığı Hangi Hayvanda? [a0qvy2sh8rc] |
 | 2026-12-23 | 0 | 0 |  | 11 |  |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
 
 ## Geçmiş kararlar
@@ -123,3 +123,4 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1008** (takılma eşiği 250).
 - 2026-12-14 GROWTH: yeni format yok (7 gün medyanı 934→1004, abone +15/7 gün); mini/top3 başlığında parantezli ad düzeltildi ('Pekan (fısher)' → 'Pekan'); belgesel: Türkiye/dünya dönüşüm kuralı
 - 2026-12-17 GROWTH: yeni format yok (7 gün medyanı 903→1009, abone +19/7 gün); Pekan mini 3 izl. sebebi kanca karesinde hayvanın görünmemesi (kod değişmedi); belgesel: ilk canlı 30. saniyede kuralı (troNkjrFRkM ort. 52 sn izlendi)
 - 2026-12-21 GROWTH: yeni format bilmece (BU HAYVAN KİM?) trial 1.2: 7 gün medyanı yerinde (haftalık 1007→1007), abone +19→+13/7 gün; quiz_short.shot_rects zoom>1 kadraj hatası düzeltildi (9:16 pencere ~2 kat dardı; Gri borazankuşu top3 230 izl. kancasında baş yoktu)
+- 2026-12-24 GROWTH: yeni format fragman (BELGESEL FRAGMANI) trial 1.2: 7 gün medyanı artmadı (1015→1009), abone +13→+9/7 gün; docmini başlığında özel ad küçük harf hatası düzeltildi ('türkiye'de' → 'Türkiye'de'); belgesel: docmini anlatımında belgesel çağrısı kuralı
