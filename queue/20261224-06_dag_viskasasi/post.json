@@ -1,0 +1,36 @@
+{
+  "name": "dağ viskaşası",
+  "group": "memeli",
+  "hook_style": "benzetme",
+  "title": [
+    [["BU TAVŞAN DEĞİL,", "W"]],
+    [["5.100 METREDE", "R"]],
+    [["YAŞAYAN KEMİRGEN", "R"]]
+  ],
+  "card_title": "DAĞ VİSKAŞASI",
+  "card_top": ["Uzun kulaklı, uzun kuyruklu bir", "kemirgen; şinşillanın akrabası."],
+  "card_bottom": ["Gün boyu kayalıklarda güneşlenir,", "tüylerini temizler ve çoğunlukla", "çimen, yosun ve liken yer."],
+  "right": ["Peru, Bolivya, Şili ve", "Arjantin'in kayalık dağlarında", "yaşar. 3 kiloya kadar çıkar.", "Yavru doğduğu gün katı", "yiyecek yiyebilir."],
+  "loc": "And Dağları",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.5, "cy": 0.4, "zoom": 1.3},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.6, "cy": 0.4, "zoom": 1.3},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.35, "cy": 0.45, "zoom": 1.5}
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/654254/original.jpg", "author": "Scott Loarie", "license": "CC0", "public_domain": true},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/45870366/original.jpeg", "author": "Diego Carús", "license": "CC0", "public_domain": true},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/99211959/original.jpg", "author": "Hugo Hulsberg", "license": "CC0", "public_domain": true}
+  ],
+  "caption": "And Dağları'nın kayalık yamaçlarında 5.100 metreye kadar yaşayan dağ viskaşası, uzun kulaklarıyla tavşana benzese de şinşillanın akrabası olan bir kemirgen. 🐇⛰️\n\n#terrawildnature #ilginçbilgiler #viskaşa",
+  "quiz": {
+    "yt_title": "Tavşana Benzeyen Bu Dağ Kemirgenini Tanıyor musun?",
+    "facts": [
+      {"title": "TAVŞAN DEĞİL", "text": "Uzun kulaklarına rağmen şinşillanın akrabası olan bir kemirgen."},
+      {"title": "5.100 METRE", "text": "And Dağları'nın kayalık yamaçlarında bu yüksekliğe kadar yaşıyor."},
+      {"title": "İLK GÜN YEMEK", "text": "Yavrusu tüylü doğuyor ve ilk gün katı yiyecek yiyebiliyor."}
+    ],
+    "en": {"title": "Not a Rabbit: Can You Name This Mountain Rodent?",
+           "description": "This long-eared rodent lives on rocky Andean slopes up to 5,100 meters, is a relative of the chinchilla, and its young can eat solid food on the first day. Can you name this animal?"}
+  }
+}

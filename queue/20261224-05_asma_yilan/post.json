@@ -1,0 +1,36 @@
+{
+  "name": "sivri burunlu asma yılanı",
+  "group": "sürüngen",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [["BU YILAN BİR DAL", "W"]],
+    [["GİBİ SALLANIP", "R"]],
+    [["AV BEKLİYOR", "R"]]
+  ],
+  "card_title": "SİVRİ BURUNLU YILAN",
+  "card_top": ["Ağaçta yavaşça ilerler, avını", "beklerken dal gibi sallanır."],
+  "card_bottom": ["Gözbebekleri yatay ve burnu", "çok sivri. Kertenkele ve", "kurbağa yer, hafif zehirlidir."],
+  "right": ["Sri Lanka'ya özgüdür.", "Boyu 1,9 metreye kadar", "çıkar. Gündüz aktiftir.", "Tehdit altında ağzını açıp", "siyah-beyaz çizgisini gösterir."],
+  "loc": "Sri Lanka",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.45, "cy": 0.4, "zoom": 1.2},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.5, "cy": 0.45, "zoom": 1.2},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.5, "cy": 0.62, "zoom": 2.0}
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/244240240/original.jpg", "author": "Daniel Benák", "license": "CC BY", "public_domain": false},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/369950003/original.jpeg", "author": "Edmundas Greimas", "license": "CC BY", "public_domain": false},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/396782783/original.jpg", "author": "Arabella Willing", "license": "CC BY", "public_domain": false}
+  ],
+  "caption": "Sri Lanka'nın ince, zümrüt yeşili sivri burunlu asma yılanı, avını beklerken vücudunu rüzgârda sallanan bir dal gibi oynatıyor ve kertenkele ile kurbağaları sessizce yakalıyor. 🐍🍃\n\n#terrawildnature #ilginçbilgiler #asmayılanı\n\n📷 Daniel Benák (CC BY), Edmundas Greimas (CC BY), Arabella Willing (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Rüzgârda Dal Gibi Sallanan Bu Yılanı Tanıyor musun?",
+    "facts": [
+      {"title": "DAL GİBİ SALLANIR", "text": "Avını beklerken vücudunu rüzgârdaki bir dal gibi sallıyor."},
+      {"title": "SİVRİ BURUN", "text": "Çok uzun ve sivri bir burnu var, adı da buradan geliyor."},
+      {"title": "SRİ LANKA'YA ÖZGÜ", "text": "Boyu 1,9 metreye çıkıyor ve hafif zehirli bir yılan."}
+    ],
+    "en": {"title": "This Snake Sways Like a Branch. Can You Name It?",
+           "description": "This slender green snake sways its body like a branch in the wind while ambushing lizards and frogs, has a very pointed snout, and can grow up to 1.9 meters. Can you name this snake?"}
+  }
+}
