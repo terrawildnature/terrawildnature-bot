@@ -14,6 +14,7 @@ data (name, headline, the three quiz facts with titles, three photos, region, gr
   mini      MİNİ BELGESEL: close-up pulls out under the post headline, then a male narrator tells the post's card texts
   gercek    GERÇEK Mİ?: the post headline as a claim, 3 s GERÇEK/YALAN vote, GERÇEK! stamp, three facts as proof
   bilmece   BU HAYVAN KİM?: mini's narrator tells the card texts as 3 clues, the name only at the end
+  fragman   BELGESEL FRAGMANI: letterboxed trailer, punch-in cuts, intertitle scenes, the name as the closing title card
 
   python youtube/tools/short_formats.py --from-post posted/<post_dir> <work_dir> <format>
   python youtube/tools/short_formats.py <work_dir>          re-render from <work_dir>/format.json
@@ -35,7 +36,7 @@ from quiz_short import (W, H, FPS, YELLOW, RED, WHITE, BLACK, ANTON, ROBOTO, SAF
 
 # rotation order: guessing edits alternate with edits that name the animal up front. haber, dosya and sohbet were
 # taken out of the rotation by the owner (2026-11-22); their code stays for a --format run.
-FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan", "mini", "gercek", "bilmece"]   # every format that can be picked; plan.json
+FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan", "mini", "gercek", "bilmece", "fragman"]   # every format that can be picked; plan.json
 # (yt_analyze.py) decides how often. ipucu left on 2026-11-30: 4 of its 5 Shorts stayed under 50 views
 GUESS = {"tahmin", "ipucu", "piksel", "yakindan", "dosya", "bilmece"}
 GREEN, GOLD, NAVY = (40, 200, 110), (212, 175, 55), (14, 40, 100)
@@ -1139,9 +1140,124 @@ def f_bilmece(sp, P):
     return segs, paint, 1.0, True
 
 
+def f_fragman(sp, P):
+    """BELGESEL FRAGMANI: the post told as a film trailer. mini/bilmece's male documentary narrator (the best subscriber
+    rates, 0.81 and 0.95/1000) with a new mechanic: letterbox bars, fast punch-in cuts under the post's red/white
+    headline in the first second, then four "scenes", each opening on a full-screen intertitle (the quiz fact's title,
+    then the region) before the narrated footage, and the animal's name only at the end as the film's title card."""
+    name, facts, k = sp["name"], sp["facts"], sp["k"]
+    lines = spaced(sp.get("title_lines") or [[[reel.tr_upper(sp["headline"]), "W"]]])
+    texts = ["".join(t for t, _ in line).strip() for line in lines[:3]]
+    tsize = min(fit(t, ANTON, 140, SAFE_R - 80).size for t in texts)
+    keys = [w for w in tr_lower(name.split("(")[0]).replace("-", " ").split() if len(w) >= 4]
+
+    def hidden(sents):                          # the name is the title card at the end
+        return " ".join(x for x in sents if not any(w in tr_lower(x) for w in keys))
+    scenes = [(hidden([f["text"]]), f["title"], key, mo) for f, (key, mo) in zip(facts, FACT_SHOTS)]
+    rights = hidden(q.sentences(sp.get("right") or [])[:1])   # one habitat sentence: the edit stays under ~45 s
+    if rights:
+        scenes.append((rights, reel.tr_upper(sp.get("loc") or "YAŞAM ALANI"), "top", "pan_left"))
+    scenes = [c for c in scenes if c[0]]
+    sp["rate"] = "-2%"                         # documentary pace, as mini
+    hook = sp["headline"].rstrip(".!?") + ". " + pick(k, ["Adı fragmanın sonunda.", "Kahramanı sonda açıklıyorum."])
+    segs = [Seg("hook", hook, voice=MALE, pre=0.3, dur=3.2, sfx=[("whoosh", 0), ("thud", 0.3), ("thud", 0.9)])]
+    segs += [Seg("scene", text, voice=MALE, pre=0.95, pad=0.5, i=i, n=len(scenes), label=label, key=key, mo=mo,
+                 sfx=[("whoosh", 0), ("thud", 0.12)]) for i, (text, label, key, mo) in enumerate(scenes)]
+    segs += [Seg("title", f"Kahramanımız: {tr_lower(name.split('(')[0].strip())}.", voice=MALE, pre=0.4,
+                 pad=0.7, sfx=[("thud", 0), ("ding", 0.2)]),
+             Seg("end", pick(k, ["Yeni doğa hikâyeleri için abone ol!",
+                                 "Yarın yeni bir hikâye var. Abone ol!"]), voice=MALE, pad=1.3)]
+    cx, cy, z0 = P.at("cover")
+    z0 = max(1.0, z0)
+    img = P.img("cover")
+    BAR = 150
+    shade = Image.new("L", (1, H))
+    for y in range(H):
+        shade.putpixel((0, y), int(215 * max(0.0, (y - H * 0.5) / (H * 0.5)) ** 1.3))
+    shade = shade.resize((W, H))
+    black = Image.new("RGB", (W, H), BLACK)
+
+    def darken(im):
+        return Image.composite(black, im, shade)
+
+    def bars(dr, lt=9.0):
+        b = BAR * ease_out(lt / 0.3)
+        dr.rectangle([0, 0, W, b], fill=BLACK)
+        dr.rectangle([0, H - b, W, H], fill=BLACK)
+
+    def tracked(dr, y, text, f, fill, gap=10):     # letter-spaced, centred: the trailer look
+        w = sum(f.getlength(c) for c in text) + gap * (len(text) - 1)
+        x = (W - w) / 2
+        for c in text:
+            dr.text((x, y), c, font=f, fill=fill, stroke_width=4, stroke_fill=BLACK)
+            x += f.getlength(c) + gap
+
+    def paint(s, now):
+        lt = now - s.start
+        if s.kind == "hook":
+            # punch-in cuts on the whole animal: 1.0x -> 1.25x -> 1.1x, a hard cut every 0.6 s for the first 1.8 s
+            step = min(int(lt / 0.6), 3)
+            z = [1.0, 1.28, 1.12, 1.0][step] * (1 + 0.04 * (lt - step * 0.6) if step < 3 else 1)
+            im = darken(crop(img, cx, cy, z if step < 3 else 1.06 - 0.06 * reel.ease(min((lt - 1.8) / 2, 1))))
+            if lt < 0.12:
+                im = reveal_flash(im, lt + 0.13)
+            dr = ImageDraw.Draw(im)
+            bars(dr, lt)
+            tracked(dr, BAR + 40, "BELGESEL FRAGMANI", font(ROBOTO, 46), YELLOW)
+            y = 1130
+            for li, line in enumerate(lines[:3]):
+                p = ease_out((lt - li * 0.6) / 0.18)    # one headline line per cut
+                if p <= 0:
+                    break
+                f = font(ANTON, int(tsize * (1 + 0.35 * (1 - p))))
+                x = (W - f.getlength(texts[li])) / 2
+                for t, c in line:
+                    dr.text((x, y), t, font=f, fill=RED if c == "R" else WHITE, stroke_width=10, stroke_fill=BLACK)
+                    x += f.getlength(t)
+                y += tsize * 1.16
+            return im
+        if s.kind == "scene":
+            if lt < 0.95:                       # intertitle over the next shot, dark and soft
+                bg = P.move(s.key, s, s.start + 0.95, s.mo).filter(ImageFilter.GaussianBlur(14))
+                im = dim(bg, 0.32)
+                dr = ImageDraw.Draw(im)
+                bars(dr)
+                pop = ease_out(lt / 0.25)
+                tracked(dr, 700, f"SAHNE {s.i + 1}", font(ROBOTO, 50), YELLOW, gap=14)
+                tf = font(ANTON, int(130 * (1.25 - 0.25 * pop)))
+                y = 790
+                for line in wrap(s.label, tf, SAFE_R - 60)[:3]:
+                    centred(dr, y, line, tf, WHITE, 8)
+                    y += tf.size * 1.15
+                return im
+            im = darken(P.move(s.key, s, now, s.mo))
+            dr = ImageDraw.Draw(im)
+            bars(dr)
+            lf = font(ROBOTO, 42)
+            lab = f"SAHNE {s.i + 1}/{s.n}"
+            dr.text((70, BAR + 30), lab, font=lf, fill=YELLOW, stroke_width=3, stroke_fill=BLACK)
+            karaoke(dr, now, s.words, 1360, size=100)
+            return im
+        if s.kind == "title":
+            im = reveal_flash(darken(P.move("cover", s, now, "zoom_out", 1 / z0)), lt)
+            dr = ImageDraw.Draw(im)
+            bars(dr)
+            up = ease_out((lt - 0.2) / 0.5)
+            if up > 0:
+                tracked(dr, 1130, "BU HİKÂYENİN KAHRAMANI", font(ROBOTO, 44), YELLOW, gap=6)
+                f = fit(name, ANTON, int(150 * (1.2 - 0.2 * up)), SAFE_R - 100)
+                centred(dr, 1200, name, f, WHITE, 10)
+                if sp.get("loc"):
+                    tracked(dr, 1220 + f.size * 1.2, reel.tr_upper(sp["loc"]), font(ROBOTO, 48), WHITE, gap=6)
+            return im
+        return end_card(P.move("top", s, now, "zoom_out"), lt, ["BİR SONRAKİ", "HİKÂYE YARIN"], ["KAÇIRMA"])
+    return segs, paint, 1.9, True
+
+
 EDITS = {"ipucu": f_ipucu, "piksel": f_piksel, "yakindan": f_yakindan, "top3": f_top3, "haber": f_haber,
          "dosya": f_dosya, "kart": f_kart, "sohbet": f_sohbet, "yalan": f_yalan,
-         "mini": f_mini, "gercek": f_gercek, "bilmece": f_bilmece}
+         "mini": f_mini, "gercek": f_gercek, "bilmece": f_bilmece,
+         "fragman": f_fragman}
 
 
 # ---------------- timeline, audio, encode ----------------
@@ -1235,7 +1351,14 @@ def name_title(name):
 
 
 def headline(post):
-    h = tr_lower(" ".join(w for line in post["title"] for w, _ in line))
+    """The post's 3-line title in sentence case. A word with an apostrophe suffix is a proper noun and keeps its
+    capital ("TÜRKİYE'DE" -> "Türkiye'de", not "türkiye'de": docmini 2026-12-23), units and numbers excepted."""
+    words = tr_lower(" ".join(w for line in post["title"] for w, _ in line)).split()
+    def proper(w):
+        root, _, suffix = w.partition("'")
+        return root.isalpha() and suffix.strip("'\".,!?") != "" and root not in UNITS
+    words = [reel.tr_upper(w[:1]) + w[1:] if proper(w) else w for w in words]
+    h = " ".join(words)
     return h[:1].upper() + h[1:]
 
 
@@ -1279,6 +1402,8 @@ def yt_title(fmt, post):
         hl = " ".join(hl.split())
         t = f"{nm}: {hl}!" if len(f"{nm}: {hl}!") <= 60 else f"{hl}!"
         return t if len(t) <= 60 else trim(hl)
+    if fmt == "fragman":                        # the name is the film's last card: the headline alone, with "!"
+        return trim(" ".join(hl.split()).rstrip(".!?"), 59) + "!"
     if fmt == "gercek":                         # the claim in title case + the question (question titles: 859 vs 421)
         claim = " ".join(w if w in UNITS else reel.tr_upper(w[:1]) + w[1:] for w in hl.split())
         t = f"{claim}. Gerçek mi?"
@@ -1294,7 +1419,8 @@ EN_TITLES = {"top3": "This Animal Has 3 Real Superpowers!",
              "sohbet": "My Friend Sent Me This Animal...",
              "yalan": "3 Facts About This Animal: Which One Is a Lie?",
              "mini": "A Mini Documentary About an Animal You Never Knew",
-             "gercek": "This Animal Fact Sounds Fake. Is It Real?"}
+             "gercek": "This Animal Fact Sounds Fake. Is It Real?",
+             "fragman": "A Nature Trailer: Guess the Hero Before the End!"}
 
 
 def en_spec(fmt, post):

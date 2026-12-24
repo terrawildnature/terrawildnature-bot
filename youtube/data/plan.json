@@ -77,6 +77,11 @@
    "status": "trial",
    "weight": 1.2,
    "reason": "2026-12-21: mini'nin anlatıcılı belgesel anlatımı (abone/1000 0.86) + tahmin'in adı sonda merakı (0.58); kanca ilk karede net, bütün hayvan + postun başlığı"
+  },
+  "fragman": {
+   "status": "trial",
+   "weight": 1.2,
+   "reason": "2026-12-24: mini/bilmece'nin erkek anlatıcısı (abone/1000 0.81/0.95) + yeni mekanik: sinema bantları, ilk 1,8 sn'de 3 sert yakınlaşma kesmesi ve başlık satırları, her bilgi tam ekran ara başlıkla açılan 'SAHNE', ad sonda film adı kartı"
   }
  },
  "history": [
@@ -90,7 +95,8 @@
   "2026-12-10 GROWTH: yakindan kanca kadrajı düzeltildi (focus): kral akbaba Short'unun ilk 2,4 sn'si boş gökyüzüydü (17 izl.); yeni format yok (7 gün medyanı 899→930)",
   "2026-12-14 GROWTH: yeni format yok (7 gün medyanı 934→1004, abone +15/7 gün); mini/top3 başlığında parantezli ad düzeltildi ('Pekan (fısher)' → 'Pekan'); belgesel: Türkiye/dünya dönüşüm kuralı",
   "2026-12-17 GROWTH: yeni format yok (7 gün medyanı 903→1009, abone +19/7 gün); Pekan mini 3 izl. sebebi kanca karesinde hayvanın görünmemesi (kod değişmedi); belgesel: ilk canlı 30. saniyede kuralı (troNkjrFRkM ort. 52 sn izlendi)",
-  "2026-12-21 GROWTH: yeni format bilmece (BU HAYVAN KİM?) trial 1.2: 7 gün medyanı yerinde (haftalık 1007→1007), abone +19→+13/7 gün; quiz_short.shot_rects zoom>1 kadraj hatası düzeltildi (9:16 pencere ~2 kat dardı; Gri borazankuşu top3 230 izl. kancasında baş yoktu)"
+  "2026-12-21 GROWTH: yeni format bilmece (BU HAYVAN KİM?) trial 1.2: 7 gün medyanı yerinde (haftalık 1007→1007), abone +19→+13/7 gün; quiz_short.shot_rects zoom>1 kadraj hatası düzeltildi (9:16 pencere ~2 kat dardı; Gri borazankuşu top3 230 izl. kancasında baş yoktu)",
+  "2026-12-24 GROWTH: yeni format fragman (BELGESEL FRAGMANI) trial 1.2: 7 gün medyanı artmadı (1015→1009), abone +13→+9/7 gün; docmini başlığında özel ad küçük harf hatası düzeltildi ('türkiye'de' → 'Türkiye'de'); belgesel: docmini anlatımında belgesel çağrısı kuralı"
  ],
  "updated": "2026-12-24 01:14",
  "baseline_48h": 1008.0,
