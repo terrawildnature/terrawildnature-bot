@@ -1,0 +1,181 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Gergedan engereği",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Serpentine_Trek.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p8.jpg",
+  "cx": 0.42,
+  "cy": 0.38,
+  "title": [
+   [
+    [
+     "BOYNUZLU",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YILANIN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ISIRIĞI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÖLDÜREBİLİR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Burnunda Boynuz Olan Ölümcül Yılan: Gergedan Engereği",
+ "en": {
+  "title": "Rhinoceros Viper: The Horned Snake of Africa",
+  "description": "The rhinoceros viper has two or three horn-like scales on its nose, is superbly camouflaged on the forest floor, and even a small dose of its venom can be fatal."
+ },
+ "caption": "Afrika ormanlarının gergedan engereği burnundaki boynuzsu pullarla ve yaprakların arasında kaybolan desenleriyle ünlü, zehri küçük dozda bile öldürebiliyor. 🐍🍃\n\n#terrawildnature #gergedanengereği\n\n📷 Jim Moore (Maryland) (CC BY), Philippe Hornus (CC BY), Lucy Keith-Diagne (CC BY) / iNaturalist\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/395167898/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/395168915/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/81357307/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/219636029/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/592839891/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/592839900/original.jpg",
+  "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/642838687/original.jpg",
+  "p10.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/642838862/original.jpg",
+  "p11.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/154125070/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu yılanın burnunda boynuz gibi iki ya da üç pul var.",
+   "image": "p3.jpg",
+   "cx": 0.15,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı gergedan engereği; ısırığı küçük dozda bile öldürebilir.",
+   "image": "p8.jpg",
+   "cx": 0.65,
+   "cy": 0.35,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boyu yetmiş iki ile yüz yedi santim arasındadır.",
+   "image": "p9.jpg",
+   "cx": 0.86,
+   "cy": 0.78,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Mavi ve sarı desenleri orman zeminindeki yaprakların arasında onu görünmez yapar.",
+   "image": "p2.jpg",
+   "cx": 0.7,
+   "cy": 0.2,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Geceleri avlanır, gündüz yaprak yığınlarında saklanır.",
+   "image": "p4.jpg",
+   "cx": 0.7,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Pusuya yatar ve saldırmadan önce kıvrılıp uyarı vermez.",
+   "image": "p7.jpg",
+   "cx": 0.39,
+   "cy": 0.42,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Tıslaması Afrika yılanları arasında en gürültülü olanı sayılır.",
+   "image": "p10.jpg",
+   "cx": 0.7,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Dişisi altı ile otuz sekiz yavru doğurur.",
+   "image": "p11.jpg",
+   "cx": 0.61,
+   "cy": 0.63,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/395167898/original.jpeg",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/395168915/original.jpeg",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/81357307/original.jpeg",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/219636029/original.jpeg",
+   "author": "Justin Philbois",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/592839891/original.jpg",
+   "author": "Jim Moore (Maryland)",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/592839900/original.jpg",
+   "author": "Jim Moore (Maryland)",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/642838687/original.jpg",
+   "author": "Philippe Hornus",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/642838862/original.jpg",
+   "author": "Philippe Hornus",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/154125070/original.jpeg",
+   "author": "Lucy Keith-Diagne",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}

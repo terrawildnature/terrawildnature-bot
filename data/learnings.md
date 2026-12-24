@@ -993,3 +993,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike (içerik 2,33) ve gizem (1,47) güçlü; gönderide balık/böcek/omurgasız ve tuhaf görünüm zayıf, gizem en iyi gönderi kancası.
 - Bugün uygulanan: Reels 8→9: Steller deniz aslanı (memeli, sayı kancası: bir tonu aşan erkek; Stormfront müziği, son 6'da yok). Gönderi 14→15: mandarin ördeği (kuş, benzetme: turuncu yelken tüyler; keşif). Elenen: iki parmaklı tembel hayvan (Folivora zaten kullanılmış).
 - Sonra kontrol et: deniz aslanı Reels'inin sayı kancası içeriği; mandarin ördeği (benzetme) gönderisi ortalama üstü mü. used.txt'te bilimsel adlar eksik olabilir, Türkçe/İngilizce adla da grep'le. Wikipedia API 429 verdi, WebFetch çalıştı.
+
+## 2026-12-24 (akşam çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike (içerik 2,31) ve gizem (1,45) kancaları güçlü; Serpentine_Trek/Dreamlike müzikleri güçlü; gönderide balık/böcek/omurgasız ve tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: gergedan engereği (sürüngen, tehlike kancası, Serpentine_Trek). Gönderi 13→15: Montezuma oropendolası (kuş, sayı: 172 asma yuva) ve Lawes cennet kuşu (kuş, sayı: gözün arkasında 3'er tel). Elenen: şeker uçan sincap (iNat'ta yalnız kızılötesi gece fotoğrafları), çıplak ağaç yılanı (az foto), Dustin Chen fotoğrafı (filigranlı).
+- Sonra kontrol et: engerek Reels'inin tehlike kancası içeriği ≥1,2 mi; iki kuş gönderisi ortalama üstü mü. used.txt'te memeli/sürüngenlerin çoğu tükendi; cins adıyla grep'le ve iNat'ta ≥7 fotoğraflı türleri seç.
