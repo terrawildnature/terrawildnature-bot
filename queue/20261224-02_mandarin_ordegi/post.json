@@ -1,0 +1,36 @@
+{
+  "name": "mandarin ördeği",
+  "group": "kuş",
+  "hook_style": "benzetme",
+  "title": [
+    [["BU ÖRDEĞİN SIRTINDA", "W"]],
+    [["İKİ TURUNCU", "R"], ["YELKEN", "R"]],
+    [["GİBİ TÜY VAR", "R"]]
+  ],
+  "card_title": "MANDARİN ÖRDEĞİ",
+  "card_top": ["Erkeğinin sırtında yelken gibi", "dikilen iki turuncu tüy var."],
+  "card_bottom": ["Dişisi gri-kahverengi ve sade.", "Yuvasını ağaç oyuklarına", "yapıp 9-12 yumurta bırakır."],
+  "right": ["Doğu ve Kuzeydoğu Asya'da", "göl ve nehir kıyılarında yaşar.", "Palamut ve tohumla beslenir,", "salyangoz ve böcek de yer.", "Çin'de sadakat simgesidir."],
+  "loc": "Doğu Asya",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.55, "cy": 0.38, "zoom": 1.2},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.48, "cy": 0.47, "zoom": 1.4},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.5,  "cy": 0.25, "zoom": 2.0}
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/92918525/original.jpeg", "author": "Dario Taraborelli", "license": "CC0", "public_domain": true},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/110324247/original.jpeg", "author": "Steven Smethurst", "license": "CC0", "public_domain": true},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/110324265/original.jpeg", "author": "Steven Smethurst", "license": "CC0", "public_domain": true}
+  ],
+  "caption": "Doğu Asya göllerinin süslü kuşu mandarin ördeğinin erkeği, sırtında yelken gibi dikilen iki turuncu tüyle öyle gösterişli ki Çin'de sadakat simgesi sayılıyor. 🦆🍂\n\n#terrawildnature #ilginçbilgiler #mandarinördeği",
+  "quiz": {
+    "yt_title": "Sırtında Turuncu Yelkenler Olan Bu Ördeği Tanıyor musun?",
+    "facts": [
+      {"title": "TURUNCU YELKENLER", "text": "Erkeğin sırtında yelken gibi dikilen iki parlak turuncu tüy bulunuyor."},
+      {"title": "AĞAÇ OYUĞU YUVA", "text": "Baharda ağaç oyuklarına yuva yapıp dokuz ile on iki yumurta bırakıyor."},
+      {"title": "SADAKAT SİMGESİ", "text": "Çin kültüründe çiftlerin ömür boyu birbirine bağlı olduğuna inanılıyor."}
+    ],
+    "en": {"title": "This Duck Has Orange Sails on Its Back. Name It?",
+           "description": "The male has two bright orange sail-like feathers on its back, it nests in tree cavities laying nine to twelve eggs, and in Chinese culture it symbolizes lifelong fidelity. Can you name this duck?"}
+  }
+}
