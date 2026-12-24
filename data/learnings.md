@@ -988,3 +988,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike (içerik 2,33) ve gizem (1,47) kancaları güçlü; gönderide balık/böcek/deniz omurgasızı ve tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 9/9 dolu, üretilmedi. Gönderi 14→15: ren geyiği (memeli, tuhaf yetenek: morötesi görüş; iNat CC0+CC BY). Elenen: kaya damanı, ağaç kangurusu (zaten kullanılmış).
 - Sonra kontrol et: ren geyiği gönderisinin (Noel arifesi) içerik değeri; used.txt'te memelilerin çoğu tükendi, yeni aday bulmak için bilinen kuzey/ılıman türleri de düşün.
+
+## 2026-12-24 (öğle çalıştırması)
+- Rapordan öğrenilen: Reels'te tehlike (içerik 2,33) ve gizem (1,47) güçlü; gönderide balık/böcek/omurgasız ve tuhaf görünüm zayıf, gizem en iyi gönderi kancası.
+- Bugün uygulanan: Reels 8→9: Steller deniz aslanı (memeli, sayı kancası: bir tonu aşan erkek; Stormfront müziği, son 6'da yok). Gönderi 14→15: mandarin ördeği (kuş, benzetme: turuncu yelken tüyler; keşif). Elenen: iki parmaklı tembel hayvan (Folivora zaten kullanılmış).
+- Sonra kontrol et: deniz aslanı Reels'inin sayı kancası içeriği; mandarin ördeği (benzetme) gönderisi ortalama üstü mü. used.txt'te bilimsel adlar eksik olabilir, Türkçe/İngilizce adla da grep'le. Wikipedia API 429 verdi, WebFetch çalıştı.
