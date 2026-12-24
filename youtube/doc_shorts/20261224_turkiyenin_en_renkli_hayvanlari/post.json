@@ -1,0 +1,113 @@
+{
+ "name": "yalıçapkını",
+ "doc": "20261224_turkiyenin_en_renkli_hayvanlari",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU KUŞ HER GÜN",
+    "W"
+   ]
+  ],
+  [
+   [
+    "AĞIRLIĞININ",
+    "W"
+   ],
+   [
+    "%60'I",
+    "R"
+   ]
+  ],
+  [
+   [
+    "KADAR YİYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "YALIÇAPKINI",
+ "card_top": [
+  "Serçe büyüklüğünde, üstü",
+  "parlak mavi, altı turuncu."
+ ],
+ "card_bottom": [
+  "Bölgesine giren rakibinin",
+  "gagasını yakalayıp onu su",
+  "altında tutmaya çalışabilir."
+ ],
+ "right": [
+  "Avrupa, Asya ve Kuzey",
+  "Afrika'da temiz sularda",
+  "yaşar. Balığı dalarak avlar.",
+  "Belgeselimiz kanalda:",
+  "Türkiye'nin En Renklileri"
+ ],
+ "loc": "Avrupa, Asya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.42,
+   "cy": 0.42,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.6,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/163772175/original.jpg",
+   "author": "Alexis Lours",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/163772227/original.jpg",
+   "author": "Alexis Lours",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/163772236/original.jpg",
+   "author": "Alexis Lours",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "caption": "Serçe büyüklüğündeki yalıçapkını her gün vücut ağırlığının yaklaşık yüzde altmışı kadar yem yemek zorunda; bu yüzden nehirdeki bölgesini sıkı sıkı koruyor ve gerekirse rakibini su altında tutmaya çalışıyor. 💙🐟\n\n📷 Alexis Lours (CC BY) / iNaturalist\n\n#hayvanlar #yalıçapkını",
+ "quiz": {
+  "yt_title": "Bu Kuş Her Gün Ağırlığının %60'ı Kadar Yiyor. Adı Ne?",
+  "facts": [
+   {
+    "title": "GÜNDE %60",
+    "text": "Her gün vücut ağırlığının yaklaşık yüzde altmışı kadar yem yemek zorunda."
+   },
+   {
+    "title": "SU ALTI DÖVÜŞÜ",
+    "text": "Bölgesine giren rakibinin gagasını yakalayıp onu su altında tutmaya çalışabiliyor."
+   },
+   {
+    "title": "TEMİZ SU İŞARETİ",
+    "text": "Yaşadığı yer, oradaki suyun temiz olduğunu gösteren bir işaret sayılıyor."
+   }
+  ],
+  "en": {
+   "title": "This Bird Must Eat 60% of Its Weight Every Day. Name It?",
+   "description": "The common kingfisher must eat around 60 percent of its body weight every day, so it guards its stretch of river fiercely and may even try to hold a rival underwater; its presence is a sign of clean water."
+  }
+ }
+}

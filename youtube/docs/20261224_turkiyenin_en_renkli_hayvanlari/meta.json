@@ -1,0 +1,60 @@
+{
+ "title": "Türkiye'nin En Renkli Hayvanları: Bunları Hiç Gördünüz mü?",
+ "description": "Türkiye'nin en renkli hayvanlarını kırmızıdan mora, renk renk tanıyoruz. Kırmızı maskeli saka kuşu, tacını açıp kapatan ibibik, sarı lekeli ateş semenderi, elektrik mavisi yalıçapkını, gökkuzgun ve mor sultan tavuğu bu belgeselde. Bazı renklerin bir boyadan değil, tüylerdeki mikroskobik yapılardan geldiğini de öğreniyoruz. Listenin zirvesinde ise neredeyse bütün paleti tek başına taşıyan bir kuş var.",
+ "sources": "İngilizce Wikipedia (tür sayfaları: European goldfinch, Hoopoe, Near Eastern fire salamander, Eurasian golden oriole, Papilio machaon, Hyla orientalis, Common kingfisher, European roller, Grey-headed swamphen, Western swamphen, European bee-eater; Structural coloration, Tetrachromacy) ve bu sayfalarda kaynak gösterilen bilimsel yayınlar.",
+ "hashtags": [
+  "#belgesel",
+  "#hayvanlar",
+  "#türkiye",
+  "#vahşiyaşam",
+  "#terrawildnature"
+ ],
+ "tags": [
+  "belgesel",
+  "hayvan belgeseli",
+  "türkiye'nin en renkli hayvanları",
+  "renkli hayvanlar",
+  "türkiye hayvanları",
+  "türkiye kuşları",
+  "arıkuşu",
+  "yalıçapkını",
+  "ibibik",
+  "saka kuşu",
+  "gökkuzgun",
+  "sarıasma",
+  "sultan tavuğu",
+  "ateş semenderi",
+  "kırlangıçkuyruk kelebeği",
+  "türkçe belgesel",
+  "doğa belgeseli",
+  "vahşi yaşam"
+ ],
+ "thumb": {
+  "lines": [
+   "GÖKKUŞAĞI",
+   "TÜRKİYE'DE",
+   "YAŞIYOR"
+  ],
+  "photo": "10_0",
+  "cx": 0.42,
+  "cy": 0.42,
+  "zoom": 1.0,
+  "bar": false
+ },
+ "story": {
+  "lines": [
+   "EN RENKLİ",
+   "HAYVANLAR"
+  ],
+  "info": "10 canlı · 3 bölüm · kırmızıdan mora"
+ },
+ "teaser": {
+  "seg": 10,
+  "title": "Bu Kuş Her Gün Ağırlığının Yarısından Fazlasını Yiyor"
+ },
+ "en": {
+  "title": "Türkiye's Most Colourful Animals: Have You Seen Them?",
+  "description": "We meet Türkiye's most colourful animals, colour by colour from red to violet: the red-masked goldfinch, the hoopoe that raises its crown at will, the yellow-spotted fire salamander, the electric-blue kingfisher, the European roller and the purple swamphen. We also learn that some colours come not from a dye but from microscopic structures in the feathers. And at the top of the list is a bird that carries almost the whole palette on its own.",
+  "sources": "English Wikipedia (species pages: European goldfinch, Hoopoe, Near Eastern fire salamander, Eurasian golden oriole, Papilio machaon, Hyla orientalis, Common kingfisher, European roller, Grey-headed swamphen, Western swamphen, European bee-eater; Structural coloration, Tetrachromacy) and the scientific publications cited there."
+ }
+}

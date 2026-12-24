@@ -1,0 +1,612 @@
+{
+ "title": "TÜRKİYE'NİN EN RENKLİ HAYVANLARI",
+ "subtitle": "Kırmızıdan mora · 10 canlı · 3 bölüm",
+ "mechanic": "paint_palette",
+ "journey": {
+  "meter": false,
+  "stats": [],
+  "zones": [
+   [
+    0,
+    1,
+    "-"
+   ]
+  ],
+  "max": 1,
+  "palette": [
+   [
+    0,
+    [
+     244,
+     236,
+     220
+    ]
+   ],
+   [
+    1,
+    [
+     244,
+     236,
+     220
+    ]
+   ]
+  ],
+  "rays": 0,
+  "particles": "dust",
+  "glow": null,
+  "range_label": "BÖLGE",
+  "card": [
+   40,
+   64,
+   1120,
+   630
+  ],
+  "sub_cx": 960,
+  "music": [
+   "Majestic_Hills.mp3",
+   "Odyssey.mp3"
+  ]
+ },
+ "intro_photos": [
+  "15_0",
+  "10_1",
+  "02_0",
+  "13_0"
+ ],
+ "outro_photos": [
+  "15_2",
+  "12_1",
+  "06_0",
+  "03_0",
+  "04_0",
+  "02_1"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "text": "Türkiye'de yaşayan bir kuş, günde iki yüz elli kadar arı yiyebiliyor. Her arıyı yutmadan önce sert bir yüzeye defalarca vurup iğnesini söküyor. Ama onu asıl ünlü yapan tüyleri; listenin sonunda nedenini göreceksiniz. Şimdi kırmızıdan mora, renk renk yola çıkıyoruz.",
+   "text_en": "A bird that lives in Türkiye can eat around 250 bees a day. Before swallowing each bee, it beats it against a hard surface again and again to remove the sting. But what really makes it famous is its feathers, and at the end of the list you will see why. Now we set off, colour by colour, from red to violet.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "name": "SICAK RENKLER",
+   "name_en": "WARM COLOURS",
+   "range": "Kırmızı · turuncu · sarı",
+   "range_en": "Red · orange · yellow",
+   "chapter_colors": [
+    [
+     214,
+     48,
+     49
+    ],
+    [
+     240,
+     128,
+     40
+    ],
+    [
+     250,
+     204,
+     40
+    ]
+   ],
+   "text": "İlk bölümümüz sıcak renkler. Kırmızı, turuncu ve sarı; doğanın en dikkat çekici renkleri.",
+   "text_en": "Our first chapter is the warm colours. Red, orange and yellow, the most eye-catching colours in nature.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Saka Kuşu",
+   "name_en": "European Goldfinch",
+   "latin": "Carduelis carduelis",
+   "range": "Avrupa, Batı Asya",
+   "swatches": [
+    [
+     "KIRMIZI MASKE",
+     [
+      200,
+      32,
+      40
+     ]
+    ],
+    [
+     "ALTIN KANAT ŞERİDİ",
+     [
+      244,
+      196,
+      30
+     ]
+    ],
+    [
+     "KESTANE SIRT",
+     [
+      176,
+      120,
+      80
+     ]
+    ]
+   ],
+   "hue": 0,
+   "portrait": [
+    0.72,
+    0.32
+   ],
+   "text": "İlk rengimiz kırmızı ve onu taşıyan kuşu çoğumuz tanıyoruz. Saka kuşunun yüzünde parlak kırmızı bir maske var. Başı siyah beyaz, sırtı kestane rengi, siyah kanatlarında ise geniş, altın sarısı bir şerit uzanıyor. Bilimsel adı, devedikeni cinsinin Latince adından geliyor, çünkü en sevdiği yiyecek devedikeni gibi bitkilerin küçük tohumları. Yuvasını dişi tek başına, genellikle bir hafta içinde yapıyor. Yosun ve likenden ördüğü yuvayı örümcek ağıyla dallara tutturuyor, içini de devedikeni tüyüyle döşüyor. Bu renkli kuş, Rönesans döneminin ünlü Meryem ve çocuk İsa tablolarında bile sık sık resmedilmiş.",
+   "text_en": "Our first colour is red, and most of us know the bird that wears it. The European goldfinch has a bright red mask on its face. Its head is black and white, its back chestnut, and a broad golden-yellow bar runs across its black wings. Its scientific name comes from the Latin name of the thistle genus, because its favourite food is the small seeds of plants such as thistles. The female builds the nest alone, usually within a week. She weaves it from moss and lichen, fixes it to the twigs with spider silk and lines it with thistle down. This colourful bird was even painted again and again in famous Renaissance paintings of the Madonna and Child.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "İbibik",
+   "name_en": "Eurasian Hoopoe",
+   "latin": "Upupa epops",
+   "range": "Avrupa, Asya, Afrika",
+   "swatches": [
+    [
+     "TARÇIN TURUNCU",
+     [
+      214,
+      140,
+      80
+     ]
+    ],
+    [
+     "ZEBRA SİYAHI",
+     [
+      34,
+      30,
+      32
+     ]
+    ],
+    [
+     "KANAT BEYAZI",
+     [
+      240,
+      236,
+      226
+     ]
+    ]
+   ],
+   "hue": 28,
+   "portrait": [
+    0.55,
+    0.42
+   ],
+   "text": "İkinci rengimiz turuncu. İbibiğin tarçın renkli başında, istediği zaman açıp kapatabildiği bir taç var. Taç genelde yatık duruyor, kuş heyecanlanınca ya da korkunca dimdik kalkıyor. Asıl şaşırtıcı olan yuvadaki savunması. Kuluçkadaki dişinin kuyruk bezi, çürümüş et gibi kokan bir sıvı üretmeye başlıyor ve bu sıvı tüylere sürülüyor. Altı günlük yavrular bile davetsiz misafire dışkı fışkırtıp yılan gibi tıslayabiliyor. Bir ibibik, ilk Everest seferinde yaklaşık altı bin dört yüz metrede görülmüş. Listenin devamı daha da renkli; bu tür belgeselleri kaçırmamak için kanala abone olabilirsiniz.",
+   "text_en": "Our second colour is orange. The hoopoe has a crest on its cinnamon head that it can raise or lower at will. The crest usually lies flat and shoots straight up when the bird is excited or frightened. Most surprising is how it defends its nest. The preen gland of the incubating female starts producing a liquid that smells like rotting meat, and it is rubbed into the feathers. Even six-day-old chicks can squirt faeces at an intruder and hiss like a snake. One hoopoe was recorded at about 6,400 metres by the first Mount Everest expedition. The rest of the list is even more colourful; subscribe to the channel so you don't miss documentaries like this.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Yakın Doğu Ateş Semenderi",
+   "name_en": "Near Eastern Fire Salamander",
+   "latin": "Salamandra infraimmaculata",
+   "range": "Anadolu",
+   "swatches": [
+    [
+     "UYARI SARISI",
+     [
+      250,
+      196,
+      20
+     ]
+    ],
+    [
+     "GECE SİYAHI",
+     [
+      24,
+      22,
+      30
+     ]
+    ],
+    [
+     "ISLAK TAŞ",
+     [
+      124,
+      104,
+      96
+     ]
+    ]
+   ],
+   "hue": 48,
+   "portrait": [
+    0.62,
+    0.5
+   ],
+   "text": "Sarıya geçiyoruz ve ilk sarımız bir uyarı. Yakın Doğu ateş semenderinin parlak siyah derisi üzerindeki sarı lekeler, avcılara uzak durun diyen bir uyarı rengi. Boyu otuz iki santimetreyi geçebiliyor ve Anadolu'da yüz seksen ile iki bin metre arasındaki nemli ormanlarda, dere ve kaynak kenarlarında yaşıyor. Yavrular annenin içinde gelişiyor ve dişi, döllenmeden yaklaşık bir yıl sonra canlı larvalarını farklı su birikintilerine tek tek bırakıyor. Su çekilmeye başlarsa larvaların bir kısmı iri başlı, yamyam bir biçime dönüşüyor. Ancak yer altı suyunun çekilmesi ve derelere yapılan barajlar yüzünden Türkiye'deki sayıları azalıyor.",
+   "text_en": "We move on to yellow, and our first yellow is a warning. The yellow spots on the shiny black skin of the Near Eastern fire salamander are warning colours that tell predators to stay away. It can grow longer than 32 centimetres and in Anatolia it lives in damp woods between 180 and 2,000 metres, near streams and springs. The young develop inside the mother, and about a year after fertilisation the female releases live larvae into different pools. If the water starts to drop, some of the larvae turn into a big-headed cannibal form. But groundwater extraction and dams on streams are making them decline in Türkiye.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Sarıasma",
+   "name_en": "Eurasian Golden Oriole",
+   "latin": "Oriolus oriolus",
+   "range": "Avrupa, Asya",
+   "swatches": [
+    [
+     "ALTIN SARISI",
+     [
+      250,
+      200,
+      20
+     ]
+    ],
+    [
+     "KANAT SİYAHI",
+     [
+      30,
+      28,
+      30
+     ]
+    ],
+    [
+     "MERCAN GAGA",
+     [
+      214,
+      90,
+      90
+     ]
+    ]
+   ],
+   "hue": 56,
+   "portrait": [
+    0.42,
+    0.45
+   ],
+   "text": "Bir sonraki sarı, adını altından alıyor. Sarıasmanın bilimsel adı, altın renginde anlamına gelen Latince bir kelimeden türemiş. Erkeğin bedeni parlak sarı, kanatları ve kuyruğu siyah. Dişiler ise daha soluk, yeşilimsi. Şaşırtıcı olan şu: Bu kadar parlak olmasına rağmen erkeği bile görmek çok zor. Ürkek bir kuş ve ağaçların tepesindeki sarı yeşil yaprakların arasında kayboluyor. Dişi, yuvasını ince dalların çatalına asılı derin bir çanak gibi örüyor. Sarıasmalar yazı Avrupa ve Asya'da geçiriyor, kışın Orta ve Güney Afrika'ya göç ediyor ve çoğunlukla geceleri uçuyor.",
+   "text_en": "The next yellow takes its name from gold. The golden oriole's scientific name comes from a Latin word meaning golden. The male's body is bright yellow, its wings and tail black. Females are duller and greenish. The surprising part: despite being so bright, even the male is very hard to see. It is a shy bird that disappears among the dappled yellow and green leaves of the treetops. The female weaves her nest like a deep cup hanging from a fork of thin branches. Orioles spend the summer in Europe and Asia, migrate to central and southern Africa for the winter, and usually fly at night.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Kırlangıçkuyruk",
+   "name_en": "Old World Swallowtail",
+   "latin": "Papilio machaon",
+   "range": "Avrupa, Asya",
+   "swatches": [
+    [
+     "LİMON SARISI",
+     [
+      246,
+      222,
+      110
+     ]
+    ],
+    [
+     "DAMAR SİYAHI",
+     [
+      32,
+      30,
+      30
+     ]
+    ],
+    [
+     "GÖZ LEKESİ MAVİSİ",
+     [
+      70,
+      110,
+      200
+     ]
+    ]
+   ],
+   "hue": 64,
+   "portrait": [
+    0.6,
+    0.45
+   ],
+   "text": "Sarı bölümün son konuğu bir kelebek. Kırlangıçkuyruğun sarı kanatlarında siyah damarlar uzanıyor. Arka kanatlarındaki iki uzun çıkıntı kırlangıç kuyruğuna benziyor ve adını buradan alıyor. Her çıkıntının hemen altında bir kırmızı ve altı mavi göz lekesi var. Tırtılı da en az kelebek kadar ilginç. Küçükken kuş dışkısına benzeyerek saklanıyor. Büyüyünce rengârenk desenler kazanıyor ve kendini korumak için başının arkasından turuncu, çatal biçimli bir organ çıkarıyor. Dişiler yumurtalarını tek tek, çoğu zaman bahçelerdeki dereotu ve maydanoz filizlerine bırakıyor.",
+   "text_en": "The last guest of the yellow chapter is a butterfly. Black veins run across the yellow wings of the Old World swallowtail. Two long projections on its hindwings look like a swallow's tail, which gives it its name. Just below each tail there is one red and six blue eyespots. Its caterpillar is at least as interesting as the butterfly. When young it hides by looking like a bird dropping. As it grows it gains bold colourful patterns, and to protect itself it pushes out an orange forked organ from behind its head. Females lay their eggs one by one, often on young dill and parsley sprouts in gardens.",
+   "depth": 0
+  },
+  {
+   "type": "landmark",
+   "name": "Kuşların renk görüşü",
+   "name_en": "How birds see colour",
+   "value": "4 RENK HÜCRESİ",
+   "value_en": "4 CONE TYPES",
+   "tag": "RENK BİLGİSİ",
+   "color": [
+    110,
+    70,
+    170
+   ],
+   "text": "Bu renkleri kime gösteriyorlar? Bizim gözümüzde üç tür renk hücresi var. Çoğu kuşta ise dört tür var ve dördüncüsü morötesi ışığa uzanıyor. Bize birbirinin aynısı görünen bazı kuşlar, birbirlerini bu ışıkla ayırt edebiliyor.",
+   "text_en": "Who are these colours for? Our eyes have three kinds of colour cells. Most birds have four, and the fourth reaches into ultraviolet light. Some birds that look identical to us can tell each other apart in this light.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "name": "SOĞUK RENKLER",
+   "name_en": "COOL COLOURS",
+   "range": "Yeşil · mavi · mor",
+   "range_en": "Green · blue · violet",
+   "music_switch": true,
+   "chapter_colors": [
+    [
+     90,
+     180,
+     80
+    ],
+    [
+     30,
+     140,
+     200
+    ],
+    [
+     110,
+     80,
+     180
+    ]
+   ],
+   "text": "İkinci bölümde soğuk renklere geçiyoruz. Yeşil, mavi ve mor. Bu bölümdeki bazı renklerin ardında şaşırtıcı bir sır var. Bazı kuşların mavileri ve yeşilleri bir boyadan değil, tüylerdeki mikroskobik yapıların ışıkla oyunundan doğuyor.",
+   "text_en": "In the second chapter we move to the cool colours. Green, blue and violet. Some of the colours in this chapter hide a surprising secret. The blues and greens of some birds do not come from a dye but from microscopic structures in their feathers playing with light.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Doğu Ağaç Kurbağası",
+   "name_en": "Eastern Tree Frog",
+   "latin": "Hyla orientalis",
+   "range": "Anadolu, Kafkasya",
+   "swatches": [
+    [
+     "YAPRAK YEŞİLİ",
+     [
+      100,
+      186,
+      60
+     ]
+    ],
+    [
+     "LİMON YEŞİLİ",
+     [
+      184,
+      222,
+      60
+     ]
+    ],
+    [
+     "KREM KARIN",
+     [
+      236,
+      230,
+      204
+     ]
+    ]
+   ],
+   "hue": 105,
+   "portrait": [
+    0.5,
+    0.5
+   ],
+   "text": "Yeşilin en parlak tonlarından biri küçük bir kurbağada. Doğu ağaç kurbağası Doğu Avrupa'dan Anadolu'ya, Kafkasya'ya ve İran'a kadar yaşıyor. Avrupa ağaç kurbağasına o kadar benziyor ki iki türü görünüşlerinden ya da seslerinden ayırmanın bilinen bir yolu yok. Onları ancak genetik inceleme ayırabiliyor. Genellikle gece hareket ediyor ama sıcak ve nemli günlerde gündüz de ortaya çıkabiliyor. Yumurtalarını güneş alan, bitkisi bol ve içinde balık olmayan durgun sulara bırakıyor. İlginç bir bilgi daha var. Çernobil yasak bölgesinde yaşayan bu kurbağaların sırt derisi, bölge dışındakilerden belirgin biçimde daha koyu.",
+   "text_en": "One of the brightest shades of green belongs to a small frog. The eastern tree frog lives from eastern Europe to Anatolia, the Caucasus and Iran. It looks so much like the European tree frog that there is no known way to tell the two apart by appearance or call. Only genetics can separate them. It is usually active at night, but on warm, humid days it may come out in daylight. It lays its eggs in sunny, still water rich in plants and free of fish. One more curious fact: tree frogs living in the Chernobyl exclusion zone have noticeably darker backs than those outside it.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Yalıçapkını",
+   "name_en": "Common Kingfisher",
+   "latin": "Alcedo atthis",
+   "range": "Avrupa, Asya",
+   "swatches": [
+    [
+     "ELEKTRİK MAVİSİ",
+     [
+      20,
+      150,
+      200
+     ]
+    ],
+    [
+     "PAS TURUNCU",
+     [
+      224,
+      120,
+      50
+     ]
+    ],
+    [
+     "BOYUN BEYAZI",
+     [
+      244,
+      244,
+      238
+     ]
+    ]
+   ],
+   "hue": 190,
+   "portrait": [
+    0.4,
+    0.38
+   ],
+   "text": "Şimdi nehir kıyısındayız. Serçe büyüklüğündeki yalıçapkınının üstü parlak mavi, altı turuncu. Su üzerinde alçaktan uçarken sırtında elektrik mavisi bir çizgi parlıyor. Bu kuşun hayatı balığa bağlı. Her gün vücut ağırlığının yaklaşık yüzde altmışı kadar yem yemek zorunda. Bu yüzden nehrin bir parçasını kendine bölge yapıyor ve sıkı sıkı koruyor. Bölgesine başka bir yalıçapkını girerse kavga çıkabiliyor ve kuşlardan biri rakibinin gagasını yakalayıp onu su altında tutmaya çalışıyor. Yalıçapkınının bir yerde yaşaması, oradaki suyun temiz olduğunun da bir işareti.",
+   "text_en": "Now we are on a riverbank. The sparrow-sized common kingfisher is bright blue above and orange below. As it flies low over the water, an electric-blue flash shines along its back. This bird's life depends on fish. It must eat around 60 percent of its body weight every day. That is why it claims a stretch of river as its territory and guards it fiercely. If another kingfisher enters, fights can break out, and one bird may grab its rival's bill and try to hold it underwater. A kingfisher living somewhere is also a sign that the water there is clean.",
+   "depth": 0
+  },
+  {
+   "type": "landmark",
+   "name": "Mavinin sırrı",
+   "name_en": "The secret of blue",
+   "value": "YAPISAL RENK",
+   "value_en": "STRUCTURAL COLOUR",
+   "tag": "RENK BİLGİSİ",
+   "color": [
+    20,
+    140,
+    200
+   ],
+   "text": "Yalıçapkınının mavisi bir boya değil. Arıkuşu, yalıçapkını ve gökkuzgunun mavileri ve yeşilleri yapısal renk. Yani tüylerdeki mikroskobik yapılar ışığı kırıp yansıtarak bu rengi üretiyor. Isaac Newton bile tavus kuşu tüylerindeki bu renkleri incelemişti.",
+   "text_en": "The kingfisher's blue is not a dye. The blues and greens of the bee-eater, kingfisher and roller are structural colours: microscopic structures in the feathers bend and reflect light to produce them. Even Isaac Newton studied these colours in peacock feathers.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Gökkuzgun",
+   "name_en": "European Roller",
+   "latin": "Coracias garrulus",
+   "range": "Avrupa, Batı Asya",
+   "swatches": [
+    [
+     "TURKUAZ",
+     [
+      60,
+      180,
+      200
+     ]
+    ],
+    [
+     "KOBALT MAVİSİ",
+     [
+      40,
+      70,
+      170
+     ]
+    ],
+    [
+     "TARÇIN SIRT",
+     [
+      176,
+      120,
+      80
+     ]
+    ]
+   ],
+   "hue": 205,
+   "portrait": [
+    0.45,
+    0.4
+   ],
+   "text": "Gökkuzgun, alakarga büyüklüğünde, neredeyse baştan sona mavi bir kuş. Sırtı turuncu kahverengi, kanat uçları ise koyu mavi ve siyah. İngilizcedeki adı, havada dönüp kıvrıldığı kur gösterisinden geliyor. Ağaçlarda, direklerde ve tellerde bekleyip büyük böcekleri, küçük sürüngenleri, kemirgenleri ve kurbağaları avlıyor. Yavruların tuhaf bir savunması var. Tehlikede üzerlerine kötü kokulu turuncu bir sıvı kusuyorlar. Bu koku, yuvaya dönen anne babayı da uyarıyor. Uzun mesafeli bir göçmen ve kışı Afrika'nın güneyinde geçiriyor. İsveç ve Almanya'da ise artık kuluçkaya yatmıyor.",
+   "text_en": "The European roller is a jay-sized bird that is blue almost from head to tail. Its back is orange-brown and its wing tips are dark blue and black. Its English name comes from its courtship display, full of twists and turns in the air. It waits on trees, posts and wires to hunt large insects, small reptiles, rodents and frogs. Its chicks have a strange defence: when threatened, they vomit a foul-smelling orange liquid onto themselves. The smell also warns the parents returning to the nest. It is a long-distance migrant that spends the winter in southern Africa. It no longer breeds in Sweden or Germany.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Gri Başlı Sultan Tavuğu",
+   "name_en": "Grey-headed Swamphen",
+   "latin": "Porphyrio poliocephalus",
+   "range": "Türkiye, Hazar",
+   "swatches": [
+    [
+     "MOR MAVİ",
+     [
+      84,
+      70,
+      172
+     ]
+    ],
+    [
+     "MERCAN KIRMIZISI",
+     [
+      220,
+      40,
+      40
+     ]
+    ],
+    [
+     "KÜL GRİSİ BAŞ",
+     [
+      182,
+      186,
+      196
+     ]
+    ]
+   ],
+   "hue": 255,
+   "portrait": [
+    0.72,
+    0.35
+   ],
+   "text": "Morun temsilcisi sazlıklarda yaşıyor. Gri başlı sultan tavuğu kırk üç santimetre boyunda. Morumsu mavi tüyleri, açık gri başı, kalın kırmızı gagası ve kırmızı bacaklarıyla bataklıkların en renkli kuşlarından. Bir alt türü Hazar Denizi çevresinde, kuzeybatı İran'da ve Türkiye'de yaşıyor. Cinsin adı da rengini anlatıyor. Bu ad, mor anlamına gelen Eski Yunanca bir kelimeden türemiş. Sultan tavukları Antik Yunan ve Roma'da evlerde beslenirdi ve Aristoteles bu kuşların davranışlarını ayrıntılı olarak anlatmıştı. O dönemde beslenenler arasında Türkiye topraklarından getirilen gri başlı sultan tavukları da vardı.",
+   "text_en": "The representative of violet lives in the reed beds. The grey-headed swamphen is 43 centimetres long. With its purplish-blue plumage, pale grey head, stout red bill and red legs, it is one of the most colourful birds of the marshes. One of its subspecies lives around the Caspian Sea, in north-western Iran and in Türkiye. The genus name also describes its colour: it comes from an Ancient Greek word meaning purple. Swamphens were kept in captivity in ancient Greece and Rome, and Aristotle described their behaviour in detail. Among the birds kept then were grey-headed swamphens brought from the lands of today's Türkiye.",
+   "depth": 0
+  },
+  {
+   "type": "zone",
+   "name": "GÖKKUŞAĞI",
+   "name_en": "RAINBOW",
+   "range": "Bütün renkler tek bir kuşta",
+   "range_en": "Every colour in a single bird",
+   "chapter_colors": [
+    [
+     214,
+     48,
+     49
+    ],
+    [
+     250,
+     190,
+     40
+    ],
+    [
+     90,
+     180,
+     80
+    ],
+    [
+     30,
+     140,
+     200
+    ],
+    [
+     120,
+     80,
+     180
+    ]
+   ],
+   "text": "Son bölümdeyiz. Şimdiye kadar her canlı paletimize bir ya da iki renk ekledi. Listenin zirvesindeki kuş ise neredeyse bütün paleti tek başına taşıyor. Üstelik bu kuş yazın Türkiye'de de kuluçkaya yatıyor ve kumlu nehir kıyılarında koloniler kuruyor. Gökkuşağının son durağına geldik.",
+   "text_en": "We have reached the last chapter. So far every animal has added one or two colours to our palette. The bird at the top of the list carries almost the whole palette on its own. And this bird also breeds in Türkiye in summer, building colonies on sandy riverbanks. We have reached the last stop of the rainbow.",
+   "depth": 0
+  },
+  {
+   "type": "creature",
+   "name": "Arıkuşu",
+   "name_en": "European Bee-eater",
+   "latin": "Merops apiaster",
+   "range": "Avrupa, Batı Asya",
+   "swatches": [
+    [
+     "KESTANE TAÇ",
+     [
+      150,
+      62,
+      32
+     ]
+    ],
+    [
+     "ALTIN GIRTLAK",
+     [
+      250,
+      210,
+      30
+     ]
+    ],
+    [
+     "TURKUAZ GÖĞÜS",
+     [
+      40,
+      170,
+      170
+     ]
+    ]
+   ],
+   "hue": 300,
+   "portrait": [
+    0.42,
+    0.34
+   ],
+   "text": "Listenin zirvesinde arıkuşu var. Kestane rengi tepesi, altın sarısı gırtlağı, siyah göz bandı, yeşil kanatları ve mavimsi göğsüyle tek bir kuşta neredeyse bütün bir palet. Bu renklerin bir kısmı da yine tüylerdeki mikroskobik yapılardan geliyor. Arıkuşu adının hakkını veriyor. Başta bal arısı olmak üzere arıları, yaban arılarını ve eşek arılarını avlıyor. Avını havada yakalıyor, sonra arıyı sert bir yüzeye defalarca vurarak iğnesini söküyor. Günde iki yüz elli kadar arı yiyebiliyor. Arıkuşları kalabalık koloniler halinde, kumlu kıyılara kazdıkları uzun tünellerde yuva yapıyor. Ağırlığı ortalama elli iki gram ve kışı tropik Afrika'da geçiriyor.",
+   "text_en": "At the top of the list is the European bee-eater. With its chestnut crown, golden-yellow throat, black eye stripe, green wings and bluish breast, it is almost a whole palette in a single bird. Some of these colours also come from microscopic structures in the feathers. The bee-eater lives up to its name. It hunts bees, wasps and hornets, above all honey bees. It catches its prey in flight, then removes the sting by beating the insect against a hard surface again and again. It can eat around 250 bees a day. Bee-eaters nest in busy colonies, in long tunnels dug into sandy banks. It weighs 52 grams on average and spends the winter in tropical Africa.",
+   "depth": 0
+  },
+  {
+   "type": "outro",
+   "text": "Kırmızı maskeli saka kuşundan gökkuşağı renkli arıkuşuna, Türkiye'nin en renkli on hayvanıyla tanıştık. Gördük ki bazı renkler bir uyarı, bazıları bir gösteri, bazıları ise tüylerin ışıkla oyunu. Üstelik çoğu kuş, bizim göremediğimiz morötesi ışığı da görebiliyor. Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere.",
+   "text_en": "From the red-masked goldfinch to the rainbow-coloured bee-eater, we have met ten of Türkiye's most colourful animals. We saw that some colours are a warning, some a display, and some the feathers' play with light. And most birds can even see ultraviolet light that we cannot. If you enjoyed this journey, don't forget to subscribe to the channel and like the video. See you in the next documentary.",
+   "depth": 0
+  }
+ ]
+}
