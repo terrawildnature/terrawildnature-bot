@@ -1,4 +1,4 @@
-# YouTube büyüme raporu — 2026-12-25 01:18 (TR)
+# YouTube büyüme raporu — 2026-12-25 07:19 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
