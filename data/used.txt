@@ -684,3 +684,6 @@ gergedan engereği (Reels) | Bitis nasicornis
 sivri burunlu asma yılanı | Ahaetulla nasuta
 dağ viskaşası | Lagidium
 yağ kuşu (Reels) | Steatornis caripensis
+saksağan kazı | Anseranas semipalmata
+güney uçan sincabı | Glaucomys volans
+adi marmoset | Callithrix jacchus
