@@ -1008,3 +1008,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: önceki günlerin bulguları geçerli (Reels'te tehlike/gizem kancaları güçlü; gönderide balık/böcek/omurgasız zayıf).
 - Bugün uygulanan: gönderi 15/15 ve Reels 9/9 dolu olduğundan içerik üretilmedi; queue_failed/queue_reels_failed yok.
 - Sonra kontrol et: bir sonraki çalıştırmada kuyruk 15/9'un altına düşmüşse önce Reels, sonra gönderi; tehlike/gizem kancalarına ağırlık ver.
+
+## 2026-12-25 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Reels'te Dreamlike (1,82), Serpentine_Trek (1,67), Feral_Chase (1,64), Frozen_Star (1,53) müzikleri güçlü; gönderide balık/böcek/omurgasız ve tuhaf görünüm zayıf; amfibi/omurgasız Reels'te veri yetersiz.
+- Bugün uygulanan: Reels 7→9: büyük tepeli batağan (kuş, gizem, Frozen_Star), Grant ceylanı (memeli, tuhaf yetenek, Majestic_Hills). Gönderi 12→15: saksağan kazı (kuş, gizem), güney uçan sincabı (memeli, sayı), adi marmoset (memeli, tuhaf yetenek). Elenenler: misk geyiği, dağ kunduzu, şeker/Sibirya uçan sincap, Antechinus, Çin su ejderi, tüfek kuşu (iNat'ta dışkı, kamera tuzağı, bantlı/yemlenmiş ya da ölü fotoğraflar).
+- Sonra kontrol et: batağan Reels'inin (tarihi/koruma derneği gizem kancası) içeriği ≥1,2 mi. used.txt'te neredeyse tüm popüler türler tükendi; aday bulmak için önce cins adını grep'le, iNat contact-sheet ile fotoğrafları görerek ele (dışkı/ölü/bantlı çok çıkıyor); ağır su kuşları ve açık arazi antiloplarında bol CC0 fotoğraf var.

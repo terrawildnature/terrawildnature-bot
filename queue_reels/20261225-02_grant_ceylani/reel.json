@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Grant ceylanı",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Majestic_Hills.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "SUSUZ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YARI ÇÖLDE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YAŞAYAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "CEYLAN",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Susuz Yarı Çölde Yaşayan Ceylan: Grant Ceylanı",
+ "en": {
+  "title": "The Gazelle That Barely Needs Water: Grant's Gazelle",
+  "description": "Grant's gazelle gets most of its moisture from plants, so it rarely needs to drink and can live in waterless semi-arid areas of East Africa."
+ },
+ "caption": "Doğu Afrika'nın yarı çöl bölgelerinde yaşayan Grant ceylanı, ihtiyacı olan nemin çoğunu bitkilerden aldığı için nadiren su içiyor. 🦌☀️\n\n#terrawildnature #grantceylanı\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/318118498/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/97895004/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/318118429/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/402150239/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/616700160/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/94163370/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/94163351/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/97895004/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu ceylan susuz yarı çöllerde hayatta kalabiliyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı Grant ceylanı; nemin çoğunu bitkilerden aldığı için nadiren su içiyor.",
+   "image": "p2.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Boynuzları lir şeklinde ve seksen bir santimetreye kadar uzuyor.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Omuz yüksekliği yetmiş beş ile doksan beş santimetre; erkekler seksen kiloya ulaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Hem yaprak hem ot yiyor; kurak mevsimde geniş yapraklı bitkileri seviyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Sadece erkekler bölge sahibi oluyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Beyaz kıç lekesi onu Thomson ceylanından ayırıyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.45,
+   "cy": 0.35,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/318118498/original.jpeg",
+   "author": "Henggang Cui",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/97895004/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/318118429/original.jpeg",
+   "author": "Henggang Cui",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/402150239/original.jpeg",
+   "author": "Daniel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/616700160/original.jpg",
+   "author": "Anna Stalcup",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/94163370/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/94163351/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/97895004/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

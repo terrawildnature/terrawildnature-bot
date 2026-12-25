@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "büyük tepeli batağan",
+ "group": "kuş",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Frozen_Star.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.55,
+  "cy": 0.42,
+  "title": [
+   [
+    [
+     "BU KUŞUN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "TÜYÜ İÇİN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DERNEK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KURULDU",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Tüyleri Yüzünden Dernek Kurulan Kuş: Batağan",
+ "en": {
+  "title": "The Bird Whose Crest Led to a Protection Society",
+  "description": "The great crested grebe was hunted for its head plumes in 19th-century Britain, which helped inspire the founding of the RSPB; it carries its chicks on its back and performs a famous courtship dance."
+ },
+ "caption": "Başındaki süs tüyleri yüzünden 19. yüzyılda İngiltere'de neredeyse yok olan büyük tepeli batağan, kuş koruma derneklerinin kurulmasına yol açtı ve ünlü çiftleşme dansıyla tanınıyor. 🦆🌊\n\n#terrawildnature #tepelibatağan\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/106754860/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/106754887/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/37588638/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/37588706/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/526106757/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/511442225/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/235929989/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/121135488/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu kuşun başındaki tüyler yüzünden İngiltere'de bir kuş koruma derneği kuruldu.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı büyük tepeli batağan; Eski Dünya'nın en büyük batağanı.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Boyu kırk altı ile elli bir santimetre.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "On dokuzuncu yüzyılda tüyleri şapkalar için toplandı ve kuş İngiltere'de neredeyse yok oldu.",
+   "image": "p4.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Çiftleşme dansı o kadar özel ki, bilim insanları onu 1914'te inceledi.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Ebeveynler yavrularını sırtlarında taşıyor.",
+   "image": "p6.jpg",
+   "cx": 0.55,
+   "cy": 0.6,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Civcivlerin başı siyah beyaz çizgili.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/106754860/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/106754887/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/37588638/original.jpeg",
+   "author": "Andra Waagmeester",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/37588706/original.jpeg",
+   "author": "Andra Waagmeester",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/526106757/original.jpg",
+   "author": "Stephen James McWilliam",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/511442225/original.jpg",
+   "author": "Vesa Oikonen",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/235929989/original.jpeg",
+   "author": "John Cull",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/121135488/original.jpg",
+   "author": "Nicolás Tamargo",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
