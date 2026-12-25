@@ -1003,3 +1003,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike (içerik 2,31) ve gizem (1,45) güçlü; Dreamlike/Serpentine_Trek müzikleri güçlü; gönderide balık/böcek/omurgasız ve tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: yağ kuşu (kuş, gizem: yankıyla yön bulur; Dreamlike müziği). Gönderi 13→15: sivri burunlu asma yılanı (sürüngen, tuhaf yetenek) ve dağ viskaşası (memeli, benzetme; keşif). Elenen: doğu quoll'u (iNat'ta yalnız ölü/gece/kamera tuzağı), yaban desmanı (ölü), tufted deer, benekli kedi, ocelot (kamera tuzağı/ölü).
 - Sonra kontrol et: yağ kuşu Reels'inin gizem kancası içeriği ≥1,2 mi. Memelilerin iNat fotoğrafları çoğunlukla kamera tuzağı/ölü: kuş, sürüngen ve kayalık/gündüz aktif memelilerde ≥7 foto bulmak daha kolay. Reels kapağında cx/cy kapağı çok yakınlaştırıyor; hayvanı başlığın üstünde tutmak için cy'yi baş konumundan ~0,2 büyük seç.
+
+## 2026-12-25 (sabah çalıştırması)
+- Rapordan öğrenilen: önceki günlerin bulguları geçerli (Reels'te tehlike/gizem kancaları güçlü; gönderide balık/böcek/omurgasız zayıf).
+- Bugün uygulanan: gönderi 15/15 ve Reels 9/9 dolu olduğundan içerik üretilmedi; queue_failed/queue_reels_failed yok.
+- Sonra kontrol et: bir sonraki çalıştırmada kuyruk 15/9'un altına düşmüşse önce Reels, sonra gönderi; tehlike/gizem kancalarına ağırlık ver.
