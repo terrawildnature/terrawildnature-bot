@@ -1,4 +1,4 @@
-# Performans raporu (2026-12-24)
+# Performans raporu (2026-12-25)
 
 Sadece sistemin attığı (güncel şablonlu) paylaşımlar; en az 72 saatlik **327** paylaşım (206 gönderi, 121 Reels).
 
@@ -10,112 +10,111 @@ Nasıl okunur:
 
 ## Öne çıkan bulgular
 
-- reels / reels müziği: **Dreamlike** skor 1.78 (6 paylaşım) → daha sık kullan
-- reels / reels müziği: **Serpentine_Trek** skor 1.63 (4 paylaşım) → daha sık kullan
-- reels / reels müziği: **Feral_Chase** skor 1.62 (4 paylaşım) → daha sık kullan
-- reels / reels müziği: **Frozen_Star** skor 1.52 (5 paylaşım) → daha sık kullan
-- reels / paylaşım saati (türkiye): **10:00** skor 1.47 (25 paylaşım) → daha sık kullan
-- gönderi / paylaşım saati (türkiye): **20:00** skor 0.61 (4 paylaşım) → daha seyrek kullan
-- reels / başlık (kanca) tarzı: **tehlike** skor 1.33 (4 paylaşım) → daha sık kullan
-- gönderi / canlı grubu: **balık** skor 0.67 (20 paylaşım) → daha seyrek kullan
+- reels / reels müziği: **Dreamlike** skor 1.82 (6 paylaşım) → daha sık kullan
+- reels / reels müziği: **Serpentine_Trek** skor 1.67 (4 paylaşım) → daha sık kullan
+- reels / reels müziği: **Feral_Chase** skor 1.64 (4 paylaşım) → daha sık kullan
+- reels / reels müziği: **Frozen_Star** skor 1.53 (5 paylaşım) → daha sık kullan
+- reels / paylaşım saati (türkiye): **10:00** skor 1.47 (26 paylaşım) → daha sık kullan
+- gönderi / paylaşım saati (türkiye): **20:00** skor 0.60 (4 paylaşım) → daha seyrek kullan
 - gönderi / canlı grubu: **deniz omurgasızı** skor 0.67 (17 paylaşım) → daha seyrek kullan
-- gönderi / canlı grubu: **böcek/örümcek** skor 0.69 (13 paylaşım) → daha seyrek kullan
-- gönderi / başlık (kanca) tarzı: **tuhaf görünüm** skor 0.70 (23 paylaşım) → daha seyrek kullan
-- gönderi / paylaşım saati (türkiye): **21:00** skor 0.70 (5 paylaşım) → daha seyrek kullan
+- gönderi / canlı grubu: **balık** skor 0.67 (20 paylaşım) → daha seyrek kullan
+- gönderi / başlık (kanca) tarzı: **tuhaf görünüm** skor 0.69 (23 paylaşım) → daha seyrek kullan
+- gönderi / paylaşım saati (türkiye): **21:00** skor 0.69 (5 paylaşım) → daha seyrek kullan
+- gönderi / paylaşım saati (türkiye): **19:00** skor 0.71 (5 paylaşım) → daha seyrek kullan
+- gönderi / canlı grubu: **böcek/örümcek** skor 0.73 (10 paylaşım) → daha seyrek kullan
 
 ## Canlı grubu
 
 | Tür | Değer | Adet | Skor | İçerik | Paylaşım/1000 | Kaydetme/1000 | Beğeni/1000 | Takip/1000 | Ort. izlenme sn | Karar |
 |---|---|---|---|---|---|---|---|---|---|---|
-| gönderi | memeli | 78 | 0.97 | 1.02 | 0.0 | 3.3 | 14.3 | 0.0 | - | ortalama |
-| gönderi | sürüngen | 35 | 0.96 | 1.03 | 0.0 | 1.8 | 14.9 | 0.0 | - | ortalama |
-| gönderi | kuş | 41 | 0.94 | 0.93 | 0.0 | 3.5 | 18.3 | 0.0 | - | ortalama |
-| gönderi | amfibi | 2 | 0.71 | 0.95 | 0.0 | 1.9 | 14.9 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | böcek/örümcek | 13 | 0.69 | 0.96 | 0.0 | 0.0 | 19.6 | 0.0 | - | zayıf — daha seyrek kullan |
+| gönderi | sürüngen | 34 | 0.95 | 1.08 | 0.0 | 2.0 | 14.9 | 0.0 | - | ortalama |
+| gönderi | memeli | 80 | 0.94 | 1.02 | 0.0 | 3.3 | 14.1 | 0.0 | - | ortalama |
+| gönderi | kuş | 43 | 0.92 | 0.93 | 0.0 | 3.5 | 18.7 | 0.0 | - | ortalama |
+| gönderi | böcek/örümcek | 10 | 0.73 | 0.98 | 0.0 | 0.0 | 17.6 | 0.0 | - | zayıf — daha seyrek kullan |
+| gönderi | amfibi | 2 | 0.70 | 0.95 | 0.0 | 1.9 | 14.9 | 0.0 | - | veri yetersiz — denemeye devam |
+| gönderi | balık | 20 | 0.67 | 0.98 | 0.0 | 0.0 | 15.4 | 0.0 | - | zayıf — daha seyrek kullan |
 | gönderi | deniz omurgasızı | 17 | 0.67 | 1.00 | 0.0 | 0.0 | 8.8 | 0.0 | - | zayıf — daha seyrek kullan |
-| gönderi | balık | 20 | 0.67 | 0.99 | 0.0 | 0.0 | 15.4 | 0.0 | - | zayıf — daha seyrek kullan |
-| reels | sürüngen | 22 | 1.09 | 1.32 | 0.0 | 0.5 | 9.1 | - | 10.6 | ortalama |
-| reels | deniz omurgasızı | 2 | 1.08 | 1.39 | 0.0 | 1.6 | 5.2 | - | 10.6 | veri yetersiz — denemeye devam |
-| reels | memeli | 64 | 1.08 | 0.98 | 0.0 | 1.5 | 8.4 | - | 9.7 | ortalama |
-| reels | kuş | 32 | 0.96 | 0.97 | 0.0 | 1.0 | 10.1 | - | 11.0 | ortalama |
+| reels | deniz omurgasızı | 1 | 1.39 | 1.96 | 0.0 | 1.5 | 8.0 | - | 13.7 | veri yetersiz — denemeye devam |
+| reels | sürüngen | 22 | 1.20 | 1.39 | 0.0 | 0.5 | 9.5 | - | 10.6 | ortalama |
+| reels | memeli | 64 | 1.09 | 0.98 | 0.0 | 1.5 | 8.4 | - | 9.7 | ortalama |
+| reels | kuş | 33 | 0.96 | 0.96 | 0.0 | 0.7 | 9.2 | - | 10.9 | ortalama |
 | reels | amfibi | 1 | 0.32 | 0.18 | 0.0 | 0.0 | 17.4 | - | 4.3 | veri yetersiz — denemeye devam |
 
 ## Başlık (kanca) tarzı
 
 | Tür | Değer | Adet | Skor | İçerik | Paylaşım/1000 | Kaydetme/1000 | Beğeni/1000 | Takip/1000 | Ort. izlenme sn | Karar |
 |---|---|---|---|---|---|---|---|---|---|---|
-| gönderi | gizem | 30 | 1.16 | 1.00 | 0.0 | 4.0 | 20.3 | 0.0 | - | ortalama |
-| gönderi | süperlatif | 10 | 1.07 | 1.02 | 0.0 | 3.1 | 18.0 | 0.0 | - | ortalama |
-| gönderi | tehlike | 33 | 1.01 | 1.00 | 0.0 | 2.4 | 15.4 | 0.0 | - | ortalama |
-| gönderi | tuhaf yetenek | 30 | 0.92 | 1.00 | 0.0 | 2.3 | 17.5 | 0.0 | - | ortalama |
-| gönderi | sayı | 66 | 0.88 | 0.98 | 0.0 | 2.3 | 13.8 | 0.0 | - | ortalama |
-| gönderi | benzetme | 14 | 0.83 | 1.02 | 0.0 | 2.9 | 11.7 | 0.0 | - | ortalama |
-| gönderi | tuhaf görünüm | 23 | 0.70 | 1.00 | 0.0 | 0.0 | 10.8 | 0.0 | - | zayıf — daha seyrek kullan |
-| reels | tehlike | 4 | 1.33 | 2.31 | 0.3 | 0.3 | 6.6 | - | 9.3 | **güçlü — daha sık kullan** |
-| reels | gizem | 23 | 1.21 | 1.45 | 0.0 | 0.8 | 11.0 | - | 11.4 | **güçlü — daha sık kullan** |
-| reels | tuhaf görünüm | 14 | 1.16 | 1.08 | 0.0 | 0.7 | 8.7 | - | 9.9 | ortalama |
+| gönderi | gizem | 32 | 1.10 | 1.00 | 0.0 | 3.7 | 20.6 | 0.0 | - | ortalama |
+| gönderi | süperlatif | 10 | 1.06 | 1.02 | 0.0 | 3.1 | 18.0 | 0.0 | - | ortalama |
+| gönderi | tehlike | 32 | 1.01 | 1.01 | 0.0 | 3.2 | 15.4 | 0.0 | - | ortalama |
+| gönderi | tuhaf yetenek | 29 | 0.94 | 1.01 | 0.0 | 2.4 | 17.3 | 0.0 | - | ortalama |
+| gönderi | sayı | 67 | 0.86 | 0.98 | 0.0 | 2.4 | 14.1 | 0.0 | - | ortalama |
+| gönderi | benzetme | 13 | 0.84 | 1.03 | 0.0 | 3.0 | 11.2 | 0.0 | - | ortalama |
+| gönderi | tuhaf görünüm | 23 | 0.69 | 0.98 | 0.0 | 0.0 | 10.8 | 0.0 | - | zayıf — daha seyrek kullan |
+| reels | tuhaf görünüm | 14 | 1.18 | 1.06 | 0.0 | 1.0 | 9.0 | - | 9.9 | ortalama |
+| reels | gizem | 25 | 1.17 | 1.39 | 0.0 | 0.7 | 10.9 | - | 10.5 | ortalama |
 | reels | benzetme | 9 | 1.08 | 1.15 | 0.0 | 0.5 | 11.3 | - | 9.6 | ortalama |
-| reels | sayı | 47 | 1.05 | 0.98 | 0.0 | 1.3 | 8.8 | - | 10.0 | ortalama |
-| reels | tuhaf yetenek | 21 | 0.95 | 0.76 | 0.0 | 1.4 | 6.8 | - | 9.5 | ortalama |
+| reels | sayı | 45 | 1.06 | 0.94 | 0.0 | 1.3 | 8.8 | - | 10.0 | ortalama |
+| reels | tuhaf yetenek | 20 | 1.03 | 0.75 | 0.0 | 1.3 | 7.0 | - | 9.5 | ortalama |
+| reels | tehlike | 5 | 0.73 | 1.14 | 0.0 | 0.0 | 8.8 | - | 10.6 | zayıf — daha seyrek kullan |
 | reels | süperlatif | 3 | 0.70 | 0.75 | 0.0 | 0.0 | 8.7 | - | 14.5 | veri yetersiz — denemeye devam |
 
 ## Haftanın günü
 
 | Tür | Değer | Adet | Skor | İçerik | Paylaşım/1000 | Kaydetme/1000 | Beğeni/1000 | Takip/1000 | Ort. izlenme sn | Karar |
 |---|---|---|---|---|---|---|---|---|---|---|
-| gönderi | Cumartesi | 26 | 1.06 | 0.99 | 0.0 | 5.8 | 15.2 | 0.0 | - | ortalama |
-| gönderi | Pazar | 29 | 1.00 | 0.97 | 0.0 | 3.1 | 16.3 | 0.0 | - | ortalama |
-| gönderi | Salı | 30 | 0.92 | 1.04 | 0.0 | 2.5 | 15.8 | 0.0 | - | ortalama |
-| gönderi | Çarşamba | 30 | 0.89 | 1.04 | 0.0 | 0.0 | 12.6 | 0.0 | - | ortalama |
-| gönderi | Perşembe | 30 | 0.88 | 0.97 | 0.0 | 2.3 | 12.4 | 0.0 | - | ortalama |
-| gönderi | Pazartesi | 31 | 0.88 | 0.97 | 0.0 | 1.8 | 18.9 | 0.0 | - | ortalama |
-| gönderi | Cuma | 30 | 0.88 | 0.98 | 0.0 | 3.1 | 14.5 | 0.0 | - | ortalama |
-| reels | Pazar | 18 | 1.19 | 1.45 | 0.1 | 0.7 | 9.2 | - | 9.7 | ortalama |
-| reels | Pazartesi | 16 | 1.15 | 1.06 | 0.0 | 1.2 | 7.8 | - | 9.3 | ortalama |
-| reels | Perşembe | 18 | 1.11 | 1.33 | 0.0 | 0.5 | 8.3 | - | 9.2 | ortalama |
-| reels | Cuma | 17 | 1.09 | 1.13 | 0.0 | 1.0 | 9.0 | - | 10.9 | ortalama |
-| reels | Cumartesi | 15 | 1.07 | 1.01 | 0.0 | 1.8 | 9.6 | - | 9.6 | ortalama |
-| reels | Çarşamba | 18 | 1.06 | 0.79 | 0.3 | 1.2 | 10.0 | - | 11.5 | ortalama |
-| reels | Salı | 19 | 0.95 | 0.87 | 0.0 | 1.0 | 7.5 | - | 10.0 | ortalama |
+| gönderi | Cumartesi | 26 | 1.04 | 1.00 | 0.0 | 5.8 | 15.1 | 0.0 | - | ortalama |
+| gönderi | Pazar | 29 | 0.98 | 0.97 | 0.0 | 3.1 | 16.3 | 0.0 | - | ortalama |
+| gönderi | Salı | 31 | 0.94 | 1.04 | 0.0 | 2.8 | 16.7 | 0.0 | - | ortalama |
+| gönderi | Çarşamba | 30 | 0.88 | 1.04 | 0.0 | 0.0 | 12.5 | 0.0 | - | ortalama |
+| gönderi | Perşembe | 30 | 0.88 | 0.98 | 0.0 | 2.3 | 12.4 | 0.0 | - | ortalama |
+| gönderi | Cuma | 30 | 0.86 | 0.98 | 0.0 | 3.1 | 14.5 | 0.0 | - | ortalama |
+| gönderi | Pazartesi | 30 | 0.86 | 0.98 | 0.0 | 2.0 | 18.1 | 0.0 | - | ortalama |
+| reels | Pazar | 18 | 1.24 | 1.42 | 0.1 | 0.8 | 9.2 | - | 9.7 | **güçlü — daha sık kullan** |
+| reels | Pazartesi | 15 | 1.17 | 1.05 | 0.0 | 0.7 | 8.6 | - | 8.9 | ortalama |
+| reels | Perşembe | 18 | 1.17 | 1.39 | 0.0 | 0.5 | 8.3 | - | 9.2 | ortalama |
+| reels | Cuma | 17 | 1.11 | 1.13 | 0.0 | 1.0 | 9.0 | - | 10.9 | ortalama |
+| reels | Cumartesi | 15 | 1.10 | 1.01 | 0.0 | 1.8 | 9.6 | - | 9.6 | ortalama |
+| reels | Çarşamba | 18 | 1.08 | 0.79 | 0.3 | 1.2 | 11.0 | - | 11.5 | ortalama |
+| reels | Salı | 20 | 0.87 | 0.94 | 0.0 | 0.8 | 7.6 | - | 9.9 | ortalama |
 
 ## Paylaşım saati (Türkiye)
 
 | Tür | Değer | Adet | Skor | İçerik | Paylaşım/1000 | Kaydetme/1000 | Beğeni/1000 | Takip/1000 | Ort. izlenme sn | Karar |
 |---|---|---|---|---|---|---|---|---|---|---|
 | gönderi | 05:00 | 2 | 1.43 | 1.17 | 3.3 | 0.8 | 6.8 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | 17:00 | 3 | 1.37 | 1.00 | 0.0 | 10.1 | 15.1 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | 23:00 | 4 | 1.15 | 1.01 | 0.0 | 3.5 | 19.9 | 0.0 | - | ortalama |
-| gönderi | 18:00 | 33 | 1.04 | 1.02 | 0.0 | 3.1 | 18.2 | 0.0 | - | ortalama |
-| gönderi | 01:00 | 3 | 1.03 | 1.03 | 0.0 | 1.8 | 12.1 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | 04:00 | 3 | 1.00 | 1.37 | 0.0 | 3.0 | 11.3 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | 15:00 | 19 | 0.97 | 0.99 | 0.0 | 2.4 | 16.1 | 0.0 | - | ortalama |
-| gönderi | 02:00 | 4 | 0.96 | 1.03 | 0.9 | 1.0 | 8.6 | 0.0 | - | ortalama |
-| gönderi | 03:00 | 3 | 0.95 | 1.25 | 0.0 | 2.9 | 12.9 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | 22:00 | 34 | 0.92 | 1.04 | 0.0 | 2.9 | 16.7 | 0.0 | - | ortalama |
-| gönderi | 09:00 | 32 | 0.89 | 0.96 | 0.0 | 2.4 | 18.1 | 0.0 | - | ortalama |
-| gönderi | 07:00 | 1 | 0.88 | 1.28 | 0.0 | 3.3 | 3.3 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | 12:00 | 31 | 0.86 | 1.00 | 0.0 | 3.2 | 14.6 | 0.0 | - | ortalama |
-| gönderi | 13:00 | 2 | 0.79 | 0.84 | 0.0 | 3.5 | 20.2 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | 16:00 | 13 | 0.72 | 0.96 | 0.0 | 1.6 | 13.7 | 0.0 | - | zayıf — daha seyrek kullan |
-| gönderi | 19:00 | 5 | 0.72 | 0.96 | 0.0 | 2.3 | 11.6 | 0.0 | - | zayıf — daha seyrek kullan |
+| gönderi | 17:00 | 3 | 1.33 | 1.00 | 0.0 | 10.1 | 15.1 | 0.0 | - | veri yetersiz — denemeye devam |
+| gönderi | 23:00 | 4 | 1.12 | 1.01 | 0.0 | 3.5 | 19.9 | 0.0 | - | ortalama |
+| gönderi | 18:00 | 33 | 1.00 | 1.02 | 0.0 | 3.1 | 18.2 | 0.0 | - | ortalama |
+| gönderi | 01:00 | 3 | 1.00 | 1.03 | 0.0 | 1.8 | 12.1 | 0.0 | - | veri yetersiz — denemeye devam |
+| gönderi | 04:00 | 3 | 0.98 | 1.37 | 0.0 | 3.0 | 11.3 | 0.0 | - | veri yetersiz — denemeye devam |
+| gönderi | 13:00 | 1 | 0.97 | 0.78 | 0.0 | 6.9 | 20.8 | 0.0 | - | veri yetersiz — denemeye devam |
+| gönderi | 02:00 | 4 | 0.95 | 1.03 | 0.9 | 1.0 | 8.6 | 0.0 | - | ortalama |
+| gönderi | 03:00 | 3 | 0.94 | 1.24 | 0.0 | 2.9 | 12.8 | 0.0 | - | veri yetersiz — denemeye devam |
+| gönderi | 15:00 | 20 | 0.92 | 1.00 | 0.0 | 3.0 | 15.8 | 0.0 | - | ortalama |
+| gönderi | 22:00 | 34 | 0.89 | 1.03 | 0.0 | 2.7 | 16.5 | 0.0 | - | ortalama |
+| gönderi | 16:00 | 12 | 0.89 | 0.96 | 0.0 | 1.7 | 13.9 | 0.0 | - | ortalama |
+| gönderi | 09:00 | 33 | 0.88 | 0.96 | 0.0 | 2.4 | 17.8 | 0.0 | - | ortalama |
+| gönderi | 07:00 | 1 | 0.86 | 1.28 | 0.0 | 3.3 | 3.3 | 0.0 | - | veri yetersiz — denemeye devam |
+| gönderi | 12:00 | 32 | 0.85 | 0.99 | 0.0 | 3.2 | 14.3 | 0.0 | - | ortalama |
 | gönderi | 11:00 | 1 | 0.71 | 1.04 | 0.0 | 0.0 | 26.2 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | 21:00 | 5 | 0.70 | 0.89 | 0.0 | 1.9 | 8.6 | 0.0 | - | zayıf — daha seyrek kullan |
-| gönderi | 20:00 | 4 | 0.61 | 0.90 | 0.0 | 1.1 | 8.1 | 0.0 | - | zayıf — daha seyrek kullan |
-| gönderi | 00:00 | 3 | 0.57 | 1.01 | 0.0 | 0.0 | 6.5 | 0.0 | - | veri yetersiz — denemeye devam |
-| gönderi | 10:00 | 1 | 0.48 | 0.79 | 0.0 | 0.0 | 11.1 | 0.0 | - | veri yetersiz — denemeye devam |
-| reels | 14:00 | 1 | 2.31 | 0.17 | 0.0 | 10.6 | 21.2 | - | 15.6 | veri yetersiz — denemeye devam |
-| reels | 12:00 | 2 | 1.56 | 1.13 | 2.9 | 1.1 | 15.8 | - | 10.0 | veri yetersiz — denemeye devam |
-| reels | 10:00 | 25 | 1.47 | 1.45 | 0.0 | 1.2 | 10.3 | - | 9.9 | **güçlü — daha sık kullan** |
-| reels | 05:00 | 1 | 1.23 | 0.99 | 1.9 | 1.5 | 4.4 | - | 9.7 | veri yetersiz — denemeye devam |
-| reels | 11:00 | 7 | 1.10 | 0.70 | 1.0 | 1.1 | 12.5 | - | 9.8 | ortalama |
-| reels | 18:00 | 2 | 1.10 | 1.45 | 0.0 | 1.5 | 9.1 | - | 8.9 | veri yetersiz — denemeye devam |
-| reels | 19:00 | 19 | 0.99 | 0.97 | 0.0 | 0.5 | 10.9 | - | 10.6 | ortalama |
-| reels | 13:00 | 32 | 0.98 | 0.79 | 0.0 | 1.2 | 8.2 | - | 9.2 | ortalama |
-| reels | 20:00 | 17 | 0.98 | 0.87 | 0.0 | 1.6 | 7.4 | - | 10.0 | ortalama |
-| reels | 22:00 | 4 | 0.96 | 0.84 | 0.4 | 0.6 | 6.5 | - | 11.6 | ortalama |
-| reels | 03:00 | 4 | 0.89 | 1.16 | 0.0 | 1.1 | 8.2 | - | 10.0 | ortalama |
+| gönderi | 19:00 | 5 | 0.71 | 0.97 | 0.0 | 2.3 | 11.5 | 0.0 | - | zayıf — daha seyrek kullan |
+| gönderi | 21:00 | 5 | 0.69 | 0.89 | 0.0 | 1.9 | 8.6 | 0.0 | - | zayıf — daha seyrek kullan |
+| gönderi | 20:00 | 4 | 0.60 | 0.90 | 0.0 | 1.1 | 8.1 | 0.0 | - | zayıf — daha seyrek kullan |
+| gönderi | 00:00 | 3 | 0.56 | 1.01 | 0.0 | 0.0 | 6.5 | 0.0 | - | veri yetersiz — denemeye devam |
+| reels | 14:00 | 1 | 2.47 | 0.19 | 0.0 | 10.6 | 21.2 | - | 15.6 | veri yetersiz — denemeye devam |
+| reels | 12:00 | 1 | 1.86 | 1.17 | 5.8 | 0.0 | 7.0 | - | 8.9 | veri yetersiz — denemeye devam |
+| reels | 10:00 | 26 | 1.47 | 1.29 | 0.0 | 1.1 | 9.9 | - | 9.8 | **güçlü — daha sık kullan** |
+| reels | 05:00 | 1 | 1.25 | 0.99 | 1.9 | 1.5 | 4.4 | - | 9.7 | veri yetersiz — denemeye devam |
+| reels | 18:00 | 2 | 1.12 | 1.45 | 0.0 | 1.5 | 9.1 | - | 8.9 | veri yetersiz — denemeye devam |
+| reels | 11:00 | 7 | 1.12 | 0.70 | 1.0 | 1.1 | 12.5 | - | 9.8 | ortalama |
+| reels | 20:00 | 16 | 1.04 | 0.87 | 0.0 | 1.6 | 8.0 | - | 10.4 | ortalama |
+| reels | 13:00 | 32 | 1.03 | 0.79 | 0.0 | 1.1 | 8.2 | - | 9.2 | ortalama |
+| reels | 22:00 | 4 | 0.97 | 0.84 | 0.4 | 0.6 | 6.5 | - | 11.6 | ortalama |
+| reels | 03:00 | 4 | 0.91 | 1.16 | 0.0 | 1.1 | 8.2 | - | 10.0 | ortalama |
+| reels | 19:00 | 20 | 0.89 | 0.99 | 0.0 | 0.3 | 10.3 | - | 10.6 | ortalama |
 | reels | 01:00 | 2 | 0.78 | 1.07 | 0.2 | 0.2 | 5.2 | - | 14.6 | veri yetersiz — denemeye devam |
-| reels | 21:00 | 2 | 0.62 | 0.83 | 0.4 | 0.2 | 4.5 | - | 7.5 | veri yetersiz — denemeye devam |
+| reels | 21:00 | 2 | 0.63 | 0.83 | 0.4 | 0.2 | 4.5 | - | 7.5 | veri yetersiz — denemeye devam |
 | reels | 00:00 | 1 | 0.57 | 1.00 | 0.0 | 0.0 | 3.4 | - | 8.3 | veri yetersiz — denemeye devam |
 | reels | 23:00 | 2 | 0.22 | 0.18 | 0.0 | 0.0 | 5.7 | - | 7.7 | veri yetersiz — denemeye devam |
 
@@ -123,117 +122,117 @@ Nasıl okunur:
 
 | Tür | Değer | Adet | Skor | İçerik | Paylaşım/1000 | Kaydetme/1000 | Beğeni/1000 | Takip/1000 | Ort. izlenme sn | Karar |
 |---|---|---|---|---|---|---|---|---|---|---|
-| reels | River_of_Io | 2 | 2.54 | 0.65 | 9.5 | 1.1 | 5.7 | - | 9.9 | veri yetersiz — denemeye devam |
-| reels | Heroic_Age | 2 | 2.15 | 2.22 | 2.2 | 2.4 | 14.2 | - | 14.0 | veri yetersiz — denemeye devam |
-| reels | Odyssey | 1 | 2.07 | 2.47 | 1.1 | 2.4 | 12.8 | - | 16.9 | veri yetersiz — denemeye devam |
-| reels | Intrepid | 2 | 1.92 | 0.27 | 3.1 | 4.8 | 17.4 | - | 14.4 | veri yetersiz — denemeye devam |
-| reels | Dreamlike | 6 | 1.78 | 1.63 | 0.7 | 1.8 | 8.7 | - | 11.1 | **güçlü — daha sık kullan** |
-| reels | Prelude_and_Action | 1 | 1.63 | 2.68 | 0.0 | 1.1 | 11.2 | - | 9.7 | veri yetersiz — denemeye devam |
-| reels | Serpentine_Trek | 4 | 1.63 | 2.07 | 0.3 | 0.6 | 9.6 | - | 10.6 | **güçlü — daha sık kullan** |
-| reels | Lone_Harvest | 1 | 1.62 | 0.16 | 4.7 | 2.4 | 9.4 | - | 9.5 | veri yetersiz — denemeye devam |
-| reels | Feral_Chase | 4 | 1.62 | 2.22 | 0.5 | 1.2 | 13.1 | - | 10.5 | **güçlü — daha sık kullan** |
-| reels | Heart_of_Nowhere | 2 | 1.61 | 0.56 | 2.1 | 4.2 | 9.4 | - | 10.9 | veri yetersiz — denemeye devam |
-| reels | Frozen_Star | 5 | 1.52 | 1.45 | 0.0 | 2.7 | 8.2 | - | 12.4 | **güçlü — daha sık kullan** |
-| reels | Fireflies_and_Stardust | 2 | 1.36 | 1.74 | 1.5 | 0.6 | 8.8 | - | 7.2 | veri yetersiz — denemeye devam |
-| reels | Noble_Race | 2 | 1.35 | 0.25 | 0.0 | 5.3 | 17.6 | - | 11.4 | veri yetersiz — denemeye devam |
-| reels | Call_to_Adventure | 1 | 1.30 | 1.59 | 0.0 | 2.0 | 10.5 | - | 11.3 | veri yetersiz — denemeye devam |
-| reels | Stormfront | 1 | 1.28 | 0.82 | 0.7 | 2.2 | 21.0 | - | 14.3 | veri yetersiz — denemeye devam |
-| reels | Peaceful_Desolation | 4 | 1.25 | 1.31 | 0.0 | 0.9 | 11.9 | - | 9.1 | **güçlü — daha sık kullan** |
-| reels | On_the_Shore | 3 | 1.24 | 1.45 | 1.5 | 1.5 | 14.3 | - | 8.5 | veri yetersiz — denemeye devam |
-| reels | Myst_on_the_Moor | 3 | 1.21 | 1.93 | 0.0 | 0.8 | 9.9 | - | 13.4 | veri yetersiz — denemeye devam |
-| reels | Magic_Forest | 4 | 1.15 | 1.22 | 0.0 | 1.3 | 8.4 | - | 8.5 | ortalama |
-| reels | Crossing_the_Chasm | 3 | 1.09 | 1.51 | 0.0 | 1.4 | 6.8 | - | 12.1 | veri yetersiz — denemeye devam |
-| reels | Gone_Beyond | 3 | 1.09 | 1.36 | 0.5 | 0.9 | 11.0 | - | 10.5 | veri yetersiz — denemeye devam |
-| reels | Reawakening | 3 | 1.08 | 0.79 | 1.1 | 1.7 | 24.2 | - | 10.0 | veri yetersiz — denemeye devam |
-| reels | Lost_Frontier | 6 | 1.05 | 1.04 | 0.0 | 0.8 | 11.1 | - | 11.5 | ortalama |
-| reels | Spring_Thaw | 2 | 1.04 | 0.39 | 2.8 | 0.8 | 8.7 | - | 7.1 | veri yetersiz — denemeye devam |
-| reels | Not_As_It_Seems | 6 | 1.03 | 1.26 | 0.0 | 0.8 | 6.1 | - | 9.6 | ortalama |
-| reels | Deep_Haze | 4 | 1.02 | 0.98 | 0.0 | 1.7 | 9.8 | - | 8.8 | ortalama |
-| reels | Tectonic | 3 | 1.01 | 0.36 | 0.0 | 1.3 | 3.8 | - | 10.0 | veri yetersiz — denemeye devam |
-| reels | Shamanistic | 5 | 1.01 | 0.74 | 0.0 | 2.2 | 9.6 | - | 10.6 | ortalama |
-| reels | Tempting_Secrets | 4 | 0.97 | 0.65 | 0.1 | 1.3 | 4.3 | - | 8.0 | ortalama |
-| reels | Long_Road_Ahead | 3 | 0.96 | 0.98 | 0.0 | 0.5 | 9.0 | - | 9.7 | veri yetersiz — denemeye devam |
-| reels | Shores_of_Avalon | 2 | 0.96 | 1.28 | 0.0 | 1.3 | 5.7 | - | 9.4 | veri yetersiz — denemeye devam |
+| reels | River_of_Io | 2 | 2.59 | 0.71 | 9.5 | 1.1 | 5.7 | - | 9.9 | veri yetersiz — denemeye devam |
+| reels | Heroic_Age | 2 | 2.18 | 2.22 | 2.2 | 2.4 | 14.2 | - | 14.0 | veri yetersiz — denemeye devam |
+| reels | Odyssey | 1 | 2.11 | 2.47 | 1.1 | 2.4 | 12.8 | - | 16.9 | veri yetersiz — denemeye devam |
+| reels | Intrepid | 2 | 1.99 | 0.28 | 3.1 | 4.8 | 17.4 | - | 14.4 | veri yetersiz — denemeye devam |
+| reels | Dreamlike | 6 | 1.82 | 1.67 | 0.7 | 1.8 | 8.7 | - | 11.1 | **güçlü — daha sık kullan** |
+| reels | Heart_of_Nowhere | 2 | 1.67 | 0.56 | 2.1 | 4.2 | 9.4 | - | 10.9 | veri yetersiz — denemeye devam |
+| reels | Serpentine_Trek | 4 | 1.67 | 2.15 | 0.3 | 0.6 | 9.6 | - | 10.6 | **güçlü — daha sık kullan** |
+| reels | Lone_Harvest | 1 | 1.66 | 0.16 | 4.7 | 2.4 | 9.4 | - | 9.5 | veri yetersiz — denemeye devam |
+| reels | Prelude_and_Action | 1 | 1.64 | 2.67 | 0.0 | 1.1 | 11.2 | - | 9.7 | veri yetersiz — denemeye devam |
+| reels | Feral_Chase | 4 | 1.64 | 2.22 | 0.5 | 1.2 | 13.1 | - | 10.5 | **güçlü — daha sık kullan** |
+| reels | Frozen_Star | 5 | 1.53 | 1.45 | 0.0 | 2.7 | 8.1 | - | 12.3 | **güçlü — daha sık kullan** |
+| reels | Noble_Race | 2 | 1.43 | 0.26 | 0.0 | 5.3 | 17.6 | - | 11.4 | veri yetersiz — denemeye devam |
+| reels | Call_to_Adventure | 1 | 1.41 | 1.77 | 0.0 | 2.0 | 10.5 | - | 11.3 | veri yetersiz — denemeye devam |
+| reels | On_the_Shore | 3 | 1.39 | 1.39 | 1.5 | 1.5 | 14.3 | - | 8.5 | veri yetersiz — denemeye devam |
+| reels | Fireflies_and_Stardust | 2 | 1.37 | 1.74 | 1.5 | 0.6 | 8.8 | - | 7.2 | veri yetersiz — denemeye devam |
+| reels | Stormfront | 1 | 1.31 | 0.82 | 0.7 | 2.2 | 21.0 | - | 14.3 | veri yetersiz — denemeye devam |
+| reels | Peaceful_Desolation | 4 | 1.27 | 1.26 | 0.0 | 0.9 | 11.9 | - | 9.1 | **güçlü — daha sık kullan** |
+| reels | Magic_Forest | 4 | 1.17 | 1.22 | 0.0 | 1.3 | 8.4 | - | 8.5 | ortalama |
+| reels | Crossing_the_Chasm | 3 | 1.11 | 1.51 | 0.0 | 1.4 | 6.8 | - | 12.1 | veri yetersiz — denemeye devam |
+| reels | Gone_Beyond | 3 | 1.10 | 1.36 | 0.5 | 0.9 | 11.0 | - | 10.5 | veri yetersiz — denemeye devam |
+| reels | Reawakening | 2 | 1.09 | 0.77 | 1.4 | 0.9 | 17.5 | - | 9.6 | veri yetersiz — denemeye devam |
+| reels | Not_As_It_Seems | 6 | 1.07 | 1.26 | 0.0 | 1.1 | 6.1 | - | 9.6 | ortalama |
+| reels | Tectonic | 3 | 1.06 | 0.36 | 0.0 | 1.3 | 3.8 | - | 10.0 | veri yetersiz — denemeye devam |
+| reels | Spring_Thaw | 2 | 1.06 | 0.39 | 2.8 | 0.8 | 8.7 | - | 7.1 | veri yetersiz — denemeye devam |
+| reels | Deep_Haze | 4 | 1.05 | 0.95 | 0.0 | 1.7 | 9.7 | - | 8.8 | ortalama |
+| reels | Shamanistic | 5 | 1.04 | 0.74 | 0.0 | 2.2 | 9.6 | - | 10.6 | ortalama |
+| reels | Tempting_Secrets | 5 | 1.04 | 0.66 | 0.3 | 0.8 | 7.8 | - | 7.9 | ortalama |
+| reels | Shores_of_Avalon | 2 | 1.01 | 1.34 | 0.0 | 1.3 | 5.7 | - | 9.4 | veri yetersiz — denemeye devam |
+| reels | Lost_Frontier | 7 | 0.99 | 1.07 | 0.0 | 0.0 | 8.8 | - | 11.9 | ortalama |
 | reels | Ascending_the_Vale | 1 | 0.95 | 1.15 | 0.5 | 0.5 | 6.8 | - | 17.1 | veri yetersiz — denemeye devam |
-| reels | Lasting_Hope | 2 | 0.83 | 0.85 | 0.5 | 0.8 | 9.0 | - | 10.5 | veri yetersiz — denemeye devam |
-| reels | Majestic_Hills | 4 | 0.83 | 0.90 | 0.0 | 0.2 | 12.9 | - | 9.1 | ortalama |
-| reels | Investigations | 3 | 0.73 | 1.08 | 0.0 | 0.5 | 5.3 | - | 7.6 | veri yetersiz — denemeye devam |
-| reels | Rites | 3 | 0.66 | 0.97 | 0.0 | 0.0 | 7.4 | - | 9.7 | veri yetersiz — denemeye devam |
-| reels | Earth_Prelude | 2 | 0.65 | 0.56 | 0.0 | 1.1 | 8.6 | - | 10.3 | veri yetersiz — denemeye devam |
-| reels | Comfortable_Mystery_2 | 2 | 0.64 | 0.31 | 2.1 | 0.0 | 2.1 | - | 6.6 | veri yetersiz — denemeye devam |
-| reels | Ancient_Rite | 1 | 0.58 | 0.62 | 0.0 | 0.0 | 12.5 | - | 15.6 | veri yetersiz — denemeye devam |
+| reels | Long_Road_Ahead | 2 | 0.93 | 0.65 | 0.0 | 2.2 | 9.1 | - | 11.6 | veri yetersiz — denemeye devam |
+| reels | Myst_on_the_Moor | 4 | 0.92 | 1.44 | 0.0 | 0.4 | 8.8 | - | 12.9 | ortalama |
+| reels | Lasting_Hope | 2 | 0.88 | 0.93 | 0.5 | 0.8 | 9.0 | - | 10.5 | veri yetersiz — denemeye devam |
+| reels | Majestic_Hills | 4 | 0.83 | 0.89 | 0.0 | 0.2 | 12.9 | - | 9.1 | ortalama |
+| reels | Investigations | 2 | 0.73 | 0.99 | 0.0 | 0.2 | 11.6 | - | 10.3 | veri yetersiz — denemeye devam |
+| reels | Earth_Prelude | 2 | 0.67 | 0.59 | 0.0 | 1.1 | 8.6 | - | 10.3 | veri yetersiz — denemeye devam |
+| reels | Rites | 3 | 0.66 | 0.98 | 0.0 | 0.0 | 7.4 | - | 9.7 | veri yetersiz — denemeye devam |
+| reels | Comfortable_Mystery_2 | 2 | 0.64 | 0.32 | 2.1 | 0.0 | 2.1 | - | 6.6 | veri yetersiz — denemeye devam |
+| reels | Ancient_Rite | 1 | 0.60 | 0.67 | 0.0 | 0.0 | 12.5 | - | 15.6 | veri yetersiz — denemeye devam |
 | reels | Enchanted_Valley | 3 | 0.53 | 0.57 | 0.8 | 0.0 | 8.8 | - | 6.0 | veri yetersiz — denemeye devam |
 | reels | Floating_Cities | 3 | 0.47 | 0.75 | 0.0 | 0.0 | 6.4 | - | 6.7 | veri yetersiz — denemeye devam |
-| reels | The_Descent | 3 | 0.40 | 0.49 | 0.0 | 0.0 | 6.9 | - | 8.8 | veri yetersiz — denemeye devam |
+| reels | The_Descent | 3 | 0.45 | 0.49 | 0.0 | 0.0 | 6.9 | - | 8.8 | veri yetersiz — denemeye devam |
 
 ## Reels süresi
 
 | Tür | Değer | Adet | Skor | İçerik | Paylaşım/1000 | Kaydetme/1000 | Beğeni/1000 | Takip/1000 | Ort. izlenme sn | Karar |
 |---|---|---|---|---|---|---|---|---|---|---|
-| reels | ≤40 sn | 1 | 1.30 | 1.59 | 0.0 | 2.0 | 10.5 | - | 11.3 | veri yetersiz — denemeye devam |
-| reels | 40-50 sn | 119 | 1.04 | 1.01 | 0.0 | 0.9 | 8.7 | - | 9.8 | ortalama |
-| reels | >50 sn | 1 | 0.79 | 1.01 | 0.0 | 0.0 | 18.6 | - | 12.4 | veri yetersiz — denemeye devam |
+| reels | ≤40 sn | 1 | 1.41 | 1.77 | 0.0 | 2.0 | 10.5 | - | 11.3 | veri yetersiz — denemeye devam |
+| reels | 40-50 sn | 119 | 1.06 | 1.00 | 0.0 | 0.8 | 8.8 | - | 9.8 | ortalama |
+| reels | >50 sn | 1 | 0.78 | 0.99 | 0.0 | 0.0 | 18.5 | - | 12.3 | veri yetersiz — denemeye devam |
 
 ## Gün etkisi (son 14 gün)
 
 | Gün | Paylaşım | Gün etkisi | Yeni takipçi | En çok erişen |
 |---|---|---|---|---|
-| 2026-12-21 (Pazartesi) | 2 | 0.80 | 35 | Çöl kaplumbağası (429) |
-| 2026-12-20 (Pazar) | 8 | 1.12 | 0 | Gümüş sülün (2318) |
-| 2026-12-19 (Cumartesi) | 8 | 1.05 | 3 | Rakun köpeği (1460) |
-| 2026-12-18 (Cuma) | 8 | 1.19 | 35 | Benekli hindi (1344) |
-| 2026-12-17 (Perşembe) | 8 | 1.27 | 42 | Tasmalı araçari (1640) |
-| 2026-12-16 (Çarşamba) | 8 | 1.04 | 78 | Kanchil (423) |
-| 2026-12-15 (Salı) | 8 | 0.89 | 66 | Bantlı Krait (1912) |
-| 2026-12-14 (Pazartesi) | 8 | 0.94 | 7 | Kayık Gagalı Balıkçıl (464) |
-| 2026-12-13 (Pazar) | 8 | 0.86 | 8 | Yengeç Yiyen Fok (747) |
+| 2026-12-22 (Salı) | 2 | 0.58 | 44 | Hartlaub turakosu (256) |
+| 2026-12-21 (Pazartesi) | 8 | 0.87 | 35 | Yaygın kutu kaplumbağası (1416) |
+| 2026-12-20 (Pazar) | 8 | 1.17 | 0 | Gümüş sülün (2318) |
+| 2026-12-19 (Cumartesi) | 8 | 1.07 | 3 | Rakun köpeği (1460) |
+| 2026-12-18 (Cuma) | 8 | 1.22 | 35 | Benekli hindi (1345) |
+| 2026-12-17 (Perşembe) | 8 | 1.28 | 42 | Tasmalı araçari (1641) |
+| 2026-12-16 (Çarşamba) | 8 | 1.05 | 78 | chuckwalla (425) |
+| 2026-12-15 (Salı) | 8 | 0.90 | 66 | Bantlı Krait (1915) |
+| 2026-12-14 (Pazartesi) | 8 | 0.97 | 7 | Kayık Gagalı Balıkçıl (464) |
+| 2026-12-13 (Pazar) | 8 | 0.88 | 8 | Yengeç Yiyen Fok (747) |
 | 2026-12-12 (Cumartesi) | 8 | 1.02 | 12 | Küba Timsahı (1983) |
 | 2026-12-11 (Cuma) | 8 | 0.95 | 52 | Yeşil Ağaç Pitonu (1753) |
 | 2026-12-10 (Perşembe) | 8 | 1.13 | 51 | Hint dev sincabı (1357) |
-| 2026-12-09 (Çarşamba) | 8 | 0.89 | 56 | Jaguarundi (1728) |
-| 2026-12-08 (Salı) | 8 | 0.95 | 50 | Zümrüt ağaç boası (1426) |
+| 2026-12-09 (Çarşamba) | 8 | 0.88 | 56 | Jaguarundi (1728) |
 
 ## En iyi 5 gönderi
 
 | Tarih | Gün/saat | Canlı | Başlık | Grup | Kanca | Erişim | İçerik | Gün | Beğeni | Paylaşım | Kaydetme | Takip | Skor |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-11 | Çarşamba 16:00 | coğrafya konisi | BU SALYANGOZUN / ZEHRİ İNSANI / ÖLDÜREBİLİYOR | deniz omurgasızı | tehlike | 98 | 0.90 | 0.71 | 1 | 4 | 0 | 0 | 9.59 |
-| 2026-11-15 | Pazar 12:00 | mavi halkalı ahtapot | BU AHTAPODUN / ISIRIĞI İNSANI / ÖLDÜREBİLİR | deniz omurgasızı | tehlike | 132 | 0.82 | 0.86 | 6 | 4 | 0 | 0 | 7.48 |
-| 2026-11-14 | Cumartesi 12:00 | çekiç başlı köpekbalığı | BU KÖPEKBALIĞININ / AĞZINDA  96 / ZEHİRLİ DİKEN VARDI | balık | tehlike | 146 | 0.99 | 0.83 | 5 | 4 | 1 | 0 | 7.28 |
-| 2026-11-14 | Cumartesi 16:00 | filipin tarsiyeri | BU MİNİK PRİMAT / BAŞINI  180° / ÇEVİREBİLİYOR | memeli | tuhaf yetenek | 141 | 0.95 | 0.83 | 2 | 1 | 2 | 0 | 3.08 |
-| 2026-12-04 | Cuma 22:00 | Goeldi maymunu | BU MAYMUN KURAK / MEVSİMDE  MANTAR / YİYOR | memeli | gizem | 474 | 1.04 | 1.26 | 11 | 4 | 2 | 0 | 2.84 |
+| 2026-11-11 | Çarşamba 16:00 | coğrafya konisi | BU SALYANGOZUN / ZEHRİ İNSANI / ÖLDÜREBİLİYOR | deniz omurgasızı | tehlike | 98 | 0.91 | 0.68 | 1 | 4 | 0 | 0 | 9.60 |
+| 2026-11-15 | Pazar 12:00 | mavi halkalı ahtapot | BU AHTAPODUN / ISIRIĞI İNSANI / ÖLDÜREBİLİR | deniz omurgasızı | tehlike | 132 | 0.81 | 0.79 | 6 | 4 | 0 | 0 | 7.47 |
+| 2026-11-14 | Cumartesi 12:00 | çekiç başlı köpekbalığı | BU KÖPEKBALIĞININ / AĞZINDA  96 / ZEHİRLİ DİKEN VARDI | balık | tehlike | 146 | 0.98 | 0.78 | 5 | 4 | 1 | 0 | 7.25 |
+| 2026-11-14 | Cumartesi 16:00 | filipin tarsiyeri | BU MİNİK PRİMAT / BAŞINI  180° / ÇEVİREBİLİYOR | memeli | tuhaf yetenek | 141 | 0.95 | 0.78 | 2 | 1 | 2 | 0 | 3.02 |
+| 2026-12-04 | Cuma 22:00 | Goeldi maymunu | BU MAYMUN KURAK / MEVSİMDE  MANTAR / YİYOR | memeli | gizem | 474 | 1.04 | 1.26 | 11 | 4 | 2 | 0 | 2.82 |
 
 ## En zayıf 5 gönderi
 
 | Tarih | Gün/saat | Canlı | Başlık | Grup | Kanca | Erişim | İçerik | Gün | Beğeni | Paylaşım | Kaydetme | Takip | Skor |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-20 | Pazar 22:00 | muhteşem meyve güvercini | BU GÜVERCİN / YUMURTAYI VARDİYALI / KULUÇKAYA YATIYOR | kuş | tuhaf yetenek | 149 | 0.48 | 1.12 | 3 | 0 | 0 | 0 | 0.39 |
-| 2026-11-26 | Perşembe 21:00 | bantlı deniz kraiti | BU YILANI 5 KM / UZAĞA  BIRAKSAN / EVİNE DÖNER | sürüngen | sayı | 344 | 0.77 | 0.97 | 1 | 0 | 0 | 0 | 0.41 |
-| 2026-12-13 | Pazar 18:00 | borneo orangutanı | BU HAYVANIN / KOLLARI  1,5 METREYE / KADAR UZANIYOR | memeli | sayı | 178 | 0.67 | 0.86 | 2 | 0 | 0 | 0 | 0.42 |
-| 2026-12-14 | Pazartesi 09:00 | muhteşem cennet kuşu | BU KUŞ DANS İÇİN / PELERİN  AÇIYOR / ELİPSE DÖNÜŞÜYOR | kuş | tuhaf görünüm | 208 | 0.71 | 0.94 | 2 | 0 | 0 | 0 | 0.43 |
-| 2026-11-09 | Pazartesi 16:00 | Galápagos kara iguanası | BU İGUANA SUYUNU / DİKENLİ  KAKTÜSTEN / ALIYOR | sürüngen | tuhaf yetenek | 85 | 0.74 | 0.81 | 1 | 0 | 0 | 0 | 0.46 |
+| 2026-12-20 | Pazar 22:00 | muhteşem meyve güvercini | BU GÜVERCİN / YUMURTAYI VARDİYALI / KULUÇKAYA YATIYOR | kuş | tuhaf yetenek | 151 | 0.46 | 1.17 | 3 | 0 | 0 | 0 | 0.38 |
+| 2026-11-26 | Perşembe 21:00 | bantlı deniz kraiti | BU YILANI 5 KM / UZAĞA  BIRAKSAN / EVİNE DÖNER | sürüngen | sayı | 344 | 0.77 | 0.98 | 1 | 0 | 0 | 0 | 0.41 |
+| 2026-12-13 | Pazar 18:00 | borneo orangutanı | BU HAYVANIN / KOLLARI  1,5 METREYE / KADAR UZANIYOR | memeli | sayı | 179 | 0.66 | 0.88 | 2 | 0 | 0 | 0 | 0.41 |
+| 2026-12-14 | Pazartesi 09:00 | muhteşem cennet kuşu | BU KUŞ DANS İÇİN / PELERİN  AÇIYOR / ELİPSE DÖNÜŞÜYOR | kuş | tuhaf görünüm | 210 | 0.75 | 0.97 | 2 | 0 | 0 | 0 | 0.44 |
+| 2026-12-21 | Pazartesi 18:00 | kırmızı gagalı mavi saksağan | BU KUŞUN KUYRUĞU / KARGAGİLLERİN EN / UZUNLARINDAN | kuş | süperlatif | 151 | 0.62 | 0.87 | 3 | 0 | 0 | 0 | 0.46 |
 
 ## En iyi 5 reels
 
 | Tarih | Gün/saat | Canlı | Başlık | Grup | Kanca | Erişim | İçerik | Gün | Beğeni | Paylaşım | Kaydetme | Takip | İzlenme sn | Süre sn | Müzik | Skor |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | Perşembe 03:00 | kum_kedisi | BU KEDİNİN / İZİNİ / SÜRMEK / İMKÂNSIZ | memeli | gizem | 3583 | 1.89 | 0.97 | 68 | 68 | 9 | - | 16.0 | 44.6 | Dreamlike | 5.46 |
-| 2026-11-10 | Salı 10:00 | mors | 1 METRELİK / DİŞİ OLAN / 2 TONLUK / DEV | memeli | sayı | 2901 | 1.93 | 0.85 | 24 | 50 | 4 | - | 19.0 | 43.9 | Frozen_Star | 4.84 |
-| 2026-12-13 | Pazar 19:00 | Güney Amerika Deniz Samuru | BU SAMURA / DENİZ / KEDİSİ / DİYORLAR | memeli | gizem | 568 | 1.45 | 0.86 | 9 | 7 | 3 | - | 6.2 | 44.2 | On_the_Shore | 4.27 |
-| 2026-12-02 | Çarşamba 13:00 | eklektus papağanı | ERKEĞİ / İLE DİŞİSİ / AYRI TÜR / SANILDI | kuş | gizem | 6146 | 3.42 | 1.19 | 144 | 27 | 29 | - | 16.1 | 48.5 | Heroic_Age | 3.67 |
-| 2026-11-30 | Pazartesi 22:00 | batı hint manatisi | BU HAYVANIN / DİŞLERİ / HİÇ / BİTMİYOR | memeli | tuhaf yetenek | 456 | 0.25 | 0.95 | 2 | 6 | 1 | - | 10.8 | 47.3 | River_of_Io | 3.28 |
+| 2026-11-26 | Perşembe 03:00 | kum_kedisi | BU KEDİNİN / İZİNİ / SÜRMEK / İMKÂNSIZ | memeli | gizem | 3584 | 1.88 | 0.98 | 68 | 68 | 9 | - | 16.0 | 44.6 | Dreamlike | 5.49 |
+| 2026-11-10 | Salı 10:00 | mors | 1 METRELİK / DİŞİ OLAN / 2 TONLUK / DEV | memeli | sayı | 2902 | 2.10 | 0.80 | 24 | 50 | 4 | - | 19.0 | 43.9 | Frozen_Star | 4.93 |
+| 2026-12-13 | Pazar 19:00 | Güney Amerika Deniz Samuru | BU SAMURA / DENİZ / KEDİSİ / DİYORLAR | memeli | gizem | 568 | 1.39 | 0.88 | 9 | 7 | 3 | - | 6.2 | 44.2 | On_the_Shore | 4.32 |
+| 2026-12-02 | Çarşamba 13:00 | eklektus papağanı | ERKEĞİ / İLE DİŞİSİ / AYRI TÜR / SANILDI | kuş | gizem | 6146 | 3.42 | 1.19 | 144 | 27 | 29 | - | 16.1 | 48.5 | Heroic_Age | 3.73 |
+| 2026-11-30 | Pazartesi 22:00 | batı hint manatisi | BU HAYVANIN / DİŞLERİ / HİÇ / BİTMİYOR | memeli | tuhaf yetenek | 456 | 0.25 | 0.95 | 2 | 6 | 1 | - | 10.8 | 47.3 | River_of_Io | 3.32 |
 
 ## En zayıf 5 reels
 
 | Tarih | Gün/saat | Canlı | Başlık | Grup | Kanca | Erişim | İçerik | Gün | Beğeni | Paylaşım | Kaydetme | Takip | İzlenme sn | Süre sn | Müzik | Skor |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | Perşembe 20:00 | dere_kusu | SUYUN / ALTINDA / UÇAN / KUŞ | kuş | tuhaf yetenek | 251 | 0.13 | 0.97 | 0 | 0 | 0 | - | 6.5 | 44.3 | Comfortable_Mystery_2 | 0.12 |
+| 2026-11-26 | Perşembe 20:00 | dere_kusu | SUYUN / ALTINDA / UÇAN / KUŞ | kuş | tuhaf yetenek | 251 | 0.13 | 0.98 | 0 | 0 | 0 | - | 6.5 | 44.3 | Comfortable_Mystery_2 | 0.12 |
 | 2026-11-24 | Salı 23:00 | himalaya_monali | 4.500 M / YÜKSEKTE / KARI KAZIP / YAŞIYOR | kuş | sayı | 258 | 0.12 | 1.10 | 0 | 0 | 0 | - | 8.3 | 45.7 | Heart_of_Nowhere | 0.14 |
 | 2026-11-17 | Salı 13:00 | dev_orman_domuzu | 275 KİLOLUK / DEV DOMUZ / AFRİKA'NIN / ORMAN DEVİ | memeli | sayı | 319 | 0.20 | 0.83 | 1 | 0 | 0 | - | 13.2 | 44.5 | Tectonic | 0.26 |
 | 2026-12-07 | Pazartesi 13:00 | Kutup tilkisi | BİR BUÇUK / METRE KARIN / ALTINI / KOKLUYOR | memeli | sayı | 277 | 0.46 | 1.01 | 0 | 0 | 0 | - | 7.8 | 45.5 | Peaceful_Desolation | 0.28 |
-| 2026-11-14 | Cumartesi 20:00 | siamang | BOĞAZINDA / KAFASI / KADAR KESE / TAŞIYOR | memeli | tuhaf yetenek | 403 | 0.27 | 0.83 | 3 | 0 | 0 | - | 8.4 | 46.6 | Rites | 0.29 |
+| 2026-11-14 | Cumartesi 20:00 | siamang | BOĞAZINDA / KAFASI / KADAR KESE / TAŞIYOR | memeli | tuhaf yetenek | 403 | 0.29 | 0.78 | 3 | 0 | 0 | - | 8.4 | 46.6 | Rites | 0.30 |
 
 ## Takipçi
 
-Şu an 2714; son 7 günde +198.
+Şu an 2715; son 7 günde +130.
 
