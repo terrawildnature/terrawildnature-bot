@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Gözlüklü kayman",
+ "group": "sürüngen",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Deep_Haze.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.4,
+  "cy": 0.55,
+  "title": [
+   [
+    [
+     "SOĞUKTA",
+     "R"
+    ]
+   ],
+   [
+    [
+     "DERİSİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KARARAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TİMSAH",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Derisi Soğukta Kararan Timsah: Gözlüklü Kayman",
+ "en": {
+  "title": "The Crocodilian That Darkens in the Cold: Spectacled Caiman",
+  "description": "The spectacled caiman changes color with the weather: in cold conditions the black pigment in its skin cells expands and its body turns darker, while special cells in its eyes give it excellent night vision."
+ },
+ "caption": "Gözlüklü kayman, soğuk havada deri hücrelerindeki siyah pigmenti yayarak koyulaşıyor ve gözlerindeki özel hücreler sayesinde geceleri çok iyi görüyor. 🐊🌙\n\n#terrawildnature #gözlüklükayman\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/619620485/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/172719275/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/735891787/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/266687817/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/362712208/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/362712282/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/266687861/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/354898705/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu timsahın derisi havaya göre renk değiştiriyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı gözlüklü kayman; gözleri arasındaki kemik çıkıntı gözlük gibi duruyor.",
+   "image": "p2.jpg",
+   "cx": 0.35,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Soğuk havada deri hücrelerindeki siyah pigment yayılıyor ve vücut koyulaşıyor.",
+   "image": "p3.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Gözlerindeki özel hücreler sayesinde geceleri çok iyi görüyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yağmur mevsiminde salyangoz ve tatlı su yengeci yiyor; kurak mevsimde balığa dönüyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "On yedi ülkede yaşıyor; yayılış alanı tüm kaymanlar arasında en geniş.",
+   "image": "p6.jpg",
+   "cx": 0.25,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Erkekler iki ile iki buçuk metre uzunluğa ulaşabiliyor.",
+   "image": "p7.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/619620485/original.jpg",
+   "author": "Arthur Bitar Marinho Colares",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/172719275/original.jpg",
+   "author": "Hugo Hulsberg",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/735891787/original.jpg",
+   "author": "Dan Fitzgerald",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/266687817/original.jpg",
+   "author": "Irene",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/362712208/original.jpeg",
+   "author": "Julia Ariadna",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/362712282/original.jpeg",
+   "author": "Julia Ariadna",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/266687861/original.jpg",
+   "author": "Irene",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/354898705/original.jpeg",
+   "author": "Gustavo Puente",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}

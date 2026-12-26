@@ -1023,3 +1023,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: yeni bulgu yok; önceki bulgular (Reels'te tehlike/gizem kancaları) geçerli.
 - Bugün uygulanan: queue/ 17 klasör (13 normal + 4 zz_), queue_reels/ 9 (8 normal + 1 zz_); ikisi de hedefte, içerik üretilmedi. queue_failed/queue_reels_failed yok.
 - Sonra kontrol et: zz_ klasörleri (pakarana, kara_akbaba, kara_kayman, pekari; quokka Reels) haftalardır bekliyor; normal klasörler biterse bunlar paylaşılamayabilir, sabah normal sayı 15/9'un altındaysa üret.
+
+## 2026-12-26 (sabah çalıştırması)
+- Rapordan öğrenilen: Reels'te Dreamlike/Serpentine_Trek/Feral_Chase/Frozen_Star müzikleri güçlü ama son 3-9 Reels'te kullanıldıkları için bu sefer Deep_Haze seçildi; gönderide balık/omurgasız/tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: gözlüklü kayman (sürüngen, tuhaf yetenek: soğukta kararan deri, Deep_Haze). Gönderi kuyruğu 16 klasör (12 normal + 4 zz_) olduğundan gönderi üretilmedi. Elenenler: Asian su varanı (iNat'ta ölü/bulanık), batı elmas sırtlı çıngıraklı yılan (kamuflajlı/ölü fotoğraflar), gergedan iguanası (zaten kullanılmış).
+- Sonra kontrol et: normal gönderi sayısı 15'in altına düşerse (zz_ hariç) üret; yılanlar iNat'ta zor fotoğraflanıyor, timsahgiller ve açık arazi hayvanlarında iyi foto bulmak kolay.
