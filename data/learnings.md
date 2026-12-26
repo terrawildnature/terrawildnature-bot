@@ -1033,3 +1033,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen güçlü (içerik 1,47), tehlike kancası 1,55, Feral_Chase müziği 1,96; gönderide balık/omurgasız/tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: Nil varanı (sürüngen, tehlike, Feral_Chase). Gönderi 14→15: uzun burunlu boynuzlu kurbağa (amfibi, benzetme; keşif). Elenen: Goliat kurbağası (iNat'ta yalnızca 2 foto).
 - Sonra kontrol et: amfibi gönderisinin içeriği ≥1,0 mı; Nil varanı Reels'inin tehlike kancası ≥1,2 mi. Wikipedia raw sorgularında 429 çıkıyor, aralara 30-45 sn bekle.
+
+## 2026-12-26 (gece çalıştırması)
+- Rapordan öğrenilen: Reels'te sürüngen güçlü (içerik 1,47) ve tehlike kancası 1,55; gönderide balık/omurgasız/tuhaf görünüm zayıf, deniz omurgasızı/balık gönderileri bu yüzden seyreltildi.
+- Bugün uygulanan: Normal kuyruk (zz_ hariç) gönderide 9, Reels'te 7 olduğundan üretildi. Reels 2: Nil timsahı (sürüngen, tehlike, Serpentine_Trek), beyaz gergedan (memeli, gizem, Tectonic). Gönderi 5: Amerikan timsahı (sayı), doğu su ejderi, misk ördeği, Cape Barren kazı, hartebeest (tuhaf yetenek/gizem). Elenenler: Russell engereği ve Priodontes (iNat'ta ölü/yol/kamera tuzağı/yuva fotoğrafları), Pardofelis (tek kamera tuzağı serisi), Platanista (ölü/uzak), Cynopterus sphinx (Wikipedia sayfası yok, doğrulanamadı).
+- Sonra kontrol et: Nil timsahı Reels'inin tehlike kancası ≥1,2 mi; zz_ klasörleri (pakarana, kara_akbaba, kara_kayman, pekari, quokka) hâlâ bekliyor. Commons arama komutu ara ara boş dönüyor (hız sınırı); iNat ile devam etmek daha güvenilir. Açık arazi/su kıyısı hayvanlarında iyi foto bulmak kolay, yılan/yarasa/yunus zor.

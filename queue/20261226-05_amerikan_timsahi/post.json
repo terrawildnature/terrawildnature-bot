@@ -1,0 +1,112 @@
+{
+ "name": "Amerikan timsahı",
+ "group": "sürüngen",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU TİMSAH ÖMRÜNDE",
+    "W"
+   ]
+  ],
+  [
+   [
+    "2.000'DEN",
+    "W"
+   ],
+   [
+    " FAZLA DİŞ",
+    "R"
+   ]
+  ],
+  [
+   [
+    "DEĞİŞTİRİR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "AMERİKAN TİMSAHI",
+ "card_top": [
+  "Dişleri yaklaşık yılda bir",
+  "yenilenir; ömründe 2.000+ diş."
+ ],
+ "card_bottom": [
+  "74-80 dişi ve 13.000 newtona",
+  "varan ısırığı var. Yuvanın",
+  "sıcaklığı cinsiyeti belirler."
+ ],
+ "right": [
+  "ABD'nin güneydoğusunda,",
+  "Güney Carolina'dan Teksas'a",
+  "kadar bataklıklarda yaşar.",
+  "1967'de nesli tehlikedeydi,",
+  "1987'de listeden çıkarıldı."
+ ],
+ "loc": "ABD güneydoğusu",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 1.1
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.6,
+   "cy": 0.45,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.6,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/116343680/original.jpg",
+   "author": "Melanie Gaddy",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/287729504/original.jpeg",
+   "author": "Conway Hawn",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/29631948/original.jpg",
+   "author": "Mirko Schoenitz",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Amerikan timsahı her dişini yaklaşık yılda bir yeniliyor ve ömrü boyunca 2.000'den fazla diş değiştiriyor. 🐊🌿\n\n#terrawildnature #ilginçbilgiler #amerikantimsahı",
+ "quiz": {
+  "yt_title": "Bu Sürüngen Ömründe 2.000'den Fazla Diş Değiştiriyor. Adı Ne?",
+  "facts": [
+   {
+    "title": "DİŞ FABRİKASI",
+    "text": "Dişleri yaklaşık yılda bir yenileniyor, ömründe 2.000'den fazla diş çıkıyor."
+   },
+   {
+    "title": "SICAKLIK BELİRLER",
+    "text": "Yumurtanın ısısı, yavrunun dişi mi erkek mi olacağını belirliyor."
+   },
+   {
+    "title": "BUZDA BEKLİYOR",
+    "text": "Don olduğunda burnunu buzun üstünde tutarak hareketsiz bekliyor."
+   }
+  ],
+  "en": {
+   "title": "This Reptile Replaces Over 2,000 Teeth. Can You Name It?",
+   "description": "This swamp reptile replaces each tooth about once a year, growing over 2,000 teeth in a lifetime, has a bite force of up to 13,172 newtons, and waits out freezes with its snout above the ice. Can you name this animal?"
+  }
+ }
+}

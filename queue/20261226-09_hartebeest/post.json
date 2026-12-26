@@ -1,0 +1,108 @@
+{
+ "name": "hartebeest",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU ANTİLOP",
+    "W"
+   ]
+  ],
+  [
+   [
+    "TERMİT TEPESİNDE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "NÖBET TUTUYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "HARTEBEEST",
+ "card_top": [
+  "Sürü otlarken biri genellikle",
+  "termit tepesinde nöbet tutar."
+ ],
+ "card_bottom": [
+  "100-200 kg gelir, omuz boyu",
+  "1 metre. Boynuzu 45-70 cm;",
+  "en uzunu 74,9 cm ölçüldü."
+ ],
+ "right": [
+  "Bir zamanlar tüm Afrika'daydı.",
+  "Sekiz alt türü tanınıyor.",
+  "Tora alt türünde 250'den az",
+  "yetişkin kaldı; bubal alt",
+  "türü 1994'te tükendi."
+ ],
+ "loc": "Afrika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.45,
+   "cy": 0.38,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "zoom": 1.2
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.4,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/110413421/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/107650020/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/318341771/original.jpeg",
+   "author": "Henggang Cui",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Hartebeest sürüsü otlarken içlerinden biri genellikle termit tepesine çıkıp nöbet tutuyor ve yüksekten tehlike gözlüyor. 🦌🌾\n\n#terrawildnature #ilginçbilgiler #hartebeest",
+ "quiz": {
+  "yt_title": "Bu Antilop Termit Tepesinde Nöbet Tutuyor. Adı Ne?",
+  "facts": [
+   {
+    "title": "NÖBETÇİ",
+    "text": "Sürü otlarken biri çoğu zaman yüksekten etrafı gözetliyor."
+   },
+   {
+    "title": "UZUN BOYNUZ",
+    "text": "Boynuzları 70 santimi bulabiliyor, en uzunu 74,9 santim ölçüldü."
+   },
+   {
+    "title": "OT UZMANI",
+    "text": "Beslenmesinin en az yüzde sekseni ottan oluşuyor."
+   }
+  ],
+  "en": {
+   "title": "This Antelope Stands Guard on Termite Mounds. Name It?",
+   "description": "While the herd grazes, one of these African antelopes often stands watch on a termite mound; its horns can reach 70 cm and grass makes up at least 80% of its diet. Can you name this animal?"
+  }
+ }
+}
