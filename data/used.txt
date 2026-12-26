@@ -690,3 +690,4 @@ adi marmoset | Callithrix jacchus
 büyük tepeli batağan (Reels) | Podiceps cristatus
 Grant ceylanı (Reels) | Nanger granti
 gözlüklü kayman (Reels) | Caiman crocodilus
+Nil varanı (Reels) | Varanus niloticus

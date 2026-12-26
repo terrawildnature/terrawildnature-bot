@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Nil varanı",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Feral_Chase.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p3.jpg",
+  "cx": 0.68,
+  "cy": 0.55,
+  "title": [
+   [
+    [
+     "TİMSAHIN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YUVASINI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BASAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KERTENKELE",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Timsah Yuvalarını Basan Kertenkele: Nil Varanı",
+ "en": {
+  "title": "The Lizard That Raids Crocodile Nests: Nile Monitor",
+  "description": "Africa's longest lizard, the Nile monitor, raids crocodile nests for eggs, swims superbly thanks to its high-set nostrils, and one researcher considered it more dangerous than a crocodile of similar size when fighting for its life."
+ },
+ "caption": "Afrika'nın en uzun kertenkelesi Nil varanı, timsah yuvalarını basıp yumurtalarını yiyor ve bir araştırmacıya göre can pahasına savaşırken benzer boydaki bir timsahtan daha tehlikeli. 🦎🐊\n\n#terrawildnature #nilvaranı\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/646756008/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/576359029/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/95681168/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/198070133/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/235185979/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/8752534/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/461996162/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/96620472/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Afrika'nın en uzun kertenkelesi, timsah yuvalarını basıp yumurtalarını yiyor.",
+   "image": "p1.jpg",
+   "cx": 0.75,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı Nil varanı ve Sahra altı Afrika'da, Nil boyunca yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.7,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Burun delikleri namlusunun yukarısında olduğu için mükemmel bir yüzücü.",
+   "image": "p3.jpg",
+   "cx": 0.75,
+   "cy": 0.35,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Genç timsahları, balıkları ve kuşları da yiyor.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.35,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Gençler tehlikede kuyruklarını kırbaç gibi savuruyor.",
+   "image": "p5.jpg",
+   "cx": 0.3,
+   "cy": 0.35,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yetişkinlerin dişleri sivri değil, küt ve kazık biçimli.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bir araştırmacıya göre can pahasına savaşan Nil varanı, benzer boydaki timsahtan daha tehlikeli.",
+   "image": "p7.jpg",
+   "cx": 0.6,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Florida'da evcil hayvan olarak kaçanlardan türeyen yabani bir nüfusu da var.",
+   "image": "p8.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p2.jpg",
+   "cx": 0.7,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/646756008/original.jpg",
+   "author": "Kelly Abram",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/576359029/original.jpg",
+   "author": "Paulo Caseirito",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/95681168/original.jpeg",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/198070133/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/235185979/original.jpeg",
+   "author": "n_armstrong",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/8752534/original.jpg",
+   "author": "Sara L Giles",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/461996162/original.jpeg",
+   "author": "Morten Rosenvold Villadsen",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/96620472/original.jpeg",
+   "author": "Jonathan Whitaker",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
