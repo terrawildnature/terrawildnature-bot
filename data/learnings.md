@@ -1018,3 +1018,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: önceki bulgular geçerli (Reels'te tehlike/gizem kancaları ve Dreamlike/Serpentine_Trek müzikleri güçlü).
 - Bugün uygulanan: queue/ 17 klasör (13 normal + 4 zz_), queue_reels/ 9 klasör (8 normal + 1 zz_); ikisi de hedefte olduğundan içerik üretilmedi. queue_failed/queue_reels_failed yok.
 - Sonra kontrol et: zz_ klasörleri sayıya dahil edildi; paylaşıldıkça normal sayı 15/9'un altına düşerse önce Reels, sonra gönderi hazırla.
+
+## 2026-12-26 (gece çalıştırması)
+- Rapordan öğrenilen: yeni bulgu yok; önceki bulgular (Reels'te tehlike/gizem kancaları) geçerli.
+- Bugün uygulanan: queue/ 17 klasör (13 normal + 4 zz_), queue_reels/ 9 (8 normal + 1 zz_); ikisi de hedefte, içerik üretilmedi. queue_failed/queue_reels_failed yok.
+- Sonra kontrol et: zz_ klasörleri (pakarana, kara_akbaba, kara_kayman, pekari; quokka Reels) haftalardır bekliyor; normal klasörler biterse bunlar paylaşılamayabilir, sabah normal sayı 15/9'un altındaysa üret.
