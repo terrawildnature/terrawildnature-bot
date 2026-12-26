@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Beyaz gergedan",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Tectonic.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.35,
+  "title": [
+   [
+    [
+     "BEYAZ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "GERGEDAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ASLINDA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BEYAZ DEĞİL",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Aslında Beyaz Değil: Beyaz Gergedan",
+ "en": {
+  "title": "It Isn't Actually White: The White Rhinoceros",
+  "description": "The white rhinoceros isn't white at all: bulls average 2 to 2.3 tonnes, its horn is solid keratin, and it can sprint at up to 64 km/h in short bursts."
+ },
+ "caption": "Beyaz gergedan aslında beyaz değil; boynuzu saf keratinden oluşan bu dev, erkeklerde ortalama 2 ile 2,3 tona ulaşıyor. 🦏🌿\n\n#terrawildnature #beyazgergedan\n\n📷 Tuoichen (CC BY), Julien Renoult (CC BY), Jacobus Retief (CC BY) / iNaturalist\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/107826728/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/358891851/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/107826830/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/112003866/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/70074068/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/174049403/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/70074107/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/324121653/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Beyaz gergedan aslında beyaz değil.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adının, \"geniş\" anlamındaki Felemenkçe sözcükten geldiği söylenir.",
+   "image": "p2.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Erkekleri ortalama 2 ile 2,3 ton; en ağırı 3,6 tona ulaşıyor.",
+   "image": "p3.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Boynuzu kemik değil, saf keratinden oluşuyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Öndeki boynuz ortalama 60 santim; dişilerde 166 santime çıkabiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.6,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Bu devasa gövdeyle kısa mesafede saatte 64 kilometreye çıkabiliyor.",
+   "image": "p6.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Gebelik yaklaşık 16 ay sürüyor ve tek yavru doğuyor.",
+   "image": "p7.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Tehlikede yavru, annesinin önünde koşuyor.",
+   "image": "p8.jpg",
+   "cx": 0.35,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/107826728/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/358891851/original.jpeg",
+   "author": "Sunny Zhang 张迎新",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/107826830/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/112003866/original.jpeg",
+   "author": "Ken Kneidel",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/70074068/original.jpg",
+   "author": "Tuoichen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/174049403/original.jpeg",
+   "author": "Julien Renoult",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/70074107/original.jpg",
+   "author": "Tuoichen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/324121653/original.jpeg",
+   "author": "Jacobus Retief",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}

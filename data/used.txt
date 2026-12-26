@@ -693,3 +693,4 @@ gözlüklü kayman (Reels) | Caiman crocodilus
 Nil varanı (Reels) | Varanus niloticus
 uzun burunlu boynuzlu kurbağa (Malayan horned frog) | Pelobatrachus nasutus (Megophrys nasuta)
 Nil timsahı (Reels) | Crocodylus niloticus
+beyaz gergedan (Reels) | Ceratotherium simum
