@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Nil timsahı",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Serpentine_Trek.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p3.jpg",
+  "cx": 0.8,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "HER YIL",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YÜZLERCE",
+     "W"
+    ]
+   ],
+   [
+    [
+     "CAN ALAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TİMSAH",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Her Yıl Yüzlerce Can Alan Timsah: Nil Timsahı",
+ "en": {
+  "title": "The Crocodile Behind Hundreds of Deaths: Nile Crocodile",
+  "description": "The Nile crocodile is responsible for hundreds of human deaths every year, grows up to 6.45 metres, has a measured bite force of 22,000 newtons, and herds fish into the shallows in groups."
+ },
+ "caption": "Nil timsahı her yıl yüzlerce insanın ölümüne neden oluyor; 6,45 metreye kadar uzayan bu avcının ısırık gücü bir ölçümde 22 bin newton bulundu. 🐊🌍\n\n#terrawildnature #niltimsahı\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/107829684/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/186366900/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/186300612/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/432377934/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/330582852/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/4228077/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/107830399/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/385925109/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Nil timsahı her yıl yüzlerce insanın ölümüne neden oluyor.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Erkekleri 3,5 ile 5 metre; ölçülen en büyüğü 6,45 metre.",
+   "image": "p2.jpg",
+   "cx": 0.7,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Isırık gücü bir ölçümde 22 bin newton ölçüldü.",
+   "image": "p3.jpg",
+   "cx": 0.8,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Ağzında 64 ile 68 koni biçimli diş var.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Hareketsizken suyun altında iki saate kadar kalabiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.6,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Gruplar yarım daire çizip balıkları kıyıya sıkıştırıyor.",
+   "image": "p6.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Dişi 25 ile 80 yumurta bırakıyor; yalnızca yüzde onu açılıyor.",
+   "image": "p7.jpg",
+   "cx": 0.7,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Anne, yavrularını ağzında taşıyabiliyor.",
+   "image": "p8.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.55,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/107829684/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/186366900/original.jpg",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/186300612/original.jpg",
+   "author": "Marius Burger",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/432377934/original.jpeg",
+   "author": "Bud Lensing",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/330582852/original.jpeg",
+   "author": "bitsandbugs",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/4228077/original.jpeg",
+   "author": "Ken Sherlock",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/107830399/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/385925109/original.jpeg",
+   "author": "Andra Waagmeester",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
