@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2026-12-26 01:22 (TR)
+# YouTube büyüme raporu — 2026-12-26 07:23 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **126**, toplam izlenme 205772, video 246
+- Abone: **126**, toplam izlenme 209377, video 246
 - Abone değişimi: son 1 gün 1, son 7 gün 10 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **1002** (takılma eşiği 250).
@@ -97,7 +97,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1002** (takılma eşiği 250).
 | Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |
 |---|---|---|---|---|---|---|---|
 | 2026-11-02 | 53 | 995 | 0.0 | 30 | 4.2 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
-| 2026-11-07 | 48 | 408 | 0.0 | 29 | 6.3 dk (%21) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
+| 2026-11-07 | 48 | 409 | 0.2 | 29 | 6.3 dk (%21) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
 | 2026-11-11 | 44 | 122 | 0.0 | 30 |  |  | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
 | 2026-11-14 | 41 | 330 | 0.0 | 28 | 4.9 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 37 | 135 | 0.0 | 29 |  |  | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
@@ -108,7 +108,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1002** (takılma eşiği 250).
 | 2026-12-05 | 20 | 352 | 1.7 | 29 | 4.2 dk (%14) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 | 2026-12-09 | 16 | 18 | 0.2 | 30 |  |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
 | 2026-12-12 | 13 | 93 | 0.2 | 11 |  |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 9 | 25 | 2.0 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
+| 2026-12-16 | 9 | 26 | 2.2 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
 | 2026-12-19 | 6 | 8 | 1.2 | 11 |  |  | Dünyanın En Güçlü Isırığı Hangi Hayvanda? [a0qvy2sh8rc] |
 | 2026-12-23 | 2 | 14 | 7.0 | 11 |  |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
 
