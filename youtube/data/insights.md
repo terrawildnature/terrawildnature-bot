@@ -1,36 +1,37 @@
-# YouTube büyüme raporu — 2026-12-26 07:23 (TR)
+# YouTube büyüme raporu — 2026-12-26 13:24 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **126**, toplam izlenme 209377, video 246
-- Abone değişimi: son 1 gün 1, son 7 gün 10 (None = henüz yeterli ölçüm yok)
+- Abone: **127**, toplam izlenme 209377, video 248
+- Abone değişimi: son 1 gün 2, son 7 gün 11 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **1002** (takılma eşiği 250).
-İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.39). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
+İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.40). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
 
 ## Haftalık gidiş (48 saat medyanı)
 
 | Hafta | Short | Medyan | Toplam |
 |---|---|---|---|
 | 2026-11-16 | 4 | 496 | 1960 |
-| 2026-11-23 | 32 | 798 | 19225 |
+| 2026-11-23 | 32 | 866 | 20101 |
 | 2026-11-30 | 29 | 932 | 24029 |
-| 2026-12-07 | 33 | 1010 | 29788 |
-| 2026-12-14 | 34 | 1005 | 33250 |
-| 2026-12-21 | 15 | 962 | 12199 |
+| 2026-12-07 | 33 | 1010 | 28613 |
+| 2026-12-14 | 34 | 1007 | 33349 |
+| 2026-12-21 | 17 | 962 | 14152 |
 
 ## Formatlar
 
 | Format | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
 | yakindan | 4 | 1016 | %0 | %39 | 0.00 | active |
+| tahmin | 10 | 1009 | %0 | %39 | 0.39 | active |
 | reels | 4 | 1009 | %0 | %33 | 0.23 | active |
-| tahmin | 10 | 1006 | %0 | %38 | 0.39 | active |
 | docmini | 4 | 1006 | %0 | %36 | 0.50 | trial |
-| piksel | 6 | 998 | %0 | %36 | 0.17 | active |
-| mini | 16 | 994 | %12 | %33 | 0.70 | active |
-| gercek | 9 | 991 | %0 | %32 | 0.00 | active |
+| piksel | 5 | 1005 | %0 | %35 | 0.20 | active |
+| gercek | 8 | 998 | %0 | %32 | 0.00 | active |
+| mini | 17 | 997 | %12 | %33 | 0.70 | active |
 | bilmece | 4 | 982 | %0 | %31 | 0.76 | trial |
+| fragman | 1 | 955 | %0 |  |  | trial |
 | top3 | 3 | 230 | %67 | %64 | 0.81 | active |
 
 ## Yükleme saati (TR)
@@ -38,39 +39,39 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1002** (takılma eşiği 250).
 | Saat | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
 | 16 | 12 | 1012 | %0 | %34 | 0.56 |  |
-| 13 | 12 | 1005 | %8 | %37 | 0.36 |  |
-| 23 | 13 | 1004 | %8 | %36 | 0.33 |  |
-| 19 | 11 | 1003 | %0 | %32 | 0.47 |  |
-| 11 | 12 | 956 | %17 | %36 | 0.20 |  |
+| 19 | 12 | 1005 | %0 | %33 | 0.43 |  |
+| 23 | 12 | 1005 | %8 | %38 | 0.36 |  |
+| 13 | 13 | 1003 | %8 | %37 | 0.36 |  |
+| 11 | 11 | 955 | %18 | %36 | 0.25 |  |
 
 ## Bir önceki Short'a uzaklık
 
 | Ara | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| >=60 dk | 60 | 1002 | %7 | %36 | 0.39 |  |
+| >=60 dk | 60 | 1002 | %7 | %36 | 0.40 |  |
 
 ## Canlı grubu
 
 | Grup | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
+| sürüngen | 13 | 1012 | %0 | %36 | 0.29 |  |
 | memeli | 22 | 1008 | %9 | %35 | 0.69 |  |
 | balık | 2 | 1008 | %0 | %47 | 0.51 |  |
-| sürüngen | 13 | 1007 | %0 | %36 | 0.29 |  |
-| kuş | 22 | 988 | %5 | %34 | 0.15 |  |
+| kuş | 22 | 975 | %5 | %35 | 0.16 |  |
 | böcek/örümcek | 1 | 108 | %100 |  |  |  |
 
 ## Başlık tipi
 
 | Başlık | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| düz | 8 | 1006 | %0 | %37 | 0.12 |  |
-| soru (?) | 28 | 1002 | %0 | %35 | 0.29 |  |
-| ünlem (!) | 24 | 998 | %17 | %34 | 0.63 |  |
+| düz | 7 | 1007 | %0 | %36 | 0.14 |  |
+| soru (?) | 27 | 1003 | %0 | %37 | 0.30 |  |
+| ünlem (!) | 26 | 998 | %15 | %34 | 0.63 |  |
 
 ## Plan (shorts.py bunu uyguluyor)
 
 - Yükleme saatleri: 10:05, 13:05, 16:05, 19:05, 23:05, en az 60 dk ara
-- Formatlar: tahmin (active, ağırlık 1.02), top3 (active, ağırlık 0.31), piksel (active, ağırlık 0.5), yakindan (active, ağırlık 0.51), reels (active, ağırlık 0.51), mini (active, ağırlık 1.77), gercek (active, ağırlık 0.49), docmini (trial, ağırlık 1.2), bilmece (trial, ağırlık 1.2), fragman (trial, ağırlık 1.2)
+- Formatlar: tahmin (active, ağırlık 0.99), top3 (active, ağırlık 0.31), piksel (active, ağırlık 0.51), yakindan (active, ağırlık 0.51), reels (active, ağırlık 0.51), mini (active, ağırlık 1.72), gercek (active, ağırlık 0.5), docmini (trial, ağırlık 1.2), bilmece (trial, ağırlık 1.2), fragman (trial, ağırlık 1.2)
 - Short'a çevrilmeyen canlı grupları: deniz omurgasızı
 - Kaldırılanlar: kart — 2026-12-02 17:17: medyan 421 (genel 859), takılma %40, yalan — 2026-12-02 05:15: medyan 103 (genel 777), takılma %60, ipucu — 2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı
 
@@ -105,10 +106,10 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1002** (takılma eşiği 250).
 | 2026-11-25 | 30 | 169 | 0.8 | 31 |  |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
 | 2026-11-28 | 27 | 161 | 0.0 | 29 |  |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 | 2026-12-02 | 23 | 281 | 0.3 | 27 | 4.5 dk (%17) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 20 | 352 | 1.7 | 29 | 4.2 dk (%14) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-05 | 20 | 353 | 1.8 | 29 | 4.2 dk (%14) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 | 2026-12-09 | 16 | 18 | 0.2 | 30 |  |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
 | 2026-12-12 | 13 | 93 | 0.2 | 11 |  |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 9 | 26 | 2.2 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
+| 2026-12-16 | 9 | 26 | 0.8 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
 | 2026-12-19 | 6 | 8 | 1.2 | 11 |  |  | Dünyanın En Güçlü Isırığı Hangi Hayvanda? [a0qvy2sh8rc] |
 | 2026-12-23 | 2 | 14 | 7.0 | 11 |  |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
 
