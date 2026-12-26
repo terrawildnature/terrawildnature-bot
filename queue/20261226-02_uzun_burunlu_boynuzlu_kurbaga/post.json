@@ -1,0 +1,108 @@
+{
+  "name": "uzun burunlu boynuzlu kurbağa",
+  "group": "amfibi",
+  "hook_style": "benzetme",
+  "title": [
+    [
+      [
+        "BU KURBAĞA",
+        "W"
+      ]
+    ],
+    [
+      [
+        "KURU YAPRAK",
+        "R"
+      ]
+    ],
+    [
+      [
+        "GİBİ GİZLENİYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BOYNUZLU KURBAĞA",
+  "card_top": [
+    "Gözlerinin ve burnunun üstü",
+    "boynuz gibi sivriliyor."
+  ],
+  "card_bottom": [
+    "Orman zemininde kuru yaprak",
+    "gibi kamufle olur, hareketsiz",
+    "bekler ve avına fırlar."
+  ],
+  "right": [
+    "Tayland'dan Borneo'ya kadar",
+    "yağmur ormanlarında yaşar.",
+    "Boyu 10-12 cm'ye ulaşır.",
+    "Örümcek, kemirgen, kertenkele",
+    "ve başka kurbağa yer."
+  ],
+  "loc": "Güneydoğu Asya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.8
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/608769197/original.jpg",
+      "author": "Marius Burger",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/351378916/original.jpeg",
+      "author": "James Eaton",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/430936284/original.jpeg",
+      "author": "Max Tibby",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Güneydoğu Asya yağmur ormanlarının uzun burunlu boynuzlu kurbağası, göz ve burun üstündeki sivri çıkıntılarla kuru yaprağa dönüşüp hareketsiz bekliyor, avı yaklaşınca fırlayıp yutuyor. 🐸🍂\n\n#terrawildnature #ilginçbilgiler #boynuzlukurbağa",
+  "quiz": {
+    "yt_title": "Bu Kurbağa Kuru Yaprağa Dönüşüyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "BOYNUZ GİBİ ÇIKINTI",
+        "text": "Göz üstleri ve burnu, uzun üçgen boynuzlara benzeyen çıkıntılar yapıyor."
+      },
+      {
+        "title": "YAPRAK KAMUFLAJI",
+        "text": "Kahverengi derisi sayesinde orman zeminindeki yaprakların arasında kaybolup gidiyor."
+      },
+      {
+        "title": "HAREKETSİZ AVCI",
+        "text": "Saatlerce bekliyor, avı yaklaşınca saldırıp bir hamlede yutuyor."
+      }
+    ],
+    "en": {
+      "title": "This Frog Turns Into a Dead Leaf. Can You Name It?",
+      "description": "The Malayan horned frog has pointed, horn-like projections above its eyes and snout, blends into the leaf litter with its brown skin, and lies still until prey passes, then lashes out and swallows it. It is the long-nosed horned frog."
+    }
+  }
+}

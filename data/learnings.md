@@ -1028,3 +1028,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te Dreamlike/Serpentine_Trek/Feral_Chase/Frozen_Star müzikleri güçlü ama son 3-9 Reels'te kullanıldıkları için bu sefer Deep_Haze seçildi; gönderide balık/omurgasız/tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: gözlüklü kayman (sürüngen, tuhaf yetenek: soğukta kararan deri, Deep_Haze). Gönderi kuyruğu 16 klasör (12 normal + 4 zz_) olduğundan gönderi üretilmedi. Elenenler: Asian su varanı (iNat'ta ölü/bulanık), batı elmas sırtlı çıngıraklı yılan (kamuflajlı/ölü fotoğraflar), gergedan iguanası (zaten kullanılmış).
 - Sonra kontrol et: normal gönderi sayısı 15'in altına düşerse (zz_ hariç) üret; yılanlar iNat'ta zor fotoğraflanıyor, timsahgiller ve açık arazi hayvanlarında iyi foto bulmak kolay.
+
+## 2026-12-26 (öğleden sonra çalıştırması)
+- Rapordan öğrenilen: Reels'te sürüngen güçlü (içerik 1,47), tehlike kancası 1,55, Feral_Chase müziği 1,96; gönderide balık/omurgasız/tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: Nil varanı (sürüngen, tehlike, Feral_Chase). Gönderi 14→15: uzun burunlu boynuzlu kurbağa (amfibi, benzetme; keşif). Elenen: Goliat kurbağası (iNat'ta yalnızca 2 foto).
+- Sonra kontrol et: amfibi gönderisinin içeriği ≥1,0 mı; Nil varanı Reels'inin tehlike kancası ≥1,2 mi. Wikipedia raw sorgularında 429 çıkıyor, aralara 30-45 sn bekle.
