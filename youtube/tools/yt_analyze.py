@@ -116,6 +116,9 @@ def main():
     by_gap = table(lambda v: "<60 dk" if (v["gap_min"] or 999) < 60 else ">=60 dk")
     by_group = table(lambda v: v.get("group") or "?")
     by_title = table(lambda v: "soru (?)" if "?" in v["title"] else ("ünlem (!)" if "!" in v["title"] else "düz"))
+    # length: Shorts stall at ~1.000 views and a shorter Short is watched to a larger share (2026-12-27: 25-34 sn %44,
+    # 45+ sn %33), which is what lets YouTube push it past the first test audience
+    by_len = table(lambda v: "<25 sn" if v["sec"] < 25 else "25-34 sn" if v["sec"] < 35 else "35-44 sn" if v["sec"] < 45 else "45+ sn")
 
     # ---- formats: weight by performance, retire the ones that keep failing ----
     now_s = dt.datetime.now(TR).strftime("%Y-%m-%d %H:%M")
@@ -223,6 +226,7 @@ def main():
     L += dump("Bir önceki Short'a uzaklık", by_gap, "Ara")
     L += dump("Canlı grubu", by_group, "Grup")
     L += dump("Başlık tipi", by_title, "Başlık")
+    L += dump("Süre", by_len, "Süre")
     L += ["", "## Plan (shorts.py bunu uyguluyor)", "",
           f"- Yükleme saatleri: {', '.join(f'{h}:05' for h in plan['hours_tr'])}, en az {plan['min_gap_min']} dk ara",
           "- Formatlar: " + ", ".join(f"{f} ({e['status']}, ağırlık {e['weight']})" for f, e in fm.items()
@@ -255,8 +259,10 @@ def main():
     L += ["", "## Belgeseller", "", f"Son 7 günde tüm belgesellerin izlenmesi: **{this_week}** (önceki 7 gün {last_week})."]
     if last_week >= 50 and this_week < last_week / 2:
         L += ["", f"**BELGESEL ALARMI:** izlenme yarıdan fazla düştü ({last_week} → {this_week}). GROWTH.md bölüm 4.0'ı uygula."]
-    L += ["", "| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |",
-          "|---|---|---|---|---|---|---|---|"]
+    L += ["", "Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oranı (Reporting API, 1-2 gün gecikmeli). "
+          "TO %3'ün altındaysa kapak/başlık zayıf; Ort. izlenen 4 dk'nın altındaysa içerik/açılış zayıf.",
+          "", "| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Gösterim | TO | Abone | Başlık |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
     for vid, v in docs:
         age = (dt.datetime.now(dt.timezone.utc) - ts(v["published_at"])).days
         s = sorted(series.get(vid, []))
@@ -266,7 +272,8 @@ def main():
         watched = (f"{v['a_averageViewDuration'] / 60:.1f} dk (%{v['a_averageViewPercentage']:.0f})"
                    if "a_averageViewDuration" in v else "")
         L.append(f"| {v['published_at'][:10]} | {age} | {v['views']} | {'' if rate is None else f'{rate:.1f}'} | "
-                 f"{v['sec'] // 60} | {watched} | "
+                 f"{v['sec'] // 60} | {watched} | {v.get('r_impressions', '')} | "
+                 f"{'' if 'r_ctr' not in v else '%' + str(v['r_ctr'])} | "
                  f"{v.get('a_subscribersGained', '')} | {v['title']} [{vid}] |")
     L += ["", "## Geçmiş kararlar", ""] + [f"- {h}" for h in plan["history"][-20:]]
     (DATA / "insights.md").write_text("\n".join(L) + "\n", encoding="utf-8")

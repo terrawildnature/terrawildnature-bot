@@ -87,6 +87,41 @@ def analytics(tok):
     return {row[0]: {"a_" + n: row[i] for i, n in enumerate(names) if n != "video"} for row in r.get("rows", [])}
 
 
+def reach(tok):
+    """Thumbnail impressions and click-through rate per video from the YouTube Reporting API (job
+    channel_reach_basic_a1, created 2026-12-27; the Analytics API has no impressions). Daily CSV reports are summed
+    into youtube/data/reach.json once each. Returns {video: {"r_impressions": n, "r_ctr": %}}; {} when unavailable."""
+    f = DATA / "reach.json"
+    try:
+        store = json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        store = {"done": [], "days": {}}
+    try:
+        base = "https://youtubereporting.googleapis.com/v1/jobs"
+        jobs = json.load(request(base, tok, method="GET")).get("jobs", [])
+        job = next(j["id"] for j in jobs if j["reportTypeId"] == "channel_reach_basic_a1")
+        reports = json.load(request(f"{base}/{job}/reports", tok, method="GET")).get("reports", [])
+        for r in reports:
+            if r["id"] in store["done"]:
+                continue
+            rows = csv.DictReader(request(r["downloadUrl"], tok, method="GET").read().decode("utf-8").splitlines())
+            for row in rows:
+                day = store["days"].setdefault(row["video_id"], {}).setdefault(row["date"], [0, 0.0])
+                n = int(float(row.get("video_thumbnail_impressions") or 0))
+                day[0] += n
+                day[1] += n * float(row.get("video_thumbnail_impressions_ctr") or 0)   # clicks, CTR is a fraction
+            store["done"].append(r["id"])
+        f.write_text(json.dumps(store), encoding="utf-8")
+    except Exception as e:
+        print(f"reach report not available: {e}")
+    out = {}
+    for vid, days in store["days"].items():
+        n = sum(d[0] for d in days.values())
+        if n:
+            out[vid] = {"r_impressions": n, "r_ctr": round(100 * sum(d[1] for d in days.values()) / n, 2)}
+    return out
+
+
 def main():
     tok = access_token()
     ch = api("channels", tok, part="statistics,contentDetails", mine="true")["items"][0]
@@ -105,7 +140,7 @@ def main():
 
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     DATA.mkdir(parents=True, exist_ok=True)
-    meta, videos, an = known(), {}, analytics(tok)
+    meta, videos, an, rc = known(), {}, analytics(tok), reach(tok)
     for v in items:
         st, sn = v["status"], v["snippet"]
         public = st["privacyStatus"] == "public"
@@ -119,7 +154,8 @@ def main():
                            **{x: k[x] for x in ("source", "group", "hook_style", "music", "doc") if k.get(x)},
                            "views": int(v["statistics"].get("viewCount", 0)),
                            "likes": int(v["statistics"].get("likeCount", 0)),
-                           "comments": int(v["statistics"].get("commentCount", 0)), **an.get(v["id"], {})}
+                           "comments": int(v["statistics"].get("commentCount", 0)), **an.get(v["id"], {}),
+                           **rc.get(v["id"], {})}
     (DATA / "videos.json").write_text(json.dumps(videos, ensure_ascii=False, indent=1), encoding="utf-8")
 
     snap = DATA / "snapshots.csv"

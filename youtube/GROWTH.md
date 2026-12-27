@@ -45,6 +45,13 @@ Kullanıcı bu çalıştırmayı izlemiyor. Soru sorma, kararını kendin ver.
   - Sebep "belirgin değil" ise videonun kurgusuna bak. Aynı postu aynı formatla yerelde üret (bölüm 2'deki test komutu), karelere Read ile bak. İlk 2 saniye merak uyandırıyor mu? Kapak okunuyor mu? Hayvan net mi?
   - Bulduğun sebebi `learnings.md`'ye yaz.
 
+## 1.5 Sahibinin büyüme kuralı (2026-12-27): "hep artış, konsepti bozmadan, hedef 1 milyon abone"
+
+- Her çalıştırma **ölçülebilir en az bir değişiklik** yapar (format, süre, saat, kanca, kapak, başlık, belgesel kuralı) ve bir önceki değişikliğin sonucunu rakamla değerlendirir: tutan kalır ve güçlenir, tutmayan geri alınır. "Değişiklik yok" ancak son 7 gün hem izlenme hem abone önceki 7 günden yüksekse kabul edilir.
+- Her boyuta bak: format, saat, **süre** (raporda "Süre" tablosu), canlı grubu, başlık tipi, kanca, müzik; belgesellerde ayrıca gösterim, TO (tıklanma oranı) ve ortalama izlenen dakika. Artışta olanı çoğalt, düşüşte olanı azalt/kaldır.
+- **Shorts tavanı:** 1 Aralık'tan beri Short'ların neredeyse hepsi 48 saatte ~1.000 izlenmede duruyor (en yüksek ~1.200). YouTube her Short'u ~1.000 kişilik ilk kitleye gösteriyor, kimse bunu geçemiyor. Geçmenin yolu **izlenme oranı** (şu an %33-44; hedef ≥ %55) ve ilk 1 saniyedeki kanca. Bu tavan kırılana kadar her çalıştırmada izlenme oranını yükseltecek bir deneme yap (daha kısa kurgu, ilk karede en çarpıcı görüntü, ölü saniyeleri kesme, döngüye giren son). Ömür boyu en çok izlenen Short'lar (Takahe 5.051, Etiyopya kurdu 4.097, mandril 2.393) "nadir/en büyük + adı" kancalı belgesel anlatımlı Reels'lerdi.
+- Konsept değişmez: hayvan odaklı, doğru bilgi, kanalın görsel kimliği ve Instagram şablonu sabit.
+
 ## 2. Shorts formatları
 
 Formatlar `youtube/tools/short_formats.py` içinde. `tahmin` formatı `quiz_short.py` içinde. Tüm formatlar postun `post.json` verisinden üretilir.
@@ -103,7 +110,8 @@ Tek format eklemenin sebebi, etkisinin ölçülebilmesi.
 - Son mesajında alarmı ve yaptığını açıkça yaz.
 
 **Paket yenileme (başlık ve kapak):**
-- Hangi belgeseller: 7 günden eski, "Son 7 gün/gün" 15'in altında, son 14 günde yenilenmemiş olanlar.
+- Önce TO'ya bak (tabloda "TO" sütunu): **TO %3'ün altındaki** her belgesel adaydır, en düşük TO'dan başla. Yeni kapak `ROUTINE.md` bölüm 5'teki 27.12 kapak kuralına uysun (2 satır, yakın ve tuhaf tek hayvan, `zoom` 1.6-2.2, `"bar": false`).
+- Ayrıca: 7 günden eski, "Son 7 gün/gün" 15'in altında, son 14 günde yenilenmemiş olanlar.
 - Her çalıştırmada en fazla 2 belgesel.
 - **Yeni başlık:**
   - en fazla 60 karakter, merak uyandıran, bir anahtar kelime içeren
