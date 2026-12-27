@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Doğu kahverengi yılan",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Shamanistic.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p4.jpg",
+  "cx": 0.4,
+  "cy": 0.2,
+  "title": [
+   [
+    [
+     "SADECE 3",
+     "R"
+    ]
+   ],
+   [
+    [
+     "MİLİGRAMI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "İNSANI",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÖLDÜRÜR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Avustralya'da En Çok Can Alan Yılan: Doğu Kahverengi",
+ "en": {
+  "title": "Australia's Deadliest Snake by Bites: Eastern Brown",
+  "description": "The eastern brown snake causes more snakebite deaths in Australia than any other species, and a lethal dose for a human is only about 3 milligrams of its venom."
+ },
+ "caption": "Avustralya'da diğer tüm türlerden fazla yılan ölümüne yol açan doğu kahverengi yılanın öldürücü zehir dozu insan için yalnızca üç miligram. 🐍⚠️\n\n#terrawildnature #dogukahverengiyilan\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/346966429/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/474243645/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/349632337/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/254288164/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/254288241/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/346795945/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/207964747/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Avustralya'da yılan ölümlerine en çok bu yılan yol açıyor.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.62,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı doğu kahverengi yılan; dünyanın en zehirli ikinci kara yılanı sayılıyor.",
+   "image": "p1.jpg",
+   "cx": 0.6,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Dişleri yalnızca üç milimetre kadar ama zehri çok güçlü.",
+   "image": "p5.jpg",
+   "cx": 0.55,
+   "cy": 0.65,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bir insan için öldürücü doz sadece üç miligram.",
+   "image": "p2.jpg",
+   "cx": 0.55,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Zehri kanı bozup kanamaya ve kalp durmasına yol açabiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.4,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Tehdit hissedince gövdesini dikleştirip boynunu S şeklinde kıvırıyor.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.62,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Çok hızlı; bir doğa bilimciye göre tam koşan insanı geride bırakabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Çiftliklerde ve şehir kenarlarında, ev faresi peşinde yaşıyor.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.55,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.62,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/346966429/original.jpeg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/474243645/original.jpeg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/349632337/original.jpeg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/254288164/original.jpeg",
+   "author": "george_vaughan",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/254288241/original.jpeg",
+   "author": "george_vaughan",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/346795945/original.jpeg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/207964747/original.jpeg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
