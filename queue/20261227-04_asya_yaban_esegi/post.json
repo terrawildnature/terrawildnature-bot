@@ -1,0 +1,112 @@
+{
+  "name": "asya yaban eşeği",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU YABAN EŞEĞİ",
+        "W"
+      ]
+    ],
+    [
+      [
+        "SAATTE",
+        "W"
+      ],
+      [
+        " 64-70 KM",
+        "R"
+      ]
+    ],
+    [
+      [
+        "HIZLA KOŞUYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "ASYA YABAN EŞEĞİ",
+  "card_top": [
+    "Eşek akrabası ama saatte",
+    "64-70 km hızla koşabiliyor."
+  ],
+  "card_bottom": [
+    "Susuz bölgelerde kuru dere",
+    "yataklarında çukur kazıp yer",
+    "altındaki suya ulaşıyor."
+  ],
+  "right": [
+    "Çöl, bozkır ve step gibi",
+    "kurak bölgelerde yaşar.",
+    "Alt türlerinden ikisi",
+    "soyu tükenmiş durumda.",
+    "Gebelik süresi 11 aydır."
+  ],
+  "loc": "Asya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.31,
+      "cy": 0.4,
+      "zoom": 1.4
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.45,
+      "cy": 0.45,
+      "zoom": 1.4
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.35,
+      "cy": 0.6,
+      "zoom": 1.7
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348623222/original.jpeg",
+      "author": "Ramesh Shenai",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/76845423/original.jpg",
+      "author": "Pramod CL",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/529264005/original.jpg",
+      "author": "Gannu03",
+      "license": "CC BY-SA",
+      "public_domain": false
+    }
+  ],
+  "caption": "Asya yaban eşeği, akrabası olan eşeklerden farklı olarak saatte 64-70 kilometre hızla koşabiliyor ve susuz bölgelerde kuru dere yataklarında çukur kazarak yer altı suyuna ulaşıyor. 🐴💨\n\n#terrawildnature #ilginçbilgiler #asyayabaneşeği\n\n📷 Ramesh Shenai (CC BY), Pramod CL (CC BY), Gannu03 (CC BY-SA) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Eşek Akrabası Saatte 70 km Koşuyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "HIZLI KOŞUCU",
+        "text": "Dünyanın en hızlı memelileri arasında; saatte 64 ile 70 kilometreye çıkabiliyor."
+      },
+      {
+        "title": "SU KAZICI",
+        "text": "Su bulamazsa kuru dere yataklarında çukur kazıp yer altı suyuna ulaşıyor."
+      },
+      {
+        "title": "UZUN GEBELİK",
+        "text": "Dişiler yavruyu tam on bir ay karnında taşıyor."
+      }
+    ],
+    "en": {
+      "title": "This Donkey Relative Runs 70 km/h. Can You Name It?",
+      "description": "The onager, or Asiatic wild ass, is among the fastest mammals and can run 64 to 70 km/h. In dry areas it digs holes in riverbeds to reach water, and its gestation lasts 11 months."
+    }
+  }
+}

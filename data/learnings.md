@@ -1048,3 +1048,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike kancası (içerik 2,62) ve sürüngen (1,47) güçlü; gönderide balık/deniz omurgasızı/tuhaf görünüm zayıf.
 - Bugün uygulanan: Gönderi: tükürük kobrası (sürüngen, tehlike). Reels: su antilopu (memeli, tuhaf yetenek, Rites müziği); son Reels'ler sürüngen ağırlıklıydı, bu yüzden memeli seçildi. Sibirya misk geyiği iNaturalist'te çoğu fotoğraf dışkı olduğu için elendi.
 - Sonra kontrol et: su antilopu Reels'inin içerik değeri; zz_ klasörleri hâlâ bekliyor.
+
+## 2026-12-27 (öğleden sonra)
+- Rapordan öğrenilen: Reels'te tehlike kancası (içerik 1,53) ve sürüngen (1,70) güçlü; Reels müziklerinden Feral_Chase/Serpentine_Trek son 6'da kullanıldığı için Shamanistic seçildi; gönderide tuhaf görünüm/balık/omurgasız zayıf.
+- Bugün uygulanan: normal kuyruk (zz_ hariç) gönderi 13, Reels 8 idi. Reels: doğu kahverengi yılan (sürüngen, tehlike, Shamanistic). Gönderi: büyük gri baykuş (kuş, tuhaf yetenek), Asya yaban eşeği (memeli, sayı). Elenenler: sugar glider (iNat'ta kamera tuzağı/gece fotoğrafları), eski adaylar zaten kullanılmış.
+- Sonra kontrol et: Shamanistic müziğinin skoru; yılan fotoğrafları iNat'ta çoğunlukla ölü/uzak, açık arazi hayvanlarında iyi foto bulmak kolay; Wikipedia API 429 verirse `?action=raw` sayfası çalışıyor.

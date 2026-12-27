@@ -703,3 +703,5 @@ nyala | Tragelaphus angasii
 su antilopu (Reels) | Kobus ellipsiprymnus
 tükürük kobrası | Naja nigricollis
 doğu kahverengi yılan (Reels) | Pseudonaja textilis
+büyük gri baykuş | Strix nebulosa
+asya yaban eşeği (onager) | Equus hemionus

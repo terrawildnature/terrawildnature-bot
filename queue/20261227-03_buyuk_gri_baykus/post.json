@@ -1,0 +1,112 @@
+{
+  "name": "büyük gri baykuş",
+  "group": "kuş",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [
+      [
+        "BU BAYKUŞ KARIN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ALTINDAKİ",
+        "W"
+      ],
+      [
+        " AVI",
+        "R"
+      ]
+    ],
+    [
+      [
+        "SESİNDEN BULUR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BÜYÜK GRİ BAYKUŞ",
+  "card_top": [
+    "Kar altındaki kemirgeni",
+    "yalnızca sesinden buluyor."
+  ],
+  "card_bottom": [
+    "Karın içine kendi vücut",
+    "boyu kadar derine dalıp avı",
+    "yakalayabiliyor."
+  ],
+  "right": [
+    "Kuzey yarım kürenin tayga",
+    "ormanlarında yaşar.",
+    "Boyuyla dünyanın en büyük",
+    "baykuşudur; kabarık tüyleri",
+    "onu olduğundan iri gösterir."
+  ],
+  "loc": "Kuzey yarım küre",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.54,
+      "cy": 0.3,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.47,
+      "cy": 0.3,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.5,
+      "cy": 0.22,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/205267293/original.jpg",
+      "author": "Braden J. Judson",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/205267356/original.jpg",
+      "author": "Braden J. Judson",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/515845106/original.jpg",
+      "author": "Carter Dorscht",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Kuzeyin tayga ormanlarında yaşayan büyük gri baykuş, karın altında tünel açan kemirgenleri yalnızca işiterek bulup kendi vücut boyu kadar derine dalarak yakalıyor. 🦉❄️\n\n#terrawildnature #ilginçbilgiler #büyükgribaykuş",
+  "quiz": {
+    "yt_title": "Bu Baykuş Karın Altındaki Avı Duyuyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "KAR ALTINDAKİ AV",
+        "text": "Karın altında hareket eden kemirgenleri yalnızca kulağıyla bulabiliyor."
+      },
+      {
+        "title": "KARA DALIŞ",
+        "text": "Avını yakalamak için kendi vücut boyu kadar derin karın içine dalıyor."
+      },
+      {
+        "title": "DEV YÜZ DİSKİ",
+        "text": "Tüm yırtıcı kuşlar arasında en büyük yüz diskine sahip."
+      }
+    ],
+    "en": {
+      "title": "This Owl Hears Prey Under the Snow. Can You Name It?",
+      "description": "The great grey owl can locate rodents moving beneath the snow by hearing alone, then plunges into the snow as deep as its own body size to catch them. It also has the largest facial disc of any raptor."
+    }
+  }
+}
