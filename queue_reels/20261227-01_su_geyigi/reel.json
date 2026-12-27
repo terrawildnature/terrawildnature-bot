@@ -1,0 +1,174 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Su antilopu",
+ "group": "memeli",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Rites.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p4.jpg",
+  "cx": 0.25,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "BU ANTİLOP",
+     "R"
+    ]
+   ],
+   [
+    [
+     "KORKUNCA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KOKAN YAĞ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "SALGILIYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Kötü Kokulu Yağ Salgılayan Antilop: Su Antilopu",
+ "en": {
+  "title": "The Antelope That Sweats Smelly Grease: Waterbuck",
+  "description": "The waterbuck secretes a greasy, musky-smelling substance that repels predators and helps waterproof its body when it dives into water."
+ },
+ "caption": "Su antilopu vücudundan yırtıcıları uzak tutan kötü kokulu bir yağ salgılıyor; aynı salgın suya daldığında onu su geçirmez yapıyor. 🦌💧\n\n#terrawildnature #suantilopu\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/107336844/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/314694705/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/107828204/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/20778/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/235185246/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/110757726/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/400665132/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/314698595/original.jpeg"
+ },
+ "segments": [
+  {
+   "text": "Bu antilop vücudundan kötü kokulu yağ salgılıyor.",
+   "image": "p2.jpg",
+   "cx": 0.65,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Adı su antilopu; Sahra'nın güneyindeki Afrika'da yaşıyor.",
+   "image": "p1.jpg",
+   "cx": 0.45,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Bu salgının kokusu o kadar kötü ki yırtıcıları uzak tutuyor.",
+   "image": "p7.jpg",
+   "cx": 0.2,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Aynı salgın, suya daldığında vücudunu su geçirmez yapıyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.3,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Bu yüzden ona \"yağlı kob\" da deniyor.",
+   "image": "p5.jpg",
+   "cx": 0.4,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkekler 200 ile 260 kilo; boynuzları 99 santime kadar uzuyor.",
+   "image": "p2.jpg",
+   "cx": 0.6,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Boynuzlar sadece erkeklerde var ve önce geriye, sonra öne kıvrılıyor.",
+   "image": "p2.jpg",
+   "cx": 0.65,
+   "cy": 0.2,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Aslan ve Nil timsahı gibi avcılardan kaçmak için suya giriyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.6,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.55,
+   "motion": "zoom_out"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/107336844/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/314694705/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/107828204/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/20778/original.jpg",
+   "author": "Scott Loarie",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/235185246/original.jpeg",
+   "author": "n_armstrong",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/110757726/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/400665132/original.jpg",
+   "author": "walruswatermelon",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/314698595/original.jpeg",
+   "author": "Светлана Царахова",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ]
+}
