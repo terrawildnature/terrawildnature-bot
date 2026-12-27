@@ -1,0 +1,248 @@
+{
+ "02": [
+  {
+   "file": "02_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/347618149/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY-SA",
+   "author": "Francisco V. Bezerra Neto"
+  },
+  {
+   "file": "02_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/339541586/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Adam Jackson"
+  },
+  {
+   "file": "02_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/164195001/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Max G.W. Verheij"
+  }
+ ],
+ "03": [
+  {
+   "file": "03_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/608552270/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Jane Canaway"
+  },
+  {
+   "file": "03_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/460106690/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Eamonn Culhane"
+  },
+  {
+   "file": "03_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/455846402/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "themaskedlapwing"
+  }
+ ],
+ "04": [
+  {
+   "file": "04_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/445091065/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Christoph Moning"
+  },
+  {
+   "file": "04_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/445091039/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Christoph Moning"
+  },
+  {
+   "file": "04_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/445091082/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Christoph Moning"
+  }
+ ],
+ "07": [
+  {
+   "file": "07_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/339577066/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Diego Carús"
+  },
+  {
+   "file": "07_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/99667722/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Hugo Hulsberg"
+  },
+  {
+   "file": "07_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/603280153/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Vinicius Cerutti"
+  }
+ ],
+ "08": [
+  {
+   "file": "08_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/690443925/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Justin Philbois"
+  },
+  {
+   "file": "08_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/314079471/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Irene"
+  },
+  {
+   "file": "08_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/314079594/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Irene"
+  }
+ ],
+ "09": [
+  {
+   "file": "09_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/447301551/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Thierry Arbault"
+  },
+  {
+   "file": "09_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/107265190/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Gergely Nigg"
+  },
+  {
+   "file": "09_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/338432591/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Dario Taraborelli"
+  }
+ ],
+ "10": [
+  {
+   "file": "10_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/329339495/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Henggang Cui"
+  },
+  {
+   "file": "10_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/158168744/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Dave Brown"
+  },
+  {
+   "file": "10_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/452124133/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Allen Hurlbert"
+  }
+ ],
+ "13": [
+  {
+   "file": "13_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/117313425/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Alex Heyman"
+  },
+  {
+   "file": "13_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/117313521/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Alex Heyman"
+  },
+  {
+   "file": "13_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/45065479/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Randal"
+  }
+ ],
+ "14": [
+  {
+   "file": "14_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/216402786/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  },
+  {
+   "file": "14_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/395382645/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "steve b"
+  },
+  {
+   "file": "14_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/216402694/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Светлана Царахова"
+  }
+ ],
+ "15": [
+  {
+   "file": "15_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/483895522/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Jan Ebr & Ivana Ebrová"
+  },
+  {
+   "file": "15_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/483895506/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Jan Ebr & Ivana Ebrová"
+  },
+  {
+   "file": "15_2.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/119095776/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC BY",
+   "author": "Andrew Allen"
+  }
+ ],
+ "16": [
+  {
+   "file": "16_0.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/462268284/original.jpeg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "steve b"
+  },
+  {
+   "file": "16_1.jpg",
+   "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/631892480/original.jpg",
+   "source": "iNaturalist",
+   "license": "CC0",
+   "author": "Peter Gabler"
+  }
+ ]
+}

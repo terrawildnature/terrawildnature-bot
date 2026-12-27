@@ -1,0 +1,497 @@
+{
+ "title": "DÜNYANIN EN GÜRÜLTÜLÜ HAYVANLARI",
+ "subtitle": "Ormandan okyanusa · 10 canlı · 3 bölüm",
+ "mechanic": "decibel_meter",
+ "journey": {
+  "meter": false,
+  "stats": [],
+  "zones": [
+   [
+    0,
+    1,
+    "-"
+   ]
+  ],
+  "max": 1,
+  "palette": [
+   [
+    0,
+    [
+     8,
+     22,
+     18
+    ]
+   ],
+   [
+    1,
+    [
+     8,
+     22,
+     18
+    ]
+   ]
+  ],
+  "rays": 0,
+  "particles": "dust",
+  "glow": null,
+  "range_label": "NEREDE",
+  "card": [
+   40,
+   60,
+   1120,
+   630
+  ],
+  "sub_cx": 960,
+  "music": [
+   "Magic_Forest.mp3",
+   "Rites.mp3"
+  ]
+ },
+ "intro_photos": [
+  "15_0",
+  "04_0",
+  "10_0",
+  "14_0"
+ ],
+ "outro_photos": [
+  "16_0",
+  "15_1",
+  "14_0",
+  "10_0",
+  "08_0",
+  "04_0"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "depth": 0,
+   "text": "Üç ila beş santimetrelik bir karides, kıskacını kapattığında suyun içinde iki yüz on sekiz desibellik bir patlama yaratıyor. Bu patlama küçük balıkları öldürecek kadar güçlü. Ama listenin zirvesindeki ses bundan da yüksek. Şimdi ses ölçerimizi açıyoruz.",
+   "text_en": "A shrimp only 3 to 5 centimetres long creates a 218-decibel blast underwater when it snaps its claw shut. The blast is strong enough to kill small fish. But the sound at the top of our list is even louder. Now we switch on our sound meter."
+  },
+  {
+   "type": "zone",
+   "depth": 0,
+   "name": "ORMANIN ÇIĞLIKLARI",
+   "name_en": "CRIES OF THE FOREST",
+   "range": "Çok yakından ölçülen desibeller",
+   "range_en": "Decibels measured up close",
+   "mode": 0,
+   "color": [
+    84,
+    226,
+    130
+   ],
+   "scale": {
+    "label": "dB · HAVA",
+    "min": 40,
+    "max": 140,
+    "ticks": [
+     40,
+     60,
+     80,
+     100,
+     120,
+     140
+    ],
+    "bands": [
+     [
+      40,
+      85,
+      [
+       70,
+       180,
+       90
+      ]
+     ],
+     [
+      85,
+      115,
+      [
+       235,
+       190,
+       40
+      ]
+     ],
+     [
+      115,
+      140,
+      [
+       220,
+       50,
+       40
+      ]
+     ]
+    ]
+   },
+   "text": "İlk bölümde sesleri, hayvana çok yakından ölçülen desibel değerleriyle karşılaştırıyoruz.",
+   "text_en": "In the first chapter we compare sounds by their decibel levels, measured very close to the animal."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Çığlıkçı Piha",
+   "name_en": "Screaming Piha",
+   "latin": "Lipaugus vociferans",
+   "range": "Amazon",
+   "range_en": "Amazon",
+   "gauge": 116,
+   "lcd": "116",
+   "unit": "dB",
+   "lcd_sub": "BİR ÖLÇÜMDE",
+   "portrait": [
+    0.58,
+    0.4
+   ],
+   "portrait_zoom": 0.5,
+   "text": "İlk kaydımız Amazon ormanından. Çığlıkçı piha, gri tüylü, sıradan görünüşlü bir kuş. Ama ötüşü bir metreden yüz on desibeli aşıyor ve bir ölçümde yüz on altı desibel kaydedildi. Araştırmacılara göre bu ses, insan kulağı için rahatsızlık ile acı arasında bir yerde. Ünlü üç heceli çığlığı, yağmur ormanında dört yüz metre öteden duyulabiliyor. Erkekler, bazen otuz kuşun toplandığı kur alanlarında dişileri yalnızca sesleriyle etkilemeye çalışıyor; bilinen bir dansları yok. Ötüş sırasında erkek, gövdesini hızla öne ve arkaya sallıyor.",
+   "text_en": "Our first recording comes from the Amazon rainforest. The screaming piha is a grey, ordinary-looking bird. But its song exceeds 110 decibels at one metre, and one measurement recorded 116 decibels. According to researchers, for human ears this lies somewhere between discomfort and pain. Its famous three-note cry can be heard through 400 metres of rainforest. Males, sometimes gathering in groups of up to 30 at their display sites, court females with their voices alone; no physical display is known. While singing, the male tips vigorously forward and back."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Yeşil Ağustosböceği",
+   "name_en": "Greengrocer Cicada",
+   "latin": "Cyclochila australasiae",
+   "range": "Avustralya",
+   "range_en": "Australia",
+   "gauge": 120,
+   "lcd": "120",
+   "unit": "dB",
+   "lcd_sub": "ERKEĞİN ÖTÜŞÜ",
+   "portrait": [
+    0.78,
+    0.42
+   ],
+   "portrait_zoom": 0.45,
+   "text": "İkinci kaydımız Avustralya'dan. Yeşil ağustosböceği, dünyanın en gürültülü böceklerinden biri. Erkeğin sert ve tiz ötüşü yüz yirmi desibele ulaşabiliyor. Sesi, gövdesindeki zarların kaburgalarını hızla bükerek çıkarıyor ve bir hava kesesinde yükseltiyor. Peki bu gürültüye kendisi nasıl dayanıyor? Ağustosböcekleri öterken kendi kulak zarlarını devre dışı bırakıyor. Hayatının yaklaşık yedi yılını yer altında, köklerden özsu emen bir nimf olarak geçiriyor; yetişkin olarak ise yalnızca altı hafta yaşıyor. Listenin devamı daha da gürültülü; bu tür belgeselleri kaçırmamak için kanala abone olabilirsiniz.",
+   "text_en": "Our second recording comes from Australia. The greengrocer is one of the loudest insects in the world. The male's harsh, high-pitched call can reach 120 decibels. It makes the sound by rapidly buckling the ribs of membranes on its body and amplifies it in an air sac. So how does it survive its own noise? Cicadas disable their own eardrums while calling. It spends about seven years underground as a nymph drinking sap from roots, but lives only six weeks as an adult. The rest of the list is even louder; subscribe to the channel so you don't miss documentaries like this."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Beyaz Çan Kuşu",
+   "name_en": "White Bellbird",
+   "latin": "Procnias albus",
+   "range": "Güney Amerika",
+   "range_en": "South America",
+   "gauge": 125,
+   "lcd": "125",
+   "unit": "dB",
+   "lcd_sub": "1 METREYE GÖRE",
+   "portrait": [
+    0.52,
+    0.4
+   ],
+   "portrait_zoom": 0.45,
+   "text": "Ve havadaki rekor sahibi. Beyaz çan kuşu, dünyanın en gürültülü kuşu kabul ediliyor. Ötüşü, bir metre mesafeye göre yüz yirmi beş desibele ulaşıyor ve bu rekoru çığlıkçı pihadan aldı. Erkeğin tüyleri bembeyaz, gagasının dibinden ise siyah, etli bir sarkıt uzanıyor. Ağaç tepelerinde öterken bu sarkıtı şişiriyor. Sesi, çatlak bir çana art arda vurulan iki darbeye benzetiliyor. Erkek ilk notada başını sağa, ikincisinde sola savuruyor. Dişiler ise bambaşka; zeytin yeşili ve sarı. Venezuela'dan Guyanalar'a ve kuzey Brezilya'ya kadar nemli ormanlarda yaşıyor ve meyveyle besleniyor.",
+   "text_en": "And now the record holder in the air. The white bellbird is believed to be the world's loudest bird. Its call reaches 125 decibels at an equivalent distance of one metre, and it took this record from the screaming piha. The male is pure white, with a black, fleshy wattle hanging from the base of its bill. It inflates this wattle while calling from the treetops. The call is likened to two sharp blows on a cracked bell. The male swings his head to the right for the first note and to the left for the second. Females look completely different: olive green and yellow. It lives in humid forests from Venezuela to the Guianas and northern Brazil, and feeds on fruit."
+  },
+  {
+   "type": "landmark",
+   "depth": 0,
+   "name": "Yarasaların çığlığı",
+   "name_en": "The cry of bats",
+   "value": "140+ dB",
+   "tag": "KIYAS",
+   "gauge": 140,
+   "lcd": "140+",
+   "unit": "dB",
+   "lcd_sub": "YARASA ÇAĞRISI",
+   "text": "Peki havada bundan daha yüksek bir ses var mı? Bazı yarasaların ses çağrıları yüz kırk desibeli aşabiliyor. Ama gece boyunca bu çığlıkları duymuyoruz, çünkü çoğu insan kulağının duyamayacağı kadar tiz.",
+   "text_en": "Is there an even louder sound in the air? Some bat calls can exceed 140 decibels. Yet we don't hear these cries at night, because most of them are too high-pitched for the human ear."
+  },
+  {
+   "type": "zone",
+   "depth": 0,
+   "name": "KİLOMETRELERCE ÖTEDEN",
+   "name_en": "FROM KILOMETRES AWAY",
+   "range": "Sesin duyulabildiği mesafe",
+   "range_en": "How far the sound carries",
+   "mode": 1,
+   "color": [
+    255,
+    178,
+    40
+   ],
+   "scale": {
+    "label": "MENZİL · km",
+    "min": 0,
+    "max": 10,
+    "ticks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "bands": [
+     [
+      0,
+      4,
+      [
+       70,
+       180,
+       90
+      ]
+     ],
+     [
+      4,
+      7,
+      [
+       235,
+       190,
+       40
+      ]
+     ],
+     [
+      7,
+      10,
+      [
+       220,
+       50,
+       40
+      ]
+     ]
+    ]
+   },
+   "text": "İkinci bölümde ölçümü değiştiriyoruz. Artık desibele değil, sesin kaç kilometre öteden duyulabildiğine bakıyoruz. Bu bölümün hayvanları sesleriyle bölgelerini ilan ediyor, ailelerini bir arada tutuyor ya da eş arıyor. Bunun için kimi ağaçların en tepesine tırmanıyor, kimi de gecenin ya da sabahın sessiz saatlerini seçiyor.",
+   "text_en": "In the second chapter we change the measurement. We no longer look at decibels but at how many kilometres away a sound can be heard. The animals in this chapter use their voices to announce their territory, keep their family together or find a mate. To do so, some climb to the very tops of the trees, and others choose the quiet hours of the night or the early morning."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Kara Uluyan Maymun",
+   "name_en": "Black Howler",
+   "latin": "Alouatta caraya",
+   "range": "Güney Amerika",
+   "range_en": "South America",
+   "gauge": 2,
+   "lcd": "2",
+   "unit": "km",
+   "lcd_sub": "ULUMANIN MENZİLİ",
+   "portrait": [
+    0.58,
+    0.33
+   ],
+   "portrait_zoom": 0.4,
+   "text": "Bu bölümün ilk kaydı Güney Amerika ormanlarından. Kara uluyan maymun, Yeni Dünya'nın en büyük maymunları arasında. Uluması, primatların en güçlü seslerinden biri ve iki kilometre öteden duyulabiliyor. Sesin sırrı gırtlaktaki dil kemiğinde. Erkeklerde bu kemik daha büyük ve ulumalar için bir ses odası gibi çalıştığı düşünülüyor. Erkeklerin kürkü simsiyah, dişiler ve yavrular ise altın sarısı. Çoğunlukla şafakta uluyorlar ve bu sesle gruplar arasındaki mesafeyi koruyorlar.",
+   "text_en": "The first recording of this chapter comes from the forests of South America. The black howler is among the largest New World monkeys. Its howl is one of the strongest vocalizations of any primate and can be heard up to 2 kilometres away. The secret lies in the hyoid bone in its throat. In males this bone is larger and is thought to act as a chamber for the howls. Males have entirely black fur, while females and young are golden. They mostly howl around dawn, and use the sound to keep distance between groups."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "İndri",
+   "name_en": "Indri",
+   "latin": "Indri indri",
+   "range": "Madagaskar",
+   "range_en": "Madagascar",
+   "gauge": 4,
+   "lcd": "4",
+   "unit": "km",
+   "lcd_sub": "AĞAÇ TEPESİNDEN",
+   "portrait": [
+    0.62,
+    0.32
+   ],
+   "portrait_zoom": 0.42,
+   "text": "Madagaskar'a geçiyoruz. İndri, yaşayan en büyük lemurlardan biri ve neredeyse hiç kuyruğu yok. Bu lemurlar aile hâlinde şarkı söylüyor. Şarkıya başlamadan önce ağaçların tepesine çıkıyorlar ve böylece sesleri dört kilometre öteye ulaşabiliyor. Bir şarkı kırk beş saniyeden üç dakikayı aşan sürelere kadar sürüyor. Önce bütün grup birlikte kükrüyor, sonra yetişkin çift uzun notalarla şarkıyı sürdürüyor ve inen notalarla düet yapıyor. Bir grup neredeyse her gün, günde yedi kereye kadar şarkı söyleyebiliyor. Ne yazık ki indrinin nesli kritik tehlike altında.",
+   "text_en": "We move on to Madagascar. The indri is one of the largest living lemurs, and it has only a rudimentary tail. These lemurs sing as a family. Before singing they climb to the treetops, which allows their voices to carry up to 4 kilometres. A song lasts from 45 seconds to more than 3 minutes. First the whole group roars together, then the adult pair carries the song with long notes and duets with descending phrases. A group sings almost every day, up to seven times a day. Sadly, the indri is critically endangered."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Balaban",
+   "name_en": "Eurasian Bittern",
+   "latin": "Botaurus stellaris",
+   "range": "Avrasya, Afrika",
+   "range_en": "Eurasia, Africa",
+   "gauge": 4.8,
+   "lcd": "~5",
+   "unit": "km",
+   "lcd_sub": "SAKİN BİR GECEDE",
+   "portrait": [
+    0.48,
+    0.42
+   ],
+   "portrait_zoom": 0.5,
+   "text": "Sıradaki ses sazlıkların derinliğinden geliyor. Balaban, balıkçıl ailesinden iri ve tıknaz bir kuş. Baharda erkeğin çıkardığı derin ses, bir sis düdüğüne ya da böğüren bir boğaya benziyor ve sakin bir gecede yaklaşık beş kilometre öteden kolayca duyulabiliyor. Bu sesi, yemek borusundaki havayı güçlü kaslarla dışarı iterek çıkarıyor. Kendisini görmek ise çok zor. Tedirgin olunca gagasını dimdik yukarı kaldırıp donakalıyor ve çizgili tüyleri sazlıklarla bir oluyor. İngiltere'de bin sekiz yüzlerin sonunda yok oldu, bin dokuz yüz on bire kadar orada yeniden üremediği kaydedildi.",
+   "text_en": "The next sound comes from deep in the reed beds. The Eurasian bittern is a thickset bird of the heron family. In spring the male's deep call sounds like a foghorn or a bellowing bull, and on a calm night it is easily audible from about 5 kilometres away. It produces the sound by expelling air from its oesophagus with powerful muscles. Seeing it is much harder. When disturbed, it points its bill straight up and freezes, and its streaked plumage blends into the reeds. In Britain it became extinct in the late 1800s and was not recorded breeding successfully there again until 1911."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Aslan",
+   "name_en": "Lion",
+   "latin": "Panthera leo",
+   "range": "Afrika, Hindistan",
+   "range_en": "Africa, India",
+   "gauge": 8,
+   "lcd": "8",
+   "unit": "km",
+   "lcd_sub": "GECE KÜKREMESİ",
+   "portrait": [
+    0.47,
+    0.42
+   ],
+   "portrait_zoom": 0.4,
+   "text": "Bu bölümün zirvesinde tanıdık bir ses var. Aslanın kükremesi sekiz kilometre öteden duyulabiliyor. Aslanlar en çok geceleri kükrüyor ve kükreme, hayvanın orada olduğunu ilan etmenin bir yolu. Sürüdeki aslanlar çoğu zaman küçük gruplara bölünüyor ve birbirleriyle bu kükremeler sayesinde bağlantıda kalıyor. İki bin yirmi beş yılında yapılan bir araştırma, bir kükreme dizisinin dört aşamadan oluştuğunu ortaya koydu: inleme, tam kükreme, daha kısa ve derin bir ara kükreme ve sonunda hırıltılar. Aslanın seslerinin çoğu zaten kükreme, hırlama ve homurdanmanın farklı biçimleri.",
+   "text_en": "At the top of this chapter is a familiar sound. A lion's roar can be heard from 8 kilometres away. Lions roar most often at night, and roaring is a way of advertising the animal's presence. Pride members often split into smaller groups and keep in contact with these roars. A 2025 study identified four stages in a roaring sequence: moaning, full roaring, a shorter and deeper intermediary roaring, and finally grunting. Most lion vocalisations are variations of roaring, growling and snarling."
+  },
+  {
+   "type": "landmark",
+   "depth": 0,
+   "name": "Sesin hızı",
+   "name_en": "The speed of sound",
+   "value": "343 m/sn",
+   "value_en": "343 m/s",
+   "tag": "KIYAS",
+   "gauge": null,
+   "lcd": "343",
+   "unit": "m/sn",
+   "lcd_sub": "HAVADA SES HIZI",
+   "text": "Ses, havada saniyede yaklaşık üç yüz kırk üç metre yol alıyor. Yani sekiz kilometre öteden gelen bir kükreme, kulağımıza yaklaşık yirmi üç saniyede ulaşıyor. Suda ise ses dört kattan daha hızlı ilerliyor. Şimdi suyun altına iniyoruz.",
+   "text_en": "In air, sound travels about 343 metres per second. So a roar from 8 kilometres away reaches our ears in about 23 seconds. In water, sound travels more than four times faster. Now we dive below the surface."
+  },
+  {
+   "type": "zone",
+   "depth": 0,
+   "name": "SU ALTINDA",
+   "name_en": "UNDERWATER",
+   "range": "Hidrofonla ölçülen sesler",
+   "range_en": "Sounds measured with a hydrophone",
+   "mode": 2,
+   "color": [
+    60,
+    200,
+    245
+   ],
+   "scale": {
+    "label": "dB · SU ALTI",
+    "min": 80,
+    "max": 240,
+    "ticks": [
+     80,
+     120,
+     160,
+     200,
+     240
+    ],
+    "bands": [
+     [
+      80,
+      150,
+      [
+       60,
+       150,
+       220
+      ]
+     ],
+     [
+      150,
+      200,
+      [
+       235,
+       190,
+       40
+      ]
+     ],
+     [
+      200,
+      240,
+      [
+       220,
+       50,
+       40
+      ]
+     ]
+    ]
+   },
+   "music_switch": true,
+   "text": "Son bölümde mikrofonu bir hidrofonla değiştiriyoruz. Su altında desibel, havadakinden farklı bir referansla ölçülüyor: havada yirmi mikropaskal, suda ise bir mikropaskal. Bu yüzden buradaki sayılar havadakilerle doğrudan karşılaştırılamaz. Göstergemiz artık iki yüz kırk desibele kadar çıkıyor ve bu bölümde rekorlar kırılıyor.",
+   "text_en": "In the last chapter we swap the microphone for a hydrophone. Underwater, decibels are measured against a different reference than in air: 20 micropascals in air, 1 micropascal in water. That is why the numbers here cannot be compared directly with those in air. Our meter now goes up to 240 decibels, and records are broken in this chapter."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Midşipman Balığı",
+   "name_en": "Plainfin Midshipman",
+   "latin": "Porichthys notatus",
+   "range": "Pasifik kıyısı",
+   "range_en": "Pacific coast",
+   "gauge": null,
+   "lcd": "1+",
+   "unit": "saat",
+   "lcd_sub": "KESİNTİSİZ UĞULTU",
+   "portrait": [
+    0.5,
+    0.45
+   ],
+   "portrait_zoom": 0.6,
+   "text": "İlk sualtı kaydımız Kuzey Amerika'nın Pasifik kıyısından. Düz yüzgeçli midşipman, her baharda derinlerden kıyıdaki kayalık gelgit alanlarına üremeye gelen bir balık. Erkek bir kayanın altına yuva kuruyor ve dişileri sesiyle çağırıyor. Bu uğultuyu bir saatten uzun süre kesintisiz sürdürebiliyor. Çok sayıda erkek aynı anda öttüğünde ses karadan açıkça duyuluyor. Tekne evlerde yaşayanları geceleri uyutmayacak kadar gürültülü; Kaliforniya'daki Sausalito'da onun adına bir festival bile düzenleniyor. Sesi bir kazoo korosuna, arı vızıltısına ve keşişlerin ilahisine benzetiliyor.",
+   "text_en": "Our first underwater recording comes from the Pacific coast of North America. The plainfin midshipman is a fish that migrates every spring from the depths to rocky intertidal zones to breed. The male builds a nest under a rock and calls females with his voice. He can keep up this hum for over an hour at a time. When many males call at once, the sound can be clearly heard on land. It is loud enough to keep houseboat residents awake at night, and Sausalito in California even holds a festival named after it. The sound has been likened to a chorus of kazoos, a drone of bees and the chanting of monks."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Sakallı Fok",
+   "name_en": "Bearded Seal",
+   "latin": "Erignathus barbatus",
+   "range": "Arktik",
+   "range_en": "Arctic",
+   "gauge": 100,
+   "lcd": "100+",
+   "unit": "dB",
+   "lcd_sub": "30 KM'DEN DUYULUR",
+   "portrait": [
+    0.5,
+    0.48
+   ],
+   "portrait_zoom": 0.45,
+   "text": "Kuzey Kutbu'nun buzlarına geliyoruz. Sakallı fok, adını yüzündeki gür bıyıklardan alıyor; bu bıyıklar kuruyunca zarif bir şekilde kıvrılıyor. Kuzeyin en büyük fok türü ve en iri bireyler dişiler. Üreme mevsiminde su altında şarkı söylüyorlar: bir dakikadan uzun süren, titreşen bir trill ve ardından kısa, derin bir inilti. Bu triller su altında otuz kilometreden daha uzaktan duyulabiliyor. Sesin bu kadar uzağa gidebilmesi için bir metrede en az yüz desibel olması gerekiyor. Yani sakallı foklar büyük olasılıkla bu güçte ses üretebiliyor.",
+   "text_en": "We arrive at the Arctic ice. The bearded seal is named after the abundant whiskers on its face, which curl elegantly when dry. It is the largest northern seal, and the largest individuals are females. In the mating season they sing underwater: a long oscillating trill lasting a minute or more, followed by a short, deep moan. These trills can be heard underwater from more than 30 kilometres away. For a sound to travel that far, it must be at least 100 decibels at one metre. So bearded seals can most likely produce sounds at this level."
+  },
+  {
+   "type": "creature",
+   "depth": 0,
+   "name": "Tabanca Karides",
+   "name_en": "Snapping Shrimp",
+   "latin": "Alpheidae",
+   "range": "Kıyı denizleri",
+   "range_en": "Coastal seas",
+   "gauge": 218,
+   "lcd": "218",
+   "unit": "dB",
+   "lcd_sub": "KISKAÇ PATLAMASI",
+   "portrait": [
+    0.42,
+    0.45
+   ],
+   "portrait_zoom": 0.5,
+   "text": "Ve açılıştaki karidese geldik. Tabanca karidesin kıskaçlarından biri, gövdesinin yarısından bile büyük olabiliyor. Bu kıskacın hareketli parmağı bir tetik gibi geriye kuruluyor. Bırakıldığında kıskaçtan yüksek hızla bir kabarcık fırlıyor. Kabarcığın yarattığı basınç iki yüz on sekiz desibele ulaşıyor ve küçük balıkları öldürebiliyor. Bu tıklama bir milisaniyeden kısa sürüyor ve çöken kabarcık gözle görülemeyen kısa bir ışık bile saçıyor. Karides yuvasında pusuya yatıyor, geçen avı bu atışla sersemletip içeri çekiyor. Koloni hâlinde yaşayan tabanca karidesler, denizaltıların sonarlarını bile bozabiliyor.",
+   "text_en": "And we have reached the shrimp from the opening. One of the snapping shrimp's claws can be larger than half its body. The movable finger of this claw is cocked back like a trigger. When it is released, a bubble shoots out of the claw at high speed. The pressure of the bubble reaches 218 decibels and can kill small fish. The click lasts less than a millisecond, and the collapsing bubble even gives off a brief flash of light, invisible to the naked eye. The shrimp lies in wait in its burrow, stuns passing prey with this shot and pulls it inside. Snapping shrimp living in colonies can even interfere with submarine sonar."
+  },
+  {
+   "type": "landmark",
+   "depth": 0,
+   "name": "İspermeçet Balinası",
+   "name_en": "Sperm Whale",
+   "latin": "Physeter macrocephalus",
+   "value": "236 dB",
+   "tag": "MUTLAK REKOR",
+   "chapter": true,
+   "gauge": 236,
+   "lcd": "236",
+   "unit": "dB",
+   "lcd_sub": "TIKLAMA SESİ",
+   "text": "Zirvede ise bir dev var. İspermeçet balinası, tıklama seslerini iki yüz otuz altı desibele kadar çıkarabiliyor. Bu, bilinen en gürültülü hayvan sesi. Balina bu tıklamaları karanlık derinliklerde yön bulmak ve av aramak için kullanıyor.",
+   "text_en": "At the top, however, is a giant. The sperm whale can produce clicks of up to 236 decibels. This is the loudest known animal sound. The whale uses these clicks to find its way and search for prey in the dark depths."
+  },
+  {
+   "type": "outro",
+   "depth": 0,
+   "text": "Ormandaki çığlıkçı pihadan sualtındaki tabanca karidese, dünyanın en gürültülü hayvanlarını tek tek kaydettik. Kimi bir metreden yüz yirmi beş desibele ulaşıyor, kimi sesini sekiz kilometre öteye gönderiyor. Zirvedeki ispermeçet balinasının tıklamaları ise iki yüz otuz altı desibel. Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere.",
+   "text_en": "From the screaming piha in the forest to the snapping shrimp under the sea, we recorded the world's loudest animals one by one. Some reach 125 decibels at one metre, others send their voices 8 kilometres away. And the clicks of the sperm whale at the top reach 236 decibels. If you enjoyed this journey, don't forget to subscribe to the channel and like the video. See you in the next documentary."
+  }
+ ]
+}

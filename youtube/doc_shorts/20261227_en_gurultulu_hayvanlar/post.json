@@ -1,0 +1,113 @@
+{
+ "name": "beyaz çan kuşu",
+ "doc": "20261227_en_gurultulu_hayvanlar",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "BU KUŞUN SESİ",
+    "W"
+   ]
+  ],
+  [
+   [
+    "ÖLÇÜMDE",
+    "W"
+   ],
+   [
+    "125 DESİBEL",
+    "R"
+   ]
+  ],
+  [
+   [
+    "ÇIKTI",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "BEYAZ ÇAN KUŞU",
+ "card_top": [
+  "Dünyanın en gürültülü kuşu",
+  "kabul ediliyor."
+ ],
+ "card_bottom": [
+  "Ötüşü 1 metreye göre 125",
+  "desibele ulaşıyor; çatlak",
+  "bir çana vuruşa benziyor."
+ ],
+ "right": [
+  "Venezuela, Guyanalar ve",
+  "kuzey Brezilya'da yaşar.",
+  "Erkek bembeyaz, dişi yeşil.",
+  "Tam belgesel kanalımızda:",
+  "En Gürültülü Hayvanlar."
+ ],
+ "loc": "Güney Amerika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.5,
+   "cy": 0.38,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.48,
+   "cy": 0.45,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/445091065/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/445091039/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/445091082/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "caption": "Dünyanın en gürültülü kuşu kabul edilen beyaz çan kuşunun ötüşü, bir metre mesafeye göre 125 desibele ulaşıyor ve çatlak bir çana vurulan iki darbeye benzetiliyor. 🔔🐦\n\n📷 Christoph Moning (CC BY) / iNaturalist\n\n#hayvanlar #beyazçankuşu",
+ "quiz": {
+  "yt_title": "Bu Kuşun Ötüşü 125 Desibel. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "125 DESİBEL",
+    "text": "Ötüşü bir metre mesafeye göre yüz yirmi beş desibele ulaşıyor."
+   },
+   {
+    "title": "ÇATLAK ÇAN SESİ",
+    "text": "Sesi, çatlak bir çana art arda vurulan iki darbeye benzetiliyor."
+   },
+   {
+    "title": "SİYAH SARKIT",
+    "text": "Erkeğin gagasından sarkan siyah, etli uzantı ötüşte şişiyor."
+   }
+  ],
+  "en": {
+   "title": "This Bird's Call Hits 125 Decibels. Can You Name It?",
+   "description": "The white bellbird is believed to be the world's loudest bird: its call reaches 125 decibels at an equivalent distance of one metre, sounds like two sharp blows on a cracked bell, and the male inflates a black wattle hanging from its bill while calling."
+  }
+ }
+}
