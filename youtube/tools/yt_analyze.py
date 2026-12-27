@@ -245,7 +245,17 @@ def main():
         for r in csv.DictReader(f):
             if r["video_id"] in dict(docs):
                 series[r["video_id"]].append((ts(r["t"]), int(r["views"])))
-    L += ["", "## Belgeseller", "", "| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |",
+    # weekly views of all documentaries together: on 9 Dec they fell from ~80/day to ~8/day and nobody acted for
+    # 18 days (owner, 2026-12-27), so a fall of more than half is now an alarm the growth routine must act on
+    def doc_views_at(t):
+        return sum(max([n for at, n in s if at <= t], default=0) for s in series.values())
+    now = dt.datetime.now(dt.timezone.utc)
+    this_week = doc_views_at(now) - doc_views_at(now - dt.timedelta(days=7))
+    last_week = doc_views_at(now - dt.timedelta(days=7)) - doc_views_at(now - dt.timedelta(days=14))
+    L += ["", "## Belgeseller", "", f"Son 7 günde tüm belgesellerin izlenmesi: **{this_week}** (önceki 7 gün {last_week})."]
+    if last_week >= 50 and this_week < last_week / 2:
+        L += ["", f"**BELGESEL ALARMI:** izlenme yarıdan fazla düştü ({last_week} → {this_week}). GROWTH.md bölüm 4.0'ı uygula."]
+    L += ["", "| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |",
           "|---|---|---|---|---|---|---|---|"]
     for vid, v in docs:
         age = (dt.datetime.now(dt.timezone.utc) - ts(v["published_at"])).days

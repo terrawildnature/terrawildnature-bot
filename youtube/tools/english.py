@@ -145,6 +145,7 @@ def localize(video_id, loc):
                           method="GET"))["items"][0]
     sn = {k: v["snippet"][k] for k in ("title", "description", "categoryId", "tags") if k in v["snippet"]}
     sn["defaultLanguage"] = "tr"
+    sn["defaultAudioLanguage"] = "tr"   # left out, YouTube set the audio to en-US on every video (found 2026-12-27)
     body = {"id": video_id, "snippet": sn, "localizations": {**v.get("localizations", {}), "en": loc}}
     request("https://www.googleapis.com/youtube/v3/videos?part=snippet,localizations", tok, json.dumps(body).encode(),
             method="PUT", headers={"Content-Type": "application/json; charset=UTF-8"})

@@ -96,6 +96,12 @@ Tek format eklemenin sebebi, etkisinin ölçülebilmesi.
 
 ## 4. Belgeseller (uzun videolar)
 
+**4.0 Önce toplam belgesel izlenmesine bak (sahibinin talimatı, 2026-12-27):** 9 Aralık'ta tüm belgesellerin günlük izlenmesi ~80'den ~8'e düştü ve 18 gün kimse müdahale etmedi. Raporun "Belgeseller" bölümündeki "Son 7 günde tüm belgesellerin izlenmesi" satırını önceki çalıştırmayla karşılaştır. **BELGESEL ALARMI** yazıyorsa ya da son 7 gün önceki 7 günün yarısından azsa:
+- Bu çalıştırmanın ilk işi belgesellerdir (Shorts formatlarından önce).
+- Sebebi YouTube Analytics ile ara ve `learnings.md`'ye yaz: trafik kaynağı (`insightTrafficSourceType`: SUBSCRIBER = ana sayfa/akış önerileri, RELATED_VIDEO = önerilen videolar, YT_SEARCH), cihaz, gün gün izlenme. Düşüş tek videoda mı, hepsinde mi?
+- Ölçülebilir bir müdahale yap: en az 2 belgeselin başlık+kapağını yenile (aşağıdaki paket yenileme, 14 gün kuralını bu durumda uygulama) ve `ROUTINE.md`'ye tek bir değişiklik yaz.
+- Son mesajında alarmı ve yaptığını açıkça yaz.
+
 **Paket yenileme (başlık ve kapak):**
 - Hangi belgeseller: 7 günden eski, "Son 7 gün/gün" 15'in altında, son 14 günde yenilenmemiş olanlar.
 - Her çalıştırmada en fazla 2 belgesel.

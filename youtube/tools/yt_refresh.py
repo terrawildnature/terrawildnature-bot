@@ -104,7 +104,25 @@ def playlist(tok):
             print(f"added {vid} to {PLAYLIST}")
 
 
+def audio_language(tok, per_run=8):
+    """english.localize() left defaultAudioLanguage out, so YouTube set it to en-US on every video (found 2026-12-27):
+    put Turkish back, a few per run (50 quota units each; the daily quota also has to carry the uploads)."""
+    ids = list(json.loads((DATA / "videos.json").read_text(encoding="utf-8")))
+    left = per_run
+    for i in range(0, len(ids), 50):
+        for v in get("videos", tok, part="snippet", id=",".join(ids[i:i + 50]))["items"]:
+            sn = v["snippet"]
+            if sn.get("defaultAudioLanguage") == "tr" or left == 0:
+                continue
+            body = {k: sn[k] for k in ("title", "description", "categoryId", "tags", "defaultLanguage") if k in sn}
+            send("videos", tok, {"id": v["id"], "snippet": {**body, "defaultAudioLanguage": "tr"}}, method="PUT",
+                 part="snippet")
+            left -= 1
+            print(f"audio language tr: {v['id']}")
+
+
 if __name__ == "__main__":
     tok = access_token()
     apply_refresh(tok)
     playlist(tok)
+    audio_language(tok)
