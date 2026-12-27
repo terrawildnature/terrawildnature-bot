@@ -1,0 +1,112 @@
+{
+  "name": "nyala",
+  "group": "memeli",
+  "hook_style": "süperlatif",
+  "title": [
+    [
+      [
+        "BU ANTİLOPUN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ERKEĞİ İLE",
+        "W"
+      ],
+      [
+        " DİŞİSİ",
+        "R"
+      ]
+    ],
+    [
+      [
+        "AYRI TÜR GİBİ",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "NYALA",
+  "card_top": [
+    "Erkek gri-siyah ve boynuzlu,",
+    "dişi ise kızıl ve çizgili."
+  ],
+  "card_bottom": [
+    "Erkek 98-125 kg, dişi 55-68 kg.",
+    "Nyala, cinsiyet farkı en belirgin",
+    "antilop sayılıyor."
+  ],
+  "right": [
+    "Güney Afrika, Mozambik,",
+    "Zimbabve ve Malavi'nin",
+    "sık çalılıklarında yaşar.",
+    "Sadece erkeklerin 60-83 cm",
+    "uzunluğunda boynuzu var."
+  ],
+  "loc": "Güney Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.33,
+      "zoom": 1.6
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.35,
+      "cy": 0.6,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.6,
+      "cy": 0.55,
+      "zoom": 1.5
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/320641826/original.jpeg",
+      "author": "Martyn Drabik-Hamshare",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/96045101/original.jpg",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/96045148/original.jpg",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Güney Afrika çalılıklarının nyalası, en belirgin cinsiyet farkına sahip antilop sayılıyor: erkek gri-siyah renkli, boynuzlu ve 98-125 kilo gelirken dişi kızıl renkli, çizgili ve 55-68 kilo kalıyor. 🦌🌿\n\n#terrawildnature #ilginçbilgiler #nyala",
+  "quiz": {
+    "yt_title": "Erkeği ve Dişisi Birbirine Hiç Benzemeyen Antilop",
+    "facts": [
+      {
+        "title": "AYRI GÖRÜNÜM",
+        "text": "Erkek gri-siyah renkte, dişi ise kızıl kahverengi ve çizgili."
+      },
+      {
+        "title": "AĞIR FARK",
+        "text": "Erkekler 98-125 kilo gelirken dişiler yalnızca 55-68 kilo çekiyor."
+      },
+      {
+        "title": "BOYNUZ SADECE ERKEKTE",
+        "text": "Spiral boynuzlar 60-83 santimetre uzunluğa ulaşıyor ve dişide hiç yok."
+      }
+    ],
+    "en": {
+      "title": "This Antelope's Male and Female Look Like Two Species",
+      "description": "Male nyalas are dark grey with spiral horns and weigh 98-125 kg, while females are rusty brown with white stripes and weigh 55-68 kg. The nyala is considered the most sexually dimorphic antelope. Only males grow horns, 60-83 cm long."
+    }
+  }
+}

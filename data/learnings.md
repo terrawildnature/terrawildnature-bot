@@ -1038,3 +1038,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen güçlü (içerik 1,47) ve tehlike kancası 1,55; gönderide balık/omurgasız/tuhaf görünüm zayıf, deniz omurgasızı/balık gönderileri bu yüzden seyreltildi.
 - Bugün uygulanan: Normal kuyruk (zz_ hariç) gönderide 9, Reels'te 7 olduğundan üretildi. Reels 2: Nil timsahı (sürüngen, tehlike, Serpentine_Trek), beyaz gergedan (memeli, gizem, Tectonic). Gönderi 5: Amerikan timsahı (sayı), doğu su ejderi, misk ördeği, Cape Barren kazı, hartebeest (tuhaf yetenek/gizem). Elenenler: Russell engereği ve Priodontes (iNat'ta ölü/yol/kamera tuzağı/yuva fotoğrafları), Pardofelis (tek kamera tuzağı serisi), Platanista (ölü/uzak), Cynopterus sphinx (Wikipedia sayfası yok, doğrulanamadı).
 - Sonra kontrol et: Nil timsahı Reels'inin tehlike kancası ≥1,2 mi; zz_ klasörleri (pakarana, kara_akbaba, kara_kayman, pekari, quokka) hâlâ bekliyor. Commons arama komutu ara ara boş dönüyor (hız sınırı); iNat ile devam etmek daha güvenilir. Açık arazi/su kıyısı hayvanlarında iyi foto bulmak kolay, yılan/yarasa/yunus zor.
+
+## 2026-12-27
+- Rapordan öğrenilen: Reels'te sürüngen (içerik 1,47) ve tehlike kancası (1,55) güçlü; gönderide deniz omurgasızı/balık/tuhaf görünüm zayıf (skor ~0,66-0,68).
+- Bugün uygulanan: Reels kuyruğu 9/9, gönderi 14/15 olduğundan yalnızca 1 gönderi: nyala (memeli, süperlatif; cinsiyet farkı kancası). zz_ klasörleri sayılmadı.
+- Sonra kontrol et: "erkek/dişi farkı" tarzı başlıkların içerik değeri; zz_ klasörleri (pakarana, kara_akbaba, kara_kayman, pekari, quokka) hâlâ bekliyor.
