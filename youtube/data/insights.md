@@ -1,9 +1,9 @@
-# YouTube büyüme raporu — 2026-12-27 19:29 (TR)
+# YouTube büyüme raporu — 2026-12-27 22:35 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **131**, toplam izlenme 215047, video 256
-- Abone değişimi: son 1 gün 2, son 7 gün 12 (None = henüz yeterli ölçüm yok)
+- Abone: **132**, toplam izlenme 214452, video 255
+- Abone değişimi: son 1 gün 3, son 7 gün 13 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **1000** (takılma eşiği 250).
 İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.30). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
@@ -69,6 +69,14 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1000** (takılma eşiği 250).
 | soru (?) | 25 | 999 | %0 | %37 | 0.18 |  |
 | ünlem (!) | 26 | 998 | %12 | %34 | 0.45 |  |
 
+## Süre
+
+| Süre | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
+|---|---|---|---|---|---|---|
+| 45+ sn | 10 | 1002 | %0 | %34 | 0.56 |  |
+| 25-34 sn | 9 | 1000 | %22 | %40 | 0.17 |  |
+| 35-44 sn | 41 | 998 | %2 | %35 | 0.28 |  |
+
 ## Plan (shorts.py bunu uyguluyor)
 
 - Yükleme saatleri: 10:05, 13:05, 16:05, 19:05, 23:05, en az 60 dk ara
@@ -95,24 +103,28 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1000** (takılma eşiği 250).
 
 ## Belgeseller
 
-| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Abone | Başlık |
-|---|---|---|---|---|---|---|---|
-| 2026-11-02 | 55 | 995 | 0.0 | 30 | 4.2 dk (%14) | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
-| 2026-11-07 | 49 | 409 | 0.2 | 29 | 6.3 dk (%21) | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
-| 2026-11-11 | 45 | 122 | 0.0 | 30 |  |  | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
-| 2026-11-14 | 42 | 332 | 0.3 | 28 | 4.9 dk (%17) | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
-| 2026-11-18 | 38 | 135 | 0.0 | 29 |  |  | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
-| 2026-11-21 | 35 | 258 | 0.0 | 29 | 5.0 dk (%17) | 0 | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
-| 2026-11-25 | 31 | 169 | 0.8 | 31 |  |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 28 | 161 | 0.0 | 29 |  |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
-| 2026-12-02 | 24 | 281 | 0.2 | 27 | 4.5 dk (%17) | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 21 | 359 | 2.8 | 29 | 4.3 dk (%15) | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
-| 2026-12-09 | 17 | 18 | 0.0 | 30 |  |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
-| 2026-12-12 | 14 | 93 | 0.2 | 11 |  |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 10 | 27 | 0.7 | 11 |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
-| 2026-12-19 | 7 | 8 | 1.0 | 11 |  |  | Dünyanın En Güçlü Isırığı Hangi Hayvanda? [a0qvy2sh8rc] |
-| 2026-12-23 | 3 | 40 | 13.3 | 11 |  |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
-| 2026-12-26 | 0 | 3 |  | 11 |  |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
+Son 7 günde tüm belgesellerin izlenmesi: **85** (önceki 7 gün 116).
+
+Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oranı (Reporting API, 1-2 gün gecikmeli). TO %3'ün altındaysa kapak/başlık zayıf; Ort. izlenen 4 dk'nın altındaysa içerik/açılış zayıf.
+
+| Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Gösterim | TO | Abone | Başlık |
+|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-02 | 55 | 995 | 0.0 | 30 | 4.2 dk (%14) |  |  | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
+| 2026-11-07 | 50 | 409 | 0.2 | 29 | 6.3 dk (%21) |  |  | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
+| 2026-11-11 | 46 | 122 | 0.0 | 30 |  |  |  |  | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
+| 2026-11-14 | 43 | 332 | 0.3 | 28 | 4.9 dk (%17) |  |  | 0 | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
+| 2026-11-18 | 39 | 135 | 0.0 | 29 |  |  |  |  | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
+| 2026-11-21 | 36 | 258 | 0.0 | 29 | 5.0 dk (%17) |  |  | 0 | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
+| 2026-11-25 | 32 | 169 | 0.8 | 31 |  |  |  |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-28 | 29 | 161 | 0.0 | 29 |  |  |  |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-12-02 | 25 | 281 | 0.2 | 27 | 4.5 dk (%17) |  |  | 0 | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
+| 2026-12-05 | 22 | 360 | 3.0 | 29 | 4.3 dk (%15) |  |  | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-09 | 18 | 18 | 0.0 | 30 |  |  |  |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
+| 2026-12-12 | 15 | 93 | 0.2 | 11 |  |  |  |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
+| 2026-12-16 | 11 | 27 | 0.7 | 11 |  |  |  |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
+| 2026-12-19 | 8 | 8 | 1.0 | 11 |  |  |  |  | Dünyanın En Güçlü Isırığı Hangi Hayvanda? [a0qvy2sh8rc] |
+| 2026-12-23 | 4 | 42 | 14.0 | 11 |  |  |  |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
+| 2026-12-26 | 1 | 5 |  | 11 |  |  |  |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
 
 ## Geçmiş kararlar
 
