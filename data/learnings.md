@@ -1053,3 +1053,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike kancası (içerik 1,53) ve sürüngen (1,70) güçlü; Reels müziklerinden Feral_Chase/Serpentine_Trek son 6'da kullanıldığı için Shamanistic seçildi; gönderide tuhaf görünüm/balık/omurgasız zayıf.
 - Bugün uygulanan: normal kuyruk (zz_ hariç) gönderi 13, Reels 8 idi. Reels: doğu kahverengi yılan (sürüngen, tehlike, Shamanistic). Gönderi: büyük gri baykuş (kuş, tuhaf yetenek), Asya yaban eşeği (memeli, sayı). Elenenler: sugar glider (iNat'ta kamera tuzağı/gece fotoğrafları), eski adaylar zaten kullanılmış.
 - Sonra kontrol et: Shamanistic müziğinin skoru; yılan fotoğrafları iNat'ta çoğunlukla ölü/uzak, açık arazi hayvanlarında iyi foto bulmak kolay; Wikipedia API 429 verirse `?action=raw` sayfası çalışıyor.
+
+## 2026-12-27 (akşam)
+- Rapordan öğrenilen: Reels'te sürüngen (içerik 1,70) ve tehlike kancası (1,53) güçlü; gönderide tuhaf görünüm/balık/deniz omurgasızı zayıf; Reels'te süperlatif zayıf (0,66).
+- Bugün uygulanan: normal kuyruk gönderi 13, Reels 8 idi. Reels: Afrika pengueni (kuş, gizem; "eşek gibi anıran", Shores_of_Avalon çünkü Feral_Chase/Serpentine_Trek son 6'da kullanıldı). Gönderi: kuzey kürklü fok (memeli, sayı: 50 dişilik harem), Afrika boğa kurbağası (amfibi, tehlike: 17 kobra yavrusu; amfibi veri az, keşif). Elenenler: Afrika misk kedisi ve genet (iNat'ta gece/kamera tuzağı/ölü hayvan fotoğrafları).
+- Sonra kontrol et: amfibi gönderisinin içeriği; penguen Reels'inin gizem kancası ≥1,2 mi. Gece aktif memelilerde (misk kedisi, genet) iyi foto yok, gündüz aktif hayvanları seç. Kapak başlığında Türkçe karakterleri (Ş) kontrol et.
