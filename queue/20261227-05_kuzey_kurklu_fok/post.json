@@ -1,0 +1,112 @@
+{
+  "name": "kuzey kürklü fok",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU FOKUN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "50",
+        "R"
+      ],
+      [
+        " DİŞİLİK",
+        "W"
+      ]
+    ],
+    [
+      [
+        "HAREMİ OLABİLİR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "KUZEY KÜRKLÜ FOK",
+  "card_top": [
+    "Üreme mevsiminde bir erkek",
+    "50 dişiye kadar çiftleşebilir."
+  ],
+  "card_bottom": [
+    "Dişilerini kıskançlıkla korur,",
+    "komşu erkeklerle sık sık kavga",
+    "eder. Erkekler 270 kiloya çıkar."
+  ],
+  "right": [
+    "Kuzey Pasifik ve Bering",
+    "Denizi'nde yaşar. Kıyıdaki",
+    "üreme yerlerinin yarısı",
+    "Pribilof Adaları'ndadır.",
+    "Toplam nüfusu 1,1 milyon."
+  ],
+  "loc": "Kuzey Pasifik",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.46,
+      "cy": 0.4,
+      "zoom": 1.5
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.45,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.25,
+      "cy": 0.6,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/127665012/original.jpeg",
+      "author": "Richard Fuller",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/127664938/original.jpeg",
+      "author": "Richard Fuller",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/426091335/original.jpeg",
+      "author": "miked2000",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Kuzey Pasifik'in kuzey kürklü foku, üreme mevsiminde 50 dişiye kadar harem kuruyor ve dişilerini komşu erkeklere karşı kıskançlıkla koruyor. 🦭🌊\n\n#terrawildnature #ilginçbilgiler #kuzeykürklüfok",
+  "quiz": {
+    "yt_title": "Bu Foklar 50 Eşli Harem Kuruyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "50 DİŞİLİK HAREM",
+        "text": "Üreme mevsiminde bir erkek tek başına elli dişiye kadar çiftleşebiliyor."
+      },
+      {
+        "title": "KISKANÇ ERKEKLER",
+        "text": "Erkekler dişilerini komşu erkeklere karşı sert bir şekilde koruyor."
+      },
+      {
+        "title": "270 KİLOLUK DEV",
+        "text": "Erkekler iki metreyi ve 270 kiloyu bulurken dişiler çok daha küçük kalıyor."
+      }
+    ],
+    "en": {
+      "title": "These Seals Keep Harems of 50. Can You Name Them?",
+      "description": "The northern fur seal lives in the North Pacific. In the breeding season one male can mate with up to 50 females and fiercely guards them from neighboring males. Males reach 2.1 m and 270 kg, far larger than females."
+    }
+  }
+}

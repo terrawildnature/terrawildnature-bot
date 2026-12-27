@@ -705,3 +705,5 @@ tükürük kobrası | Naja nigricollis
 doğu kahverengi yılan (Reels) | Pseudonaja textilis
 büyük gri baykuş | Strix nebulosa
 asya yaban eşeği (onager) | Equus hemionus
+kuzey kürklü fok | Callorhinus ursinus
+afrika boğa kurbağası | Pyxicephalus adspersus
