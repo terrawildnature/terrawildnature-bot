@@ -1043,3 +1043,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen (içerik 1,47) ve tehlike kancası (1,55) güçlü; gönderide deniz omurgasızı/balık/tuhaf görünüm zayıf (skor ~0,66-0,68).
 - Bugün uygulanan: Reels kuyruğu 9/9, gönderi 14/15 olduğundan yalnızca 1 gönderi: nyala (memeli, süperlatif; cinsiyet farkı kancası). zz_ klasörleri sayılmadı.
 - Sonra kontrol et: "erkek/dişi farkı" tarzı başlıkların içerik değeri; zz_ klasörleri (pakarana, kara_akbaba, kara_kayman, pekari, quokka) hâlâ bekliyor.
+
+## 2026-12-27 (öğle)
+- Rapordan öğrenilen: Reels'te tehlike kancası (içerik 2,62) ve sürüngen (1,47) güçlü; gönderide balık/deniz omurgasızı/tuhaf görünüm zayıf.
+- Bugün uygulanan: Gönderi: tükürük kobrası (sürüngen, tehlike). Reels: su antilopu (memeli, tuhaf yetenek, Rites müziği); son Reels'ler sürüngen ağırlıklıydı, bu yüzden memeli seçildi. Sibirya misk geyiği iNaturalist'te çoğu fotoğraf dışkı olduğu için elendi.
+- Sonra kontrol et: su antilopu Reels'inin içerik değeri; zz_ klasörleri hâlâ bekliyor.

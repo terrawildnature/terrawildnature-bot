@@ -1,0 +1,112 @@
+{
+  "name": "tükürük kobrası",
+  "group": "sürüngen",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU YILAN ZEHRİNİ",
+        "W"
+      ]
+    ],
+    [
+      [
+        "İNSANIN",
+        "W"
+      ],
+      [
+        " GÖZÜNE",
+        "R"
+      ]
+    ],
+    [
+      [
+        "TÜKÜRÜYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "TÜKÜRÜK KOBRASI",
+  "card_top": [
+    "Tehdit hissettiğinde zehrini",
+    "saldırgana doğru fırlatıyor."
+  ],
+  "card_bottom": [
+    "Zehir göze girerse şiddetli",
+    "yanma, görme kaybı ve kalıcı",
+    "körlük görülebiliyor."
+  ],
+  "right": [
+    "Sahra altı Afrika'nın büyük",
+    "kesiminde yaygındır; Kongo",
+    "Havzası ormanlarında yok.",
+    "1,2-2,2 m uzar; fare, kuş,",
+    "balık ve kertenkele yer."
+  ],
+  "loc": "Sahra altı Afrika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.48,
+      "cy": 0.55,
+      "zoom": 1.5
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.3,
+      "zoom": 1.2
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.55,
+      "cy": 0.4,
+      "zoom": 1.6
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/175370753/original.jpeg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/175370816/original.jpeg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/175370862/original.jpeg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Kara boyunlu tükürük kobrası tehdit hissettiğinde zehrini saldırgana doğru fırlatabiliyor; zehir göze girerse kalıcı körlüğe yol açabiliyor. 🐍👁️\n\n#terrawildnature #ilginçbilgiler #tükürükkobrası",
+  "quiz": {
+    "yt_title": "Bu Yılan Zehrini Gözünüze Tükürüyor. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "ZEHRİNİ TÜKÜRÜYOR",
+        "text": "En ufak tehditte bile zehrini saldırgana doğru bolca fırlatmaya meyilli."
+      },
+      {
+        "title": "KÖRLÜK RİSKİ",
+        "text": "Zehir göze girerse şiddetli yanma, görme kaybı ve kalıcı körlük görülebiliyor."
+      },
+      {
+        "title": "GECE VE GÜNDÜZ",
+        "text": "Mevsime ve sıcaklığa göre hem gece hem gündüz aktif olabiliyor."
+      }
+    ],
+    "en": {
+      "title": "This Snake Spits Venom at Your Eyes. Can You Name It?",
+      "description": "This African cobra can project venom at a threat, and if it reaches the eyes it can cause severe pain and even permanent blindness. It can also be active both day and night depending on the season and temperature."
+    }
+  }
+}
