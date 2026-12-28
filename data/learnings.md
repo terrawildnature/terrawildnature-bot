@@ -1063,3 +1063,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen (içerik 1,70) ve tehlike kancası (1,53) güçlü; müzikte Feral_Chase (1,96) en iyi; gönderide balık/omurgasız/tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: yeşil anakonda (sürüngen, tehlike, Feral_Chase). Gönderi 14→15: Filipin kartalı (kuş, sayı: 12 yıl hapis). Elenenler: yeşil anakonda CC0 fotoları ot arkasında/parçalı (CC BY'a geçildi), duvar tırmanıcısı (iNat'ta çok uzak), Filipin kartalı iNat (uzak) → Commons'tan alındı.
 - Sonra kontrol et: yılan Reels'inin tehlike kancası ≥1,2 mi; "ceza/yasa" tarzı sayı başlığının içerik değeri. Neredeyse tüm tanınmış canlılar used.txt'te; aday bulmak için bilimsel cins adıyla grep yap.
+
+## 2026-12-28 (öğleden sonra)
+- Rapordan öğrenilen: Reels'te sürüngen (içerik 1,88) güçlü, süperlatif kancası zayıf (0,66); gönderide balık/omurgasız/tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: Galápagos kaplumbağası (sürüngen, tuhaf yetenek: bir yıl yemeden içmeden; Dreamlike 1,71). Wikipedia raw 429 verdi, WebFetch çalıştı. Used.txt'te neredeyse tüm tanınmış canlılar var; Chelonoidis gibi cins adlarıyla grep yapmak aday bulmayı hızlandırıyor.
+- Sonra kontrol et: Dreamlike müziğinin ve tuhaf yetenek kancasının Reels içerik değeri.
