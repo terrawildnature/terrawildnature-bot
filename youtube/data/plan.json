@@ -22,7 +22,7 @@
   },
   "yakindan": {
    "status": "active",
-   "weight": 0.53
+   "weight": 1.12
   },
   "kart": {
    "status": "retired",
@@ -56,17 +56,17 @@
   },
   "reels": {
    "status": "active",
-   "weight": 0.79,
+   "weight": 0.63,
    "reason": "2026-11-30: Analytics: Reels-kopya Shorts 1.20 abone/1000 izlenme, yeni kurgular 0.12 (10 kat fark)"
   },
   "mini": {
    "status": "active",
-   "weight": 1.75,
+   "weight": 1.68,
    "reason": "2026-11-30: reels anlatımı (abone/1000 1.21) + yakindan açılışı (en yüksek medyan 1034)"
   },
   "gercek": {
    "status": "active",
-   "weight": 0.46,
+   "weight": 0.47,
    "reason": "2026-12-03: postun doğrulanmış başlığı ilk saniyede iddia olarak + GERÇEK/YALAN oylaması (soru başlıkları 859 vs düz 421; mini'nin başlık kancası 895-946)"
   },
   "docmini": {
@@ -75,7 +75,7 @@
   },
   "bilmece": {
    "status": "active",
-   "weight": 1.99,
+   "weight": 1.98,
    "reason": "2026-12-21: mini'nin anlatıcılı belgesel anlatımı (abone/1000 0.86) + tahmin'in adı sonda merakı (0.58); kanca ilk karede net, bütün hayvan + postun başlığı"
   },
   "fragman": {
@@ -98,8 +98,8 @@
   "2026-12-21 GROWTH: yeni format bilmece (BU HAYVAN KİM?) trial 1.2: 7 gün medyanı yerinde (haftalık 1007→1007), abone +19→+13/7 gün; quiz_short.shot_rects zoom>1 kadraj hatası düzeltildi (9:16 pencere ~2 kat dardı; Gri borazankuşu top3 230 izl. kancasında baş yoktu)",
   "2026-12-24 GROWTH: yeni format fragman (BELGESEL FRAGMANI) trial 1.2: 7 gün medyanı artmadı (1015→1009), abone +13→+9/7 gün; docmini başlığında özel ad küçük harf hatası düzeltildi ('türkiye'de' → 'Türkiye'de'); belgesel: docmini anlatımında belgesel çağrısı kuralı"
  ],
- "updated": "2026-12-27 22:35",
- "baseline_48h": 999.5,
+ "updated": "2026-12-28 04:41",
+ "baseline_48h": 1000.5,
  "skip_groups": [
   "deniz omurgasızı"
  ],
