@@ -1,0 +1,108 @@
+{
+  "name": "Bali mynası",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU KUŞTAN DOĞADA",
+        "W"
+      ]
+    ],
+    [
+      [
+        "50'DEN AZ",
+        "R"
+      ]
+    ],
+    [
+      [
+        "YETİŞKİN KALDI",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BALİ MYNASI",
+  "card_top": [
+    "Neredeyse bütün beyaz,",
+    "gözleri mavi çıplak deri."
+  ],
+  "card_bottom": [
+    "Başında uzun, sarkık bir",
+    "tepelik, kanat ve kuyruk",
+    "uçlarında siyah var."
+  ],
+  "right": [
+    "Yalnızca kuzeybatı Bali'de",
+    "yaşar; adanın tek endemik",
+    "omurgalısı. 1991'de Bali'nin",
+    "simgesi seçildi. Ağaç",
+    "oyuğuna 2-3 yumurta bırakır."
+  ],
+  "loc": "Bali, Endonezya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.45,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.6,
+      "cy": 0.45,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "zoom": 2.2
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/404375828/original.jpeg",
+      "author": "Fajar Alfitrian",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/404863767/original.jpeg",
+      "author": "Fajar Alfitrian",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/498113462/original.jpg",
+      "author": "Justin Philbois",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Kar beyazı tüyleri ve mavi gözleriyle tanınan Bali mynası, yasadışı kuş ticareti yüzünden doğada 50'den az yetişkine kadar düştü. 🐦🌿\n\n#terrawildnature #ilginçbilgiler #balimynası",
+  "quiz": {
+    "yt_title": "Bu Beyaz Kuştan Doğada 50'den Az Kaldı. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "MAVİ GÖZ ÇEVRESİ",
+        "text": "Gözlerinin çevresindeki çıplak deri parlak mavi renkte."
+      },
+      {
+        "title": "SADECE BALİ'DE",
+        "text": "Doğada yalnızca Bali adasının kuzeybatısında yaşayan bir tür."
+      },
+      {
+        "title": "KARA BORSA TEHDİDİ",
+        "text": "Yasadışı ticaret yüzünden doğadaki yetişkin sayısı elliden aza düştü."
+      }
+    ],
+    "en": {
+      "title": "Fewer Than 50 of This White Bird Remain Wild. Name It?",
+      "description": "This snow-white bird with blue skin around its eyes lives only in northwest Bali, and illegal trade has cut the wild adult population to fewer than 50. Can you name it?"
+    }
+  }
+}
