@@ -1,0 +1,167 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Yeşil anakonda",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Feral_Chase.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p5.jpg",
+  "cx": 0.45,
+  "cy": 0.47,
+  "title": [
+   [
+    [
+     "JAGUARI",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YUTABİLEN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DÜNYANIN EN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "AĞIR YILANI",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Jaguarı Yutabilen Dünyanın En Ağır Yılanı",
+ "en": {
+  "title": "The World's Heaviest Snake Can Swallow a Jaguar",
+  "description": "The green anaconda, the world's heaviest snake, lives in Amazon swamps with its eyes and nostrils on top of its head, and large ones can even swallow jaguars."
+ },
+ "caption": "Amazon bataklıklarının dev avcısı yeşil anakonda, dünyanın en ağır yılanı olarak bilinirken çok büyük örnekleri jaguar gibi avları bile yutabiliyor. 🐍🌿\n\n#terrawildnature #yesilanakonda\n\n📷 Jay Pruett (CC BY), Rosario Douglas (CC BY), Thibaud Aronson (CC BY-SA), Ben Costamagna (CC BY), Conrado Pável de Oliveira (CC BY), Edoardo Nardelli (CC BY), Frank Dietze (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/203417373/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/540611524/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/606929653/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/464940689/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/265377542/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/482571297/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/346428862/original.jpg"
+ },
+ "segments": [
+  {
+   "text": "Bu yılan bir jaguarı bile yutabiliyor.",
+   "image": "p1.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yeşil anakonda, Amazon bataklıklarında yaşayan dünyanın en ağır yılanı.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Gözleri ve burun delikleri başının üstünde, bu yüzden suda gizlenerek avını bekliyor.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Avını sarıp boğuyor, sonra bütün yutuyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Çene kemikleri esnek bağlarla bağlı, bu yüzden çok büyük avları yutabiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.43,
+   "cy": 0.47,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Çiftleşme sezonunda bir dişinin etrafına on iki erkeğe kadar toplanıyor.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Dişiler bazen daha küçük erkekleri bile yiyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.65,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Büyük bir öğünden sonra haftalarca, hatta aylarca aç kalabiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.8,
+   "cy": 0.3,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "pan_left"
+  }
+ ],
+ "credits": [
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/203417373/original.jpg",
+   "author": "Jay Pruett",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/540611524/original.jpg",
+   "author": "Rosario Douglas",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/606929653/original.jpg",
+   "author": "Thibaud Aronson",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/464940689/original.jpeg",
+   "author": "Ben Costamagna",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/265377542/original.jpg",
+   "author": "Conrado Pável de Oliveira",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/482571297/original.jpeg",
+   "author": "Edoardo Nardelli",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/346428862/original.jpg",
+   "author": "Frank Dietze",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ]
+}
