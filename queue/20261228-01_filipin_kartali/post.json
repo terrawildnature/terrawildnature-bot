@@ -1,0 +1,105 @@
+{
+  "name": "Filipin kartalı",
+  "group": "kuş",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU KARTALI",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ÖLDÜRENE",
+        "W"
+      ],
+      [
+        "12 YILA",
+        "R"
+      ]
+    ],
+    [
+      [
+        "KADAR HAPİS VAR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "FİLİPİN KARTALI",
+  "card_top": [
+    "Dünyanın en uzun",
+    "kartal türü sayılıyor."
+  ],
+  "card_bottom": [
+    "Ensesindeki uzun tüyler",
+    "yele gibi dağınık bir",
+    "tepelik oluşturuyor."
+  ],
+  "right": [
+    "Yalnızca Filipinler'de yaşar.",
+    "Adı \"maymun yiyen kartal\".",
+    "Ama asıl avı uçan lemurlar.",
+    "Eşiyle ömür boyu birlikte,",
+    "üreme döngüsü 2 yıl sürüyor."
+  ],
+  "loc": "Filipinler",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.57,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.47,
+      "cy": 0.3,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 2.2
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "File:The Philippine Eagle (9103402533).jpg",
+      "author": "shankar s. from Dubai, united arab emirates",
+      "license": "CC BY 2.0",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "File:The Philippine Eagle (9105629766).jpg",
+      "author": "shankar s. from Dubai, united arab emirates",
+      "license": "CC BY 2.0",
+      "public_domain": false
+    }
+  ],
+  "caption": "Filipinler'in milli kuşu olan Filipin kartalı, dünyanın en uzun kartal türü sayılıyor ve onu öldürmenin cezası 12 yıla kadar hapis. 🦅🌴\n\n#terrawildnature #ilginçbilgiler #filipinkartalı\n\n📷 shankar s. (CC BY 2.0) / Wikimedia Commons",
+  "quiz": {
+    "yt_title": "Bu Devasa Kuşu Öldürene 12 Yıl Hapis Veriliyor",
+    "facts": [
+      {
+        "title": "EN UZUN KARTAL",
+        "text": "Ortalama boyuyla yaşayan kartal türleri arasında en uzun olanı sayılıyor."
+      },
+      {
+        "title": "YELE GİBİ TÜYLER",
+        "text": "Ensesindeki uzun ve dağınık tüyler ona yeleye benzer bir görünüm veriyor."
+      },
+      {
+        "title": "12 YIL HAPİS",
+        "text": "Onu öldürmenin cezası en fazla on iki yıl hapis ve ağır para cezası."
+      }
+    ],
+    "en": {
+      "title": "Killing This Giant Bird Can Mean 12 Years in Prison",
+      "description": "This Philippine national bird is considered the longest eagle in the world, has a shaggy mane-like crest, and killing one is punishable by up to 12 years in prison. Can you name it?"
+    }
+  }
+}

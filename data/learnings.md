@@ -1058,3 +1058,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen (içerik 1,70) ve tehlike kancası (1,53) güçlü; gönderide tuhaf görünüm/balık/deniz omurgasızı zayıf; Reels'te süperlatif zayıf (0,66).
 - Bugün uygulanan: normal kuyruk gönderi 13, Reels 8 idi. Reels: Afrika pengueni (kuş, gizem; "eşek gibi anıran", Shores_of_Avalon çünkü Feral_Chase/Serpentine_Trek son 6'da kullanıldı). Gönderi: kuzey kürklü fok (memeli, sayı: 50 dişilik harem), Afrika boğa kurbağası (amfibi, tehlike: 17 kobra yavrusu; amfibi veri az, keşif). Elenenler: Afrika misk kedisi ve genet (iNat'ta gece/kamera tuzağı/ölü hayvan fotoğrafları).
 - Sonra kontrol et: amfibi gönderisinin içeriği; penguen Reels'inin gizem kancası ≥1,2 mi. Gece aktif memelilerde (misk kedisi, genet) iyi foto yok, gündüz aktif hayvanları seç. Kapak başlığında Türkçe karakterleri (Ş) kontrol et.
+
+## 2026-12-28
+- Rapordan öğrenilen: Reels'te sürüngen (içerik 1,70) ve tehlike kancası (1,53) güçlü; müzikte Feral_Chase (1,96) en iyi; gönderide balık/omurgasız/tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: yeşil anakonda (sürüngen, tehlike, Feral_Chase). Gönderi 14→15: Filipin kartalı (kuş, sayı: 12 yıl hapis). Elenenler: yeşil anakonda CC0 fotoları ot arkasında/parçalı (CC BY'a geçildi), duvar tırmanıcısı (iNat'ta çok uzak), Filipin kartalı iNat (uzak) → Commons'tan alındı.
+- Sonra kontrol et: yılan Reels'inin tehlike kancası ≥1,2 mi; "ceza/yasa" tarzı sayı başlığının içerik değeri. Neredeyse tüm tanınmış canlılar used.txt'te; aday bulmak için bilimsel cins adıyla grep yap.
