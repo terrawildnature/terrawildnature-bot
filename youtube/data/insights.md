@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2026-12-28 04:41 (TR)
+# YouTube büyüme raporu — 2026-12-28 10:41 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **131**, toplam izlenme 215047, video 257
+- Abone: **131**, toplam izlenme 219740, video 257
 - Abone değişimi: son 1 gün 1, son 7 gün 12 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **1000** (takılma eşiği 250).
@@ -56,7 +56,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1000** (takılma eşiği 250).
 |---|---|---|---|---|---|---|
 | sürüngen | 15 | 1007 | %0 | %38 | 0.25 |  |
 | memeli | 21 | 1004 | %5 | %33 | 0.45 |  |
-| balık | 1 | 999 | %0 | %80 | 0.00 |  |
+| balık | 1 | 999 | %0 | %81 | 0.00 |  |
 | amfibi | 1 | 997 | %0 | %34 | 0.00 |  |
 | kuş | 21 | 988 | %0 | %34 | 0.25 |  |
 | böcek/örümcek | 1 | 108 | %100 |  |  |  |
@@ -80,7 +80,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1000** (takılma eşiği 250).
 ## Plan (shorts.py bunu uyguluyor)
 
 - Yükleme saatleri: 10:05, 13:05, 16:05, 19:05, 23:05, en az 60 dk ara
-- Formatlar: tahmin (active, ağırlık 0.5), top3 (active, ağırlık 0.31), piksel (active, ağırlık 0.66), yakindan (active, ağırlık 1.12), reels (active, ağırlık 0.63), mini (active, ağırlık 1.68), gercek (active, ağırlık 0.47), docmini (trial, ağırlık 1.2), bilmece (active, ağırlık 1.98), fragman (trial, ağırlık 1.2)
+- Formatlar: tahmin (active, ağırlık 0.5), top3 (active, ağırlık 0.31), piksel (active, ağırlık 0.66), yakindan (active, ağırlık 1.12), reels (active, ağırlık 0.63), mini (active, ağırlık 1.68), gercek (active, ağırlık 0.47), docmini (trial, ağırlık 1.2), bilmece (active, ağırlık 1.98), fragman (trial, ağırlık 1.2), hizli (trial, ağırlık 1.2)
 - Short'a çevrilmeyen canlı grupları: deniz omurgasızı
 - Kaldırılanlar: kart — 2026-12-02 17:17: medyan 421 (genel 859), takılma %40, yalan — 2026-12-02 05:15: medyan 103 (genel 777), takılma %60, ipucu — 2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı
 
@@ -102,7 +102,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **1000** (takılma eşiği 250).
 
 ## Belgeseller
 
-Son 7 günde tüm belgesellerin izlenmesi: **91** (önceki 7 gün 98).
+Son 7 günde tüm belgesellerin izlenmesi: **92** (önceki 7 gün 74).
 
 Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oranı (Reporting API, 1-2 gün gecikmeli). TO %3'ün altındaysa kapak/başlık zayıf; Ort. izlenen 4 dk'nın altındaysa içerik/açılış zayıf.
 
@@ -122,8 +122,8 @@ Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oran�
 | 2026-12-12 | 15 | 93 | 0.2 | 11 |  | 3 | %0.0 |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
 | 2026-12-16 | 11 | 27 | 0.7 | 11 |  | 410 | %1.71 |  | Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük [kRLuEEkkwrU] |
 | 2026-12-19 | 8 | 8 | 1.0 | 11 |  | 13 | %0.0 |  | Dünyanın En Güçlü Isırığı Hangi Hayvanda? [a0qvy2sh8rc] |
-| 2026-12-23 | 4 | 42 | 10.5 | 11 |  | 320 | %1.88 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
-| 2026-12-26 | 1 | 12 | 12.0 | 11 |  | 94 | %0.0 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
+| 2026-12-23 | 4 | 43 | 10.8 | 11 |  | 320 | %1.88 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
+| 2026-12-26 | 1 | 14 | 14.0 | 11 |  | 94 | %0.0 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
 
 ## Geçmiş kararlar
 
@@ -139,3 +139,4 @@ Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oran�
 - 2026-12-17 GROWTH: yeni format yok (7 gün medyanı 903→1009, abone +19/7 gün); Pekan mini 3 izl. sebebi kanca karesinde hayvanın görünmemesi (kod değişmedi); belgesel: ilk canlı 30. saniyede kuralı (troNkjrFRkM ort. 52 sn izlendi)
 - 2026-12-21 GROWTH: yeni format bilmece (BU HAYVAN KİM?) trial 1.2: 7 gün medyanı yerinde (haftalık 1007→1007), abone +19→+13/7 gün; quiz_short.shot_rects zoom>1 kadraj hatası düzeltildi (9:16 pencere ~2 kat dardı; Gri borazankuşu top3 230 izl. kancasında baş yoktu)
 - 2026-12-24 GROWTH: yeni format fragman (BELGESEL FRAGMANI) trial 1.2: 7 gün medyanı artmadı (1015→1009), abone +13→+9/7 gün; docmini başlığında özel ad küçük harf hatası düzeltildi ('türkiye'de' → 'Türkiye'de'); belgesel: docmini anlatımında belgesel çağrısı kuralı
+- 2026-12-28 GROWTH: yeni format hizli (HIZLI TUR) trial 1.2: 7 gün medyanı düştü (1.011→990), izlenme oranı %33-40'ta; döngü sonu + 0. karede anlatım + ad sonda; belgesel 4.0: kRLuEEkkwrU ve a0qvy2sh8rc başlık+kapak yenilendi

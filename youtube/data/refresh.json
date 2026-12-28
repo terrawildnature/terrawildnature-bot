@@ -34,13 +34,19 @@
   "title": "Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan",
   "thumbnail": "youtube/data/thumbs/kRLuEEkkwrU_20261228.jpg",
   "reason": "GROWTH 4.0 (sahibinin 27.12 talimatı): TO %1,71 (410 gösterim, belgeseller arasında en düşük ölçülebilir TO), 12 günde 27 izlenme. Kapak 3 satır + zoom 1.0 → 27.12 kapak kuralı: 2 satır, boynuzlu engerek başı yakın plan (zoom 1.8), bar yok",
-  "requested_at": "2026-12-28"
+  "requested_at": "2026-12-28",
+  "old_title": "Türkiye'nin En Tehlikeli 10 Hayvanı: Birincisi Çok Küçük",
+  "applied_at": "2026-12-28T07:41:48.828170+00:00",
+  "views_before": 27
  },
  {
   "video_id": "a0qvy2sh8rc",
   "title": "Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada?",
   "thumbnail": "youtube/data/thumbs/a0qvy2sh8rc_20261228.jpg",
   "reason": "GROWTH 4.0: 9 günde 8 izlenme (~1/gün), TO %0 (13 gösterim). Başlık soruyu insanla kişiselleştiriyor (belgeselde insan ligi var); kapak 2 satır, ağzı açık aligator kaplumbağası yakın plan (zoom 1.8), 1.343 kilo = 13.172 N (belgeseldeki ölçüm)",
-  "requested_at": "2026-12-28"
+  "requested_at": "2026-12-28",
+  "old_title": "Dünyanın En Güçlü Isırığı Hangi Hayvanda?",
+  "applied_at": "2026-12-28T07:41:52.377664+00:00",
+  "views_before": 8
  }
 ]
