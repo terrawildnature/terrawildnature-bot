@@ -1,0 +1,108 @@
+{
+  "name": "Tepeli karakara",
+  "group": "kuş",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "BU KUŞA",
+        "W"
+      ]
+    ],
+    [
+      [
+        "'KARTAL' DENİYOR",
+        "R"
+      ]
+    ],
+    [
+      [
+        "AMA ŞAHİN",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "TEPELİ KARAKARA",
+  "card_top": [
+    "Şahingiller ailesinden ama",
+    "'Meksika kartalı' da denir."
+  ],
+  "card_bottom": [
+    "Meksika'nın her eyaletinde",
+    "bulunur. Bir teoriye göre",
+    "bayraktaki kuş bu olabilir."
+  ],
+  "right": [
+    "ABD'nin güneyinden Güney",
+    "Amerika'nın ucuna kadar",
+    "çöl, bataklık ve kentlerde",
+    "görülür. Falkland Adaları'nda",
+    "izole bir popülasyonu var."
+  ],
+  "loc": "Amerika kıtası",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.4,
+      "cy": 0.5,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.45,
+      "cy": 0.38,
+      "zoom": 1.8
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.7,
+      "cy": 0.45,
+      "zoom": 1.6
+    }
+  },
+  "caption": "Tepeli karakara gerçek bir kartal olmadığı halde 'Meksika kartalı' diye de anılan, şahingiller ailesinden bir yırtıcı kuş. 🦅🌵\n\n#terrawildnature #ilginçbilgiler #tepelikarakara",
+  "quiz": {
+    "yt_title": "Adı 'Kartal' Ama Aslında Şahin. Hangi Kuş?",
+    "facts": [
+      {
+        "title": "KARTAL DEĞİL",
+        "text": "Ona Meksika kartalı denir ama aslında şahingiller ailesinden."
+      },
+      {
+        "title": "HER EYALETTE",
+        "text": "Meksika'nın tüm eyaletlerinde yaşayan bir kuş türü."
+      },
+      {
+        "title": "BAYRAK TEORİSİ",
+        "text": "Bir teoriye göre efsanedeki kaktüs üstündeki kuş bu olabilir."
+      }
+    ],
+    "en": {
+      "title": "Called an Eagle, But It's a Falcon. Which Bird?",
+      "description": "It is nicknamed the Mexican eagle but belongs to the falcon family, lives in every Mexican state, and one theory says the bird on the prickly pear in Mexico's founding myth could be this one. It is the crested caracara. Can you name it?"
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/62829617/original.jpg",
+      "author": "Kent P. McFarland",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/252914927/original.jpg",
+      "author": "Philipp Hoenle",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/143913362/original.jpeg",
+      "author": "Philipp",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ]
+}
