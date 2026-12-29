@@ -1,0 +1,182 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kahverengi ağaç yılanı",
+ "group": "sürüngen",
+ "hook_style": "tehlike",
+ "music": {
+  "file": "assets/music/Serpentine_Trek.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.3,
+  "cy": 0.45,
+  "title": [
+   [
+    [
+     "BU YILAN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "12 KUŞ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TÜRÜNÜ YOK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ETTİ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Bir Adanın Kuşlarını Yok Eden Kahverengi Ağaç Yılanı",
+ "en": {
+  "title": "The Snake That Wiped Out an Island's Birds",
+  "description": "The brown tree snake, probably carried to Guam in ship cargo, caused the extinction of twelve native bird species and thousands of power outages."
+ },
+ "caption": "Büyük olasılıkla kargoyla Guam adasına sızan kahverengi ağaç yılanı, adadaki on iki yerli kuş türünün yok olmasına yol açtı. 🐍🪶\n\n#terrawildnature #ağaçyılanı\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/746855906/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/746856086/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/336830965/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/341088044/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/481272260/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/122330406/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/423309931/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/263830183/original.jpeg"
+ },
+ "credits": [
+  {
+   "use": "p1",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/746855906/original.jpg",
+   "author": "Carey_Knox_Southern_Scales",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p2",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/746856086/original.jpg",
+   "author": "Carey_Knox_Southern_Scales",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p3",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/336830965/original.jpeg",
+   "author": "James Eaton",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p4",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/341088044/original.jpeg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p5",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/481272260/original.jpeg",
+   "author": "Bethlea Bell",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p6",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/122330406/original.jpeg",
+   "author": "Max Tibby",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p7",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/423309931/original.jpeg",
+   "author": "Jodhan Fine",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p8",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/263830183/original.jpeg",
+   "author": "Mike Youdale",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "segments": [
+  {
+   "text": "Bu yılan tek başına bir adanın kuşlarını yok etti.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kahverengi ağaç yılanı Avustralya ve Yeni Gine çevresinde yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Büyük olasılıkla kargoyla Guam adasına sızdı.",
+   "image": "p3.jpg",
+   "cx": 0.75,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Orada on iki yerli kuş türünün yok olmasına yol açtı.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yaklaşık yirmi yılda neredeyse iki bin elektrik kesintisine neden oldu.",
+   "image": "p5.jpg",
+   "cx": 0.6,
+   "cy": 0.4,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Arka dişlerindeki zehir kertenkeleleri etkisiz bırakıyor, yetişkin insanlar için tehlikeli değil.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.6,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Şimdi eğitimli köpekler, kargo çıkmadan önce yılanları arıyor.",
+   "image": "p7.jpg",
+   "cx": 0.45,
+   "cy": 0.7,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Havadan parasetamollü yem bile bırakılıyor.",
+   "image": "p8.jpg",
+   "cx": 0.75,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  }
+ ]
+}
