@@ -1079,3 +1079,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te tehlike kancası (skor 1,97) ve sürüngen (içerik 1,83) güçlü; müzikte Feral_Chase (2,03), Frozen_Star (1,61), Serpentine_Trek (1,52); gönderide tuhaf görünüm/deniz omurgasızı zayıf.
 - Bugün uygulanan: normal kuyruk gönderi 12, Reels 7 idi. Reels 7→9: kahverengi ağaç yılanı (sürüngen, tehlike, Serpentine_Trek çünkü Feral_Chase son 6'da), çalı hindisi (kuş, tuhaf yetenek, Not_As_It_Seems). Gönderi 12→15: misk sıçan-kangurusu (memeli, benzetme/keşif), yeşil deniz kaplumbağası (sürüngen, gizem), tepeli karakara (kuş, gizem).
 - Sonra kontrol et: ağaç yılanı Reels'inin tehlike kancası ≥1,2 mi; yeşil kaplumbağa "yağı yeşil" gizem başlığı. Commons araması boş döndü (iNat'a geçildi); iNat'ta tür filtresi gevşek, fotoğrafları gözle doğrula (Salamandra/Caretta aramaları başka türler döndürdü).
+
+## 2026-12-30 (gece, 23:30)
+- Rapordan öğrenilen: Reels'te sürüngen (içerik 1,83), gizem/tehlike kancaları ve Pazar günü güçlü; gönderide tuhaf görünüm/balık/omurgasız zayıf.
+- Bugün uygulanan: Reels 8→9: Çin timsahı (sürüngen, gizem "çamur ejderhası", Deep_Haze, son 6'da yok). Gönderi 13→15: culpeo (memeli, benzetme: tilki gibi ama kurt akrabası), Asya palmiye misk kedisi (memeli, tuhaf yetenek: kopi luwak). Elenenler: mısır kobrası (iNat fotoları yol kazası/karışık tür), solenodon ve dokunaçlı yılan (tek/kötü foto), puf engerek, oselot/margay (ölü hayvan fotoları).
+- Sonra kontrol et: Çin timsahı Reels'inin gizem kancası; iNat CC0 listeleri sık sık ölü hayvan içeriyor, indirmeden önce gözle ele. Commons aramaları boş döndü. zz_ klasörleri hâlâ bekliyor.

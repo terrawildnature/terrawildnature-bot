@@ -1,0 +1,38 @@
+{
+  "name": "Asya palmiye misk kedisi",
+  "group": "memeli",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [["BU HAYVANIN", "W"]],
+    [["DIŞKISINDAN", "R"]],
+    [["KAHVE YAPILIYOR", "R"]]
+  ],
+  "card_title": "PALMİYE MİSK KEDİSİ",
+  "card_top": ["Kahve çekirdeklerini yer,", "kopi luwak buradan gelir."],
+  "card_bottom": ["Gece avlanan, ağaçta da yerde", "de gezen bu hayvan, tehdit", "altında kötü kokulu salgı yapar."],
+  "right": ["Hindistan'dan Endonezya ve", "Çin'e uzanan ormanlarda", "yaşar. Çoğunlukla meyve yer.", "Tohum yayarak orman", "yenilenmesine katkı sağlar."],
+  "loc": "Güney Asya",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.68, "cy": 0.45, "zoom": 1.5},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.65, "cy": 0.45, "zoom": 1.9},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.7, "cy": 0.3, "zoom": 1.6}
+  },
+  "caption": "Güney ve Güneydoğu Asya ormanlarında yaşayan Asya palmiye misk kedisinin sindirip dışkıladığı kahve çekirdekleri, kopi luwak denen kahvenin yapımında kullanılıyor. ☕🌴\n\n#terrawildnature #ilginçbilgiler #miskkedisi",
+  "quiz": {
+    "yt_title": "Bu Hayvanın Sindirdiği Kahve Çekirdekleri Satılıyor. Hangisi?",
+    "facts": [
+      {"title": "KAHVE ÜRETİMİ", "text": "Kopi luwak, bu hayvanın sindirip dışkıladığı kahve çekirdeklerinden yapılıyor."},
+      {"title": "KÖTÜ KOKU", "text": "Tehdit altında kalınca koku bezlerinden mide bulandırıcı bir salgı yayıyor."},
+      {"title": "ORMAN BAHÇIVANI", "text": "Meyve yiyip tohumları yayarak ormanın yenilenmesine yardım ediyor."}
+    ],
+    "en": {
+      "title": "Its Digested Coffee Beans Are Sold. Which Animal?",
+      "description": "Kopi luwak is made from coffee beans digested and excreted by this nocturnal Asian forest dweller, which also releases a foul-smelling secretion when threatened and spreads seeds across the forest. It is the Asian palm civet. Can you name it?"
+    }
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/598287878/original.jpg", "author": "Лариса Артемьева", "license": "CC0", "public_domain": true},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/598287878/original.jpg", "author": "Лариса Артемьева", "license": "CC0", "public_domain": true},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/431063191/original.jpeg", "author": "Max Tibby", "license": "CC0", "public_domain": true}
+  ]
+}
