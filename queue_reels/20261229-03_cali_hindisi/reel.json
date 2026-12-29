@@ -1,0 +1,182 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Çalı hindisi",
+ "group": "kuş",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Not_As_It_Seems.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.7,
+  "cy": 0.3,
+  "title": [
+   [
+    [
+     "YUMURTASINI",
+     "R"
+    ]
+   ],
+   [
+    [
+     "KOMPOSTTA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "PİŞİREN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KUŞ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Yumurtasını Kompostta Pişiren Kuş: Çalı Hindisi",
+ "en": {
+  "title": "The Bird That Cooks Its Eggs in a Compost Pile",
+  "description": "The Australian brushturkey incubates its eggs in a mound of rotting leaves, checking the temperature with its beak and adding or removing material to keep it right."
+ },
+ "caption": "Avustralya'nın çalı hindisi yumurtalarını çürüyen bitkilerden yaptığı höyüğün ısısıyla kuluçkaya yatırıyor ve sıcaklığı gagasıyla kontrol ediyor. 🐦🔥\n\n#terrawildnature #çalıhindisi\n\n📷 Tom Field (CC BY), Proteros (CC BY), luluchouette (CC BY), Sam Westbrook (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/245954083/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/326255683/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/244023785/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/328431407/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/407649488/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/312819754/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/562893057/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/456976114/original.jpeg"
+ },
+ "credits": [
+  {
+   "use": "p1",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/245954083/original.jpg",
+   "author": "Barb",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p2",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/326255683/original.jpg",
+   "author": "Barb",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p3",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/244023785/original.jpg",
+   "author": "Tom Field",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p4",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/328431407/original.jpg",
+   "author": "Proteros",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p5",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/407649488/original.jpeg",
+   "author": "李奕寯",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p6",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/312819754/original.jpeg",
+   "author": "luluchouette",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p7",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/562893057/original.jpg",
+   "author": "Barb",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p8",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/456976114/original.jpeg",
+   "author": "Sam Westbrook",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "segments": [
+  {
+   "text": "Bu kuş yumurtalarını kompost yığınıyla kuluçkaya yatırıyor.",
+   "image": "p1.jpg",
+   "cx": 0.7,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Avustralya'nın doğusunda yaşayan çalı hindisi, adına rağmen hindiyle yakın akraba değil.",
+   "image": "p2.jpg",
+   "cx": 0.45,
+   "cy": 0.35,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Erkek yaprak ve toprakla dev bir höyük yığıyor.",
+   "image": "p3.jpg",
+   "cx": 0.85,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Yumurtaları çürüyen bitkilerin ısısı ısıtıyor.",
+   "image": "p4.jpg",
+   "cx": 0.55,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Erkek, gagasını höyüğe sokarak sıcaklığı ölçüyor.",
+   "image": "p5.jpg",
+   "cx": 0.25,
+   "cy": 0.3,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Sıcaklık düşünce malzeme ekliyor, yükselince çıkarıyor.",
+   "image": "p6.jpg",
+   "cx": 0.2,
+   "cy": 0.45,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Ortalama on altı ile yirmi dört büyük yumurta bırakılıyor.",
+   "image": "p7.jpg",
+   "cx": 0.8,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Yavrular höyüğü kazıp çıkıyor ve birkaç saat içinde uçabiliyor.",
+   "image": "p8.jpg",
+   "cx": 0.3,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.7,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  }
+ ]
+}
