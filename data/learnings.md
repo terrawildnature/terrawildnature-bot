@@ -1069,3 +1069,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Bugün uygulanan: Reels 8→9: Galápagos kaplumbağası (sürüngen, tuhaf yetenek: bir yıl yemeden içmeden; Dreamlike 1,71). Wikipedia raw 429 verdi, WebFetch çalıştı. Used.txt'te neredeyse tüm tanınmış canlılar var; Chelonoidis gibi cins adlarıyla grep yapmak aday bulmayı hızlandırıyor.
 - Sonra kontrol et: Dreamlike müziğinin ve tuhaf yetenek kancasının Reels içerik değeri.
 - Gönderi (öğleden sonra): Bali mynası (kuş, sayı: 50'den az yetişkin) ve güney muriki (memeli, gizem: "hipi maymun"). Elenen: benekli kokarca (iNat'ta ölü/kamera tuzağı). Sonra kontrol et: Bali mynası sayı kancası ve muriki gizem kancasının içerik değeri.
+
+## 2026-12-29 (gece)
+- Rapordan öğrenilen: Reels'te sürüngen (içerik 1,88) ve tehlike/gizem kancaları güçlü; gönderide balık/omurgasız/tuhaf görünüm zayıf; müzikte Feral_Chase, Dreamlike, Frozen_Star öne çıkıyor.
+- Bugün uygulanan: Reels 8→9: doğu uzun boyunlu kaplumbağa (sürüngen, tuhaf yetenek: kötü koku salgılar; Frozen_Star). Gönderi 13→15: gülen şahin (kuş, tehlike: koral yılanı yer), kırmızı karınlı lemur (memeli, gizem: kırmızı karın sadece erkekte). Elenenler: palmiye akbabası ve ibreli baykuş (iNat fotoları zayıf/kırmızı göz), hamadryas babunu (iNat'ta zeytin babunları yanlış etiketli), Platysternon (tek foto).
+- Sonra kontrol et: kaplumbağa Reels'inin içerik değeri (tuhaf yetenek kancası); iNat "research grade" etiketine körü körüne güvenme, fotoğrafları gözle doğrula. zz_ klasörleri hâlâ bekliyor.
