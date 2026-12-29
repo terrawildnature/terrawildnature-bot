@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2026-12-29 04:45 (TR)
+# YouTube büyüme raporu — 2026-12-29 10:46 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **132**, toplam izlenme 221120, video 262
+- Abone: **132**, toplam izlenme 224332, video 262
 - Abone değişimi: son 1 gün 1, son 7 gün 11 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **998** (takılma eşiği 250).
@@ -103,7 +103,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **998** (takılma eşiği 250).
 
 ## Belgeseller
 
-Son 7 günde tüm belgesellerin izlenmesi: **111** (önceki 7 gün 67).
+Son 7 günde tüm belgesellerin izlenmesi: **112** (önceki 7 gün 63).
 
 Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oranı (Reporting API, 1-2 gün gecikmeli). TO %3'ün altındaysa kapak/başlık zayıf; Ort. izlenen 4 dk'nın altındaysa içerik/açılış zayıf.
 
@@ -112,19 +112,19 @@ Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oran�
 | 2026-11-02 | 56 | 995 | 0.0 | 30 | 4.2 dk (%14) | 14 | %7.14 | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
 | 2026-11-07 | 51 | 409 | 0.2 | 29 | 6.3 dk (%21) | 111 | %2.7 | 0 | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
 | 2026-11-11 | 47 | 122 | 0.0 | 30 |  | 62 | %3.23 |  | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
-| 2026-11-14 | 44 | 332 | 0.3 | 28 |  | 149 | %4.03 |  | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
+| 2026-11-14 | 44 | 333 | 0.5 | 28 |  | 149 | %4.03 |  | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 40 | 135 | 0.0 | 29 |  | 78 | %0.0 |  | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
 | 2026-11-21 | 37 | 258 | 0.0 | 29 |  | 174 | %5.17 |  | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
 | 2026-11-25 | 33 | 169 | 0.3 | 31 |  | 670 | %1.94 |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 30 | 161 | 0.0 | 29 |  | 2582 | %1.63 |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
-| 2026-12-02 | 26 | 281 | 0.2 | 27 |  | 11991 | %1.07 |  | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 23 | 361 | 2.7 | 29 | 4.4 dk (%15) | 10149 | %1.32 | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-11-28 | 30 | 161 | 0.0 | 29 |  | 2589 | %1.62 |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-12-02 | 26 | 281 | 0.2 | 27 |  | 11994 | %1.07 |  | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
+| 2026-12-05 | 23 | 361 | 2.7 | 29 | 4.4 dk (%15) | 10165 | %1.34 | 1 | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 | 2026-12-09 | 19 | 18 | 0.0 | 30 |  | 818 | %0.61 |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
-| 2026-12-12 | 16 | 93 | 0.2 | 11 |  | 702 | %2.85 |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 12 | 27 | 0.7 | 11 |  | 873 | %1.49 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
-| 2026-12-19 | 9 | 8 | 1.0 | 11 |  | 279 | %0.72 |  | Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada? [a0qvy2sh8rc] |
-| 2026-12-23 | 5 | 43 | 8.6 | 11 |  | 1008 | %1.19 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
-| 2026-12-26 | 2 | 36 | 18.0 | 11 |  | 94 | %0.0 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
+| 2026-12-12 | 16 | 93 | 0.2 | 11 |  | 705 | %2.84 |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
+| 2026-12-16 | 12 | 27 | 0.7 | 11 |  | 877 | %1.6 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
+| 2026-12-19 | 9 | 8 | 1.0 | 11 |  | 280 | %0.71 |  | Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada? [a0qvy2sh8rc] |
+| 2026-12-23 | 5 | 43 | 8.6 | 11 |  | 1012 | %1.38 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
+| 2026-12-26 | 2 | 36 | 18.0 | 11 |  | 540 | %1.48 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
 
 ## Geçmiş kararlar
 
