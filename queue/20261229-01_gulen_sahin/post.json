@@ -1,0 +1,108 @@
+{
+  "name": "Gülen şahin",
+  "group": "kuş",
+  "hook_style": "tehlike",
+  "title": [
+    [
+      [
+        "BU ŞAHİN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "KORAL YILANLARINI",
+        "R"
+      ]
+    ],
+    [
+      [
+        "YİYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "GÜLEN ŞAHİN",
+  "card_top": [
+    "Kahkahayı andıran yüksek",
+    "sesi yüzünden adını aldı."
+  ],
+  "card_bottom": [
+    "Yılan avcısı: mercan yılanı",
+    "gibi zehirlilerini de yer.",
+    "Cins adı 'sürüngen biçen'."
+  ],
+  "right": [
+    "Meksika'dan Güney Amerika'ya",
+    "kadar açık ormanlarda yaşar.",
+    "Boyu 45-56 cm, kanat açıklığı",
+    "79-94 cm. Genelde tek yumurta",
+    "bırakır, ağaç oyuğunda yuvalar."
+  ],
+  "loc": "Orta ve Güney Amerika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.33,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.49,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.41,
+      "cy": 0.42,
+      "zoom": 2.2
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/309844826/original.jpg",
+      "author": "Tiago Lubiana",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/410036259/original.jpg",
+      "author": "Adam Jackson",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/383283351/original.jpeg",
+      "author": "maryury",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Orta ve Güney Amerika'da yaşayan gülen şahin, kahkahayı andıran yüksek sesli çağrısıyla tanınıyor ve mercan yılanı gibi zehirli yılanları bile avlıyor. 🦅🐍\n\n#terrawildnature #ilginçbilgiler #gülenşahin",
+  "quiz": {
+    "yt_title": "Kahkaha Atan Bu Kuş Zehirli Yılan Yiyor. Adı Ne?",
+    "facts": [
+      {
+        "title": "KAHKAHA GİBİ SES",
+        "text": "Yüksek sesli, kahkahaya benzeyen çağrısı yüzünden bu adı aldı."
+      },
+      {
+        "title": "YILAN AVCISI",
+        "text": "Zehirli mercan yılanları dahil, çeşitli yılanları avlayıp yiyebiliyor."
+      },
+      {
+        "title": "ÇİFTLER DÜET YAPAR",
+        "text": "Yuva yapan çiftler, birbirlerinin sesine karşılık vererek düet söylüyor."
+      }
+    ],
+    "en": {
+      "title": "This Bird of Prey Laughs and Hunts Venomous Snakes",
+      "description": "This falcon is named for its loud, laughing call, hunts snakes including venomous coral snakes, and nesting pairs sing duets. It is the laughing falcon of Central and South America. Can you name it?"
+    }
+  }
+}

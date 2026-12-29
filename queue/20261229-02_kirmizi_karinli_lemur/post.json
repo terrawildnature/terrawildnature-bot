@@ -1,0 +1,108 @@
+{
+  "name": "Kırmızı karınlı lemur",
+  "group": "memeli",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "BU LEMURUN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "KIRMIZI KARNI",
+        "R"
+      ]
+    ],
+    [
+      [
+        "SADECE ERKEKTE",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "KIRMIZI KARINLI LEMUR",
+  "card_top": [
+    "Erkeğin karnı kızıl, dişinin",
+    "karnı ise beyaz-krem renkte."
+  ],
+  "card_bottom": [
+    "Gözlerinin altındaki beyaz",
+    "'gözyaşı' lekeleri erkekte",
+    "daha belirgindir."
+  ],
+  "right": [
+    "Madagaskar'ın doğu yağmur",
+    "ormanlarında yaşar. Gündüz ve",
+    "geceleri de aktif olabilir.",
+    "2-10'luk tek eşli gruplarda",
+    "yaşar; yavruyu ikisi de taşır."
+  ],
+  "loc": "Madagaskar",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.38,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.4,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.56,
+      "cy": 0.42,
+      "zoom": 2.2
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/235041552/original.jpeg",
+      "author": "n_armstrong",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/199990787/original.jpeg",
+      "author": "Justin Philbois",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/260723840/original.jpeg",
+      "author": "Justin Philbois",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Madagaskar yağmur ormanlarında yaşayan kırmızı karınlı lemurun adına rağmen yalnızca erkeğinin karnı kızıl, dişisininki beyaz-krem renkte. 🐾🌿\n\n#terrawildnature #ilginçbilgiler #kırmızıkarınlılemur",
+  "quiz": {
+    "yt_title": "Karnı Sadece Erkekte Kırmızı Olan Lemur. Adı Ne?",
+    "facts": [
+      {
+        "title": "SADECE ERKEKTE KIZIL",
+        "text": "Yalnızca erkeğin karnı kızıl; dişinin karnı beyaz-krem renkte."
+      },
+      {
+        "title": "GÖZYAŞI LEKELERİ",
+        "text": "Gözlerinin altında gözyaşını andıran beyaz lekeler var, erkekte daha belirgin."
+      },
+      {
+        "title": "GÜNDÜZ VE GECE",
+        "text": "Hem gündüz hem gece aktif olabilen nadir lemurlardan biri."
+      }
+    ],
+    "en": {
+      "title": "Only the Males of This Lemur Have a Red Belly",
+      "description": "In this Madagascan lemur only the male has a reddish belly, while the female's is white-cream. Both have teardrop-like white patches under the eyes, and it can be active by day and by night. Can you name it?"
+    }
+  }
+}
