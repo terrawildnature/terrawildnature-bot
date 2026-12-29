@@ -1,0 +1,38 @@
+{
+  "name": "Culpeo (And tilkisi)",
+  "group": "memeli",
+  "hook_style": "benzetme",
+  "title": [
+    [["BU HAYVAN", "W"]],
+    [["TİLKİYE BENZİYOR", "R"]],
+    [["AMA KURT AKRABASI", "R"]]
+  ],
+  "card_title": "CULPEO (AND TİLKİSİ)",
+  "card_top": ["Tilki gibi görünür ama", "kurtlara ve çakallara yakındır."],
+  "card_bottom": ["Kırmızı tilkiyle koyot arası", "boyda, kıtanın en büyük", "ikinci yerli köpekgilidir."],
+  "right": ["Patagonya'dan Ekvador ve", "Peru'ya uzanan Andlarda,", "4800 metreye kadar yaşar.", "Kemirgen, tavşan, kuş ve", "kertenkele avlar."],
+  "loc": "And Dağları",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.7, "cy": 0.28, "zoom": 1.0},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.55, "cy": 0.5, "zoom": 1.4},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.62, "cy": 0.4, "zoom": 1.8}
+  },
+  "caption": "Kırmızı tilkiye çok benzeyen culpeo aslında tilkilerden çok kurtlara ve çakallara yakın, Güney Amerika'nın ikinci büyük yerli köpekgili. 🦊⛰️\n\n#terrawildnature #ilginçbilgiler #culpeo",
+  "quiz": {
+    "yt_title": "Tilkiye Benziyor Ama Tilki Değil. Hangi Hayvan?",
+    "facts": [
+      {"title": "TİLKİ DEĞİL", "text": "Görünüşü tilkiye benziyor ama kurtlara ve çakallara daha yakın."},
+      {"title": "ANDLARDA YAŞAR", "text": "Dağlarda 4800 metre yüksekliğe kadar yaşayabiliyor."},
+      {"title": "EVCİLLEŞTİRİLDİ", "text": "Tierra del Fuego'nun Selk'nam halkı onu evcilleştirmişti."}
+    ],
+    "en": {
+      "title": "Looks Like a Fox, But It Isn't. Which Animal?",
+      "description": "It resembles a red fox but is closer to wolves and jackals, lives in the Andes up to 4,800 metres, and was once domesticated by the Selk'nam people of Tierra del Fuego. It is the culpeo. Can you name it?"
+    }
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/172399065/original.jpeg", "author": "Naturalist Tours", "license": "CC0", "public_domain": true},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/592971406/original.jpg", "author": "Hugo Hulsberg", "license": "CC0", "public_domain": true},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348265372/original.jpeg", "author": "demianlescano", "license": "CC0", "public_domain": true}
+  ]
+}
