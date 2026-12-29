@@ -22,7 +22,7 @@
   },
   "yakindan": {
    "status": "active",
-   "weight": 0.98
+   "weight": 1.17
   },
   "kart": {
    "status": "retired",
@@ -61,12 +61,12 @@
   },
   "mini": {
    "status": "active",
-   "weight": 1.53,
+   "weight": 1.41,
    "reason": "2026-11-30: reels anlatımı (abone/1000 1.21) + yakindan açılışı (en yüksek medyan 1034)"
   },
   "gercek": {
    "status": "active",
-   "weight": 0.47,
+   "weight": 0.49,
    "reason": "2026-12-03: postun doğrulanmış başlığı ilk saniyede iddia olarak + GERÇEK/YALAN oylaması (soru başlıkları 859 vs düz 421; mini'nin başlık kancası 895-946)"
   },
   "docmini": {
@@ -104,8 +104,8 @@
   "2026-12-24 GROWTH: yeni format fragman (BELGESEL FRAGMANI) trial 1.2: 7 gün medyanı artmadı (1015→1009), abone +13→+9/7 gün; docmini başlığında özel ad küçük harf hatası düzeltildi ('türkiye'de' → 'Türkiye'de'); belgesel: docmini anlatımında belgesel çağrısı kuralı",
   "2026-12-28 GROWTH: yeni format hizli (HIZLI TUR) trial 1.2: 7 gün medyanı düştü (1.011→990), izlenme oranı %33-40'ta; döngü sonu + 0. karede anlatım + ad sonda; belgesel 4.0: kRLuEEkkwrU ve a0qvy2sh8rc başlık+kapak yenilendi"
  ],
- "updated": "2026-12-29 10:46",
- "baseline_48h": 998.0,
+ "updated": "2026-12-29 16:47",
+ "baseline_48h": 997.5,
  "skip_groups": [
   "deniz omurgasızı"
  ],
