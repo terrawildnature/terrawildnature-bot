@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2026-12-30 04:49 (TR)
+# YouTube büyüme raporu — 2026-12-30 10:50 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **134**, toplam izlenme 225446, video 266
+- Abone: **134**, toplam izlenme 229816, video 267
 - Abone değişimi: son 1 gün 2, son 7 gün 12 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **997** (takılma eşiği 250).
@@ -103,7 +103,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **997** (takılma eşiği 250).
 
 ## Belgeseller
 
-Son 7 günde tüm belgesellerin izlenmesi: **133** (önceki 7 gün 54).
+Son 7 günde tüm belgesellerin izlenmesi: **137** (önceki 7 gün 50).
 
 Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oranı (Reporting API, 1-2 gün gecikmeli). TO %3'ün altındaysa kapak/başlık zayıf; Ort. izlenen 4 dk'nın altındaysa içerik/açılış zayıf.
 
@@ -111,20 +111,20 @@ Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oran�
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-11-02 | 57 | 995 | 0.0 | 30 | 4.2 dk (%14) | 14 | %7.14 | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
 | 2026-11-07 | 52 | 409 | 0.2 | 29 |  | 113 | %2.65 |  | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
-| 2026-11-11 | 48 | 122 | 0.0 | 30 |  | 62 | %3.23 |  | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
+| 2026-11-11 | 48 | 122 | 0.0 | 30 |  | 63 | %3.17 |  | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
 | 2026-11-14 | 45 | 333 | 0.5 | 28 |  | 149 | %4.03 |  | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 41 | 135 | 0.0 | 29 |  | 78 | %0.0 |  | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
 | 2026-11-21 | 38 | 258 | 0.0 | 29 |  | 174 | %5.17 |  | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
-| 2026-11-25 | 34 | 169 | 0.3 | 31 |  | 676 | %1.92 |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 31 | 161 | 0.0 | 29 |  | 2589 | %1.62 |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-11-25 | 34 | 169 | 0.3 | 31 |  | 677 | %1.92 |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-28 | 31 | 161 | 0.0 | 29 |  | 2591 | %1.62 |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
 | 2026-12-02 | 27 | 282 | 0.3 | 27 |  | 11996 | %1.07 |  | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 24 | 361 | 2.5 | 29 |  | 10181 | %1.35 |  | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-05 | 24 | 361 | 2.5 | 29 |  | 10189 | %1.35 |  | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
 | 2026-12-09 | 20 | 18 | 0.0 | 30 |  | 820 | %0.61 |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
 | 2026-12-12 | 17 | 93 | 0.2 | 11 |  | 706 | %2.83 |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 13 | 27 | 0.3 | 11 |  | 880 | %1.59 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
-| 2026-12-19 | 10 | 8 | 0.7 | 11 |  | 281 | %1.07 |  | Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada? [a0qvy2sh8rc] |
-| 2026-12-23 | 6 | 44 | 7.3 | 11 |  | 1370 | %1.17 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
-| 2026-12-26 | 3 | 57 | 19.0 | 11 |  | 540 | %1.48 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
+| 2026-12-16 | 13 | 27 | 0.3 | 11 |  | 886 | %1.58 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
+| 2026-12-19 | 10 | 9 | 0.8 | 11 |  | 291 | %1.03 |  | Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada? [a0qvy2sh8rc] |
+| 2026-12-23 | 6 | 44 | 7.3 | 11 |  | 1374 | %1.16 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
+| 2026-12-26 | 3 | 62 | 20.7 | 11 |  | 1242 | %1.45 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
 
 ## Geçmiş kararlar
 
