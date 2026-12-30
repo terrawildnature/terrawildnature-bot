@@ -18,7 +18,7 @@
   },
   "piksel": {
    "status": "active",
-   "weight": 0.54
+   "weight": 0.6
   },
   "yakindan": {
    "status": "active",
@@ -61,7 +61,7 @@
   },
   "mini": {
    "status": "active",
-   "weight": 1.42,
+   "weight": 1.08,
    "reason": "2026-11-30: reels anlatımı (abone/1000 1.21) + yakindan açılışı (en yüksek medyan 1034)"
   },
   "gercek": {
@@ -75,7 +75,7 @@
   },
   "bilmece": {
    "status": "active",
-   "weight": 2.0,
+   "weight": 2.01,
    "reason": "2026-12-21: mini'nin anlatıcılı belgesel anlatımı (abone/1000 0.86) + tahmin'in adı sonda merakı (0.58); kanca ilk karede net, bütün hayvan + postun başlığı"
   },
   "fragman": {
@@ -104,7 +104,7 @@
   "2026-12-24 GROWTH: yeni format fragman (BELGESEL FRAGMANI) trial 1.2: 7 gün medyanı artmadı (1015→1009), abone +13→+9/7 gün; docmini başlığında özel ad küçük harf hatası düzeltildi ('türkiye'de' → 'Türkiye'de'); belgesel: docmini anlatımında belgesel çağrısı kuralı",
   "2026-12-28 GROWTH: yeni format hizli (HIZLI TUR) trial 1.2: 7 gün medyanı düştü (1.011→990), izlenme oranı %33-40'ta; döngü sonu + 0. karede anlatım + ad sonda; belgesel 4.0: kRLuEEkkwrU ve a0qvy2sh8rc başlık+kapak yenilendi"
  ],
- "updated": "2026-12-29 22:48",
+ "updated": "2026-12-30 04:49",
  "baseline_48h": 997.0,
  "skip_groups": [
   "deniz omurgasızı"
