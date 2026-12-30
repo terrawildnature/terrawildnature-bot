@@ -1,0 +1,182 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Amazon nehir kaplumbağası",
+ "group": "sürüngen",
+ "hook_style": "tuhaf yetenek",
+ "music": {
+  "file": "assets/music/Lost_Frontier.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.45,
+  "title": [
+   [
+    [
+     "SESİYLE",
+     "R"
+    ]
+   ],
+   [
+    [
+     "YAVRUSUNU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ÇAĞIRAN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KAPLUMBAĞA",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Yavrularını Sesle Çağıran Amazon Kaplumbağası",
+ "en": {
+  "title": "The Turtle That Calls Its Hatchlings: Arrau Turtle",
+  "description": "The arrau turtle, the largest freshwater turtle in Latin America, calls its newly hatched young with sounds, yet only about five percent of hatchlings reach adulthood."
+ },
+ "caption": "Amazon nehir kaplumbağası, Güney Amerika'nın en büyük tatlı su kaplumbağası olarak yumurtadan çıkan yavrularını sesiyle çağırıyor. 🐢🌿\n\n#terrawildnature #amazonnehirkaplumbağası\n\n📷 Diogo Luiz (CC BY), Daniel Hincapie (CC BY), Paulo Nogueira (CC BY), Michael Bakker Paiva (CC BY), Marcio Santos Ferreira (CC BY), Frank Dietze (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/599756929/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/599529551/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/600133233/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/36879203/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/699756317/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/14875577/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/770737519/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/260964817/original.jpg"
+ },
+ "credits": [
+  {
+   "use": "p1",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/599756929/original.jpg",
+   "author": "Diogo Luiz",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p2",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/599529551/original.jpg",
+   "author": "Diogo Luiz",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p3",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/600133233/original.jpg",
+   "author": "Diogo Luiz",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p4",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/36879203/original.jpeg",
+   "author": "Daniel Hincapie",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p5",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/699756317/original.jpg",
+   "author": "Paulo Nogueira",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p6",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/14875577/original.jpg",
+   "author": "Michael Bakker Paiva",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p7",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/770737519/original.jpg",
+   "author": "Marcio Santos Ferreira",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p8",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/260964817/original.jpg",
+   "author": "Frank Dietze",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "segments": [
+  {
+   "text": "Bu kaplumbağa anne, yumurtadan çıkan yavrularını sesiyle çağırıyor.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.55,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Amazon nehir kaplumbağası, Güney Amerika'nın en büyük tatlı su kaplumbağası.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.6,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Karapaksı bir metreyi, ağırlığı doksan kiloyu bulabiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Üreme mevsiminde kumsallara yüzlerce dişi birden geliyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.6,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Her dişi yetmiş beş ile yüz yirmi üç yumurta bırakıyor.",
+   "image": "p5.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Yavruların cinsiyetini yuvanın sıcaklığı belirliyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yavruların yalnızca yüzde beşi yetişkinlik alanlarına ulaşıyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Orinoko'da yuva yapan dişi sayısı üç yüz otuz binden yaklaşık bine düştü.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.3,
+   "cy": 0.55,
+   "motion": "pan_left"
+  }
+ ]
+}
