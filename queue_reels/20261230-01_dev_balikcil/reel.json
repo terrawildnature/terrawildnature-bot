@@ -1,0 +1,182 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Dev balıkçıl",
+ "group": "kuş",
+ "hook_style": "benzetme",
+ "music": {
+  "file": "assets/music/Feral_Chase.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "ÇOCUK",
+     "R"
+    ]
+   ],
+   [
+    [
+     "BOYUNDA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "DEV",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BALIKÇIL",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Çocuk Boyunda Dev Balıkçıl",
+ "en": {
+  "title": "The Heron as Tall as a Child: Goliath Heron",
+  "description": "Standing up to 1.5 m tall with a wingspan approaching 2 m, the goliath heron is the largest living heron, spearing fish in shallow African waters."
+ },
+ "caption": "Çocuk boyuna ulaşan dev balıkçıl, Afrika'nın sığ sularında balıkları gagasıyla mızrak gibi saplayan dünyanın yaşayan en büyük balıkçılı. 🐦🌊\n\n#terrawildnature #devbalıkçıl\n\n📷 Alan Manson (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/631681834/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/107899614/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/595508552/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/447879104/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/413316330/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/246807267/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/89222587/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/89222677/original.jpeg"
+ },
+ "credits": [
+  {
+   "use": "p1",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/631681834/original.jpg",
+   "author": "Dave Brown",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p2",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/107899614/original.jpg",
+   "author": "Jean-Paul Boerekamps",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p3",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/595508552/original.jpg",
+   "author": "danielarah",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p4",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/447879104/original.jpg",
+   "author": "Alan Manson",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p5",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/413316330/original.jpg",
+   "author": "Sunny Zhang 张迎新",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p6",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/246807267/original.jpeg",
+   "author": "Marian Read",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p7",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/89222587/original.jpeg",
+   "author": "Dave Brown",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p8",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/89222677/original.jpeg",
+   "author": "Dave Brown",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "segments": [
+  {
+   "text": "Bu kuş bir çocuk boyunda ve hâlâ uçabiliyor.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Dev balıkçıl, dünyanın yaşayan en büyük balıkçılı.",
+   "image": "p2.jpg",
+   "cx": 0.35,
+   "cy": 0.25,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Boyu bir metre yirmi ile bir metre elli santim arasında değişiyor.",
+   "image": "p3.jpg",
+   "cx": 0.4,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kanat açıklığı iki metreye yaklaşıyor, hatta aşabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Afrika'nın göllerinde ve sulak alanlarında sessizce bekliyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Sığ suda hareketsiz durup balığı gagasıyla mızrak gibi saplıyor.",
+   "image": "p6.jpg",
+   "cx": 0.65,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Avını bütün olarak yutuyor ve günde yalnızca iki üç balık yakalıyor.",
+   "image": "p7.jpg",
+   "cx": 0.6,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Derin havlamaya benzeyen sesi iki kilometre öteden duyulabiliyor.",
+   "image": "p8.jpg",
+   "cx": 0.68,
+   "cy": 0.3,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  }
+ ]
+}
