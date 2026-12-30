@@ -1,0 +1,175 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Bayağı yalıçapkını",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Magic_Forest.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.5,
+  "cy": 0.5,
+  "title": [
+   [
+    [
+     "KENDİ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "AĞIRLIĞININ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "%60'INI YER",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BU KUŞ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Ağırlığının %60'ını Yiyen Yalıçapkını",
+ "en": {
+  "title": "The Bird That Eats 60% of Its Weight: Common Kingfisher",
+  "description": "The sparrow-sized common kingfisher has to eat around 60 percent of its body weight each day, diving from a perch for fish with eyes adapted to see underwater."
+ },
+ "caption": "Boyu yalnızca on altı santim olan bayağı yalıçapkını, her gün ağırlığının yaklaşık yüzde altmışı kadar yiyip dalından balığa dalıyor. 🐦🐟\n\n#terrawildnature #yalıçapkını\n\n📷 Alexis Lours (CC BY), Vladimir Kharuk (CC BY), Алина Урусова (CC BY), Dr. Sven Gippner (CC BY), Zinogre (CC BY-SA), Шальнов Кирилл (CC BY), Donsky (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/4172736/original.JPG",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/152933293/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/62154648/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/163772227/original.jpg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/248096340/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/171408788/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/338836038/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/768918646/original.jpg"
+ },
+ "credits": [
+  {
+   "use": "p1",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/4172736/original.JPG",
+   "author": "Wouter Koch",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p2",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/152933293/original.jpg",
+   "author": "Vladimir Kharuk",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p3",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/62154648/original.jpeg",
+   "author": "Алина Урусова",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p4",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/163772227/original.jpg",
+   "author": "Alexis Lours",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p5",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/248096340/original.jpg",
+   "author": "Dr. Sven Gippner",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p6",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/171408788/original.jpg",
+   "author": "Zinogre",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "use": "p7",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/338836038/original.jpg",
+   "author": "Шальнов Кирилл",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p8",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/768918646/original.jpg",
+   "author": "Donsky",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "segments": [
+  {
+   "text": "Bu minik kuş her gün ağırlığının yüzde altmışını yemek zorunda.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bayağı yalıçapkını, Avrasya ve Kuzey Afrika'da yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Boyu on altı santim, ağırlığı en çok kırk altı gram.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Balık avlamak için sudan bir ile iki metre yüksekteki daldan dalıyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Gözlerinde iki odak noktası var ve suya girince yardımcı odağa geçiyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yakaladığı balığı yutmadan önce dalda birkaç kez vuruyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Erkek, baharda dişiye balık hediye ediyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  }
+ ]
+}
