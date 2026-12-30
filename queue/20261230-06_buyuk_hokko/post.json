@@ -1,0 +1,108 @@
+{
+  "name": "Büyük hokko (curassow)",
+  "group": "kuş",
+  "hook_style": "gizem",
+  "title": [
+    [
+      [
+        "BU KUŞUN DİŞİSİ",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ÜÇ FARKLI",
+        "R"
+      ]
+    ],
+    [
+      [
+        "GÖRÜNÜMDE OLUR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BÜYÜK CURASSOW (HOKKO)",
+  "card_top": [
+    "Erkekleri kıvırcık tepeli ve",
+    "siyah; dişileri üç tipte."
+  ],
+  "card_bottom": [
+    "Dişiler çizgili, kızıl kahve",
+    "ya da koyu renkli olabilir.",
+    "Erkeğin gagası sarı topuzlu."
+  ],
+  "right": [
+    "Doğu Meksika'dan Kolombiya",
+    "ve Ekvador'a uzanan yağmur",
+    "ormanlarında yaşar. Boyu",
+    "78-100 cm, 3,1-4,8 kg.",
+    "IUCN'ye göre Hassas statüde."
+  ],
+  "loc": "Orta Amerika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.55,
+      "cy": 0.3,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.6
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/610483043/original.jpg",
+      "author": "ChrisMcV",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/618289671/original.jpg",
+      "author": "Carter Dorscht",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/610748451/original.jpg",
+      "author": "andrew2285",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Orta Amerika yağmur ormanlarının büyük hokkosunda erkekler siyah ve kıvırcık tepeliyken dişiler çizgili, kızıl ya da koyu olmak üzere üç farklı görünümde olabiliyor. 🐦🌴\n\n#terrawildnature #ilginçbilgiler #büyükhokko",
+  "quiz": {
+    "yt_title": "Dişisi 3 Farklı Renkte Olan Kuş. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "ÜÇ DİŞİ TİPİ",
+        "text": "Dişileri çizgili, kızıl ya da koyu renkli olabiliyor."
+      },
+      {
+        "title": "KIVIRCIK TEPE",
+        "text": "Erkeğin siyah tüyleri arasında kıvırcık bir tepe var."
+      },
+      {
+        "title": "HASSAS STATÜDE",
+        "text": "Habitat kaybı ve avlanma yüzünden hassas statüde."
+      }
+    ],
+    "en": {
+      "title": "Females Come in 3 Looks: Can You Name This Bird?",
+      "description": "Males are black with a curly crest, while females can be barred, rufous or dark. It lives in Neotropical rainforests and is Vulnerable. It is the great curassow. Can you name it?"
+    }
+  }
+}

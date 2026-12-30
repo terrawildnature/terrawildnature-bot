@@ -1099,3 +1099,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te Feral_Chase skor 1,99, tehlike/gizem kancaları güçlü; gönderide balık/amfibi/tuhaf görünüm zayıf.
 - Bugün uygulanan: Reels 8→9: dev balıkçıl (kuş, benzetme: çocuk boyunda; Feral_Chase, son 6'da yoktu). Gönderi kuyruğu 16 klasör (4'ü zz_) ≥15 olduğundan üretilmedi.
 - Sonra kontrol et: dev balıkçıl Reels'inin benzetme kancası; zz_ hariç gerçekte 12 gönderi/7 Reels var, zz_ hariç saymayı düşün. Wikipedia API 429 verdi, WebFetch çalıştı.
+
+## 2026-12-30 (gece, 23:30 çalışması)
+- Rapordan öğrenilen: Reels'te sürüngen (içerik 1,51) ve tehlike/gizem kancaları güçlü; Feral_Chase 1,99, Frozen_Star 1,62; gönderide balık/amfibi/omurgasız ve "tuhaf görünüm" zayıf.
+- Bugün uygulanan: zz_ hariç gerçek sayı gönderi 10, Reels 7 idi; Reels 7→9: Amazon nehir kaplumbağası (sürüngen, tuhaf yetenek, Lost_Frontier), bayağı yalıçapkını (kuş, sayı, Magic_Forest). Gönderi 10→15: yeşil ağaçkakan, bataklık kaplumbağası, büyük hokko, genet, surikat. Zayıf grupları (balık, amfibi, omurgasız) kullanılmadı.
+- Sonra kontrol et: Commons araması boş döndü, iNat'ta CC0 sonuçlar seri çekim/ölü hayvan/kamera tuzağı dolu: yazar başına tek foto gösteren bir ön eleme (kontak sayfası) işe yaradı. Sayımı zz_ hariç yapmak gerekiyor; zz_ klasörleri hâlâ bekliyor. Surikat çok bilinen sayılabilir, performansına bak.

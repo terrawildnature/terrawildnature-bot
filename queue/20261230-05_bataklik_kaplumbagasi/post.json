@@ -1,0 +1,108 @@
+{
+  "name": "Bataklık kaplumbağası",
+  "group": "sürüngen",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU KAPLUMBAĞA",
+        "W"
+      ]
+    ],
+    [
+      [
+        "100 YILDAN FAZLA",
+        "R"
+      ]
+    ],
+    [
+      [
+        "YAŞAYABİLİYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "BATAKLIK KAPLUMBAĞASI",
+  "card_top": [
+    "Genellikle 40-60 yıl yaşar,",
+    "nadiren 100 yılı aşar."
+  ],
+  "card_bottom": [
+    "Yuvanın sıcaklığı yavruların",
+    "cinsiyetini belirler. Serin",
+    "yuvalarda erkekler çıkar."
+  ],
+  "right": [
+    "Avrupa, Batı Asya ve Kuzey",
+    "Afrika'nın bir bölümünde",
+    "yaşar. Kabuğu 12-38 cm,",
+    "sarı benekli, koyu renkli.",
+    "IUCN: Tehdit Altına Yakın."
+  ],
+  "loc": "Avrupa, Batı Asya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "zoom": 1.4
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.55,
+      "cy": 0.5,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/79179241/original.jpeg",
+      "author": "Екатерина Евстратова",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/77944559/original.jpg",
+      "author": "Yehor Yatsiuk",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/376259997/original.jpeg",
+      "author": "Christoph Moning",
+      "license": "CC BY",
+      "public_domain": false
+    }
+  ],
+  "caption": "Avrupa bataklık kaplumbağası genellikle 40-60 yıl yaşıyor, nadir durumlarda ise yüz yılı bile aşabiliyor. 🐢⏳\n\n#terrawildnature #ilginçbilgiler #bataklıkkaplumbağası\n\n📷 Christoph Moning (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Kaplumbağa 100 Yıldan Fazla Yaşayabiliyor. Adı Ne?",
+    "facts": [
+      {
+        "title": "YÜZ YILI AŞABİLİR",
+        "text": "Çoğu kırk altmış yıl yaşıyor, nadiren yüz yılı aşıyor."
+      },
+      {
+        "title": "SICAKLIK BELİRLİYOR",
+        "text": "Yuvanın sıcaklığı yavruların cinsiyetini belirliyor."
+      },
+      {
+        "title": "SARI BENEKLİ",
+        "text": "Başı ve bacakları sarı benekli, kabuğu koyu kahverengi."
+      }
+    ],
+    "en": {
+      "title": "This Turtle Can Live Over 100 Years. Name It?",
+      "description": "It usually lives 40-60 years but can pass 100 in rare cases, its sex depends on nest temperature, and its head and legs are spotted yellow. It is the European pond turtle. Can you name it?"
+    }
+  }
+}

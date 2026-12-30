@@ -1,0 +1,108 @@
+{
+  "name": "Yeşil ağaçkakan",
+  "group": "kuş",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [
+      [
+        "BU KUŞUN 10 CM'LİK",
+        "W"
+      ]
+    ],
+    [
+      [
+        "DİLİ KAFATASINI",
+        "R"
+      ]
+    ],
+    [
+      [
+        "DOLANIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "YEŞİL AĞAÇKAKAN",
+  "card_top": [
+    "Yaklaşık 10 cm'lik dili",
+    "kafatası çevresine sarılır."
+  ],
+  "card_bottom": [
+    "Dili, tükürük bezlerinin",
+    "salgısıyla yapışkan olur.",
+    "Başlıca besini karıncalardır."
+  ],
+  "right": [
+    "Avrasya'da yaşayan bir",
+    "ağaçkakan türüdür.",
+    "Boyu 30-36 cm, kanat",
+    "açıklığı 45-51 cm'dir.",
+    "Dört ila altı yumurta bırakır."
+  ],
+  "loc": "Avrasya",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.3,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.55,
+      "cy": 0.3,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/87813273/original.jpg",
+      "author": "Paul Lewis",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/623402353/original.jpg",
+      "author": "Diego González Dopico",
+      "license": "CC BY",
+      "public_domain": false
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/762690737/original.jpg",
+      "author": "Bevan Weir",
+      "license": "CC BY",
+      "public_domain": false
+    }
+  ],
+  "caption": "Avrasya yeşil ağaçkakanının yaklaşık 10 cm'lik dili, kafatasının çevresine sarılacak şekilde kıvrılıyor ve yapışkan salgısıyla karıncaları yakalıyor. 🐦🐜\n\n#terrawildnature #ilginçbilgiler #yeşilağaçkakan\n\n📷 Paul Lewis (CC BY), Diego González Dopico (CC BY), Bevan Weir (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Dili Kafatasına Sarılan Kuş. Adını Biliyor musun?",
+    "facts": [
+      {
+        "title": "KAFATASINA SARILI DİL",
+        "text": "Yaklaşık on santimlik dili kafatasının çevresine sarılacak şekilde kıvrılıyor."
+      },
+      {
+        "title": "YAPIŞKAN DİL",
+        "text": "Dili, tükürük bezlerinin salgısı sayesinde yapışkan hale geliyor."
+      },
+      {
+        "title": "KARINCA AVCISI",
+        "text": "Başlıca besinini karıncalar oluşturuyor."
+      }
+    ],
+    "en": {
+      "title": "This Bird's Tongue Wraps Around Its Skull. Name It?",
+      "description": "Its roughly 10 cm tongue has to be curled around its skull and is made sticky by salivary secretions, helping it catch ants, its main food. It is the Eurasian green woodpecker. Can you name it?"
+    }
+  }
+}
