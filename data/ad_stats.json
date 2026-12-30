@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T21:30+00:00",
+ "checked": "2026-12-30T09:51+00:00",
  "adset_status": "PAUSED",
  "spend_try": 9957.6,
  "reach": 136852,
@@ -8,14 +8,14 @@
  "thruplays": 0,
  "followers": {
   "start": 1342,
-  "now": 2710,
-  "date": "2026-12-29",
+  "now": 2703,
+  "date": "2026-12-30",
   "organic_per_day": 6.8,
-  "gained": 1368,
-  "extra_from_ad": 1097,
+  "gained": 1361,
+  "extra_from_ad": 1083,
   "window": {
-   "since": "2026-12-26",
-   "gained": -7,
+   "since": "2026-12-27",
+   "gained": -8,
    "spend": 0.0
   }
  },
