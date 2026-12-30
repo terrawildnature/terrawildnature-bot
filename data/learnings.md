@@ -1094,3 +1094,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: yeni rapor okunmadı; kuyruklar dolu (gönderi 18 klasör ≥15, Reels 9), üretim gerekmedi.
 - Bugün uygulanan: hiçbir şey üretilmedi, yeni canlı eklenmedi.
 - Sonra kontrol et: önceki notlar geçerli; zz_ klasörleri hâlâ bekliyor.
+
+## 2026-12-30 (öğleden sonra, 17:30)
+- Rapordan öğrenilen: Reels'te Feral_Chase skor 1,99, tehlike/gizem kancaları güçlü; gönderide balık/amfibi/tuhaf görünüm zayıf.
+- Bugün uygulanan: Reels 8→9: dev balıkçıl (kuş, benzetme: çocuk boyunda; Feral_Chase, son 6'da yoktu). Gönderi kuyruğu 16 klasör (4'ü zz_) ≥15 olduğundan üretilmedi.
+- Sonra kontrol et: dev balıkçıl Reels'inin benzetme kancası; zz_ hariç gerçekte 12 gönderi/7 Reels var, zz_ hariç saymayı düşün. Wikipedia API 429 verdi, WebFetch çalıştı.
