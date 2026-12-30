@@ -1084,3 +1084,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen (içerik 1,83), gizem/tehlike kancaları ve Pazar günü güçlü; gönderide tuhaf görünüm/balık/omurgasız zayıf.
 - Bugün uygulanan: Reels 8→9: Çin timsahı (sürüngen, gizem "çamur ejderhası", Deep_Haze, son 6'da yok). Gönderi 13→15: culpeo (memeli, benzetme: tilki gibi ama kurt akrabası), Asya palmiye misk kedisi (memeli, tuhaf yetenek: kopi luwak). Elenenler: mısır kobrası (iNat fotoları yol kazası/karışık tür), solenodon ve dokunaçlı yılan (tek/kötü foto), puf engerek, oselot/margay (ölü hayvan fotoları).
 - Sonra kontrol et: Çin timsahı Reels'inin gizem kancası; iNat CC0 listeleri sık sık ölü hayvan içeriyor, indirmeden önce gözle ele. Commons aramaları boş döndü. zz_ klasörleri hâlâ bekliyor.
+
+## 2026-12-30 (sabah, 05:30)
+- Rapordan öğrenilen: yeni rapor okunmadı; kuyruklar zaten dolu (gönderi 15, Reels 9), üretim gerekmedi.
+- Bugün uygulanan: hiçbir şey üretilmedi, yeni canlı eklenmedi.
+- Sonra kontrol et: bir önceki girdilerdeki notlar geçerli; zz_ klasörleri hâlâ bekliyor.
