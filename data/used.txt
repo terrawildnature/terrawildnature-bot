@@ -737,3 +737,4 @@ surikat | Suricata suricatta
 nutria | Myocastor coypus
 kırmızı gagalı öküz kuşu (Reels) | Buphagus erythrorynchus
 barasingha (Reels) | Rucervus duvaucelii
+palmiye akbabası | Gypohierax angolensis

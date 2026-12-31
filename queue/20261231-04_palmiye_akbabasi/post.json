@@ -1,0 +1,38 @@
+{
+  "name": "Palmiye akbabası",
+  "group": "kuş",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [["BU AKBABA", "W"]],
+    [["PALMİYE MEYVESİ", "R"]],
+    [["YİYOR", "R"]]
+  ],
+  "card_title": "PALMİYE AKBABASI",
+  "card_top": ["Yetişkinin besininin %60'ından", "fazlası palmiye meyvesidir."],
+  "card_bottom": ["Yengeç, balık ve kurbağa da", "yer. Eski Dünya akbabalarının", "en küçüğüdür; 1,3-1,7 kg gelir."],
+  "right": ["Sahra altı Afrika'da, palmiye", "ormanlarında ve mangrovlarda", "yaşar. Kanat açıklığı 1,5 m.", "Çiftler havada akrobatik", "gösteri yapar. Gençler kahverengi."],
+  "loc": "Sahra altı Afrika",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.55, "cy": 0.4, "zoom": 1.3},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.55, "cy": 0.45, "zoom": 1.3},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.57, "cy": 0.52, "zoom": 1.6}
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/365397909/original.jpg", "author": "Wolfgang Ahlmer", "license": "CC BY", "public_domain": false},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/117598173/original.jpg", "author": "Jean-Paul Boerekamps", "license": "CC0", "public_domain": true},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/425853490/original.jpg", "author": "Pierre Tellier", "license": "CC BY", "public_domain": false}
+  ],
+  "caption": "Afrika'nın en küçük Eski Dünya akbabası olan palmiye akbabası, yırtıcı kuşlar arasında alışılmadık biçimde besininin yüzde altmışından fazlasını palmiye meyvesinden sağlıyor. 🌴🦅\n\n#terrawildnature #ilginçbilgiler #palmiyeakbabası\n\n📷 Wolfgang Ahlmer (CC BY), Pierre Tellier (CC BY) / iNaturalist",
+  "quiz": {
+    "yt_title": "Bu Akbaba Et Yerine Meyve Yiyor. Adını Biliyor musun?",
+    "facts": [
+      {"title": "MEYVE YİYEN AKBABA", "text": "Besininin yüzde altmışından fazlası palmiye meyvesinden oluşuyor."},
+      {"title": "EN KÜÇÜK AKBABA", "text": "Eski Dünya akbabalarının en küçüğü, ağırlığı yalnızca bir buçuk kilo civarında."},
+      {"title": "HAVADA GÖSTERİ", "text": "Çiftler havada yuvarlanıp dalarak akrobatik bir gösteri yapıyor."}
+    ],
+    "en": {
+      "title": "This Vulture Eats Fruit Instead of Meat. Name It?",
+      "description": "Over 60% of its adult diet is palm fruit, it is the smallest Old World vulture, and pairs perform acrobatic aerial displays. It is the palm-nut vulture. Can you name it?"
+    }
+  }
+}
