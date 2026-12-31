@@ -1,0 +1,651 @@
+{
+ "title": "TÜRKİYE'NİN EN NADİR HAYVANLARI",
+ "subtitle": "Kırmızı Liste · 15 canlı · 4 basamak",
+ "mechanic": "red_list",
+ "journey": {
+  "meter": false,
+  "stats": [],
+  "zones": [
+   [
+    0,
+    5,
+    "-"
+   ]
+  ],
+  "max": 5,
+  "palette": [
+   [
+    0,
+    [
+     20,
+     46,
+     34
+    ]
+   ],
+   [
+    5,
+    [
+     22,
+     22,
+     24
+    ]
+   ]
+  ],
+  "rays": 0,
+  "particles": null,
+  "glow": null,
+  "range_label": "NEREDE",
+  "card": [
+   40,
+   60,
+   1120,
+   630
+  ],
+  "sub_cx": 960,
+  "music": [
+   "Reawakening.mp3",
+   "Myst_on_the_Moor.mp3"
+  ]
+ },
+ "intro_photos": [
+  "22_0",
+  "08_0",
+  "18_0",
+  "14_0"
+ ],
+ "outro_photos": [
+  "23_0",
+  "21_0",
+  "17_0",
+  "11_0",
+  "08_1",
+  "02_0"
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "depth": 0,
+   "cat": "NT",
+   "text": "Dünyada yalnızca on yedi bin kadar kaldığı tahmin edilen bir kuşun, iki bin yedide Türkiye'de üç bin iki yüz kuşluk dev bir sürüsü bulundu. Bu kuş bugün kritik tehlikede. Ama listenin sonundaki canlıyı görünce daha da şaşıracaksınız. Şimdi Kırmızı Liste'yi basamak basamak tırmanıyoruz.",
+   "text_en": "A bird thought to number only about 17,000 worldwide was found in Turkey in 2007 in a giant flock of 3,200. Today this bird is critically endangered. But the animal at the end of our list will surprise you even more. Now we climb the Red List, step by step."
+  },
+  {
+   "type": "zone",
+   "depth": 1,
+   "cat": "NT",
+   "name": "YAKIN TEHDİT",
+   "name_en": "NEAR THREATENED",
+   "range": "Basamak 2 / 7 · NT",
+   "range_en": "Step 2 of 7 · NT",
+   "text": "İlk basamak yakın tehdit. Bu türler bugün tehlikede sayılmıyor, ama yakın gelecekte tehlikeye girmeye çok yakınlar.",
+   "text_en": "The first step is near threatened. These species are not counted as endangered today, but they are close to becoming endangered in the near future."
+  },
+  {
+   "type": "creature",
+   "depth": 1,
+   "cat": "NT",
+   "name": "Anadolu Yer Sincabı",
+   "name_en": "Anatolian Ground Squirrel",
+   "latin": "Spermophilus xanthoprymnus",
+   "range": "Orta ve Doğu Anadolu",
+   "range_en": "Central and eastern Anatolia",
+   "portrait": [
+    0.42,
+    0.45
+   ],
+   "portrait_zoom": 0.6,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Orta ve Doğu Anadolu"
+    ],
+    [
+     "YUVA",
+     "2,19 m derinliğe kadar"
+    ],
+    [
+     "KAYIP",
+     "%20-25 · 10 yılda"
+    ]
+   ],
+   "text": "İlk kaydımız Orta Anadolu'nun bozkırlarından. Anadolu yer sincabı, Orta ve Doğu Anadolu'nun her yerinde yaşıyor; yayılışı yalnızca en doğu ucunda İran'a ve Ermenistan'a taşıyor. Türkiye'nin Avrupa yakasında ise hiç yok. Gündüz aktif, usta bir kazıcı. Bazı yuvaları iki metre on dokuz santimetre derine iniyor ve içlerinde yuvalama ve kiler odaları bulunuyor. Eylülden marta kadar kış uykusunda. Baharda uyandıktan kısa süre sonra, daha toprağın altındayken çiftleşiyor ve yavrular kör ve tüysüz doğuyor. Peki neden listede? Orta Anadolu'da tarımın artmasıyla, yirmi birinci yüzyılın ilk on yılında nüfusu yüzde yirmi ila yirmi beş azaldı.",
+   "text_en": "Our first record comes from the steppes of Central Anatolia. The Anatolian ground squirrel lives throughout central and eastern Anatolia; its range spills into Iran and Armenia only at its far eastern edge. It is absent from European Turkey. It is active by day and a skilled digger. Some burrows go 2.19 metres deep, with nesting and food storage chambers. It hibernates from September to March. Soon after waking in spring it mates while still underground, and the young are born blind and hairless. So why is it on the list? With the spread of agriculture in Central Anatolia, its numbers fell by 20 to 25 percent in the first decade of the 21st century."
+  },
+  {
+   "type": "creature",
+   "depth": 1,
+   "cat": "NT",
+   "name": "Benekli Kaplumbağa",
+   "name_en": "European Pond Turtle",
+   "latin": "Emys orbicularis",
+   "range": "Göller ve sulak alanlar",
+   "range_en": "Lakes and wetlands",
+   "portrait": [
+    0.45,
+    0.55
+   ],
+   "portrait_zoom": 0.55,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "2 alt tür: Batı ve Orta"
+    ],
+    [
+     "ÖMÜR",
+     "40-60 yıl · 100+ nadir"
+    ],
+    [
+     "KARADA",
+     "Sudan 4 km'ye kadar"
+    ]
+   ],
+   "text": "İkinci kaydımız göllerden ve sazlıklardan. Benekli kaplumbağanın kabuğu koyu kahverengiden siyaha uzanıyor ve hafif yeşilimsi; başı ve bacakları ise sarı beneklerle kaplı. Avrupa'dan Batı Asya'ya ve Kuzey Afrika'nın Akdeniz kıyılarına kadar yaşıyor. On dört alt türünden ikisinin İngilizce adı doğrudan bu topraklardan geliyor: Batı Türkiye ve Orta Türkiye göl kaplumbağaları. Yarı suda yaşıyor; karada bir kilometre dolaşabiliyor, bazen sudan dört kilometre uzaklaşıyor. Genellikle kırk ila altmış yıl yaşıyor, nadiren yüz yılı aşıyor. Fransa'da ülkenin en tehlikedeki sürüngeni; İsviçre'de ise yirminci yüzyılın başında yok oldu ve iki bin onda yeniden doğaya kazandırıldı. Listenin devamı daha da şaşırtıcı; bu tür belgeselleri kaçırmamak için kanala abone olabilirsiniz.",
+   "text_en": "Our second record comes from lakes and reed beds. The European pond turtle's shell ranges from dark brown to blackish with a hint of green, and its head and legs are spotted with yellow. It lives from Europe to West Asia and the Mediterranean coast of North Africa. Two of its 14 subspecies are named after this very land: the Western Turkey and Central Turkey pond turtles. It is semi-aquatic; on land it can roam a kilometre, sometimes travelling 4 kilometres from water. It usually lives 40 to 60 years, rarely over 100. In France it is the country's most endangered reptile; in Switzerland it died out in the early 20th century and was reintroduced in 2010. The rest of the list is even more surprising; subscribe to the channel so you don't miss documentaries like this."
+  },
+  {
+   "type": "creature",
+   "depth": 1,
+   "cat": "NT",
+   "name": "Kafkas Semenderi",
+   "name_en": "Caucasian Salamander",
+   "latin": "Mertensiella caucasica",
+   "range": "Gürcistan ve Türkiye",
+   "range_en": "Georgia and Turkey",
+   "portrait": [
+    0.62,
+    0.5
+   ],
+   "portrait_zoom": 0.5,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Dağ dereleri · KD"
+    ],
+    [
+     "YÜKSEKLİK",
+     "2.400 m'ye kadar"
+    ],
+    [
+     "AYRILIŞ",
+     "15 milyon yıl önce"
+    ]
+   ],
+   "text": "Şimdi Kafkasların güneybatı ucuna, yalnızca Gürcistan ve Türkiye'de yaşayan bir canlıya gidiyoruz. Kafkas semenderi ince, uzun gövdeli ve çok gizli yaşayan bir hayvan. Hızlı akan dağ derelerinin kenarında, orman kuşağında ve ağaç sınırının üstünde, yaklaşık iki bin dört yüz metreye kadar yaşıyor. Tamamen gece aktif ve karada çiftleşiyor. Erkeğin kuyruğunun üstünde boynuza benzer bir çıkıntı var; bu özellik yalnızca onda ve listede birazdan göreceğimiz bir akrabasında kaydedilmiş. Dişi on ila yirmi beş iri yumurta bırakıyor; larvalar başkalaşım geçirmeden önce bir ila üç kez kış uykusuna yatıyor. En yakın akrabası İber Yarımadası'nda yaşıyor ve yolları yaklaşık on beş milyon yıl önce ayrılmış. Gürcistan'da ağaç kesimi, Türkiye'de ise inşaat çalışmaları yaşam alanını daraltıyor.",
+   "text_en": "Now we head to the south-western tip of the Caucasus, to an animal that lives only in Georgia and Turkey. The Caucasian salamander is a thin, long-bodied and very secretive animal. It lives along fast-flowing mountain brooks, in the forest belt and above the timberline, up to about 2,400 metres. It is strictly nocturnal and mates on land. The male has a horn-like bump on top of its tail; this trait is recorded only in this species and in a relative we will meet shortly. The female lays 10 to 25 large eggs; the larvae hibernate one to three times before metamorphosis. Its closest relative lives on the Iberian Peninsula, and their paths split about 15 million years ago. Logging in Georgia and construction works in Turkey are shrinking its habitat."
+  },
+  {
+   "type": "landmark",
+   "depth": 1,
+   "cat": "NT",
+   "name": "IUCN Kırmızı Listesi",
+   "name_en": "IUCN Red List",
+   "value": "1964",
+   "value_en": "1964",
+   "tag": "CETVELİMİZ",
+   "text": "Peki bu basamakları kim belirliyor? Bin dokuz yüz altmış dörtte kurulan IUCN Kırmızı Listesi, canlıların dünya genelindeki yok olma riskini kaydediyor. Sağdaki yedi daire onun basamakları: geniş yayılışlı türlerden, artık hiç yaşamayanlara kadar.",
+   "text_en": "So who sets these steps? Founded in 1964, the IUCN Red List records the global extinction risk of living species. The seven circles on the right are its steps: from widespread species to those that no longer exist at all."
+  },
+  {
+   "type": "zone",
+   "depth": 2,
+   "cat": "VU",
+   "name": "HASSAS",
+   "name_en": "VULNERABLE",
+   "range": "Basamak 3 / 7 · VU",
+   "range_en": "Step 3 of 7 · VU",
+   "text": "İkinci basamaktayız: hassas. Kırmızı Liste'nin beş ölçütünden birini karşılayan türler buraya giriyor. Bu, insan kaynaklı yok olma riskinin yüksek olduğu ve yardım edilmezse durumun kötüleşeceği anlamına geliyor. Bu basamakta bahçelerin tanıdık bir yüzünü, bozkırların tuhaf bir avcısını, nehirlerin bir devini ve denizlerimizin iri bir balığını göreceğiz.",
+   "text_en": "We are on the second step: vulnerable. Species that meet one of the Red List's five criteria enter here. It means a high risk of human-caused extinction without further help. On this step we will see a familiar face from gardens, a strange hunter of the steppe, a giant of the rivers and a big fish of our seas."
+  },
+  {
+   "type": "creature",
+   "depth": 2,
+   "cat": "VU",
+   "name": "Mahmuzlu Kaplumbağa",
+   "name_en": "Spur-thighed Tortoise",
+   "latin": "Testudo graeca",
+   "range": "Akdeniz çevresi",
+   "range_en": "Around the Mediterranean",
+   "portrait": [
+    0.5,
+    0.65
+   ],
+   "portrait_zoom": 0.5,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "4 alt tür"
+    ],
+    [
+     "ÖMÜR",
+     "100 yılı aşkın"
+    ],
+    [
+     "REKOR",
+     "7 kg · KD Türkiye"
+    ]
+   ],
+   "text": "Bu basamağın ilk sakini, belki de bir yaz günü yolda karşılaştığınız bir hayvan. Mahmuzlu kaplumbağa, Kuzey Afrika'dan Güney Avrupa'ya ve Güneybatı Asya'ya kadar Akdeniz çevresinde yaşıyor. Otla besleniyor ve çok uzun ömürlü: doğrulanmış yaşları yüz yılı aşıyor, yüz yirmi beş yaşını geçtiği söylenen bireyler bile var. Sürüngenler arasında bilinen en büyük genomlardan birine sahip. Kuzeydoğu Türkiye'deki topluluklar özellikle iri; buradaki bazı bireyler yedi kiloya kadar çıkıyor. Tanınan on bir alt türden en az dördü Türkiye'de yaşıyor. Yunanistan ve Türkiye'de bulunan ve bu türe ait olabileceği düşünülen fosiller, Miyosen dönemine kadar uzanıyor.",
+   "text_en": "The first resident of this step may be an animal you once met on a road on a summer day. The spur-thighed tortoise lives around the Mediterranean, from North Africa to Southern Europe and South-west Asia. It eats plants and is very long-lived: verified ages exceed 100 years, and some individuals are said to be over 125. It has one of the largest known genomes among reptiles. Populations in north-eastern Turkey are especially robust; some individuals there weigh up to 7 kilograms. At least four of its 11 recognised subspecies live in Turkey. Fossils from Greece and Turkey that may belong to this species go back to the Miocene."
+  },
+  {
+   "type": "creature",
+   "depth": 2,
+   "cat": "VU",
+   "name": "Alaca Sansar",
+   "name_en": "Marbled Polecat",
+   "latin": "Vormela peregusna",
+   "range": "Anadolu bozkırları",
+   "range_en": "Anatolian steppes",
+   "portrait": [
+    0.5,
+    0.42
+   ],
+   "portrait_zoom": 0.5,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Anadolu bozkırları"
+    ],
+    [
+     "BOY",
+     "29-35 cm"
+    ],
+    [
+     "KAYIP",
+     "%30+ · 10 yılda"
+    ]
+   ],
+   "text": "Şimdi bozkırın en tuhaf yüzlü avcısıyla tanışıyoruz. Alaca sansar, cinsinin yaşayan tek üyesi. Güneydoğu Avrupa'dan Anadolu'ya ve batı Çin'e kadar kurak çayırlarda yaşıyor. Başı ve gövdesi yirmi dokuz ila otuz beş santimetre; burnu kısa, kulakları ise kocaman. Asıl numarası tehlike anında ortaya çıkıyor. Bacakları üzerinde yükseliyor, sırtını kamburlaştırıyor ve tüyleri dikleşmiş uzun kuyruğunu sırtının üstüne kıvırıyor. Dişlerini gösterip kısa ve tiz sesle tıslıyor. Yetmezse kuyruğunun altındaki bezlerden pis kokulu bir salgı fışkırtıyor. Yer sincabı gibi kemirgenlerin yuvalarını dinlenmek ve yavrulamak için kullanıyor. İki bin sekizde, on yılda en az yüzde otuz azaldığı için hassas listesine alındı.",
+   "text_en": "Now we meet the steppe's strangest-faced hunter. The marbled polecat is the only living member of its genus. It lives in dry grasslands from south-eastern Europe through Anatolia to western China. Its head and body measure 29 to 35 centimetres; it has a short muzzle and very large ears. Its real trick appears when it is in danger. It rises up on its legs, arches its back and curls its long tail, hair standing on end, over its back. It bares its teeth and gives short, shrill hisses. If that is not enough, it sprays a foul-smelling secretion from glands under its tail. It rests and breeds in the burrows of rodents such as ground squirrels. In 2008 it was listed as vulnerable after declining by at least 30 percent in ten years."
+  },
+  {
+   "type": "creature",
+   "depth": 2,
+   "cat": "VU",
+   "name": "Büyük Orman Kartalı",
+   "name_en": "Greater Spotted Eagle",
+   "latin": "Clanga clanga",
+   "range": "Güneydoğu Türkiye · kış",
+   "range_en": "South-eastern Turkey · winter",
+   "portrait": [
+    0.45,
+    0.45
+   ],
+   "portrait_zoom": 0.55,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Kışlayan · GD Türkiye"
+    ],
+    [
+     "KANAT",
+     "1,85 m'ye kadar"
+    ],
+    [
+     "AKDENİZ",
+     "%16'sı Türkiye'de"
+    ]
+   ],
+   "text": "Gökyüzüne bakıyoruz. Büyük orman kartalının kanat açıklığı erkeklerde bir metre elli beş ila bir metre yetmiş yedi santimetre, dişilerde ise bir metre seksen beşe kadar çıkıyor. Kışı geçirdiği yerlerden biri Güneydoğu Türkiye; Ankara'da kışlayan bir kartal bile kaydedildi. Bir sayıma göre Akdeniz havzasında kışlayan yalnızca üç yüz ila dört yüz kartalın yaklaşık yüzde on altısı Türkiye'deydi. Sulak alanları seviyor ve çoğunlukla deniz seviyesinden üç yüz metreye kadar alçak arazilerde yaşıyor. Sekiz gramlık bir fareden üç kiloluk bir tavşana kadar av yakalayabiliyor. En büyük tehlikelerinden biri şaşırtıcı: daha yaygın akrabası küçük orman kartalıyla sık sık çiftleşiyor ve bu melezleşme nadir olan türe zarar veriyor.",
+   "text_en": "We look up to the sky. The greater spotted eagle's wingspan is 1.55 to 1.77 metres in males and up to 1.85 metres in females. One of its wintering areas is south-eastern Turkey; an eagle was even recorded wintering in Ankara. By one count, about 16 percent of the only 300 to 400 eagles wintering in the Mediterranean Basin were in Turkey. It loves wetlands and lives mostly in lowlands from sea level to 300 metres. Its prey ranges from an 8-gram mouse to a 3-kilogram hare. One of its biggest threats is surprising: it frequently breeds with its more common relative, the lesser spotted eagle, and this hybridisation harms the rarer species."
+  },
+  {
+   "type": "creature",
+   "depth": 2,
+   "cat": "VU",
+   "name": "Nil Kaplumbağası",
+   "name_en": "African Softshell Turtle",
+   "latin": "Trionyx triunguis",
+   "range": "Tatlı ve acı sular",
+   "range_en": "Fresh and brackish waters",
+   "portrait": [
+    0.4,
+    0.5
+   ],
+   "portrait_zoom": 0.5,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Tatlı ve acı sular"
+    ],
+    [
+     "BOY",
+     "94 cm · 40 kg"
+    ],
+    [
+     "AKDENİZ",
+     "Kritik · CR"
+    ]
+   ],
+   "text": "Şimdi nehirlerimizin ve kıyı göllerimizin devine geliyoruz. Nil kaplumbağası, yumuşak kabuklu kaplumbağaların çok iri bir türü. Boyu seksen beş ila doksan dört santimetre, ağırlığı kırk kiloya ulaşabiliyor; yüz yirmi santimetrelik doğrulanmamış kayıtlar bile var. Afrika'nın büyük bölümünde ve Yakın Doğu'da, İsrail, Lübnan, Suriye ve Türkiye'de tatlı ve acı sularda yaşıyor. Hemen her şeyi yiyor: küçük balıklar, kurbağalar, iribaşlar, kabuklular, hatta suya düşen palmiye tohumları ve yapraklar. Dünya genelinde hassas sayılıyor, ama Akdeniz'deki topluluğu kritik tehlikede. Balıkçılık, sulama, tekne trafiği, kirlilik ve yuva alanlarının yok edilmesi onu tehdit ediyor.",
+   "text_en": "Now we come to a giant of our rivers and coastal lagoons. The African softshell turtle is a very large softshell turtle. It measures 85 to 94 centimetres and can weigh 40 kilograms; there are even unconfirmed records of 120 centimetres. It lives in fresh and brackish waters across much of Africa and the Near East: Israel, Lebanon, Syria and Turkey. It eats almost anything: small fish, frogs, tadpoles, crustaceans, even floating palm seeds and fallen leaves. Globally it is vulnerable, but its Mediterranean subpopulation is critically endangered. Fishing, irrigation, boat traffic, pollution and the destruction of nesting sites threaten it."
+  },
+  {
+   "type": "creature",
+   "depth": 2,
+   "cat": "VU",
+   "name": "Orfoz",
+   "name_en": "Dusky Grouper",
+   "latin": "Epinephelus marginatus",
+   "range": "Ege ve Akdeniz",
+   "range_en": "Aegean and Mediterranean",
+   "portrait": [
+    0.5,
+    0.45
+   ],
+   "portrait_zoom": 0.55,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Ege ve Akdeniz"
+    ],
+    [
+     "CİNSİYET",
+     "Önce dişi, sonra erkek"
+    ],
+    [
+     "ÖMÜR",
+     "50 yıla kadar"
+    ]
+   ],
+   "text": "Denizlerimizin kayalık diplerine iniyoruz. Orfoz, bir buçuk metreye kadar büyüyebilen iri bir balık; yaygın boyu ise doksan santimetre. Kayalık resiflerde, yüzeyden üç yüz metre derinliğe kadar yaşıyor ve yumuşakçalar, kabuklular ve ahtapotlarla besleniyor. Hayatı şaşırtıcı bir dönüşüm içeriyor. Bütün orfozlar yetişkin hayatına dişi olarak başlıyor. Büyüdükçe, dokuz ila on altı yaş arasında, en çok da on iki yaşında erkeğe dönüşüyor. Elli yıla kadar yaşayabiliyor. Ama bu yavaş hayat onu savunmasız bırakıyor; zıpkıncıların iri erkekleri hedef alması üremeyi bozuyor. Son üç nesilde nüfusunun yarıdan fazla azaldığından şüpheleniliyor. Türkiye için Ege ve Akdeniz kıyılarında avlanmanın tamamen yasak olduğu bölgeler önerildi.",
+   "text_en": "We dive to the rocky bottoms of our seas. The dusky grouper is a big fish that can grow to one and a half metres, though 90 centimetres is more common. It lives on rocky reefs from the surface down to 300 metres and feeds on molluscs, crustaceans and octopuses. Its life contains an amazing transformation. Every dusky grouper begins adult life as a female. As it grows, between the ages of 9 and 16, most often at 12, it turns into a male. It can live up to 50 years. But this slow life leaves it exposed; spearfishers targeting large males disrupt breeding. Its population is suspected to have fallen by more than half over the last three generations. For Turkey, no-take zones along the Aegean and Mediterranean coasts have been recommended."
+  },
+  {
+   "type": "landmark",
+   "depth": 2,
+   "cat": "VU",
+   "name": "Yok olma riski taşıyan tür",
+   "name_en": "Species at risk of extinction",
+   "value": "42.108",
+   "value_en": "42,108",
+   "tag": "KIRMIZI LİSTE · 2023",
+   "text": "Peki bu liste ne kadar uzun? İki bin yirmi üç itibarıyla incelenen yüz elli bin üç yüz seksen sekiz türden kırk iki bin yüz sekizi, insan etkinlikleri yüzünden yok olma riski altında. Başlıca sebepler aşırı balıkçılık, avcılık ve arazilerin yapılaşması.",
+   "text_en": "So how long is this list? As of 2023, of 150,388 species surveyed, 42,108 are at risk of extinction because of human activity. The main causes are overfishing, hunting and land development."
+  },
+  {
+   "type": "zone",
+   "depth": 3,
+   "cat": "EN",
+   "name": "TEHLİKEDE",
+   "name_en": "ENDANGERED",
+   "range": "Basamak 4 / 7 · EN",
+   "range_en": "Step 4 of 7 · EN",
+   "music_switch": true,
+   "text": "Üçüncü basamak: tehlikede. Bu türler doğada çok yüksek bir yok olma riskiyle karşı karşıya. Bu basamaktaki bazı türlerin nüfusu, yalnızca on yılda en az yarı yarıya azaldı. Burada bir göl ördeğine, bir kemirgene, bir semendere ve bir yılana bakacağız. Basamağın sonunda ise doğu dağlarımızda iz süren büyük bir kedi bizi bekliyor.",
+   "text_en": "The third step: endangered. These species face a very high risk of extinction in the wild. The populations of some species on this step have fallen by at least half in just ten years. Here we will look at a lake duck, a rodent, a salamander and a snake. And at the end of the step, a big cat that roams our eastern mountains is waiting for us."
+  },
+  {
+   "type": "creature",
+   "depth": 3,
+   "cat": "EN",
+   "name": "Dikkuyruk",
+   "name_en": "White-headed Duck",
+   "latin": "Oxyura leucocephala",
+   "range": "Burdur Gölü · kış",
+   "range_en": "Lake Burdur · winter",
+   "portrait": [
+    0.3,
+    0.42
+   ],
+   "portrait_zoom": 0.45,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Burdur Gölü · kış"
+    ],
+    [
+     "BOY",
+     "43-48 cm"
+    ],
+    [
+     "REKOR",
+     "Dünyanın 1 numaralı kışlağı"
+    ]
+   ],
+   "text": "Göllerimize geri dönüyoruz. Dikkuyruk, kırk üç ila kırk sekiz santimetre boyunda, beş yüz seksen ila yedi yüz elli gram ağırlığında küçük bir dalıcı ördek. Erkeğin başı bembeyaz, tepesi siyah, gagası ise mavi. Bilimsel adı da onu anlatıyor; Yunanca sivri kuyruk ve beyaz baş anlamına geliyor. Suyun altına dalarak çoğunlukla bitkilerle besleniyor. Tehlike anında uçmak yerine yüzerek kaçmayı tercih ediyor. İspanya'dan Orta Asya'ya kadar dağınık bir alanda yaşıyor ve dünyadaki en önemli kışlama alanı Burdur Gölü. Son on yılda nüfusu büyük ölçüde azaldığı için tehlikede sayılıyor. Yaşam alanı kaybı ve avcılığın yanında, İspanya'da Amerika'dan getirilen bir akrabasıyla melezleşmesi de yeni bir tehdit.",
+   "text_en": "We return to our lakes. The white-headed duck is a small diving duck, 43 to 48 centimetres long and weighing 580 to 750 grams. The male has a pure white head, a black crown and a blue bill. Its scientific name describes it: in Greek it means sharp tail and white head. It dives underwater and feeds mostly on plants. When threatened it prefers to swim away rather than fly. It lives in a scattered range from Spain to Central Asia, and its most important wintering site in the world is Lake Burdur. It is endangered because its numbers fell sharply over the last ten years. Besides habitat loss and hunting, interbreeding in Spain with an introduced American relative is a newer threat."
+  },
+  {
+   "type": "landmark",
+   "depth": 3,
+   "cat": "EN",
+   "name": "Burdur Gölü",
+   "name_en": "Lake Burdur",
+   "value": "%27",
+   "value_en": "27%",
+   "tag": "KAYBOLAN ALAN",
+   "text": "Dikkuyruğun bu en önemli kışlağı da küçülüyor. Bin dokuz yüz yetmiş beş ile iki bin iki arasında, havzasında kurulan barajlar ve göletler yüzünden Burdur Gölü yirmi yedi yılda alanının yüzde yirmi yedisini kaybetti.",
+   "text_en": "This most important winter home of the white-headed duck is shrinking too. Between 1975 and 2002, because of dams and ponds built in its catchment, Lake Burdur lost 27 percent of its area in 27 years."
+  },
+  {
+   "type": "creature",
+   "depth": 3,
+   "cat": "EN",
+   "name": "Avrupa Gelengisi",
+   "name_en": "European Ground Squirrel",
+   "latin": "Spermophilus citellus",
+   "range": "Avrupa'dan Küçük Asya'ya",
+   "range_en": "Europe to Asia Minor",
+   "portrait": [
+    0.42,
+    0.55
+   ],
+   "portrait_zoom": 0.5,
+   "facts": [
+    [
+     "EN ESKİ İZ",
+     "Yarımburgaz · İstanbul"
+    ],
+    [
+     "BOY",
+     "~20 cm · ~300 g"
+    ],
+    [
+     "UYARI",
+     "Nöbetçi ıslığı"
+    ]
+   ],
+   "text": "Listenin başında tanıştığımız Anadolu yer sincabının en yakın akrabası burada. Avrupa gelengisi, bir sıçan büyüklüğünde: yaklaşık yirmi santimetre boyunda ve üç yüz gram ağırlığında. Doğu ve Orta Avrupa'dan Küçük Asya'ya kadar, kısa çimenli meralarda koloniler halinde yaşıyor. Kolonide nöbetçiler var; bir yırtıcı görünce ıslık çalıyorlar ve herkes yuvasına koşuyor. Sonbahardan marta kadar kış uykusuna yatıyor ve bunun için yaz sonunda kahverengi yağ depoluyor. Türe ait bilinen en eski kalıntılar İstanbul'daki Yarımburgaz Mağarası'ndan çıktı ve yaklaşık iki yüz yirmi altı bin yıllık. Ama meralar tarlaya ya da çalılığa dönüştükçe, tünel kazabileceği kısa çimenler yok oluyor.",
+   "text_en": "Here is the closest relative of the Anatolian ground squirrel we met at the start of the list. The European ground squirrel is about the size of a rat: around 20 centimetres long and 300 grams in weight. It lives in colonies in short-grass pastures from eastern and central Europe to Asia Minor. Colonies keep sentinels; when they spot a predator they whistle and everyone dashes for their burrows. It hibernates from autumn to March and builds up brown fat for it in late summer. The oldest known remains of the species come from Yarımburgaz Cave in Istanbul and are about 226,000 years old. But as pastures turn into fields or scrub, the short turf it needs for its tunnels disappears."
+  },
+  {
+   "type": "creature",
+   "depth": 3,
+   "cat": "EN",
+   "name": "Likya Semenderi",
+   "name_en": "Lycian Salamander",
+   "latin": "Lyciasalamandra luschani",
+   "range": "Güneybatı Anadolu kıyıları",
+   "range_en": "South-western Anatolian coast",
+   "portrait": [
+    0.75,
+    0.5
+   ],
+   "portrait_zoom": 0.45,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "GB Anadolu · ~350 km"
+    ],
+    [
+     "BOY",
+     "13 cm'ye kadar"
+    ],
+    [
+     "ÜREME",
+     "Yavru doğuruyor"
+    ]
+   ],
+   "text": "Şimdi Türkiye'nin güneybatı kıyılarına gidiyoruz. Likya semenderi, Güneybatı Anadolu'da ve hemen karşıdaki Yunan adası Meis ile çevresindeki adacıklarda yaşıyor. Türkiye kıyılarının yaklaşık üç yüz elli kilometrelik bir şeridinde kaydedildi. Kahverengi sırtı küçük sarı beneklerle kaplı ve boyu on üç santimetreye kadar çıkıyor. Hatırlıyor musunuz? Kafkas semenderinin kuyruğundaki çıkıntı burada da var: erkeklerin kuyruk dibinde sivri bir çıkıntı bulunuyor. Gece aktif ve karada yaşıyor; en hareketli olduğu dönem kasımdan nisana kadar süren yağmur mevsimi. Bu cinsin bütün türleri yumurta bırakmıyor, doğrudan yavru doğuruyor. Ve iki bin on sekiz itibarıyla cinsin bütün türleri tehdit altında.",
+   "text_en": "Now we go to Turkey's south-western coast. The Lycian salamander lives in south-western Anatolia and on the Greek island of Kastellorizo just offshore and its satellites. It has been recorded along about 350 kilometres of the Turkish coast. Its brown back is covered with small yellow dots and it grows up to 13 centimetres. Remember? The bump on the Caucasian salamander's tail appears here too: males have a protruding spike at the base of the tail. It is nocturnal and lives on land; it is most active in the rainy season from November to April. All species of this genus give birth to live young instead of laying eggs. And as of 2018, every species in the genus is threatened."
+  },
+  {
+   "type": "creature",
+   "depth": 3,
+   "cat": "EN",
+   "name": "Kafkas Engereği",
+   "name_en": "Caucasus Viper",
+   "latin": "Vipera kaznakovi",
+   "range": "Kuzeydoğu Türkiye",
+   "range_en": "North-eastern Turkey",
+   "portrait": [
+    0.6,
+    0.35
+   ],
+   "portrait_zoom": 0.5,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Kuzeydoğu Türkiye"
+    ],
+    [
+     "BOY",
+     "60 cm'ye kadar"
+    ],
+    [
+     "KAYIP",
+     "%50+ · 10 yılda"
+    ]
+   ],
+   "text": "Kuzeydoğu Türkiye'nin ormanlarına geçiyoruz. Bu yılanın Türkçe adlarından biri Hopa engereği. Kafkas engereği yalnızca Kuzeydoğu Türkiye'de, Gürcistan'da ve Rusya'nın Karadeniz kıyısında yaşıyor. Kalın gövdeli, zehirli bir engerek; incelenen en uzun dişi altmış, en uzun erkek ise kırk yedi buçuk santimetreydi. Kestane korularında, kayın, söğüt ve kızılağaç ormanlarında yaşıyor. Kıyıda martta, yüksek yerlerde ise nisan sonunda kış uykusundan uyanıyor. Nüfusunun on yılda ya da üç nesilde en az yarı yarıya azaldığı düşünülüyor. Sebepleri arasında uluslararası evcil hayvan ticareti için yasa dışı toplanması da var. Türkiye'de ise yaşadığı bölgede yapılan baraj projeleri onu ayrıca tehdit ediyor.",
+   "text_en": "We move to the forests of north-eastern Turkey. One of this snake's Turkish names is the Hopa viper. The Caucasus viper lives only in north-eastern Turkey, Georgia and on Russia's Black Sea coast. It is a stoutly built, venomous viper; the longest female examined measured 60 centimetres and the longest male 47.5. It lives in chestnut groves and in beech, willow and alder woods. On the coast it wakes from hibernation in March, at higher altitudes at the end of April. Its population is thought to have fallen by at least half over ten years or three generations. Among the reasons is illegal collection for the international pet trade. In Turkey, dam projects within its range are an additional threat."
+  },
+  {
+   "type": "landmark",
+   "depth": 3,
+   "cat": "EN",
+   "name": "Anadolu parsı",
+   "name_en": "Anatolian leopard",
+   "value": "2019",
+   "value_en": "2019",
+   "tag": "SON GÖRÜLDÜ",
+   "chapter": true,
+   "text": "Ve şimdi bir iz. Anadolu parsı adıyla da bilinen İran leoparının doğadaki yetişkin sayısı binden az ve iki bin on altıdan beri tehlikede. Batı Türkiye'de yetmişlerin ortasından beri yok sayılıyor. Ama iki bin on sekiz ve on dokuzda Şırnak'ta, Cudi Dağı'nın yamaçlarında fotoğraflandı.",
+   "text_en": "And now a trace. The Persian leopard, also known as the Anatolian leopard, numbers fewer than 1,000 mature individuals in the wild and has been endangered since 2016. In western Turkey it has been considered extinct since the mid-1970s. But in 2018 and 2019 it was photographed on the slopes of Mount Cudi in Şırnak."
+  },
+  {
+   "type": "zone",
+   "depth": 4,
+   "cat": "CR",
+   "name": "KRİTİK",
+   "name_en": "CRITICALLY ENDANGERED",
+   "range": "Basamak 5 / 7 · CR",
+   "range_en": "Step 5 of 7 · CR",
+   "text": "Son basamağa geldik: kritik tehlike. Bu, doğada hâlâ yaşayan bir tür için listenin en üst basamağı. Buradan sonrası artık yalnızca doğada tükenmek ya da tamamen yok olmak. Bu basamaktaki üç canlının ortak bir noktası var: hepsi bir zamanlar bugünkünden çok daha kalabalıktı. Biri denizin dibinde, biri gökyüzünde, biri de nehirlerde.",
+   "text_en": "We have reached the last step: critically endangered. For a species still living in the wild, this is the top step of the list. Beyond it lies only extinction in the wild, or total extinction. The three animals on this step share one thing: all of them were once far more numerous than today. One lives on the seabed, one in the sky and one in the rivers."
+  },
+  {
+   "type": "creature",
+   "depth": 4,
+   "cat": "CR",
+   "name": "Keler",
+   "name_en": "Angelshark",
+   "latin": "Squatina squatina",
+   "range": "Doğu Akdeniz",
+   "range_en": "Eastern Mediterranean",
+   "portrait": [
+    0.42,
+    0.5
+   ],
+   "portrait_zoom": 0.6,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Akdeniz · Karadeniz"
+    ],
+    [
+     "BOY",
+     "2,4 m'ye kadar"
+    ],
+    [
+     "DURUM",
+     "2010'dan beri CR"
+    ]
+   ],
+   "text": "Kritik basamağın ilk canlısı kumun altında saklanıyor. Keler bir köpekbalığı, ama yassı gövdesi ve geniş, kanat gibi yüzgeçleriyle bir vatozu andırıyor. Dişiler iki metre kırk santimetreye ulaşabiliyor; bildirilen en yüksek ağırlık seksen kilo. Gececi bir pusu avcısı. Kendini kuma ya da çamura gömüyor ve önünden geçen avı bekliyor; iyi bir pusu yeri bulursa orada günlerce kalabiliyor. Genelde insanlar için tehlikeli değil, ama rahatsız edilirse hızla ısırıyor. Dişiler iki yılda bir yedi ila yirmi beş yavru doğuruyor. Bir zamanlar Kuzeydoğu Atlantik'ten Akdeniz'e ve Karadeniz'e kadar yaygındı. Ağlara yan av olarak takılması yüzünden kuzeydeki yayılışının çoğundan silindi. Bugün Türkiye ve Yunanistan'la birlikte koruma stratejileri hazırlanıyor.",
+   "text_en": "The first animal of the critical step hides under the sand. The angelshark is a shark, but with its flat body and wide, wing-like fins it resembles a ray. Females can reach 2.4 metres; the heaviest reported weight is 80 kilograms. It is a nocturnal ambush predator. It buries itself in sand or mud and waits for prey to pass; if it finds a good ambush site it may stay there for several days. It is usually harmless to people, but quick to bite if provoked. Females give birth to 7 to 25 pups every other year. It was once common from the Northeast Atlantic to the Mediterranean and Black Seas. Caught as bycatch in nets, it has vanished from most of its northern range. Today conservation strategies are being prepared together with Turkey and Greece."
+  },
+  {
+   "type": "creature",
+   "depth": 4,
+   "cat": "CR",
+   "name": "Sürmeli Kızkuşu",
+   "name_en": "Sociable Lapwing",
+   "latin": "Vanellus gregarius",
+   "range": "Göç yolu",
+   "range_en": "Migration route",
+   "portrait": [
+    0.55,
+    0.45
+   ],
+   "portrait_zoom": 0.4,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Göç yolu üzerinde"
+    ],
+    [
+     "SÜRÜ",
+     "~3.200 kuş · 2007"
+    ],
+    [
+     "NÜFUS",
+     "~17.000"
+    ]
+   ],
+   "text": "Belgeselin başında söz ettiğimiz kuşa geldik. Sürmeli kızkuşu, Kazakistan bozkırlarında kuluçkaya yatıyor. Kışı geçirmek için batı rotasında Orta Asya'nın ve Türkiye'nin üzerinden geçerek İsrail, Filistin, Lübnan ve Doğu Afrika'ya uçuyor. Bilimsel adındaki gregarius, Latincede sürü anlamına gelen kelimeden geliyor; çünkü hep kendi türüyle ve yakın akrabalarıyla birlikte dolaşıyor. Nüfusu yirminci yüzyılın sonunda çöktü; bugün tarihsel sayısının yalnızca yüzde yirmi ila yirmi beşi kaldı. Çöküşün sebepleri tam bilinmiyor, ama göç yollarındaki avcılık önemli bir tehdit. İki bin yedi Ekim'inde Türkiye'de yaklaşık üç bin iki yüz kuşluk bir süper sürü bulundu; Suriye'de de bin beş yüz kuş kışlıyordu. Bugün dünya nüfusunun yaklaşık on yedi bin olduğu tahmin ediliyor.",
+   "text_en": "We have reached the bird we mentioned at the start of the documentary. The sociable lapwing breeds on the steppes of Kazakhstan. To spend the winter it flies along its western route over Central Asia and Turkey to Israel, Palestine, Lebanon and East Africa. Its scientific name gregarius comes from the Latin word for flock, because it always travels with its own kind and close relatives. Its population crashed at the end of the 20th century; today only 20 to 25 percent of its historical numbers remain. The causes of the crash are not fully known, but hunting along its flyways is an important threat. In October 2007 a superflock of about 3,200 birds was found in Turkey; another 1,500 were wintering in Syria. Today the world population is estimated at about 17,000."
+  },
+  {
+   "type": "creature",
+   "depth": 4,
+   "cat": "CR",
+   "name": "Mersin Morinası",
+   "name_en": "Beluga Sturgeon",
+   "latin": "Huso huso",
+   "range": "Karadeniz havzası",
+   "range_en": "Black Sea basin",
+   "portrait": [
+    0.72,
+    0.75
+   ],
+   "portrait_zoom": 0.45,
+   "facts": [
+    [
+     "TÜRKİYE'DE",
+     "Karadeniz havzası"
+    ],
+    [
+     "REKOR",
+     "1.571 kg · 7,2 m"
+    ],
+    [
+     "ÜREME",
+     "Dişi 16-22 yaşında"
+    ]
+   ],
+   "text": "Ve listenin son canlısı. Mersin morinası, dünyanın en büyük tatlı su balığı kabul ediliyor. Kabul edilen en büyük kayıt, bin sekiz yüz yirmi yedide Volga'nın ağzında yakalanan bir dişi: bin beş yüz yetmiş bir kilo ve yedi metre yirmi santimetre. Yakın zamanda yakalanan bir birey bile dokuz yüz altmış kilo ve üç metre kırk santimetre geldi. Hazar ve Karadeniz havzalarında yaşıyor ve Türkiye'nin balıkları arasında sayılıyor. Yumurtlamak için denizden nehirlere çıkıyor. Yüz yıldan fazla yaşayabildiği bildiriliyor, ama dişiler ancak on altı ila yirmi iki yaşında üreyebiliyor. Felaket de burada başlıyor: dişinin yumurtaları çok değerli bir havyar olarak satılıyor. Aşırı avlanma ve kaçak avcılık yüzünden yabani nüfusu büyük ölçüde azaldı ve bugün kritik tehlikede.",
+   "text_en": "And the last animal on our list. The beluga sturgeon is considered the largest freshwater fish in the world. The largest accepted record is a female caught in 1827 in the Volga estuary: 1,571 kilograms and 7.2 metres. Even one caught recently weighed 960 kilograms and measured 3.4 metres. It lives in the Caspian and Black Sea basins and is counted among the fishes of Turkey. It migrates from the sea up rivers to spawn. It is reported to live more than 100 years, but females only begin breeding at 16 to 22 years old. And that is where the disaster begins: the female's eggs are sold as very valuable caviar. Overfishing and poaching have greatly reduced its wild populations, and today it is critically endangered."
+  },
+  {
+   "type": "landmark",
+   "depth": 5,
+   "cat": "EX",
+   "name": "Hazar kaplanı",
+   "name_en": "Caspian tiger",
+   "value": "1970'ler",
+   "value_en": "1970s",
+   "tag": "KAYBETTİKLERİMİZ",
+   "text": "Basamakların en sonunda tükenmiş türler var. Hazar kaplanı bir zamanlar Doğu Türkiye'de, Ağrı Dağı'ndan Hakkari'ye kadar yaşıyordu. Yetmişlerin başında Uludere yakınında bulunan kaplan postları, bu topraklardaki son izlerindendi. İki bin üçte tükenmiş kabul edildi.",
+   "text_en": "At the very end of the steps are the extinct species. The Caspian tiger once lived in eastern Turkey, from Mount Ararat to Hakkari. Tiger skins found near Uludere in the early 1970s were among its last traces in this land. In 2003 it was assessed as extinct."
+  },
+  {
+   "type": "outro",
+   "depth": 5,
+   "cat": "EX",
+   "text": "Kırmızı Liste'yi yakın tehditten kritik tehlikeye kadar tırmandık ve Türkiye'de yaşayan on beş nadir canlıyla tanıştık. Bir yer sincabının nüfusu on yılda yüzde yirmi beşe kadar azaldı, Burdur Gölü alanının dörtte birinden fazlasını kaybetti ve bir zamanlar bir buçuk tonu aşan bir dev balık bugün yok olmanın eşiğinde. Hazar kaplanı ise artık yalnızca bir hatıra. Bu yolculuğu beğendiyseniz kanala abone olmayı ve videoyu beğenmeyi unutmayın. Bir sonraki belgeselde görüşmek üzere.",
+   "text_en": "We climbed the Red List from near threatened to critically endangered and met 15 rare animals that live in Turkey. A ground squirrel's numbers fell by up to 25 percent in ten years, Lake Burdur lost more than a quarter of its area, and a giant fish that once exceeded one and a half tonnes is now on the brink of extinction. The Caspian tiger is just a memory. If you enjoyed this journey, don't forget to subscribe to the channel and like the video. See you in the next documentary."
+  }
+ ]
+}
