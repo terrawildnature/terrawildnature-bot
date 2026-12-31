@@ -1,0 +1,182 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Yalancı mercan yılanı",
+ "group": "sürüngen",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Not_As_It_Seems.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.5,
+  "cy": 0.55,
+  "title": [
+   [
+    [
+     "ZEHİRLİ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "GİBİ AMA",
+     "W"
+    ]
+   ],
+   [
+    [
+     "TAMAMEN",
+     "W"
+    ]
+   ],
+   [
+    [
+     "ZARARSIZ",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Zehirli Görünen Zararsız Yılan: Yalancı Mercan Yılanı",
+ "en": {
+  "title": "The Harmless Snake That Looks Venomous: Pipe Snake",
+  "description": "The American pipe snake, or false coral snake, lives in the Amazon, the Guianas and Trinidad, grows to about 70 cm, spends its life burrowing, and still carries tiny vestigial pelvic spurs from its ancestors."
+ },
+ "caption": "Amazon'un kazıcı yalancı mercan yılanı, parlak kırmızı-siyah halkalarına ve zehirli görünümüne rağmen zararsız; atalarından kalma kalça kemiği izlerini bile taşıyor. 🐍🔴\n\n#terrawildnature #yalancımercanyılanı\n\n📷 Cullen Hanks (CC BY), ....Christopher Borges.... (CC BY SA), Jonghyun Park (CC BY), jvilla (CC BY SA), Gerry van Tonder (CC BY), Rafael Bernhard (CC BY), Emanuel Kern (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/767467175/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/250446232/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/335004446/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/73321268/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540510/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/27212920/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/204273616/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/636459874/original.jpg"
+ },
+ "credits": [
+  {
+   "use": "p1",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/767467175/original.jpg",
+   "author": "Cullen Hanks",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p2",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/250446232/original.jpeg",
+   "author": "....Christopher Borges....",
+   "license": "CC BY SA",
+   "public_domain": false
+  },
+  {
+   "use": "p3",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/335004446/original.jpeg",
+   "author": "Jonghyun Park",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p4",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/73321268/original.jpeg",
+   "author": "jvilla",
+   "license": "CC BY SA",
+   "public_domain": false
+  },
+  {
+   "use": "p5",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/64540510/original.jpg",
+   "author": "Gerry van Tonder",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p6",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/27212920/original.jpeg",
+   "author": "Rafael Bernhard",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p7",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/204273616/original.jpg",
+   "author": "Whaldener Endo",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p8",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/636459874/original.jpg",
+   "author": "Emanuel Kern",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "segments": [
+  {
+   "text": "Bu yılan zehirli görünüyor ama aslında tamamen zararsız.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yalancı mercan yılanı ya da Amerikan boru yılanı olarak biliniyor.",
+   "image": "p2.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Amazon yağmur ormanlarında, Guyana bölgesinde ve Trinidad'da yaşıyor.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Boyu yaklaşık yetmiş santimetreye ulaşıyor.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Toprağı kazarak yaşadığı için çok nadir görülüyor.",
+   "image": "p5.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Parlak kırmızı ve siyah halkalı bedeninde gözleri büyük baş pullarının altında küçülmüş.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kuyruk köküne yakın küçük çıkıntılar, atalarından kalan kalça kemiğinin izi.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Böcekleri, kurbağaları, küçük yılanları ve balıkları avlıyor.",
+   "image": "p8.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  }
+ ]
+}

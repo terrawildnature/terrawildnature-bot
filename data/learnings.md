@@ -1114,3 +1114,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te memeli (1,21), gizem (1,25) ve tuhaf görünüm (1,21) kancaları güçlü; tehlike kancası zayıf (0,68). Feral_Chase 2,01, Not_As_It_Seems 1,68, Frozen_Star 1,53. Gönderide balık/amfibi/omurgasız ve tuhaf görünüm zayıf.
 - Bugün uygulanan: zz_ hariç gönderi 12→15 (çukur baykuşu kuş/tuhaf yetenek, Çin yumuşak kabuklu kaplumbağası sürüngen/benzetme, nutria memeli/sayı); Reels 7→9 (öküz kuşu kuş/sayı, Serpentine_Trek; barasingha memeli/tuhaf görünüm, Frozen_Star). Zayıf gruplardan kaçınıldı.
 - Sonra kontrol et: aday havuzu daralıyor, popüler hayvanların çoğu used.txt'de; iNat kontak sayfası (yazar başına tek foto) yine işe yaradı. Barasingha Reels'inin tuhaf görünüm kancası; zz_ klasörleri hâlâ bekliyor.
+
+## 2026-12-31 (gece, 23:30 çalışması)
+- Rapordan öğrenilen: Reels'te memeli (1,21), gizem (1,25), tuhaf görünüm (1,21) güçlü; tehlike (0,68) zayıf. Müzik: Feral_Chase 2,01, Not_As_It_Seems 1,68. Gönderide balık/amfibi/omurgasız ve tuhaf görünüm zayıf.
+- Bugün uygulanan: zz_ hariç gönderi 13→15 (palmiye akbabası, sungrebe; ikisi kuş/tuhaf yetenek); Reels 8→9: yalancı mercan yılanı (sürüngen, gizem, Not_As_It_Seems). Commons araması boş döndü, yalnız iNat kullanıldı.
+- Sonra kontrol et: iNat'ta memeli adayların çoğu kamera tuzağı/ölü hayvan (misk geyiği, Afrika misk kedisi, benekli iskunk elendi); memeli Reels için yeni aday havuzu gerek. Sungrebe/palmiye akbabası gönderilerinin performansı; zz_ klasörleri hâlâ bekliyor.
