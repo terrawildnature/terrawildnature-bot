@@ -1,0 +1,38 @@
+{
+  "name": "Sungrebe",
+  "group": "kuş",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [["BU KUŞ YAVRULARINI", "W"]],
+    [["KANADI ALTINDAKİ", "R"]],
+    [["CEPTE TAŞIYOR", "R"]]
+  ],
+  "card_title": "SUNGREBE",
+  "card_top": ["Erkeğin kanat altında deriden", "keseleri var; yavrular orada."],
+  "card_bottom": ["Yavrular yüzmeyi öğrenene dek", "babanın kesesinde beslenir. Kese", "uçuşta bile yavru taşıyabilir."],
+  "right": ["Kuzeydoğu Meksika'dan orta", "Ekvador ve güney Brezilya'ya", "kadar uzanan sularda yaşar.", "Boyu 30 cm, 110-140 gram.", "Yumurtalar 10-11 günde çıkar."],
+  "loc": "Tropik Amerika",
+  "photos": {
+    "cover": {"file": "photo_cover.jpg", "cx": 0.7, "cy": 0.45, "zoom": 1.5},
+    "top":   {"file": "photo_top.jpg",   "cx": 0.55, "cy": 0.55, "zoom": 1.5},
+    "inner": {"file": "photo_inner.jpg", "cx": 0.4, "cy": 0.5, "zoom": 2.0}
+  },
+  "credits": [
+    {"use": "cover", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/278838761/original.jpeg", "author": "Don Wellmann", "license": "CC0", "public_domain": true},
+    {"use": "top", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/779421782/original.jpg", "author": "Kees", "license": "CC0", "public_domain": true},
+    {"use": "inner", "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/755460261/original.jpg", "author": "Adam Jackson", "license": "CC0", "public_domain": true}
+  ],
+  "caption": "Tropik Amerika'nın sularında yaşayan sungrebe, erkeklerinin kanat altındaki deri keselerinde yavrularını yüzmeyi öğrenene kadar taşıyan, kuşlar arasında benzersiz bir canlı. 🦆👶\n\n#terrawildnature #ilginçbilgiler #sungrebe",
+  "quiz": {
+    "yt_title": "Bu Kuş Yavrularını Kanadının Altında Taşıyor. Adı Ne?",
+    "facts": [
+      {"title": "KANAT ALTI KESE", "text": "Erkeğin kanatları altında yavruları taşıyan deri kıvrımlı keseler var."},
+      {"title": "UÇARKEN BİLE", "text": "Tüyler yavruları yerinde tutuyor, erkek onlarla dalıp uçabiliyor."},
+      {"title": "HIZLI KULUÇKA", "text": "Yumurtalar yalnızca on ile on bir günde çatlıyor."}
+    ],
+    "en": {
+      "title": "This Bird Carries Its Chicks Under Its Wings. Name It?",
+      "description": "Males have skin pouches under their wings that carry chicks until they can swim, even during diving and flight, and eggs hatch in only 10 to 11 days. It is the sungrebe. Can you name it?"
+    }
+  }
+}
