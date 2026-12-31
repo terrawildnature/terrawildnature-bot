@@ -38,9 +38,9 @@ from quiz_short import (W, H, FPS, YELLOW, RED, WHITE, BLACK, ANTON, ROBOTO, SAF
 
 # rotation order: guessing edits alternate with edits that name the animal up front. haber, dosya and sohbet were
 # taken out of the rotation by the owner (2026-11-22); their code stays for a --format run.
-FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan", "mini", "gercek", "bilmece", "fragman", "hizli"]   # every format that can be picked; plan.json
+FORMATS = ["tahmin", "top3", "piksel", "yakindan", "kart", "yalan", "mini", "gercek", "bilmece", "fragman", "hizli", "uzaklas"]   # every format that can be picked; plan.json
 # (yt_analyze.py) decides how often. ipucu left on 2026-11-30: 4 of its 5 Shorts stayed under 50 views
-GUESS = {"tahmin", "ipucu", "piksel", "yakindan", "dosya", "bilmece", "hizli"}   # hizli: quiz title, name at the end
+GUESS = {"tahmin", "ipucu", "piksel", "yakindan", "dosya", "bilmece", "hizli", "uzaklas"}   # hizli, uzaklas: quiz title, name at the end
 GREEN, GOLD, NAVY = (40, 200, 110), (212, 175, 55), (14, 40, 100)
 MALE = "tr-TR-AhmetNeural"
 NUM = q.NUMBERS
@@ -1256,19 +1256,17 @@ def f_fragman(sp, P):
     return segs, paint, 1.9, True
 
 
-def f_hizli(sp, P):
-    """HIZLI TUR: built for the watch-through rate (GROWTH 2026-12-28: every Short stalls at ~1.000 views, view rate
-    %33-40, target %55; 25-34 s Shorts hold %40 vs %33 for 45+ s). mini/bilmece's male narrator (best subscriber
-    rates) starts on frame 0 with the post headline (no silent intro), the whole animal is sharp from the first frame,
-    four short verified facts (the three quiz facts + one habitat sentence) each open with a big title and fill a
-    4-step progress bar, the name comes last (curiosity holds to the end) and the last 0.6 s glide back to the exact
-    first frame, so the Short loops seamlessly into a replay."""
-    name, facts, k = sp["name"], sp["facts"], sp["k"]
-    lines = spaced(sp.get("title_lines") or [[[reel.tr_upper(sp["headline"]), "W"]]])
-    texts = ["".join(t for t, _ in line).strip() for line in lines[:3]]
-    tsize = min(fit(t, ANTON, 140, SAFE_R - 80).size for t in texts)
+GENERIC_NAME_WORDS = {"büyük", "küçük", "kuzey", "güney", "doğu", "batı", "ortak", "yaygın"}
+
+
+def clue_items(sp, target=52):
+    """The spoken clues for the edits that keep the name for the end (hizli, uzaklas): the three quiz facts and a
+    BONUS card of post sentences that neither name the animal, nor repeat a number or the facts' words."""
+    name, facts = sp["name"], sp["facts"]
     hl_words = set(tr_lower(sp["headline"]).split())   # "yılan" in "Bu yılan ..." is no spoiler
-    keys = [w for w in tr_lower(name.split("(")[0]).replace("-", " ").split() if len(w) >= 4 and w not in hl_words]
+    # generic name words are no spoiler either: "büyük" hid "en büyük yüz diski" from BÜYÜK GRİ BAYKUŞ (2026-12-31)
+    keys = [w for w in tr_lower(name.split("(")[0]).replace("-", " ").split()
+            if len(w) >= 4 and w not in hl_words and w not in GENERIC_NAME_WORDS]
 
     def hidden(sents):                          # the name is the payoff at the end
         return " ".join(x for x in sents if not any(w in tr_lower(x) for w in keys))
@@ -1282,14 +1280,28 @@ def f_hizli(sp, P):
     for x in sum((q.sentences(sp.get(c) or []) for c in ("right", "card_bottom", "card_top")), []):
         long_w = [tr_lower(w)[:5] for w in x.split() if len(w) >= 4]
         repeat = long_w and sum(w in stems for w in long_w) / len(long_w) > 0.6
-        if words >= 52 or len(extra) == 4 or not hidden([x]) or repeat or {w.strip(".,") for w in x.split()} & nums:
+        if words >= target or len(extra) == 4 or not hidden([x]) or repeat or {w.strip(".,") for w in x.split()} & nums:
             continue
         extra.append(x)
         words += len(x.split())
     habitat = " ".join(extra)
     if habitat:
         items.append((habitat, "BONUS BİLGİ", "top", "pan_left"))
-    items = [c for c in items if c[0]]
+    return [c for c in items if c[0]]
+
+
+def f_hizli(sp, P):
+    """HIZLI TUR: built for the watch-through rate (GROWTH 2026-12-28: every Short stalls at ~1.000 views, view rate
+    %33-40, target %55; 25-34 s Shorts hold %40 vs %33 for 45+ s). mini/bilmece's male narrator (best subscriber
+    rates) starts on frame 0 with the post headline (no silent intro), the whole animal is sharp from the first frame,
+    four short verified facts (the three quiz facts + one habitat sentence) each open with a big title and fill a
+    4-step progress bar, the name comes last (curiosity holds to the end) and the last 0.6 s glide back to the exact
+    first frame, so the Short loops seamlessly into a replay."""
+    name, facts, k = sp["name"], sp["facts"], sp["k"]
+    lines = spaced(sp.get("title_lines") or [[[reel.tr_upper(sp["headline"]), "W"]]])
+    texts = ["".join(t for t, _ in line).strip() for line in lines[:3]]
+    tsize = min(fit(t, ANTON, 140, SAFE_R - 80).size for t in texts)
+    items = clue_items(sp)
     n = len(items)
     sp["rate"] = "+2%"                         # brisk but still the documentary voice
     hook = sp["headline"].rstrip(".!?") + ". " + pick(k, ["Adını sonda söylüyorum.", "Sonuna kadar izle, adı sonda."])
@@ -1383,10 +1395,156 @@ def f_hizli(sp, P):
     return segs, paint, 1.0, True
 
 
+def textured(img, zoom, box):
+    """Centre (0-1) of the 9:16 window at `zoom`, inside `box`, with the largest share of textured pixels."""
+    g = np.asarray(img.convert("L").resize((256, max(8, round(256 * img.height / img.width)))), dtype=np.float32)
+    e = np.abs(np.diff(g, axis=0))[:, :-1] + np.abs(np.diff(g, axis=1))[:-1, :]
+    m = np.asarray(Image.fromarray((e > 6).astype(np.uint8) * 255).filter(ImageFilter.BoxBlur(2)),
+                   dtype=np.float32) / 255
+    ih, iw = m.shape
+    I = np.pad(m.cumsum(0).cumsum(1), ((1, 0), (1, 0)))
+    hh = max(1, int(round(min(ih, iw * H / W) / max(zoom, 1.0))))
+    ww = max(1, int(round(hh * W / H)))
+    best, bxy = -1.0, None
+    for y in np.linspace(max(box[1] * ih, hh / 2), min(box[3] * ih, ih - hh / 2), 24):
+        for x in np.linspace(max(box[0] * iw, ww / 2), min(box[2] * iw, iw - ww / 2), 24):
+            x0, y0 = int(min(max(0, x - ww / 2), iw - ww)), int(min(max(0, y - hh / 2), ih - hh))
+            v = I[y0 + hh, x0 + ww] - I[y0, x0 + ww] - I[y0 + hh, x0] + I[y0, x0]
+            if v > best:
+                best, bxy = v, (x, y)
+    return (bxy[0] / iw, bxy[1] / ih) if bxy else (0.5, 0.5)
+
+
+def f_uzaklas(sp, P):
+    """UZAKLAŞIYORUZ: built for the watch-through rate (GROWTH 2026-12-31: 7-day Short median fell 997 -> 915, every
+    Short still stalls at ~1.000 views, view rate %25-42). It takes the one mechanic with the best single view rates
+    (yakindan's extreme close-up: %59.7; piksel's sharpening photo: %50.6) and stretches it over the whole Short: the
+    camera starts at x3 on the most textured spot of the animal and pulls back slowly and continuously while the
+    male narrator (mini/bilmece: the best subscriber rates) tells the clues; the whole animal and its name come only
+    at the end, so the picture itself is the reason to keep watching. The narrator speaks from frame 0, the headline
+    is on frame 0 and the last 0.6 s glide back into the first frame (a seamless loop, as in hizli)."""
+    name, k = sp["name"], sp["k"]
+    lines = spaced(sp.get("title_lines") or [[[reel.tr_upper(sp["headline"]), "W"]]])
+    texts = ["".join(t for t, _ in line).strip() for line in lines[:3]]
+    tsize = min(fit(t, ANTON, 130, SAFE_R - 80).size for t in texts)
+    items = clue_items(sp, 75)      # ~30 s of speech without dead seconds: more post sentences than hizli (52 words)
+    n = len(items)
+    sp["rate"] = "+2%"
+    hook = sp["headline"].rstrip(".!?") + ". " + pick(k, ["Kamera uzaklaştıkça tahmin et.",
+                                                          "Uzaklaştıkça göreceksin. Adı sonda."])
+    segs = [Seg("hook", hook, voice=MALE, pre=0.05, pad=0.25, dur=2.8, sfx=[("whoosh", 0), ("thud", 0.15)])]
+    segs += [Seg("clue", text, voice=MALE, pre=0.1, pad=0.35, i=i, label=label, sfx=[("tick", 0)])
+             for i, (text, label, _key, _mo) in enumerate(items)]
+    nm = tr_lower(name.split("(")[0].strip())
+    segs += [Seg("end", f"Bu bir {nm}! " + pick(k, ["Her gün yeni bir hayvan için abone ol.",
+                                                      "Yeni hayvanlar için abone ol."]),
+                 voice=MALE, pre=0.1, pad=1.0, sfx=[("thud", 0), ("ding", 0.12)])]
+    img = P.img("cover")
+    cx, cy, z0 = P.at("cover")
+    z0 = max(1.0, z0)
+    z_hi = z0 * 3.0
+    # the opening frame must be filled with animal: the window with the most textured (non-flat) area inside the
+    # final frame. yakindan's focus() aims at the strongest edge, which for Asya yaban eşeği was its back against
+    # a plain sky (2026-12-31 test): two thirds of the first frame were empty.
+    ih, iw = img.height, img.width
+    fh = min(ih, iw * H / W) / z0 / ih
+    fw = fh * ih * W / H / iw
+    # searched only around the authored centre (the middle 55% of the final frame): on the whole frame the
+    # textured grass above Afrika boğa kurbağası won over the frog itself
+    hx, hy = textured(img, z_hi, (cx - fw * .28, cy - fh * .28, cx + fw * .28, cy + fh * .28))
+    shade = Image.new("L", (1, H))
+    for y in range(H):
+        shade.putpixel((0, y), int(200 * max(0.0, (y - H * 0.55) / (H * 0.45)) ** 1.3))
+    shade = shade.resize((W, H))
+    black = Image.new("RGB", (W, H), BLACK)
+
+    def shot(e):
+        """e = 0: the x3 close-up, e = 1: the whole animal."""
+        z = z_hi * (z0 / z_hi) ** e
+        return Image.composite(black, crop(img, hx + (cx - hx) * e, hy + (cy - hy) * e, z), shade), z / z0
+
+    def frame_ui(dr, now, zoom):
+        L, T, R, B, m = 60, 170, W - 60, 1760, 90
+        for (x, y, dx, dy) in ((L, T, 1, 1), (R, T, -1, 1), (L, B, 1, -1), (R, B, -1, -1)):
+            dr.line([(x, y), (x + m * dx, y)], fill=WHITE, width=8)
+            dr.line([(x, y), (x, y + m * dy)], fill=WHITE, width=8)
+        if int(now * 2) % 2 == 0:
+            dr.ellipse([100, 220, 140, 260], fill=RED)
+        dr.text((155, 212), "REC", font=font(ROBOTO, 46), fill=WHITE)
+        dr.text((100, 1630), f"x{zoom:.1f}", font=font(ANTON, 90), fill=YELLOW, stroke_width=6, stroke_fill=BLACK)
+
+    reveal_at = None                            # set once the timeline is known (first paint)
+
+    def progress(now):
+        nonlocal reveal_at
+        if reveal_at is None:
+            reveal_at = segs[-1].start
+        return min(max(now / max(reveal_at, 0.1), 0.0), 1.0) ** 1.4   # slow at first, faster near the answer
+
+    def opening(lt, now=0.0):
+        im, zoom = shot(0.0 if now == 0.0 else progress(now))
+        dr = ImageDraw.Draw(im)
+        frame_ui(dr, now, zoom)
+        pill(dr, W / 2, 300, "UZAKLAŞIYORUZ", font(ANTON, 70), YELLOW, BLACK)
+        y = 1150
+        for li, line in enumerate(lines[:3]):
+            p = 1.0 if li == 0 else ease_out((lt - li * 0.18) / 0.2)    # line 1 is there on frame 0
+            if p <= 0:
+                break
+            f = font(ANTON, int(tsize * (1 + 0.25 * (1 - p))))
+            x = (W - f.getlength(texts[li])) / 2
+            for t, c in line:
+                dr.text((x, y), t, font=f, fill=RED if c == "R" else WHITE, stroke_width=10, stroke_fill=BLACK)
+                x += f.getlength(t)
+            y += tsize * 1.16
+        if lt > 0.9:
+            pill(dr, W / 2, y + 30, "ADI SONDA", font(ANTON, 60), WHITE, BLACK)
+        return im
+
+    def paint(s, now):
+        lt = now - s.start
+        if s.kind == "hook":
+            return opening(lt, now)
+        if s.kind == "clue":
+            im, zoom = shot(progress(now))
+            dr = ImageDraw.Draw(im)
+            frame_ui(dr, now, zoom)
+            pop = ease_out(lt / 0.22)
+            tf = fit(s.label, ANTON, int(110 * (1.3 - 0.3 * pop)), SAFE_R - 140)
+            ty = 330
+            dr.text((100, ty - 50), f"İPUCU {s.i + 1}/{n}", font=font(ROBOTO, 44), fill=GREEN, stroke_width=4,
+                    stroke_fill=BLACK)
+            for ln in wrap(s.label, tf, SAFE_R - 140)[:2]:
+                dr.text((100, ty), ln, font=tf, fill=YELLOW, stroke_width=9, stroke_fill=BLACK)
+                ty += tf.size * 1.12
+            karaoke(dr, now, s.words, 1250, size=104)
+            return im
+        tail = s.start + s.dur - now
+        if tail < 0.6:                          # glide back into the first frame: the loop
+            return Image.blend(shot(1.0)[0], opening(0.0), 1 - tail / 0.6)
+        im = reveal_flash(shot(1.0)[0], lt)
+        dr = ImageDraw.Draw(im)
+        frame_ui(dr, now, 1.0)
+        up = ease_out((lt - 0.1) / 0.3)
+        f = fit(name, ANTON, 140, SAFE_R - 100)
+        by = 1150 + 140 * (1 - up)
+        dr.rectangle([0, by - 70, W, by + f.size * 1.3], fill=(10, 60, 30))
+        centred(dr, by - 60, "CEVAP", font(ROBOTO, 50), GREEN, 0)
+        centred(dr, by, name, f, WHITE, 0)
+        sc = 1 + 0.06 * math.sin(lt * 7) if lt > 0.5 else ease_out((lt - 0.15) / 0.35)
+        if sc > 0.05:
+            bw, bh, yb = 560 * sc, 150 * sc, 1480
+            dr.rounded_rectangle([(W - bw) / 2, yb, (W + bw) / 2, yb + bh], radius=int(bh / 2), fill=RED)
+            bf = font(ANTON, max(10, int(96 * sc)))
+            dr.text(((W - bf.getlength("ABONE OL")) / 2, yb + bh * 0.12), "ABONE OL", font=bf, fill=WHITE)
+        return im
+    return segs, paint, 1.0, True
+
+
 EDITS = {"ipucu": f_ipucu, "piksel": f_piksel, "yakindan": f_yakindan, "top3": f_top3, "haber": f_haber,
          "dosya": f_dosya, "kart": f_kart, "sohbet": f_sohbet, "yalan": f_yalan,
          "mini": f_mini, "gercek": f_gercek, "bilmece": f_bilmece,
-         "fragman": f_fragman, "hizli": f_hizli}
+         "fragman": f_fragman, "hizli": f_hizli, "uzaklas": f_uzaklas}
 
 
 # ---------------- timeline, audio, encode ----------------

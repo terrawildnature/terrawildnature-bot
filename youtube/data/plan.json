@@ -87,6 +87,11 @@
    "status": "trial",
    "weight": 1.2,
    "reason": "2026-12-28: izlenme oranı denemesi (tavan ~1.000, oran %33-40, hedef %55): anlatıcı 0. karede başlıyor, 3 quiz bilgisi + bonus kart, ilerleme çubuğu, ad sonda (bilmece abone/1000 0.62), son 0,6 sn ilk kareye dönüyor (kesintisiz döngü), ~30-37 sn"
+  },
+  "uzaklas": {
+   "status": "trial",
+   "weight": 1.2,
+   "reason": "2026-12-31: izlenme oranı denemesi: en yüksek tekil oranlar yakın plan/netleşen mekanikten (yakindan %59,7, piksel %50,6); kamera x3 yakın plandan (hayvanın en dokulu yeri) tüm video boyunca tek ve sürekli geri çekiliyor, erkek anlatıcı 0. karede başlıyor, 3 quiz ipucu + bonus, ad sonda, son 0,6 sn ilk kareye dönüyor (döngü), ~30-35 sn"
   }
  },
  "history": [
@@ -102,7 +107,8 @@
   "2026-12-17 GROWTH: yeni format yok (7 gün medyanı 903→1009, abone +19/7 gün); Pekan mini 3 izl. sebebi kanca karesinde hayvanın görünmemesi (kod değişmedi); belgesel: ilk canlı 30. saniyede kuralı (troNkjrFRkM ort. 52 sn izlendi)",
   "2026-12-21 GROWTH: yeni format bilmece (BU HAYVAN KİM?) trial 1.2: 7 gün medyanı yerinde (haftalık 1007→1007), abone +19→+13/7 gün; quiz_short.shot_rects zoom>1 kadraj hatası düzeltildi (9:16 pencere ~2 kat dardı; Gri borazankuşu top3 230 izl. kancasında baş yoktu)",
   "2026-12-24 GROWTH: yeni format fragman (BELGESEL FRAGMANI) trial 1.2: 7 gün medyanı artmadı (1015→1009), abone +13→+9/7 gün; docmini başlığında özel ad küçük harf hatası düzeltildi ('türkiye'de' → 'Türkiye'de'); belgesel: docmini anlatımında belgesel çağrısı kuralı",
-  "2026-12-28 GROWTH: yeni format hizli (HIZLI TUR) trial 1.2: 7 gün medyanı düştü (1.011→990), izlenme oranı %33-40'ta; döngü sonu + 0. karede anlatım + ad sonda; belgesel 4.0: kRLuEEkkwrU ve a0qvy2sh8rc başlık+kapak yenilendi"
+  "2026-12-28 GROWTH: yeni format hizli (HIZLI TUR) trial 1.2: 7 gün medyanı düştü (1.011→990), izlenme oranı %33-40'ta; döngü sonu + 0. karede anlatım + ad sonda; belgesel 4.0: kRLuEEkkwrU ve a0qvy2sh8rc başlık+kapak yenilendi",
+  "2026-12-31 GROWTH: yeni format uzaklas (UZAKLAŞIYORUZ) trial 1.2: 7 gün medyanı düştü (997→915), abone +12/7 gün (önceki tur +12); clue_items ortak yardımcı (hizli+uzaklas), jenerik ad sözcükleri (büyük/kuzey/doğu…) ipucu gizlemiyor; belgesel: başlıkta somut sahne kuralı"
  ],
  "updated": "2026-12-31 04:53",
  "baseline_48h": 989.5,
