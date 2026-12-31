@@ -1104,3 +1104,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te sürüngen (içerik 1,51) ve tehlike/gizem kancaları güçlü; Feral_Chase 1,99, Frozen_Star 1,62; gönderide balık/amfibi/omurgasız ve "tuhaf görünüm" zayıf.
 - Bugün uygulanan: zz_ hariç gerçek sayı gönderi 10, Reels 7 idi; Reels 7→9: Amazon nehir kaplumbağası (sürüngen, tuhaf yetenek, Lost_Frontier), bayağı yalıçapkını (kuş, sayı, Magic_Forest). Gönderi 10→15: yeşil ağaçkakan, bataklık kaplumbağası, büyük hokko, genet, surikat. Zayıf grupları (balık, amfibi, omurgasız) kullanılmadı.
 - Sonra kontrol et: Commons araması boş döndü, iNat'ta CC0 sonuçlar seri çekim/ölü hayvan/kamera tuzağı dolu: yazar başına tek foto gösteren bir ön eleme (kontak sayfası) işe yaradı. Sayımı zz_ hariç yapmak gerekiyor; zz_ klasörleri hâlâ bekliyor. Surikat çok bilinen sayılabilir, performansına bak.
+
+## 2026-12-31 (02:30 çalışması)
+- Rapordan öğrenilen: yeni rapor incelenmedi; kuyruklar zaten dolu.
+- Bugün uygulanan: zz_ hariç gönderi 15, Reels 9 (hedef dolu), failed klasörü yok; üretim yapılmadı.
+- Sonra kontrol et: zz_ klasörleri hâlâ bekliyor; sayım zz_ hariç yapılmalı.
