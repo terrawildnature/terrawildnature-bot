@@ -732,3 +732,6 @@ bataklık kaplumbağası | Emys orbicularis
 büyük hokko (curassow) | Crax rubra
 genet | Genetta genetta
 surikat | Suricata suricatta
+çukur baykuşu | Athene cunicularia
+Çin yumuşak kabuklu kaplumbağası | Pelodiscus sinensis
+nutria | Myocastor coypus

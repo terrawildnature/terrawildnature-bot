@@ -1,0 +1,108 @@
+{
+  "name": "Çukur baykuşu",
+  "group": "kuş",
+  "hook_style": "tuhaf yetenek",
+  "title": [
+    [
+      [
+        "BU BAYKUŞ TEHDİTTE",
+        "W"
+      ]
+    ],
+    [
+      [
+        "ÇINGIRAKLI YILAN",
+        "R"
+      ]
+    ],
+    [
+      [
+        "GİBİ TISLIYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "ÇUKUR BAYKUŞU",
+  "card_top": [
+    "Tehdit altında yuvasına",
+    "girip çıngıraklı yılan gibi ses çıkarır."
+  ],
+  "card_bottom": [
+    "Genelde başka hayvanların açtığı",
+    "yuvaları kullanır. Yuvasının",
+    "içine genellikle sığır dışkısı serer."
+  ],
+  "right": [
+    "Kuzey ve Güney Amerika'nın",
+    "açık otlaklarında yaşar.",
+    "Çoğu baykuşun aksine gündüz",
+    "de aktiftir. Böcekleri yere",
+    "inip koşarak da yakalar."
+  ],
+  "loc": "Amerika kıtaları",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.5,
+      "cy": 0.4,
+      "zoom": 1.0
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.38,
+      "cy": 0.45,
+      "zoom": 1.0
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.5,
+      "cy": 0.35,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/206415101/original.jpeg",
+      "author": "ChrisMcV",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/316540743/original.jpg",
+      "author": "Tiago Lubiana",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/206415101/original.jpeg",
+      "author": "ChrisMcV",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Yuvasına çekilip tehdit altında çıngıraklı yılanı andıran tıslama sesleri çıkaran çukur baykuşu, çoğu baykuşun aksine gündüz de aktif olup avını yerde koşarak yakalayabiliyor. 🦉🐍\n\n#terrawildnature #ilginçbilgiler #çukurbaykuşu",
+  "quiz": {
+    "yt_title": "Tehdit Edilince Çıngıraklı Yılan Gibi Tıslayan Baykuş",
+    "facts": [
+      {
+        "title": "YILAN TAKLİDİ",
+        "text": "Tehlikede yuvasına girip çıngıraklı yılanı andıran sesler çıkarıyor."
+      },
+      {
+        "title": "GÜNDÜZ AKTİF",
+        "text": "Çoğu baykuşun aksine gündüzleri de ortalıkta görülebiliyor."
+      },
+      {
+        "title": "YERDE KOŞUYOR",
+        "text": "Uzun bacakları sayesinde avının peşinden yerde koşabiliyor."
+      }
+    ],
+    "en": {
+      "title": "This Owl Hisses Like a Rattlesnake. Name It?",
+      "description": "When threatened it retreats into its burrow and makes rattling, hissing sounds like a rattlesnake, it is active in daylight unlike most owls, and it chases prey on foot. It is the burrowing owl. Can you name it?"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Nutria",
+  "group": "memeli",
+  "hook_style": "sayı",
+  "title": [
+    [
+      [
+        "BU KEMİRGEN",
+        "W"
+      ]
+    ],
+    [
+      [
+        "16 KİLOYA KADAR",
+        "R"
+      ]
+    ],
+    [
+      [
+        "ÇIKABİLİYOR",
+        "R"
+      ]
+    ]
+  ],
+  "card_title": "NUTRİA",
+  "card_top": [
+    "Büyük, parlak turuncu kesici",
+    "dişlerinin rengi demirden gelir."
+  ],
+  "card_bottom": [
+    "Gövdesi 40-60 cm, kuyruğu 30-45",
+    "cm uzar. Çoğu 4-9 kilo olsa da",
+    "bazıları 16 kiloyu geçebilir."
+  ],
+  "right": [
+    "Güney Amerika'nın akarsu ve",
+    "sulak alanlarında yaşar. Yarı",
+    "sualtı yuvalar kazar. Yavrular",
+    "doğumdan saatler sonra yüzer.",
+    "Dişi 1-13 yavru doğurur."
+  ],
+  "loc": "Güney Amerika",
+  "photos": {
+    "cover": {
+      "file": "photo_cover.jpg",
+      "cx": 0.35,
+      "cy": 0.55,
+      "zoom": 1.2
+    },
+    "top": {
+      "file": "photo_top.jpg",
+      "cx": 0.5,
+      "cy": 0.55,
+      "zoom": 1.3
+    },
+    "inner": {
+      "file": "photo_inner.jpg",
+      "cx": 0.43,
+      "cy": 0.6,
+      "zoom": 2.0
+    }
+  },
+  "credits": [
+    {
+      "use": "cover",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/34434873/original.jpeg",
+      "author": "Diego Carús",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "top",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/140085368/original.jpg",
+      "author": "Vicki Miller",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "inner",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/412765728/original.jpeg",
+      "author": "pol parrhesia",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "caption": "Güney Amerika'nın sulak alanlarında yaşayan nutria, turuncu kesici dişleri ve bazen 16 kiloyu bulan ağırlığıyla bir kemirgen için gerçekten iri bir canlı. 🐀🍊\n\n#terrawildnature #ilginçbilgiler #nutria",
+  "quiz": {
+    "yt_title": "Turuncu Dişli, 16 Kiloya Çıkan Kemirgen. Adı Ne?",
+    "facts": [
+      {
+        "title": "TURUNCU DİŞLER",
+        "text": "Kesici dişleri parlak turuncu, rengi demirden geliyor."
+      },
+      {
+        "title": "16 KİLOYA KADAR",
+        "text": "Çoğu birkaç kilo olsa da bazıları on altı kiloyu buluyor."
+      },
+      {
+        "title": "ERKEN YÜZÜCÜ",
+        "text": "Yavrular doğumdan saatler sonra ebeveynleriyle yüzebiliyor."
+      }
+    ],
+    "en": {
+      "title": "Orange Teeth, Up to 16 kg: Name This Rodent?",
+      "description": "Its incisors are bright orange from iron, some individuals reach 16 kg, and the young swim with their parents within hours of birth. It is the coypu, or nutria. Can you name it?"
+    }
+  }
+}
