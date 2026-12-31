@@ -1,12 +1,12 @@
-# YouTube büyüme raporu — 2026-12-30 22:52 (TR)
+# YouTube büyüme raporu — 2026-12-31 04:53 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **135**, toplam izlenme 231150, video 272
+- Abone: **135**, toplam izlenme 231150, video 273
 - Abone değişimi: son 1 gün 1, son 7 gün 12 (None = henüz yeterli ölçüm yok)
 
-Son 60 puanlanmış Short'un 48 saat medyanı: **995** (takılma eşiği 250).
-İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.31). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
+Son 60 puanlanmış Short'un 48 saat medyanı: **990** (takılma eşiği 250).
+İzlenme oranı = videonun ortalama yüzde kaçı izlendi; Abone/1000 = 1000 izlenmede gelen abone (Short ortalaması 0.29). İkisi YouTube Analytics'ten, 2-3 gün gecikmeli.
 
 ## Haftalık gidiş (48 saat medyanı)
 
@@ -14,11 +14,11 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **995** (takılma eşiği 250).
 |---|---|---|---|
 | 2026-11-16 | 4 | 496 | 1960 |
 | 2026-11-23 | 35 | 859 | 21240 |
-| 2026-11-30 | 25 | 923 | 20228 |
-| 2026-12-07 | 33 | 1010 | 28370 |
+| 2026-11-30 | 25 | 923 | 20241 |
+| 2026-12-07 | 33 | 1007 | 28318 |
 | 2026-12-14 | 35 | 1007 | 34265 |
-| 2026-12-21 | 33 | 990 | 29948 |
-| 2026-12-28 | 4 | 927 | 3705 |
+| 2026-12-21 | 33 | 989 | 29893 |
+| 2026-12-28 | 5 | 938 | 4663 |
 
 ## Formatlar
 
@@ -26,63 +26,63 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **995** (takılma eşiği 250).
 |---|---|---|---|---|---|---|
 | yakindan | 4 | 1030 | %0 | %38 | 0.48 | active |
 | docmini | 4 | 1006 | %0 | %38 | 0.49 | trial |
-| reels | 4 | 1005 | %0 | %33 | 0.47 | active |
-| tahmin | 8 | 998 | %0 | %38 | 0.00 | active |
-| bilmece | 7 | 997 | %0 | %27 | 0.59 | active |
+| reels | 3 | 1003 | %0 | %32 | 0.33 | active |
+| bilmece | 7 | 997 | %0 | %27 | 0.58 | active |
 | piksel | 5 | 990 | %0 | %34 | 0.20 | active |
 | gercek | 5 | 988 | %0 | %32 | 0.00 | active |
-| mini | 15 | 960 | %7 | %34 | 0.40 | active |
-| fragman | 3 | 959 | %0 | %31 | 0.00 | trial |
-| hizli | 2 | 926 | %0 |  |  | trial |
-| top3 | 3 | 230 | %67 |  |  | active |
+| tahmin | 8 | 986 | %0 | %38 | 0.00 | active |
+| mini | 15 | 960 | %7 | %33 | 0.44 | active |
+| fragman | 4 | 958 | %0 | %31 | 0.00 | trial |
+| hizli | 2 | 926 | %0 | %33 | 0.00 | trial |
+| top3 | 3 | 230 | %67 | %43 | 0.00 | active |
 
 ## Yükleme saati (TR)
 
 | Saat | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| 23 | 12 | 1008 | %8 | %33 | 0.47 |  |
-| 16 | 12 | 1007 | %0 | %34 | 0.09 |  |
-| 19 | 13 | 998 | %0 | %35 | 0.26 |  |
-| 13 | 11 | 962 | %9 | %34 | 0.33 |  |
-| 11 | 12 | 954 | %8 | %34 | 0.41 |  |
+| 16 | 11 | 1007 | %0 | %32 | 0.00 |  |
+| 23 | 13 | 1006 | %8 | %33 | 0.46 |  |
+| 19 | 12 | 998 | %0 | %35 | 0.34 |  |
+| 11 | 12 | 954 | %8 | %36 | 0.38 |  |
+| 13 | 12 | 952 | %8 | %36 | 0.28 |  |
 
 ## Bir önceki Short'a uzaklık
 
 | Ara | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| >=60 dk | 60 | 995 | %5 | %34 | 0.31 |  |
+| >=60 dk | 60 | 990 | %5 | %34 | 0.29 |  |
 
 ## Canlı grubu
 
 | Grup | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| sürüngen | 13 | 1007 | %0 | %36 | 0.15 |  |
+| sürüngen | 13 | 1007 | %0 | %37 | 0.08 |  |
 | balık | 1 | 999 | %0 | %80 | 0.00 |  |
-| memeli | 15 | 997 | %7 | %31 | 0.42 |  |
-| kuş | 26 | 975 | %4 | %33 | 0.39 |  |
-| amfibi | 4 | 965 | %0 | %36 | 0.00 |  |
+| memeli | 16 | 980 | %6 | %32 | 0.34 |  |
+| amfibi | 4 | 965 | %0 | %34 | 0.27 |  |
+| kuş | 25 | 962 | %4 | %33 | 0.39 |  |
 | böcek/örümcek | 1 | 108 | %100 |  |  |  |
 
 ## Başlık tipi
 
 | Başlık | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| soru (?) | 26 | 998 | %0 | %34 | 0.24 |  |
-| düz | 9 | 974 | %0 | %36 | 0.37 |  |
-| ünlem (!) | 25 | 960 | %12 | %33 | 0.35 |  |
+| soru (?) | 26 | 995 | %0 | %34 | 0.23 |  |
+| düz | 8 | 968 | %0 | %35 | 0.26 |  |
+| ünlem (!) | 26 | 960 | %12 | %33 | 0.37 |  |
 
 ## Süre
 
 | Süre | n | Medyan | Takılma | İzlenme oranı | Abone/1000 | Durum |
 |---|---|---|---|---|---|---|
-| 45+ sn | 12 | 1000 | %0 | %32 | 0.36 |  |
-| 25-34 sn | 9 | 998 | %22 | %40 | 0.00 |  |
-| 35-44 sn | 39 | 990 | %3 | %34 | 0.34 |  |
+| 35-44 sn | 40 | 990 | %2 | %34 | 0.34 |  |
+| 45+ sn | 12 | 978 | %0 | %30 | 0.28 |  |
+| 25-34 sn | 8 | 978 | %25 | %40 | 0.00 |  |
 
 ## Plan (shorts.py bunu uyguluyor)
 
 - Yükleme saatleri: 10:05, 13:05, 16:05, 19:05, 23:05, en az 60 dk ara
-- Formatlar: tahmin (active, ağırlık 0.5), top3 (active, ağırlık 0.31), piksel (active, ağırlık 0.66), yakindan (active, ağırlık 1.17), reels (active, ağırlık 1.1), mini (active, ağırlık 1.21), gercek (active, ağırlık 0.49), docmini (trial, ağırlık 1.2), bilmece (active, ağırlık 1.94), fragman (trial, ağırlık 1.2), hizli (trial, ağırlık 1.2)
+- Formatlar: tahmin (active, ağırlık 0.5), top3 (active, ağırlık 0.31), piksel (active, ağırlık 0.7), yakindan (active, ağırlık 1.17), reels (active, ağırlık 1.1), mini (active, ağırlık 1.43), gercek (active, ağırlık 0.5), docmini (trial, ağırlık 1.2), bilmece (active, ağırlık 2.02), fragman (trial, ağırlık 1.2), hizli (trial, ağırlık 1.2)
 - Short'a çevrilmeyen canlı grupları: deniz omurgasızı
 - Kaldırılanlar: kart — 2026-12-02 17:17: medyan 421 (genel 859), takılma %40, yalan — 2026-12-02 05:15: medyan 103 (genel 777), takılma %60, ipucu — 2026-11-30: 5 Short'un 4'ü 48 saatte 50 izlenmenin altında kaldı
 
@@ -94,7 +94,6 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **995** (takılma eşiği 250).
 
 ## En iyiler (ne ortak? kurgu, başlık, canlı)
 
-- 1205 izl. — reels — 16:00 — sürüngen — Bacaksız Görünen Kertenkele: Sheltopusik #shorts
 - 1050 izl. — mini — 16:00 — sürüngen — Bu kertenkelenin göz kapağı yok; gözünü yalıyor! #shorts
 - 1034 izl. — yakindan — 23:00 — kuş — Bu Kuş Denizde Avlanıyor Ama Uçamıyor. Adını Biliyor musun? 
 - 1031 izl. — yakindan — 23:00 — sürüngen — Bu Rengarenk Yılanın Zehri Bir İnsanı Öldürebilir. Kim Bu? #
@@ -102,32 +101,33 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **995** (takılma eşiği 250).
 - 1018 izl. — docmini — 23:00 — kuş — Bu karga düz teli büküp kanca yaptı ilk denemede! #shorts
 - 1015 izl. — tahmin — 19:00 — sürüngen — Bu Yılan Havadaki Kuşları Kapıyor. Adını Biliyor musun? #sho
 - 1015 izl. — mini — 16:00 — kuş — Boranda bu kuş reçine ve gübre yiyerek yaşıyor! #shorts
+- 1012 izl. — docmini — 23:00 — sürüngen — Boynuzlu Engerek: Bu yılanın zehir dişi 13 milimetre! #short
 
 ## Belgeseller
 
-Son 7 günde tüm belgesellerin izlenmesi: **137** (önceki 7 gün 51).
+Son 7 günde tüm belgesellerin izlenmesi: **135** (önceki 7 gün 48).
 
 Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oranı (Reporting API, 1-2 gün gecikmeli). TO %3'ün altındaysa kapak/başlık zayıf; Ort. izlenen 4 dk'nın altındaysa içerik/açılış zayıf.
 
 | Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Gösterim | TO | Abone | Başlık |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-02 | 58 | 995 | 0.0 | 30 | 4.2 dk (%14) | 14 | %7.14 | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
-| 2026-11-07 | 53 | 409 | 0.2 | 29 |  | 113 | %2.65 |  | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
-| 2026-11-11 | 49 | 122 | 0.0 | 30 |  | 63 | %3.17 |  | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
-| 2026-11-14 | 46 | 333 | 0.5 | 28 |  | 151 | %3.97 |  | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
-| 2026-11-18 | 42 | 135 | 0.0 | 29 |  | 78 | %0.0 |  | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
-| 2026-11-21 | 39 | 258 | 0.0 | 29 |  | 174 | %5.17 |  | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
-| 2026-11-25 | 35 | 170 | 0.3 | 31 |  | 679 | %1.91 |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 32 | 161 | 0.0 | 29 |  | 2592 | %1.62 |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
-| 2026-12-02 | 28 | 282 | 0.3 | 27 |  | 11997 | %1.07 |  | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 25 | 361 | 2.3 | 29 |  | 10201 | %1.35 |  | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
-| 2026-12-09 | 21 | 18 | 0.0 | 30 |  | 822 | %0.61 |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
+| 2026-11-02 | 58 | 995 | 0.0 | 30 | 4.2 dk (%14) | 17 | %5.88 | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
+| 2026-11-07 | 53 | 409 | 0.2 | 29 |  | 135 | %2.22 |  | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
+| 2026-11-11 | 49 | 122 | 0.0 | 30 |  | 67 | %2.99 |  | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
+| 2026-11-14 | 46 | 333 | 0.5 | 28 |  | 157 | %4.46 |  | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
+| 2026-11-18 | 42 | 135 | 0.0 | 29 |  | 86 | %0.0 |  | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
+| 2026-11-21 | 39 | 258 | 0.0 | 29 |  | 189 | %4.76 |  | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
+| 2026-11-25 | 35 | 170 | 0.3 | 31 |  | 693 | %1.88 |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-28 | 32 | 161 | 0.0 | 29 |  | 4082 | %1.71 |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-12-02 | 28 | 282 | 0.3 | 27 |  | 12000 | %1.07 |  | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
+| 2026-12-05 | 25 | 361 | 2.3 | 29 |  | 10204 | %1.35 |  | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-09 | 21 | 18 | 0.0 | 30 |  | 823 | %0.61 |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
 | 2026-12-12 | 18 | 93 | 0.0 | 11 |  | 709 | %2.82 |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 14 | 27 | 0.3 | 11 |  | 888 | %1.58 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
-| 2026-12-19 | 11 | 9 | 0.7 | 11 |  | 294 | %1.02 |  | Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada? [a0qvy2sh8rc] |
-| 2026-12-23 | 7 | 44 | 7.3 | 11 |  | 1692 | %1.3 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
-| 2026-12-26 | 4 | 61 | 20.3 | 11 |  | 1335 | %1.35 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
-| 2026-12-30 | 0 | 0 |  | 11 |  |  |  |  | Türkiye'nin En Renkli Hayvanları: Bunları Hiç Gördünüz mü? [Qx84TjSo2l8] |
+| 2026-12-16 | 14 | 27 | 0.3 | 11 |  | 890 | %1.57 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
+| 2026-12-19 | 11 | 9 | 0.5 | 11 |  | 304 | %0.99 |  | Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada? [a0qvy2sh8rc] |
+| 2026-12-23 | 7 | 44 | 7.3 | 11 |  | 1695 | %1.36 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
+| 2026-12-26 | 4 | 61 | 15.2 | 11 |  | 1925 | %1.3 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
+| 2026-12-30 | 0 | 1 |  | 11 |  |  |  |  | Türkiye'nin En Renkli Hayvanları: Bunları Hiç Gördünüz mü? [Qx84TjSo2l8] |
 
 ## Geçmiş kararlar
 
