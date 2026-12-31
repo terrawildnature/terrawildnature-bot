@@ -735,3 +735,5 @@ surikat | Suricata suricatta
 çukur baykuşu | Athene cunicularia
 Çin yumuşak kabuklu kaplumbağası | Pelodiscus sinensis
 nutria | Myocastor coypus
+kırmızı gagalı öküz kuşu (Reels) | Buphagus erythrorynchus
+barasingha (Reels) | Rucervus duvaucelii

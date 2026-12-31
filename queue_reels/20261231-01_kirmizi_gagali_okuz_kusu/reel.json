@@ -1,0 +1,182 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Kırmızı gagalı öküz kuşu",
+ "group": "kuş",
+ "hook_style": "sayı",
+ "music": {
+  "file": "assets/music/Serpentine_Trek.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p1.jpg",
+  "cx": 0.65,
+  "cy": 0.4,
+  "title": [
+   [
+    [
+     "BU KUŞ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "GÜNDE 100",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KENE YER",
+     "W"
+    ]
+   ],
+   [
+    [
+     "KAN İÇER",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Hem Temizlikçi Hem Kan Emici: Öküz Kuşu",
+ "en": {
+  "title": "Cleaner or Bloodsucker? The Red-billed Oxpecker",
+  "description": "The red-billed oxpecker eats nearly 100 blood-engorged ticks a day, but it also drinks blood straight from wounds and pecks at them to keep them open."
+ },
+ "caption": "Gergedan ve zürafaların sırtında dolaşan kırmızı gagalı öküz kuşu günde yaklaşık yüz kene yerken, aynı zamanda yaralardan kan içip onları açık tutuyor. 🐦🦏\n\n#terrawildnature #öküzkuşu\n\n📷 Lukas Zangl (CC BY), Alan Manson (CC BY), Asher P Higgins (CC BY), Tom Heijnen (CC BY), Claude Kolwelter (CC BY), Paul Hoekman (CC BY), Elias (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/462859426/original.jpeg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/736052904/original.jpg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/352237859/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/413587966/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/155961773/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/544648485/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/503332523/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/720099203/original.jpg"
+ },
+ "credits": [
+  {
+   "use": "p1",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/462859426/original.jpeg",
+   "author": "Lukas Zangl",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p2",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/736052904/original.jpg",
+   "author": "Alan Manson",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p3",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/352237859/original.jpg",
+   "author": "Asher P Higgins",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p4",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/413587966/original.jpeg",
+   "author": "Tom Heijnen",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p5",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/155961773/original.jpeg",
+   "author": "Claude Kolwelter",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p6",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/544648485/original.jpg",
+   "author": "Damien Wallace",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p7",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/503332523/original.jpeg",
+   "author": "Paul Hoekman",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p8",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/720099203/original.jpg",
+   "author": "Elias",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "segments": [
+  {
+   "text": "Bu kuş, gergedanların ve zürafaların sırtında yiyecek arıyor.",
+   "image": "p1.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Kırmızı gagalı öküz kuşu, Afrika'nın doğu savanlarında yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Bir günde yaklaşık yüz tane kanla şişmiş kene yiyebiliyor.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.3,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Larva yerse bir günde on iki binden fazlasını yutabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Ama bazen konağın yarasından doğrudan kan da içiyor.",
+   "image": "p5.jpg",
+   "cx": 0.43,
+   "cy": 0.55,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Hatta yarayı gagalayarak açık tutuyor.",
+   "image": "p6.jpg",
+   "cx": 0.4,
+   "cy": 0.3,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Tehlike görürse tıslamaya benzeyen çatırtılı bir çığlık atıyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Yuvasını bile sığırlardan yolduğu tüylerle döşüyor.",
+   "image": "p8.jpg",
+   "cx": 0.48,
+   "cy": 0.7,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.65,
+   "cy": 0.4,
+   "motion": "zoom_out"
+  }
+ ]
+}

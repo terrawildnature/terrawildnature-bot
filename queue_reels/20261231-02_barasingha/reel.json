@@ -1,0 +1,182 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Barasingha",
+ "group": "memeli",
+ "hook_style": "tuhaf görünüm",
+ "music": {
+  "file": "assets/music/Frozen_Star.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p3.jpg",
+  "cx": 0.5,
+  "cy": 0.6,
+  "title": [
+   [
+    [
+     "ON İKİ",
+     "R"
+    ]
+   ],
+   [
+    [
+     "BOYNUZLU",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GEYİK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "BARASINGHA",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "On İki Boynuzlu Geyik: Barasingha",
+ "en": {
+  "title": "The Twelve-Horned Deer: Barasingha",
+  "description": "The barasingha, or swamp deer, is named for 'twelve-horned' in Hindi because mature stags usually carry 10 to 14 antler tines, and some up to 20."
+ },
+ "caption": "Adı Hintçede on iki boynuzlu anlamına gelen barasingha, olgun erkeklerinde genellikle on ile on dört, bazen yirmiye kadar uçlu boynuzlarıyla Hindistan'ın bataklıklarında yaşıyor. 🦌🌾\n\n#terrawildnature #barasingha\n\n📷 kalyanvarma (CC BY), Christoph Moning (CC BY), Jim Moore (Maryland) (CC BY), Chinmay Bhoyar (CC BY), Emily Turteltaub Nelson (CC BY), deepachandran (CC BY-SA), Luciano Massa (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/348837152/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/60244787/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/381411253/original.jpg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/459173738/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/618696021/original.jpg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/603936577/original.jpg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/319301011/original.jpeg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/486732422/original.jpg"
+ },
+ "credits": [
+  {
+   "use": "p1",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/348837152/original.jpg",
+   "author": "kalyanvarma",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p2",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/60244787/original.jpeg",
+   "author": "Christoph Moning",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p3",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/381411253/original.jpg",
+   "author": "Jim Moore (Maryland)",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p4",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/459173738/original.jpeg",
+   "author": "Chinmay Bhoyar",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p5",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/618696021/original.jpg",
+   "author": "Emily Turteltaub Nelson",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p6",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/603936577/original.jpg",
+   "author": "Scott Edmunds",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p7",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/319301011/original.jpeg",
+   "author": "deepachandran",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "use": "p8",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/486732422/original.jpg",
+   "author": "Luciano Massa",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "segments": [
+  {
+   "text": "Bu geyiğin adı Hintçede on iki boynuzlu anlamına geliyor.",
+   "image": "p1.jpg",
+   "cx": 0.68,
+   "cy": 0.55,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bataklık geyiği olarak da bilinen barasingha, Hindistan ve Nepal'de yaşıyor.",
+   "image": "p2.jpg",
+   "cx": 0.6,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Olgun erkeklerin boynuzlarında genellikle on ile on dört uç bulunuyor.",
+   "image": "p3.jpg",
+   "cx": 0.5,
+   "cy": 0.35,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Bazılarında bu sayı yirmiye kadar çıkabiliyor.",
+   "image": "p4.jpg",
+   "cx": 0.45,
+   "cy": 0.45,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Erkekler iki yüz seksen kiloya kadar ulaşabiliyor.",
+   "image": "p5.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Çayırlarda, taşkın ovalarında ve bataklıklarda otlanıyor.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Sazlar ve su bitkileriyle besleniyor.",
+   "image": "p7.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Doğadaki sayıları azaldığı için savunmasız kategorisinde yer alıyor.",
+   "image": "p8.jpg",
+   "cx": 0.4,
+   "cy": 0.55,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.68,
+   "cy": 0.55,
+   "motion": "zoom_out"
+  }
+ ]
+}

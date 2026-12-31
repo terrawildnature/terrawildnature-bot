@@ -1109,3 +1109,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: yeni rapor incelenmedi; kuyruklar zaten dolu.
 - Bugün uygulanan: zz_ hariç gönderi 15, Reels 9 (hedef dolu), failed klasörü yok; üretim yapılmadı.
 - Sonra kontrol et: zz_ klasörleri hâlâ bekliyor; sayım zz_ hariç yapılmalı.
+
+## 2026-12-31 (öğleden sonra, 17:30 TR)
+- Rapordan öğrenilen: Reels'te memeli (1,21), gizem (1,25) ve tuhaf görünüm (1,21) kancaları güçlü; tehlike kancası zayıf (0,68). Feral_Chase 2,01, Not_As_It_Seems 1,68, Frozen_Star 1,53. Gönderide balık/amfibi/omurgasız ve tuhaf görünüm zayıf.
+- Bugün uygulanan: zz_ hariç gönderi 12→15 (çukur baykuşu kuş/tuhaf yetenek, Çin yumuşak kabuklu kaplumbağası sürüngen/benzetme, nutria memeli/sayı); Reels 7→9 (öküz kuşu kuş/sayı, Serpentine_Trek; barasingha memeli/tuhaf görünüm, Frozen_Star). Zayıf gruplardan kaçınıldı.
+- Sonra kontrol et: aday havuzu daralıyor, popüler hayvanların çoğu used.txt'de; iNat kontak sayfası (yazar başına tek foto) yine işe yaradı. Barasingha Reels'inin tuhaf görünüm kancası; zz_ klasörleri hâlâ bekliyor.
