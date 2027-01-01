@@ -1119,3 +1119,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te memeli (1,21), gizem (1,25), tuhaf görünüm (1,21) güçlü; tehlike (0,68) zayıf. Müzik: Feral_Chase 2,01, Not_As_It_Seems 1,68. Gönderide balık/amfibi/omurgasız ve tuhaf görünüm zayıf.
 - Bugün uygulanan: zz_ hariç gönderi 13→15 (palmiye akbabası, sungrebe; ikisi kuş/tuhaf yetenek); Reels 8→9: yalancı mercan yılanı (sürüngen, gizem, Not_As_It_Seems). Commons araması boş döndü, yalnız iNat kullanıldı.
 - Sonra kontrol et: iNat'ta memeli adayların çoğu kamera tuzağı/ölü hayvan (misk geyiği, Afrika misk kedisi, benekli iskunk elendi); memeli Reels için yeni aday havuzu gerek. Sungrebe/palmiye akbabası gönderilerinin performansı; zz_ klasörleri hâlâ bekliyor.
+
+## 2027-01-01 (sabah, 08:30 çalışması)
+- Rapordan öğrenilen: Reels'te memeli (1,21), gizem (1,25) güçlü; tehlike (0,68) zayıf. Gönderide sürüngen (0,92) ortalama, balık/omurgasız/amfibi zayıf.
+- Bugün uygulanan: Reels 8→9: huemul (memeli, gizem, Lone_Harvest; iNat); gönderi 14→15: Madagaskar kara boası (sürüngen, süperlatif; iNat). Monito del monte'nin iNat fotoğrafları kamera tuzağı çıktığı için elendi.
+- Sonra kontrol et: Huemul Reels'i (Şili arması kancası) ve sürüngen gönderisinin performansı; memeli adaylarda iNat'ta kamera tuzağı sorunu sürüyor.
