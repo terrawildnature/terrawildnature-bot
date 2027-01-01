@@ -1,0 +1,182 @@
+{
+ "voice": "tr-TR-AhmetNeural",
+ "rate": "+8%",
+ "name": "Huemul",
+ "group": "memeli",
+ "hook_style": "gizem",
+ "music": {
+  "file": "assets/music/Lone_Harvest.mp3",
+  "start": 0,
+  "loudness": -27
+ },
+ "cover": {
+  "image": "p2.jpg",
+  "cx": 0.45,
+  "cy": 0.5,
+  "title": [
+   [
+    [
+     "ŞİLİ'NİN",
+     "R"
+    ]
+   ],
+   [
+    [
+     "ARMASINDAKİ",
+     "W"
+    ]
+   ],
+   [
+    [
+     "GEYİK",
+     "W"
+    ]
+   ],
+   [
+    [
+     "YOK OLUYOR",
+     "R"
+    ]
+   ]
+  ]
+ },
+ "yt_title": "Şili'nin Armasındaki Geyik: Huemul",
+ "en": {
+  "title": "The Deer on Chile's Coat of Arms: Huemul",
+  "description": "The huemul, or south Andean deer, stands on the left of Chile's national coat of arms, yet it is endangered, with fewer than 1,500 animals estimated in 2010."
+ },
+ "caption": "Şili'nin ulusal armasının sol tarafında yer alan huemul, Andlar'da yaşayan ve nesli tehlike altındaki bir geyik; 2010'da doğada bin beş yüzden az birey kaldığı tahmin ediliyordu. 🦌🏔️\n\n#terrawildnature #huemul\n\n📷 Philipp Pavelka (CC BY), Cesar Ormazabal (CC BY), nleiva (CC BY), Nicolás Campos (CC BY-SA), Sebastián Saiter V. (CC BY) / iNaturalist\n\n🎵 Kevin MacLeod (CC BY)",
+ "photos": {
+  "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/616247790/original.jpg",
+  "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/27595081/original.jpeg",
+  "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/489519389/original.jpeg",
+  "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/489518122/original.jpeg",
+  "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/32268026/original.jpeg",
+  "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/450908607/original.jpeg",
+  "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/611924054/original.jpg",
+  "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/265578298/original.jpg"
+ },
+ "credits": [
+  {
+   "use": "p1",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/616247790/original.jpg",
+   "author": "Fernando Pérez Peralta",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "p2",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/27595081/original.jpeg",
+   "author": "Philipp Pavelka",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p3",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/489519389/original.jpeg",
+   "author": "Cesar Ormazabal",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p4",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/489518122/original.jpeg",
+   "author": "Cesar Ormazabal",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p5",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/32268026/original.jpeg",
+   "author": "Philipp Pavelka",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p6",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/450908607/original.jpeg",
+   "author": "nleiva",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "p7",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/611924054/original.jpg",
+   "author": "Nicolás Campos",
+   "license": "CC BY-SA",
+   "public_domain": false
+  },
+  {
+   "use": "p8",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/265578298/original.jpg",
+   "author": "Sebastián Saiter V.",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "segments": [
+  {
+   "text": "Bu geyik bir ülkenin armasında yer alıyor.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Adı huemul, Şili'nin ulusal armasının sol tarafında duruyor.",
+   "image": "p2.jpg",
+   "cx": 0.4,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Arjantin ve Şili'deki Andlar'ın soğuk vadilerinde yaşıyor.",
+   "image": "p8.jpg",
+   "cx": 0.25,
+   "cy": 0.8,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Kısa bacakları ve tıknaz gövdesiyle kayalık araziye çok iyi uyum sağlamış.",
+   "image": "p3.jpg",
+   "cx": 0.4,
+   "cy": 0.45,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Uzun ve kıvrık kürkü onu soğuktan ve nemden koruyor.",
+   "image": "p5.jpg",
+   "cx": 0.55,
+   "cy": 0.55,
+   "motion": "pan_left"
+  },
+  {
+   "text": "Erkekler yaklaşık doksan kilo ağırlığa ulaşabiliyor.",
+   "image": "p7.jpg",
+   "cx": 0.66,
+   "cy": 0.5,
+   "motion": "zoom_in"
+  },
+  {
+   "text": "Doğadaki tek doğal avcısı puma.",
+   "image": "p6.jpg",
+   "cx": 0.5,
+   "cy": 0.5,
+   "motion": "pan_right"
+  },
+  {
+   "text": "Nesli tehlikede ve 2010'da bin beş yüzden az birey kaldığı tahmin ediliyordu.",
+   "image": "p4.jpg",
+   "cx": 0.5,
+   "cy": 0.45,
+   "motion": "zoom_out"
+  },
+  {
+   "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+   "image": "p1.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "motion": "zoom_out"
+  }
+ ]
+}
