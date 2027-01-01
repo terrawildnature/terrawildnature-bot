@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2027-01-01 04:57 (TR)
+# YouTube büyüme raporu — 2027-01-01 10:58 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **137**, toplam izlenme 235726, video 278
+- Abone: **137**, toplam izlenme 239711, video 278
 - Abone değişimi: son 1 gün 2, son 7 gün 12 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **992** (takılma eşiği 250).
@@ -105,29 +105,29 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **992** (takılma eşiği 250).
 
 ## Belgeseller
 
-Son 7 günde tüm belgesellerin izlenmesi: **124** (önceki 7 gün 53).
+Son 7 günde tüm belgesellerin izlenmesi: **127** (önceki 7 gün 52).
 
 Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oranı (Reporting API, 1-2 gün gecikmeli). TO %3'ün altındaysa kapak/başlık zayıf; Ort. izlenen 4 dk'nın altındaysa içerik/açılış zayıf.
 
 | Yayın | Yaş (gün) | İzlenme | Son 7 gün/gün | Dk | Ort. izlenen | Gösterim | TO | Abone | Başlık |
 |---|---|---|---|---|---|---|---|---|---|
 | 2026-11-02 | 59 | 995 | 0.0 | 30 | 4.2 dk (%14) | 19 | %5.26 | 0 | Dünyanın En Derin Noktasında Ne Var? [lmp1aUv4dnk] |
-| 2026-11-07 | 54 | 409 | 0.2 | 29 |  | 145 | %2.76 |  | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
+| 2026-11-07 | 54 | 409 | 0.2 | 29 |  | 146 | %2.74 |  | Dünyanın En Tehlikeli 25 Hayvanı: Zirvede Kim Var? [udVYqQgMh2A] |
 | 2026-11-11 | 50 | 122 | 0.0 | 30 |  | 78 | %2.56 |  | En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor [LMAcVytcGq4] |
 | 2026-11-14 | 47 | 333 | 0.5 | 28 |  | 162 | %4.32 |  | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 43 | 135 | 0.0 | 29 |  | 104 | %0.0 |  | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
 | 2026-11-21 | 40 | 258 | 0.0 | 29 |  | 196 | %4.59 |  | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
-| 2026-11-25 | 36 | 170 | 0.3 | 31 |  | 705 | %1.99 |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
-| 2026-11-28 | 33 | 161 | 0.0 | 29 |  | 4442 | %1.73 |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
-| 2026-12-02 | 29 | 282 | 0.3 | 27 |  | 12003 | %1.07 |  | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 26 | 361 | 2.2 | 29 |  | 10219 | %1.37 |  | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
-| 2026-12-09 | 22 | 18 | 0.0 | 30 |  | 823 | %0.61 |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
-| 2026-12-12 | 19 | 95 | 0.3 | 11 |  | 712 | %2.81 |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 15 | 28 | 0.5 | 11 |  | 894 | %1.68 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
+| 2026-11-25 | 36 | 170 | 0.2 | 31 |  | 709 | %1.97 |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-28 | 33 | 161 | 0.0 | 29 |  | 4444 | %1.73 |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
+| 2026-12-02 | 29 | 282 | 0.3 | 27 |  | 12005 | %1.07 |  | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
+| 2026-12-05 | 26 | 361 | 1.8 | 29 |  | 10229 | %1.37 |  | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-09 | 22 | 18 | 0.0 | 30 |  | 824 | %0.61 |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
+| 2026-12-12 | 19 | 95 | 0.3 | 11 |  | 713 | %2.81 |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
+| 2026-12-16 | 15 | 28 | 0.5 | 11 |  | 899 | %1.67 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
 | 2026-12-19 | 12 | 9 | 0.3 | 11 |  | 305 | %0.98 |  | Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada? [a0qvy2sh8rc] |
-| 2026-12-23 | 8 | 44 | 5.5 | 11 |  | 1699 | %1.47 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
-| 2026-12-26 | 5 | 61 | 12.2 | 11 |  | 2369 | %1.39 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
-| 2026-12-30 | 1 | 1 | 1.0 | 11 |  |  |  |  | Türkiye'nin En Renkli Hayvanları: Bunları Hiç Gördünüz mü? [Qx84TjSo2l8] |
+| 2026-12-23 | 8 | 44 | 5.3 | 11 |  | 1703 | %1.47 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
+| 2026-12-26 | 5 | 61 | 12.2 | 11 |  | 2371 | %1.39 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
+| 2026-12-30 | 1 | 4 | 4.0 | 11 |  | 9 | %0.0 |  | Türkiye'nin En Renkli Hayvanları: Bunları Hiç Gördünüz mü? [Qx84TjSo2l8] |
 
 ## Geçmiş kararlar
 
