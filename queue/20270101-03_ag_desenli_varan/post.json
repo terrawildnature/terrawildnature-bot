@@ -1,0 +1,108 @@
+{
+ "name": "Ağ desenli varan",
+ "group": "sürüngen",
+ "hook_style": "sayı",
+ "title": [
+  [
+   [
+    "2 METRELİK",
+    "W"
+   ]
+  ],
+  [
+   [
+    "BU KERTENKELE",
+    "R"
+   ]
+  ],
+  [
+   [
+    "TERMİT YUVASINDA",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "AĞ DESENLİ VARAN",
+ "card_top": [
+  "2 metreye, 14 kiloya kadar",
+  "büyüyen bir Avustralya varanı."
+ ],
+ "card_bottom": [
+  "Dişi ortalama 8 yumurtayı",
+  "canlı termit yuvasına bırakır.",
+  "Yumurtalar 6-7 ayda çatlar."
+ ],
+ "right": [
+  "Doğu Avustralya'da yaşar.",
+  "Çok iyi ağaç tırmanır; leş,",
+  "böcek, kuş ve küçük memeli",
+  "yer. Zehir bezleri var ama",
+  "ısırığı ciddi zarar vermez."
+ ],
+ "loc": "Doğu Avustralya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.12,
+   "cy": 0.3,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.5,
+   "cy": 0.72,
+   "zoom": 1.6
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.25,
+   "cy": 0.3,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/75866207/original.jpg",
+   "author": "Richard Fuller",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/109977969/original.jpeg",
+   "author": "James Ray",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/602116619/original.jpg",
+   "author": "Ryan van Huyssteen",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "caption": "Doğu Avustralya'da yaşayan ve 2 metreye kadar uzayabilen ağ desenli varan, yumurtalarını ortalama sekiz adet olarak canlı termit yuvalarına bırakıyor. 🦎🌏\n\n#terrawildnature #ilginçbilgiler #ağdesenlivaran\n\n📷 Ryan van Huyssteen (CC BY) / iNaturalist",
+ "quiz": {
+  "yt_title": "Bu Dev Kertenkele Yumurtasını Termit Yuvasına Bırakıyor",
+  "facts": [
+   {
+    "title": "2 METRELİK DEV",
+    "text": "Toplam boyu iki metreye, ağırlığı on dört kiloya ulaşabiliyor."
+   },
+   {
+    "title": "TERMİT YUVASI",
+    "text": "Dişi yumurtalarını ortalama sekiz adet olarak canlı termit yuvalarına bırakıyor."
+   },
+   {
+    "title": "AĞAÇ TIRMANIŞI",
+    "text": "Özellikle gençken çok iyi tırmanıyor ve sık sık ağaçlarda yaşıyor."
+   }
+  ],
+  "en": {
+   "title": "This Giant Lizard Nests in Termite Mounds. Name It?",
+   "description": "It can reach 2 meters and 14 kg, lays about eight eggs in active termite nests, and is an adept climber. It is the lace monitor. Can you name it?"
+  }
+ }
+}

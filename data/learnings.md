@@ -1124,3 +1124,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te memeli (1,21), gizem (1,25) güçlü; tehlike (0,68) zayıf. Gönderide sürüngen (0,92) ortalama, balık/omurgasız/amfibi zayıf.
 - Bugün uygulanan: Reels 8→9: huemul (memeli, gizem, Lone_Harvest; iNat); gönderi 14→15: Madagaskar kara boası (sürüngen, süperlatif; iNat). Monito del monte'nin iNat fotoğrafları kamera tuzağı çıktığı için elendi.
 - Sonra kontrol et: Huemul Reels'i (Şili arması kancası) ve sürüngen gönderisinin performansı; memeli adaylarda iNat'ta kamera tuzağı sorunu sürüyor.
+
+## 2027-01-01 (öğleden sonra, 17:30 TR)
+- Rapordan öğrenilen: Reels'te gizem kancası (1,27, içerik 1,45) ve Feral_Chase müziği (1,84) güçlü; gönderide balık/amfibi/omurgasız ve "tuhaf görünüm" zayıf.
+- Bugün uygulanan: zz_ hariç Reels 8→9 (Kuzey Amerika nehir samuru, memeli/gizem, Feral_Chase); gönderi 13→15 (Avrupa arı kuşu kuş/tuhaf yetenek, ağ desenli varan sürüngen/sayı). Dev armadillo, desman, kirpi iNat'ta kamera tuzağı/yuva fotoğrafı doluydu, elendi.
+- Sonra kontrol et: nehir samuru Reels'inin "karada görüş" kancası; kapakta yatay fotoğrafta cx, hayvanın yerinden ters etki ediyor (cx'i hayvanın konumuna göre değil deneyerek ayarla). zz_ klasörleri hâlâ bekliyor.
