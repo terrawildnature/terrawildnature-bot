@@ -22,7 +22,7 @@
   },
   "yakindan": {
    "status": "active",
-   "weight": 1.56
+   "weight": 1.19
   },
   "kart": {
    "status": "retired",
@@ -56,12 +56,12 @@
   },
   "reels": {
    "status": "active",
-   "weight": 1.01,
+   "weight": 1.19,
    "reason": "2026-11-30: Analytics: Reels-kopya Shorts 1.20 abone/1000 izlenme, yeni kurgular 0.12 (10 kat fark)"
   },
   "mini": {
    "status": "active",
-   "weight": 1.15,
+   "weight": 1.34,
    "reason": "2026-11-30: reels anlatımı (abone/1000 1.21) + yakindan açılışı (en yüksek medyan 1034)"
   },
   "gercek": {
@@ -75,12 +75,12 @@
   },
   "bilmece": {
    "status": "active",
-   "weight": 2.03,
+   "weight": 1.95,
    "reason": "2026-12-21: mini'nin anlatıcılı belgesel anlatımı (abone/1000 0.86) + tahmin'in adı sonda merakı (0.58); kanca ilk karede net, bütün hayvan + postun başlığı"
   },
   "fragman": {
    "status": "active",
-   "weight": 0.47,
+   "weight": 0.54,
    "reason": "2026-12-24: mini/bilmece'nin erkek anlatıcısı (abone/1000 0.81/0.95) + yeni mekanik: sinema bantları, ilk 1,8 sn'de 3 sert yakınlaşma kesmesi ve başlık satırları, her bilgi tam ekran ara başlıkla açılan 'SAHNE', ad sonda film adı kartı"
   },
   "hizli": {
@@ -110,8 +110,8 @@
   "2026-12-28 GROWTH: yeni format hizli (HIZLI TUR) trial 1.2: 7 gün medyanı düştü (1.011→990), izlenme oranı %33-40'ta; döngü sonu + 0. karede anlatım + ad sonda; belgesel 4.0: kRLuEEkkwrU ve a0qvy2sh8rc başlık+kapak yenilendi",
   "2026-12-31 GROWTH: yeni format uzaklas (UZAKLAŞIYORUZ) trial 1.2: 7 gün medyanı düştü (997→915), abone +12/7 gün (önceki tur +12); clue_items ortak yardımcı (hizli+uzaklas), jenerik ad sözcükleri (büyük/kuzey/doğu…) ipucu gizlemiyor; belgesel: başlıkta somut sahne kuralı"
  ],
- "updated": "2026-12-31 22:56",
- "baseline_48h": 989.5,
+ "updated": "2027-01-01 04:57",
+ "baseline_48h": 991.5,
  "skip_groups": [
   "deniz omurgasızı"
  ],

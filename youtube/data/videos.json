@@ -1,4 +1,21 @@
 {
+ "sShphDopiBs": {
+  "title": "Karnı Sadece Erkekte Kırmızı Olan Lemur. Adı Ne? #shorts",
+  "public": true,
+  "published_at": "2026-12-31T20:04:21Z",
+  "hour_tr": 23,
+  "weekday": 3,
+  "sec": 50,
+  "kind": "short",
+  "format": "bilmece",
+  "source": "20261229-02_kirmizi_karinli_lemur",
+  "group": "memeli",
+  "hook_style": "gizem",
+  "music": "assets/music/Feral_Chase.mp3",
+  "views": 291,
+  "likes": 3,
+  "comments": 0
+ },
  "VzOI-XD0L5Y": {
   "title": "Kahkaha Atan Bu Kuş Zehirli Yılan Yiyor. Adı Ne? #shorts",
   "public": true,
@@ -12,8 +29,8 @@
   "group": "kuş",
   "hook_style": "tehlike",
   "music": "assets/music/Deep_Haze.mp3",
-  "views": 660,
-  "likes": 8,
+  "views": 946,
+  "likes": 7,
   "comments": 0
  },
  "r8g0ei3NHs4": {
@@ -29,7 +46,7 @@
   "group": "memeli",
   "hook_style": "gizem",
   "music": "assets/music/Feral_Chase.mp3",
-  "views": 519,
+  "views": 910,
   "likes": 2,
   "comments": 0
  },
@@ -46,7 +63,7 @@
   "group": "kuş",
   "hook_style": "sayı",
   "music": "assets/music/Feral_Chase.mp3",
-  "views": 389,
+  "views": 880,
   "likes": 1,
   "comments": 0
  },
@@ -63,7 +80,7 @@
   "group": "kuş",
   "hook_style": "sayı",
   "music": "assets/music/Feral_Chase.mp3",
-  "views": 968,
+  "views": 1055,
   "likes": 9,
   "comments": 0
  },
@@ -93,7 +110,7 @@
   "source": "20261224_turkiyenin_en_renkli_hayvanlari",
   "group": "kuş",
   "doc": "20261224_turkiyenin_en_renkli_hayvanlari",
-  "views": 879,
+  "views": 887,
   "likes": 4,
   "comments": 0
  },
@@ -124,8 +141,8 @@
   "group": "memeli",
   "hook_style": "sayı",
   "music": "assets/music/Feral_Chase.mp3",
-  "views": 520,
-  "likes": 4,
+  "views": 645,
+  "likes": 5,
   "comments": 0
  },
  "bhWLy5SbQDs": {
@@ -141,7 +158,7 @@
   "group": "memeli",
   "hook_style": "sayı",
   "music": "assets/music/Dreamlike.mp3",
-  "views": 969,
+  "views": 977,
   "likes": 11,
   "comments": 0
  },
@@ -175,7 +192,7 @@
   "group": "sürüngen",
   "hook_style": "tehlike",
   "music": "assets/music/Dreamlike.mp3",
-  "views": 966,
+  "views": 975,
   "likes": 8,
   "comments": 0
  },
@@ -192,9 +209,15 @@
   "group": "memeli",
   "hook_style": "süperlatif",
   "music": "assets/music/Dreamlike.mp3",
-  "views": 1020,
+  "views": 1022,
   "likes": 6,
   "comments": 0,
+  "a_views": 933,
+  "a_averageViewPercentage": 30.59,
+  "a_averageViewDuration": 14,
+  "a_subscribersGained": 0,
+  "a_subscribersLost": 0,
+  "a_shares": 0,
   "r_impressions": 10,
   "r_ctr": 0.0
  },
@@ -214,6 +237,12 @@
   "views": 1002,
   "likes": 6,
   "comments": 0,
+  "a_views": 927,
+  "a_averageViewPercentage": 30.760000000000005,
+  "a_averageViewDuration": 13,
+  "a_subscribersGained": 1,
+  "a_subscribersLost": 0,
+  "a_shares": 0,
   "r_impressions": 16,
   "r_ctr": 0.0
  },
@@ -232,6 +261,12 @@
   "views": 1011,
   "likes": 5,
   "comments": 0,
+  "a_views": 923,
+  "a_averageViewPercentage": 40.25,
+  "a_averageViewDuration": 18,
+  "a_subscribersGained": 1,
+  "a_subscribersLost": 0,
+  "a_shares": 0,
   "r_impressions": 51,
   "r_ctr": 1.96
  },
@@ -251,6 +286,12 @@
   "views": 1026,
   "likes": 3,
   "comments": 1,
+  "a_views": 936,
+  "a_averageViewPercentage": 43.11,
+  "a_averageViewDuration": 16,
+  "a_subscribersGained": 0,
+  "a_subscribersLost": 0,
+  "a_shares": 0,
   "r_impressions": 31,
   "r_ctr": 0.0
  },
@@ -269,6 +310,12 @@
   "views": 899,
   "likes": 4,
   "comments": 0,
+  "a_views": 893,
+  "a_averageViewPercentage": 35.23,
+  "a_averageViewDuration": 17,
+  "a_subscribersGained": 0,
+  "a_subscribersLost": 0,
+  "a_shares": 0,
   "r_impressions": 52,
   "r_ctr": 3.85
  },
@@ -288,6 +335,12 @@
   "views": 959,
   "likes": 2,
   "comments": 0,
+  "a_views": 968,
+  "a_averageViewPercentage": 33.77,
+  "a_averageViewDuration": 16,
+  "a_subscribersGained": 0,
+  "a_subscribersLost": 0,
+  "a_shares": 0,
   "r_impressions": 38,
   "r_ctr": 0.0
  },
@@ -307,10 +360,10 @@
   "views": 977,
   "likes": 4,
   "comments": 0,
-  "a_views": 787,
-  "a_averageViewPercentage": 29.86,
-  "a_averageViewDuration": 11,
-  "a_subscribersGained": 1,
+  "a_views": 895,
+  "a_averageViewPercentage": 33.32,
+  "a_averageViewDuration": 12,
+  "a_subscribersGained": 2,
   "a_subscribersLost": 0,
   "a_shares": 0,
   "r_impressions": 32,
@@ -332,9 +385,9 @@
   "views": 933,
   "likes": 8,
   "comments": 0,
-  "a_views": 759,
-  "a_averageViewPercentage": 24.99,
-  "a_averageViewDuration": 11,
+  "a_views": 883,
+  "a_averageViewPercentage": 26.239999999999995,
+  "a_averageViewDuration": 12,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 1,
@@ -354,11 +407,11 @@
   "group": "memeli",
   "hook_style": "sayı",
   "music": "assets/music/Dreamlike.mp3",
-  "views": 944,
+  "views": 946,
   "likes": 2,
   "comments": 0,
-  "a_views": 855,
-  "a_averageViewPercentage": 42.71,
+  "a_views": 919,
+  "a_averageViewPercentage": 43.19,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -379,11 +432,11 @@
   "group": "kuş",
   "hook_style": "gizem",
   "music": "assets/music/Deep_Haze.mp3",
-  "views": 1031,
+  "views": 1034,
   "likes": 12,
   "comments": 0,
-  "a_views": 927,
-  "a_averageViewPercentage": 41.52,
+  "a_views": 1027,
+  "a_averageViewPercentage": 41.73,
   "a_averageViewDuration": 17,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -407,8 +460,8 @@
   "views": 1006,
   "likes": 7,
   "comments": 0,
-  "a_views": 1012,
-  "a_averageViewPercentage": 26.11,
+  "a_views": 1004,
+  "a_averageViewPercentage": 26.090000000000003,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -432,8 +485,8 @@
   "views": 1007,
   "likes": 5,
   "comments": 0,
-  "a_views": 1015,
-  "a_averageViewPercentage": 35.89,
+  "a_views": 1010,
+  "a_averageViewPercentage": 36.04,
   "a_averageViewDuration": 14,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -457,8 +510,8 @@
   "views": 1001,
   "likes": 5,
   "comments": 0,
-  "a_views": 924,
-  "a_averageViewPercentage": 32.35,
+  "a_views": 1002,
+  "a_averageViewPercentage": 32.02,
   "a_averageViewDuration": 12,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -482,8 +535,8 @@
   "views": 953,
   "likes": 1,
   "comments": 0,
-  "a_views": 893,
-  "a_averageViewPercentage": 32.89,
+  "a_views": 951,
+  "a_averageViewPercentage": 33.28,
   "a_averageViewDuration": 14,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -507,7 +560,7 @@
   "views": 905,
   "likes": 6,
   "comments": 2,
-  "a_views": 900,
+  "a_views": 901,
   "a_averageViewPercentage": 25.929999999999996,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 1,
@@ -545,8 +598,8 @@
   "views": 1021,
   "likes": 4,
   "comments": 0,
-  "a_views": 1017,
-  "a_averageViewPercentage": 33.03,
+  "a_views": 1021,
+  "a_averageViewPercentage": 33.14,
   "a_averageViewDuration": 12,
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
@@ -583,11 +636,11 @@
   "group": "kuş",
   "hook_style": "gizem",
   "music": "assets/music/Ascending_the_Vale.mp3",
-  "views": 996,
+  "views": 1000,
   "likes": 3,
   "comments": 0,
-  "a_views": 995,
-  "a_averageViewPercentage": 30.47,
+  "a_views": 996,
+  "a_averageViewPercentage": 30.59,
   "a_averageViewDuration": 11,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -636,8 +689,8 @@
   "views": 1017,
   "likes": 8,
   "comments": 0,
-  "a_views": 1011,
-  "a_averageViewPercentage": 30.36,
+  "a_views": 1017,
+  "a_averageViewPercentage": 30.45,
   "a_averageViewDuration": 12,
   "a_subscribersGained": 2,
   "a_subscribersLost": 0,
@@ -662,7 +715,7 @@
   "likes": 3,
   "comments": 1,
   "a_views": 1000,
-  "a_averageViewPercentage": 40.21,
+  "a_averageViewPercentage": 40.19,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -711,7 +764,7 @@
   "views": 998,
   "likes": 3,
   "comments": 0,
-  "a_views": 997,
+  "a_views": 998,
   "a_averageViewPercentage": 39.39,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 0,
@@ -736,7 +789,7 @@
   "views": 998,
   "likes": 5,
   "comments": 0,
-  "a_views": 997,
+  "a_views": 998,
   "a_averageViewPercentage": 32.46,
   "a_averageViewDuration": 15,
   "a_subscribersGained": 0,
@@ -758,7 +811,7 @@
   "group": "memeli",
   "hook_style": "sayı",
   "music": "assets/music/Ascending_the_Vale.mp3",
-  "views": 1018,
+  "views": 1019,
   "likes": 4,
   "comments": 0,
   "a_views": 1017,
@@ -785,8 +838,8 @@
   "views": 993,
   "likes": 6,
   "comments": 0,
-  "a_views": 991,
-  "a_averageViewPercentage": 30.23,
+  "a_views": 992,
+  "a_averageViewPercentage": 30.219999999999995,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
@@ -860,8 +913,8 @@
   "views": 1018,
   "likes": 6,
   "comments": 0,
-  "a_views": 1018,
-  "a_averageViewPercentage": 32.46,
+  "a_views": 1017,
+  "a_averageViewPercentage": 32.51,
   "a_averageViewDuration": 14,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -975,7 +1028,7 @@
   "views": 998,
   "likes": 3,
   "comments": 1,
-  "a_views": 992,
+  "a_views": 997,
   "a_averageViewPercentage": 34.29,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 0,
@@ -1000,7 +1053,7 @@
   "views": 1013,
   "likes": 1,
   "comments": 0,
-  "a_views": 1010,
+  "a_views": 1012,
   "a_averageViewPercentage": 32.09,
   "a_averageViewDuration": 12,
   "a_subscribersGained": 0,
@@ -1047,30 +1100,30 @@
   "r_impressions": 54,
   "r_ctr": 1.85
  },
- "_yfZNOZTrL8": {
-  "title": "Bu Kuş Midyeyi Açmayı Ailesinden Öğreniyor. Gerçek mi? #shorts",
+ "oQAuF85NEB0": {
+  "title": "Boynundan Tutulsa Bile Isıran Yılan. Adı Ne? #shorts",
   "public": true,
-  "published_at": "2026-12-22T20:07:17Z",
-  "hour_tr": 23,
+  "published_at": "2026-12-22T13:06:06Z",
+  "hour_tr": 16,
   "weekday": 1,
-  "sec": 39,
+  "sec": 51,
   "kind": "short",
-  "format": "gercek",
-  "source": "20261220-04_istiridye_kusu",
-  "group": "kuş",
-  "hook_style": "tuhaf yetenek",
+  "format": "bilmece",
+  "source": "20261220-02_stiletto_yilani",
+  "group": "sürüngen",
+  "hook_style": "sayı",
   "music": "assets/music/Ascending_the_Vale.mp3",
-  "views": 594,
-  "likes": 0,
+  "views": 1041,
+  "likes": 3,
   "comments": 0,
-  "a_views": 591,
-  "a_averageViewPercentage": 28.09,
-  "a_averageViewDuration": 10,
+  "a_views": 1038,
+  "a_averageViewPercentage": 34.03,
+  "a_averageViewDuration": 17,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 50,
-  "r_ctr": 2.0
+  "r_impressions": 231,
+  "r_ctr": 0.87
  },
  "AmtBNvLA-No": {
   "title": "Bu Rengârenk Kuş Havada Taklalar Atıyor. Adını Biliyor musun #shorts",
@@ -1163,7 +1216,7 @@
   "views": 1004,
   "likes": 3,
   "comments": 0,
-  "a_views": 1002,
+  "a_views": 1003,
   "a_averageViewPercentage": 37.25,
   "a_averageViewDuration": 12,
   "a_subscribersGained": 0,
@@ -1312,7 +1365,7 @@
   "views": 1035,
   "likes": 4,
   "comments": 0,
-  "a_views": 1031,
+  "a_views": 1034,
   "a_averageViewPercentage": 36.74,
   "a_averageViewDuration": 12,
   "a_subscribersGained": 0,
@@ -1333,7 +1386,7 @@
   "source": "20261217-02_gumus_sulun",
   "group": "kuş",
   "hook_style": "gizem",
-  "views": 1026,
+  "views": 1033,
   "likes": 5,
   "comments": 0,
   "a_views": 1022,
@@ -1361,8 +1414,8 @@
   "views": 971,
   "likes": 7,
   "comments": 0,
-  "a_views": 968,
-  "a_averageViewPercentage": 35.79,
+  "a_views": 970,
+  "a_averageViewPercentage": 35.87,
   "a_averageViewDuration": 14,
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
@@ -1385,8 +1438,8 @@
   "views": 1002,
   "likes": 8,
   "comments": 0,
-  "a_views": 999,
-  "a_averageViewPercentage": 28.449999999999996,
+  "a_views": 1001,
+  "a_averageViewPercentage": 28.610000000000003,
   "a_averageViewDuration": 11,
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
@@ -1426,7 +1479,7 @@
   "views": 1014,
   "likes": 3,
   "comments": 0,
-  "a_views": 1012,
+  "a_views": 1013,
   "a_averageViewPercentage": 39.64,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 0,
@@ -1617,7 +1670,7 @@
   "group": "sürüngen",
   "hook_style": "tuhaf yetenek",
   "music": "assets/music/Comfortable_Mystery_2.mp3",
-  "views": 999,
+  "views": 1000,
   "likes": 6,
   "comments": 0,
   "a_views": 998,
@@ -1670,7 +1723,7 @@
   "views": 995,
   "likes": 4,
   "comments": 0,
-  "a_views": 994,
+  "a_views": 995,
   "a_averageViewPercentage": 31.259999999999998,
   "a_averageViewDuration": 12,
   "a_subscribersGained": 0,
@@ -1695,8 +1748,8 @@
   "views": 1056,
   "likes": 1,
   "comments": 0,
-  "a_views": 1054,
-  "a_averageViewPercentage": 33.94,
+  "a_views": 1056,
+  "a_averageViewPercentage": 33.92,
   "a_averageViewDuration": 12,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -1788,7 +1841,7 @@
   "kind": "doc",
   "format": "doc",
   "source": "20261210_turkiyenin_en_tehlikeli_hayvanlari",
-  "views": 27,
+  "views": 28,
   "likes": 0,
   "comments": 0,
   "r_impressions": 894,
@@ -1834,7 +1887,7 @@
   "views": 1218,
   "likes": 4,
   "comments": 0,
-  "a_views": 1214,
+  "a_views": 1215,
   "a_averageViewPercentage": 36.13,
   "a_averageViewDuration": 16,
   "a_subscribersGained": 1,
@@ -2158,7 +2211,7 @@
   "views": 1387,
   "likes": 5,
   "comments": 0,
-  "a_views": 1386,
+  "a_views": 1387,
   "a_averageViewPercentage": 40.57,
   "a_averageViewDuration": 17,
   "a_subscribersGained": 1,
@@ -2217,31 +2270,6 @@
   "r_impressions": 42,
   "r_ctr": 2.38
  },
- "0xrL9ha8n6w": {
-  "title": "Bu Papağanın Kafası Akbabaya Benziyor. Gerçek mi? #shorts",
-  "public": true,
-  "published_at": "2026-12-13T10:02:41Z",
-  "hour_tr": 13,
-  "weekday": 6,
-  "sec": 41,
-  "kind": "short",
-  "format": "gercek",
-  "source": "20261210-03_akbaba_basli_papagan",
-  "group": "kuş",
-  "hook_style": "tuhaf görünüm",
-  "music": "assets/music/Floating_Cities.mp3",
-  "views": 1109,
-  "likes": 2,
-  "comments": 0,
-  "a_views": 1109,
-  "a_averageViewPercentage": 32.21,
-  "a_averageViewDuration": 13,
-  "a_subscribersGained": 0,
-  "a_subscribersLost": 0,
-  "a_shares": 1,
-  "r_impressions": 53,
-  "r_ctr": 1.89
- },
  "k4xK5GtYZS4": {
   "title": "40 cm'lik bu balık yüzgeçleriyle yürüyor! #shorts",
   "public": true,
@@ -2276,7 +2304,7 @@
   "kind": "doc",
   "format": "doc",
   "source": "20261206_en_garip_hayvanlar",
-  "views": 93,
+  "views": 95,
   "likes": 0,
   "comments": 0,
   "r_impressions": 712,
@@ -2423,7 +2451,7 @@
   "views": 1020,
   "likes": 2,
   "comments": 0,
-  "a_views": 1019,
+  "a_views": 1020,
   "a_averageViewPercentage": 36.22,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 1,
@@ -2445,7 +2473,7 @@
   "group": "kuş",
   "hook_style": "süperlatif",
   "music": "assets/music/Enchanted_Valley.mp3",
-  "views": 1088,
+  "views": 1089,
   "likes": 5,
   "comments": 0,
   "a_views": 1088,
@@ -2472,7 +2500,7 @@
   "views": 1036,
   "likes": 6,
   "comments": 0,
-  "a_views": 1035,
+  "a_views": 1036,
   "a_averageViewPercentage": 37.29,
   "a_averageViewDuration": 16,
   "a_subscribersGained": 0,
@@ -2899,12 +2927,6 @@
   "views": 586,
   "likes": 1,
   "comments": 0,
-  "a_views": 586,
-  "a_averageViewPercentage": 61.75000000000001,
-  "a_averageViewDuration": 21,
-  "a_subscribersGained": 0,
-  "a_subscribersLost": 0,
-  "a_shares": 0,
   "r_impressions": 114,
   "r_ctr": 2.63
  },
@@ -2974,12 +2996,6 @@
   "views": 585,
   "likes": 3,
   "comments": 0,
-  "a_views": 585,
-  "a_averageViewPercentage": 54.35,
-  "a_averageViewDuration": 21,
-  "a_subscribersGained": 1,
-  "a_subscribersLost": 0,
-  "a_shares": 0,
   "r_impressions": 44,
   "r_ctr": 0.0
  },
@@ -3091,7 +3107,7 @@
   "views": 913,
   "likes": 1,
   "comments": 0,
-  "a_views": 911,
+  "a_views": 913,
   "a_averageViewPercentage": 22.45,
   "a_averageViewDuration": 10,
   "a_subscribersGained": 1,
@@ -3112,7 +3128,7 @@
   "source": "20261129_turkiyenin_vahsi_hayvanlari",
   "group": "memeli",
   "doc": "20261129_turkiyenin_vahsi_hayvanlari",
-  "views": 968,
+  "views": 969,
   "likes": 7,
   "comments": 0,
   "a_views": 966,
@@ -3218,7 +3234,7 @@
   "group": "sürüngen",
   "hook_style": "sayı",
   "music": "assets/music/Crossing_the_Chasm.mp3",
-  "views": 1048,
+  "views": 1050,
   "likes": 3,
   "comments": 0,
   "a_views": 1046,
@@ -3243,7 +3259,7 @@
   "group": "memeli",
   "hook_style": "gizem",
   "music": "assets/music/Crossing_the_Chasm.mp3",
-  "views": 1051,
+  "views": 1052,
   "likes": 5,
   "comments": 0,
   "a_views": 1051,
@@ -3368,30 +3384,30 @@
   "r_impressions": 27,
   "r_ctr": 0.0
  },
- "V3VRrCg-FVc": {
-  "title": "Bu Minik Antilop Kanını Burnuyla Soğutuyor. Tanıdın mı? #shorts",
+ "Npa0CRx_A60": {
+  "title": "Bu Beyaz Kuş Penguenlerden Yemek Çalıyor. Adını Biliyor musu #shorts",
   "public": true,
-  "published_at": "2026-12-03T10:03:10Z",
-  "hour_tr": 13,
-  "weekday": 3,
-  "sec": 39,
+  "published_at": "2026-12-02T20:05:25Z",
+  "hour_tr": 23,
+  "weekday": 2,
+  "sec": 38,
   "kind": "short",
   "format": "piksel",
-  "source": "20261130-04_dik_dik",
-  "group": "memeli",
-  "hook_style": "sayı",
-  "music": "assets/music/Floating_Cities.mp3",
-  "views": 946,
-  "likes": 1,
+  "source": "20261130-02_cil_gagali_kilifgaga",
+  "group": "kuş",
+  "hook_style": "süperlatif",
+  "music": "assets/music/Fireflies_and_Stardust.mp3",
+  "views": 936,
+  "likes": 5,
   "comments": 0,
-  "a_views": 946,
-  "a_averageViewPercentage": 40.88,
-  "a_averageViewDuration": 15,
-  "a_subscribersGained": 0,
+  "a_views": 936,
+  "a_averageViewPercentage": 35.87,
+  "a_averageViewDuration": 13,
+  "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 59,
-  "r_ctr": 0.0
+  "r_impressions": 52,
+  "r_ctr": 7.69
  },
  "OD0kAwgg9AI": {
   "title": "Everest'ten Daha Yükseğe Uçan Hayvanlar",
@@ -3437,11 +3453,11 @@
   "source": "20261129-03_eklektus_papagani",
   "group": "kuş",
   "hook_style": "gizem",
-  "views": 992,
+  "views": 994,
   "likes": 7,
   "comments": 0,
-  "a_views": 989,
-  "a_averageViewPercentage": 36.5,
+  "a_views": 992,
+  "a_averageViewPercentage": 36.52,
   "a_averageViewDuration": 18,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
@@ -3638,14 +3654,14 @@
   "views": 979,
   "likes": 7,
   "comments": 0,
-  "a_views": 975,
-  "a_averageViewPercentage": 28.21,
+  "a_views": 979,
+  "a_averageViewPercentage": 28.470000000000002,
   "a_averageViewDuration": 11,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 144,
-  "r_ctr": 2.08
+  "r_impressions": 145,
+  "r_ctr": 2.07
  },
  "IRxMy7vtthI": {
   "title": "Dişleri Hiç Bitmeyen Hayvan: Batı Hint Manatisi #shorts",
@@ -3668,8 +3684,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 169,
-  "r_ctr": 1.18
+  "r_impressions": 187,
+  "r_ctr": 1.6
  },
  "t8eS0Yrnfmc": {
   "title": "Bu Kertenkelenin İlk Yemeği Çok Tuhaf. Adı Ne? #shorts",
@@ -3693,8 +3709,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 108,
-  "r_ctr": 7.41
+  "r_impressions": 142,
+  "r_ctr": 9.15
  },
  "7DTV4yQEer0": {
   "title": "Kaya Hiraksı Hakkında 3 Bilgi: Hangisi Yalan? #shorts",
@@ -3712,7 +3728,7 @@
   "views": 104,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 75,
+  "r_impressions": 121,
   "r_ctr": 0.0
  },
  "Vtu6KFbASQ8": {
@@ -3731,8 +3747,8 @@
   "views": 278,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 120,
-  "r_ctr": 0.83
+  "r_impressions": 151,
+  "r_ctr": 0.66
  },
  "zCQgmuSFmwI": {
   "title": "Bu Kuş Gündüz Ağaç Kütüğüne Dönüşüyor. Adı Ne? #shorts",
@@ -3750,14 +3766,14 @@
   "views": 1021,
   "likes": 2,
   "comments": 1,
-  "a_views": 1020,
+  "a_views": 1021,
   "a_averageViewPercentage": 37.88,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 189,
-  "r_ctr": 2.12
+  "r_impressions": 208,
+  "r_ctr": 1.92
  },
  "ybMTh_AjXy8": {
   "title": "Bu Kuşun Pembe Rengi Yediklerinden Geliyor. Adı Ne? #shorts",
@@ -3781,8 +3797,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 90,
-  "r_ctr": 2.22
+  "r_impressions": 104,
+  "r_ctr": 1.92
  },
  "HQY5HXn_rKA": {
   "title": "Tepeli Geko: 3 Süper Gücü Var! #shorts",
@@ -3806,8 +3822,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 128,
-  "r_ctr": 4.69
+  "r_impressions": 139,
+  "r_ctr": 4.32
  },
  "ZnU1p-Cae20": {
   "title": "Boynundaki Sivri Omurlar Silah Gibi. Adını Biliyor musun? #shorts",
@@ -3831,8 +3847,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 76,
-  "r_ctr": 1.32
+  "r_impressions": 84,
+  "r_ctr": 1.19
  },
  "5mDGvQ6VMhM": {
   "title": "Bacakları Zebra Gibi Ama Zürafanın Akrabası: Okapi #shorts",
@@ -3847,7 +3863,7 @@
   "views": 60,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 65,
+  "r_impressions": 74,
   "r_ctr": 0.0
  },
  "cz9BV7Cdaw4": {
@@ -3863,8 +3879,8 @@
   "views": 161,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 4088,
-  "r_ctr": 1.71
+  "r_impressions": 4442,
+  "r_ctr": 1.73
  },
  "h7HwsdKty5w": {
   "title": "Bu Memeli Yumurta Bırakıyor. Adını Biliyor musun? #shorts",
@@ -3888,7 +3904,7 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 215,
+  "r_impressions": 229,
   "r_ctr": 0.0
  },
  "kLho3l74FoY": {
@@ -3907,14 +3923,14 @@
   "views": 880,
   "likes": 3,
   "comments": 0,
-  "a_views": 875,
-  "a_averageViewPercentage": 24.6,
+  "a_views": 876,
+  "a_averageViewPercentage": 24.87,
   "a_averageViewDuration": 11,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 66,
-  "r_ctr": 1.52
+  "r_impressions": 72,
+  "r_ctr": 1.39
  },
  "TJGuWUq--4A": {
   "title": "Hayvan Kartı: Sunda Kolugosu #shorts",
@@ -3932,7 +3948,7 @@
   "views": 243,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 43,
+  "r_impressions": 49,
   "r_ctr": 0.0
  },
  "SYN10ztpYlU": {
@@ -3957,8 +3973,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 204,
-  "r_ctr": 0.98
+  "r_impressions": 214,
+  "r_ctr": 0.93
  },
  "IpJAZsnyK1c": {
   "title": "Bu Hayvan Pembe Salgı Çıkarıyor. Adını Biliyor musun? #shorts",
@@ -3982,7 +3998,7 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 33,
+  "r_impressions": 36,
   "r_ctr": 0.0
  },
  "KZ9fvF6Xuvk": {
@@ -4007,8 +4023,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 142,
-  "r_ctr": 1.41
+  "r_impressions": 149,
+  "r_ctr": 1.34
  },
  "H0MUMEx7xgo": {
   "title": "Bu Karides Dans Ederek Müşteri Çağırıyor. Adı Ne? #shorts",
@@ -4026,7 +4042,7 @@
   "views": 51,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 49,
+  "r_impressions": 51,
   "r_ctr": 0.0
  },
  "L6CwMRi9A4I": {
@@ -4051,8 +4067,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 107,
-  "r_ctr": 0.93
+  "r_impressions": 110,
+  "r_ctr": 0.91
  },
  "hlRGZQqfD9Y": {
   "title": "Kırmızı Muntjak Hakkında 3 Bilgi: Hangisi Yalan? #shorts",
@@ -4070,7 +4086,7 @@
   "views": 107,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 30,
+  "r_impressions": 32,
   "r_ctr": 0.0
  },
  "TcVFTv0j_Uo": {
@@ -4120,8 +4136,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 122,
-  "r_ctr": 2.46
+  "r_impressions": 134,
+  "r_ctr": 2.99
  },
  "utTT3E9RFR0": {
   "title": "Bu Deniz Canlısı Bir Ejderhaya Benziyor. Adını Biliyor musun #shorts",
@@ -4145,7 +4161,7 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 50,
+  "r_impressions": 55,
   "r_ctr": 0.0
  },
  "hC8uqWuSPTU": {
@@ -4161,17 +4177,17 @@
   "group": "sürüngen",
   "hook_style": "sayı",
   "music": "assets/music/Lasting_Hope.mp3",
-  "views": 989,
+  "views": 990,
   "likes": 7,
   "comments": 0,
-  "a_views": 986,
-  "a_averageViewPercentage": 59.88,
+  "a_views": 989,
+  "a_averageViewPercentage": 60.03000000000001,
   "a_averageViewDuration": 18,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 118,
-  "r_ctr": 1.69
+  "r_impressions": 130,
+  "r_ctr": 1.54
  },
  "8CG3lD_xXrQ": {
   "title": "Bu Küçük Antilop Kayalarda Eşiyle Düet Yapıyor #shorts",
@@ -4189,8 +4205,8 @@
   "views": 6,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 60,
-  "r_ctr": 1.67
+  "r_impressions": 66,
+  "r_ctr": 3.03
  },
  "wvFQCA2OczY": {
   "title": "10 cm'lik Kırmızı Kalemleri Var! Bu Canlı Ne? #shorts",
@@ -4205,7 +4221,7 @@
   "group": "deniz omurgasızı",
   "hook_style": "sayı",
   "music": "assets/music/Intrepid.mp3",
-  "views": 315,
+  "views": 318,
   "likes": 0,
   "comments": 0,
   "r_impressions": 19,
@@ -4227,7 +4243,7 @@
   "views": 85,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 19,
+  "r_impressions": 21,
   "r_ctr": 0.0
  },
  "5C4jb_IE3tQ": {
@@ -4243,8 +4259,8 @@
   "views": 170,
   "likes": 2,
   "comments": 0,
-  "r_impressions": 693,
-  "r_ctr": 1.88
+  "r_impressions": 705,
+  "r_ctr": 1.99
  },
  "tB96rgaLdlU": {
   "title": "Gözleri Beyni Kadar Büyük Olan Küçük Primat: Tarsiyer #shorts",
@@ -4328,7 +4344,7 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 51,
+  "r_impressions": 55,
   "r_ctr": 0.0
  },
  "iCYuEhF0We4": {
@@ -4353,8 +4369,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 71,
-  "r_ctr": 11.27
+  "r_impressions": 72,
+  "r_ctr": 11.11
  },
  "g0z2bD4Bb_w": {
   "title": "Memeli Ama Yumurtluyor! Bu Hayvanı Tanıyor musun? #shorts",
@@ -4372,8 +4388,8 @@
   "views": 54,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 141,
-  "r_ctr": 3.55
+  "r_impressions": 153,
+  "r_ctr": 3.92
  },
  "Zf4Zi7V_z8k": {
   "title": "Kapısını Eşyalarla Kapatan Kemirgen! Bu Hayvan Ne? #shorts",
@@ -4397,8 +4413,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 128,
-  "r_ctr": 0.78
+  "r_impressions": 133,
+  "r_ctr": 0.75
  },
  "QS9SLHSuWgw": {
   "title": "Amerikan Pikası Hakkında 3 Bilgi: Hangisi Yalan? #shorts",
@@ -4444,30 +4460,30 @@
   "r_impressions": 18,
   "r_ctr": 5.56
  },
- "joGzls6hULw": {
-  "title": "600 Metreye Dalıp 1 Saat Kalıyor! Bu Hayvan Ne? #shorts",
+ "FCmi-s6bDQY": {
+  "title": "Bu Deniz Canlısı 5 Yıl Hiç Yemedi! Adını Biliyor musun? #shorts",
   "public": true,
-  "published_at": "2026-11-23T18:51:04Z",
-  "hour_tr": 21,
-  "weekday": 0,
-  "sec": 36,
+  "published_at": "2026-11-22T12:37:42Z",
+  "hour_tr": 15,
+  "weekday": 6,
+  "sec": 34,
   "kind": "short",
-  "format": "yakindan",
-  "source": "20261119-06_weddell_foku",
-  "group": "memeli",
+  "format": "tahmin",
+  "source": "20261119-02_dev_izopod",
+  "group": "deniz omurgasızı",
   "hook_style": "sayı",
-  "music": "assets/music/Dreamlike.mp3",
-  "views": 1058,
-  "likes": 10,
+  "music": "assets/music/Call_to_Adventure.mp3",
+  "views": 822,
+  "likes": 3,
   "comments": 0,
-  "a_views": 1058,
-  "a_averageViewPercentage": 39.9,
+  "a_views": 822,
+  "a_averageViewPercentage": 43.3,
   "a_averageViewDuration": 14,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 30,
-  "r_ctr": 3.33
+  "r_impressions": 140,
+  "r_ctr": 0.71
  },
  "465xKBqTOOI": {
   "title": "Havlamıyor, Islık Çalıyor! Bu Hayvanı Tanıyor musun? #shorts",
@@ -4509,8 +4525,8 @@
   "views": 284,
   "likes": 5,
   "comments": 0,
-  "r_impressions": 65,
-  "r_ctr": 9.23
+  "r_impressions": 68,
+  "r_ctr": 8.82
  },
  "JcPXvMB7eIY": {
   "title": "Kalbi Durup Baharda Yeniden Atan Kurbağa #shorts",
@@ -4525,7 +4541,7 @@
   "views": 143,
   "likes": 0,
   "comments": 0,
-  "r_impressions": 7,
+  "r_impressions": 9,
   "r_ctr": 0.0
  },
  "IzTJpvAgPt8": {
@@ -4541,8 +4557,8 @@
   "views": 258,
   "likes": 2,
   "comments": 0,
-  "r_impressions": 189,
-  "r_ctr": 4.76
+  "r_impressions": 196,
+  "r_ctr": 4.59
  },
  "TiZbXvJQNLQ": {
   "title": "Kanında İnsandan 4 Kat Fazla Alyuvar Var: Guanako #shorts",
@@ -4559,13 +4575,13 @@
   "views": 759,
   "likes": 1,
   "comments": 0,
-  "a_views": 758,
+  "a_views": 759,
   "a_averageViewPercentage": 36.44,
   "a_averageViewDuration": 17,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 56,
+  "r_impressions": 57,
   "r_ctr": 0.0
  },
  "23UTMDD-WSE": {
@@ -4583,14 +4599,8 @@
   "views": 592,
   "likes": 4,
   "comments": 0,
-  "a_views": 592,
-  "a_averageViewPercentage": 33.93,
-  "a_averageViewDuration": 16,
-  "a_subscribersGained": 0,
-  "a_subscribersLost": 0,
-  "a_shares": 0,
-  "r_impressions": 255,
-  "r_ctr": 1.96
+  "r_impressions": 256,
+  "r_ctr": 1.95
  },
  "Y8o2MyEDX8I": {
   "title": "Dünyanın En Küçük Su Samuru: Asya Küçük Pençelisi #shorts",
@@ -4613,7 +4623,7 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 38,
+  "r_impressions": 39,
   "r_ctr": 0.0
  },
  "HKIse2pRD5c": {
@@ -4652,7 +4662,7 @@
   "source": "20261117-02_cali_kopegi",
   "group": "memeli",
   "hook_style": "gizem",
-  "views": 89,
+  "views": 95,
   "likes": 1,
   "comments": 0,
   "r_impressions": 39,
@@ -4679,8 +4689,8 @@
   "a_subscribersGained": 2,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 85,
-  "r_ctr": 1.18
+  "r_impressions": 86,
+  "r_ctr": 1.16
  },
  "A1It0ETHtus": {
   "title": "Burnundan Balon Şişiren Fok: Kapüşonlu Fok #shorts",
@@ -4697,14 +4707,14 @@
   "views": 872,
   "likes": 5,
   "comments": 0,
-  "a_views": 871,
+  "a_views": 872,
   "a_averageViewPercentage": 30.049999999999997,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 205,
-  "r_ctr": 0.98
+  "r_impressions": 209,
+  "r_ctr": 0.96
  },
  "iunchRvm580": {
   "title": "Adı Şeytan Kuşu Olan Su Kuşu: Yılan Kuşu (Anhinga) #shorts",
@@ -4745,14 +4755,14 @@
   "views": 4100,
   "likes": 41,
   "comments": 0,
-  "a_views": 4099,
+  "a_views": 4100,
   "a_averageViewPercentage": 44.55,
   "a_averageViewDuration": 21,
   "a_subscribersGained": 8,
   "a_subscribersLost": 0,
   "a_shares": 1,
-  "r_impressions": 136,
-  "r_ctr": 2.21
+  "r_impressions": 143,
+  "r_ctr": 2.1
  },
  "CZusJmHKDco": {
   "title": "Basketbol Sahasından Uzun Bir Hayvan Var mı?",
@@ -4767,7 +4777,7 @@
   "views": 135,
   "likes": 1,
   "comments": 0,
-  "r_impressions": 86,
+  "r_impressions": 104,
   "r_ctr": 0.0
  },
  "wp3Kq5v_uXk": {
@@ -4783,7 +4793,7 @@
   "views": 18,
   "likes": 1,
   "comments": 0,
-  "r_impressions": 22,
+  "r_impressions": 24,
   "r_ctr": 0.0
  },
  "Lk-xQRAxkvI": {
@@ -4801,14 +4811,14 @@
   "views": 1178,
   "likes": 13,
   "comments": 0,
-  "a_views": 1176,
-  "a_averageViewPercentage": 39.29,
+  "a_views": 1177,
+  "a_averageViewPercentage": 39.25,
   "a_averageViewDuration": 17,
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 1,
-  "r_impressions": 47,
-  "r_ctr": 8.51
+  "r_impressions": 51,
+  "r_ctr": 7.84
  },
  "C3M3A1hqrkA": {
   "title": "500 Üyeli Sürüde Yaşayan Maymun: Sincap Maymunu #shorts",
@@ -4825,14 +4835,14 @@
   "views": 990,
   "likes": 5,
   "comments": 0,
-  "a_views": 989,
-  "a_averageViewPercentage": 27.96,
+  "a_views": 990,
+  "a_averageViewPercentage": 28.15,
   "a_averageViewDuration": 13,
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 299,
-  "r_ctr": 3.68
+  "r_impressions": 320,
+  "r_ctr": 4.06
  },
  "4FCOzwpj8KE": {
   "title": "Derisi Zehirli Olabilen Küçük Cennet Kuşu #shorts",
@@ -4855,7 +4865,7 @@
   "a_subscribersGained": 2,
   "a_subscribersLost": 0,
   "a_shares": 1,
-  "r_impressions": 9,
+  "r_impressions": 10,
   "r_ctr": 0.0
  },
  "d-Cxlw6TH8s": {
@@ -4870,17 +4880,17 @@
   "source": "20261114-03_dev_orman_domuzu",
   "group": "memeli",
   "hook_style": "sayı",
-  "views": 1617,
+  "views": 1618,
   "likes": 11,
   "comments": 0,
-  "a_views": 1614,
-  "a_averageViewPercentage": 49.9,
+  "a_views": 1615,
+  "a_averageViewPercentage": 49.89,
   "a_averageViewDuration": 22,
   "a_subscribersGained": 3,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 211,
-  "r_ctr": 3.79
+  "r_impressions": 214,
+  "r_ctr": 3.74
  },
  "7YbMo-G0L20": {
   "title": "Yumurta Bırakan Memeli: Kısa Gagalı Ekidna #shorts",
@@ -4903,8 +4913,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 1,
-  "r_impressions": 269,
-  "r_ctr": 1.86
+  "r_impressions": 277,
+  "r_ctr": 1.81
  },
  "IdQI-_kEn54": {
   "title": "Dünyanın 3. Büyük Antilobu: Bongo #shorts",
@@ -4927,8 +4937,8 @@
   "a_subscribersGained": 5,
   "a_subscribersLost": 1,
   "a_shares": 0,
-  "r_impressions": 68,
-  "r_ctr": 1.47
+  "r_impressions": 69,
+  "r_ctr": 1.45
  },
  "3oEQsxFuPTM": {
   "title": "Dünyada 12 Tane Kalan At: Przewalski Atı #shorts",
@@ -4942,17 +4952,17 @@
   "source": "20261113-03_przewalski_ati",
   "group": "memeli",
   "hook_style": "sayı",
-  "views": 2055,
+  "views": 2056,
   "likes": 37,
   "comments": 0,
-  "a_views": 2050,
-  "a_averageViewPercentage": 73.74,
+  "a_views": 2053,
+  "a_averageViewPercentage": 73.57,
   "a_averageViewDuration": 34,
   "a_subscribersGained": 2,
   "a_subscribersLost": 0,
   "a_shares": 2,
-  "r_impressions": 182,
-  "r_ctr": 5.49
+  "r_impressions": 190,
+  "r_ctr": 5.26
  },
  "QX1hr2sM6WY": {
   "title": "Avuç İçine Sığan Ölümcül Ahtapot #shorts",
@@ -4991,8 +5001,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 69,
-  "r_ctr": 2.9
+  "r_impressions": 70,
+  "r_ctr": 2.86
  },
  "_4j-kYt6avA": {
   "title": "Boynuzları 187 Cm'ye Ulaşan Antilop: Büyük Kudu #shorts",
@@ -5015,8 +5025,8 @@
   "a_subscribersGained": 2,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 239,
-  "r_ctr": 2.51
+  "r_impressions": 245,
+  "r_ctr": 2.86
  },
  "Ek1fvaxIl3E": {
   "title": "Hayvanlar Âleminin En Hızlı Yumruğu: Mantis Karidesi #shorts",
@@ -5055,8 +5065,8 @@
   "a_subscribersGained": 2,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 93,
-  "r_ctr": 12.9
+  "r_impressions": 98,
+  "r_ctr": 13.27
  },
  "DAk68r1_sJI": {
   "title": "Yok Sanılıp 50 Yıl Sonra Bulunan Kuş: Takahe #shorts",
@@ -5113,8 +5123,8 @@
   "views": 171,
   "likes": 2,
   "comments": 0,
-  "r_impressions": 29,
-  "r_ctr": 3.45
+  "r_impressions": 30,
+  "r_ctr": 3.33
  },
  "YTeiANlbeOM": {
   "title": "Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti",
@@ -5129,8 +5139,8 @@
   "views": 333,
   "likes": 1,
   "comments": 0,
-  "r_impressions": 157,
-  "r_ctr": 4.46
+  "r_impressions": 162,
+  "r_ctr": 4.32
  },
  "C8k3zw-Sgc8": {
   "title": "Kılıç Dişli Kedinin Modern Çağdaki Akrabası: Bulutlu Leopar #shorts",
@@ -5144,17 +5154,17 @@
   "source": "20261111-03_bulutlu_leopar",
   "group": "memeli",
   "hook_style": "süperlatif",
-  "views": 1035,
+  "views": 1036,
   "likes": 14,
   "comments": 0,
-  "a_views": 1029,
-  "a_averageViewPercentage": 37.48,
-  "a_averageViewDuration": 17,
+  "a_views": 1034,
+  "a_averageViewPercentage": 37.57,
+  "a_averageViewDuration": 18,
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 197,
-  "r_ctr": 10.15
+  "r_impressions": 204,
+  "r_ctr": 10.29
  },
  "GGJr6f2x6As": {
   "title": "1,5 Metre Kanat Açıklığına Sahip Dev Yarasa: Kalong #shorts",
@@ -5171,7 +5181,7 @@
   "views": 437,
   "likes": 5,
   "comments": 0,
-  "r_impressions": 82,
+  "r_impressions": 84,
   "r_ctr": 0.0
  },
  "n6iAyBGfDQE": {
@@ -5189,14 +5199,8 @@
   "views": 582,
   "likes": 4,
   "comments": 0,
-  "a_views": 582,
-  "a_averageViewPercentage": 95.76,
-  "a_averageViewDuration": 47,
-  "a_subscribersGained": 0,
-  "a_subscribersLost": 0,
-  "a_shares": 0,
-  "r_impressions": 48,
-  "r_ctr": 6.25
+  "r_impressions": 49,
+  "r_ctr": 6.12
  },
  "V_bTD_Ws6C8": {
   "title": "Dünyada 900'den Az Kaldı: Gaviyal Timsahı #shorts",
@@ -5210,17 +5214,17 @@
   "source": "20261110-03_gaviyal",
   "group": "sürüngen",
   "hook_style": "sayı",
-  "views": 1071,
+  "views": 1072,
   "likes": 9,
   "comments": 0,
-  "a_views": 1069,
-  "a_averageViewPercentage": 43.5,
+  "a_views": 1070,
+  "a_averageViewPercentage": 43.48,
   "a_averageViewDuration": 21,
   "a_subscribersGained": 3,
   "a_subscribersLost": 1,
   "a_shares": 0,
-  "r_impressions": 168,
-  "r_ctr": 4.17
+  "r_impressions": 175,
+  "r_ctr": 4.0
  },
  "wmEqV1aYAmM": {
   "title": "5,5 Metre Dalabilen Dev Geyik: Mus #shorts",
@@ -5252,17 +5256,17 @@
   "source": "20261110-01_tembel_ayi",
   "group": "memeli",
   "hook_style": "sayı",
-  "views": 922,
+  "views": 926,
   "likes": 14,
   "comments": 0,
-  "a_views": 906,
-  "a_averageViewPercentage": 47.15,
+  "a_views": 918,
+  "a_averageViewPercentage": 47.09,
   "a_averageViewDuration": 22,
   "a_subscribersGained": 1,
   "a_subscribersLost": 1,
   "a_shares": 0,
-  "r_impressions": 867,
-  "r_ctr": 10.84
+  "r_impressions": 912,
+  "r_ctr": 10.64
  },
  "WItMlRPGuZ4": {
   "title": "Yumurtası 400 Gün Çatlamayan Bukalemun #shorts",
@@ -5303,8 +5307,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 226,
-  "r_ctr": 4.87
+  "r_impressions": 227,
+  "r_ctr": 4.85
  },
  "E5wVLniGyNI": {
   "title": "Avrupa'dan Kaybolan Kuş: Kelaynak #shorts",
@@ -5321,14 +5325,14 @@
   "views": 753,
   "likes": 16,
   "comments": 0,
-  "a_views": 752,
+  "a_views": 753,
   "a_averageViewPercentage": 52.16,
   "a_averageViewDuration": 24,
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 178,
-  "r_ctr": 2.25
+  "r_impressions": 179,
+  "r_ctr": 2.23
  },
  "LMAcVytcGq4": {
   "title": "En Hızlı Hayvanlar Listesinde Çita İlk 5'e Giremiyor",
@@ -5343,8 +5347,8 @@
   "views": 122,
   "likes": 1,
   "comments": 1,
-  "r_impressions": 67,
-  "r_ctr": 2.99
+  "r_impressions": 78,
+  "r_ctr": 2.56
  },
  "Cfkk16IwLvw": {
   "title": "Kanı Mavi Olan Yaşayan Fosil: Nalbant Yengeci #shorts",
@@ -5361,8 +5365,8 @@
   "views": 514,
   "likes": 6,
   "comments": 0,
-  "r_impressions": 49,
-  "r_ctr": 2.04
+  "r_impressions": 50,
+  "r_ctr": 2.0
  },
  "e5ZAHsfAuVY": {
   "title": "Dünyanın En Zehirli Yılanı: İç Taipan #shorts",
@@ -5385,8 +5389,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 188,
-  "r_ctr": 3.72
+  "r_impressions": 190,
+  "r_ctr": 3.68
  },
  "1P-zGE04RS0": {
   "title": "Ayaklarının Dışıyla Yürüyen Hayvan: Tamandua #shorts",
@@ -5403,7 +5407,7 @@
   "views": 491,
   "likes": 4,
   "comments": 0,
-  "r_impressions": 19,
+  "r_impressions": 20,
   "r_ctr": 0.0
  },
  "i5y67B66Aco": {
@@ -5424,29 +5428,23 @@
   "r_impressions": 14,
   "r_ctr": 7.14
  },
- "jzlxtyxKX7s": {
-  "title": "2 Tonluk Dev Mors ve 1 Metrelik Dişleri #shorts",
+ "hVsjkf5tHCg": {
+  "title": "Tek Adada 180 Bin Dev Kaplumbağa: Aldabra #shorts",
   "public": true,
-  "published_at": "2026-11-10T09:22:16Z",
-  "hour_tr": 12,
-  "weekday": 1,
-  "sec": 45,
+  "published_at": "2026-11-09T19:26:30Z",
+  "hour_tr": 22,
+  "weekday": 0,
+  "sec": 46,
   "kind": "short",
   "format": "reels",
-  "source": "20261107-02_mors",
-  "group": "memeli",
+  "source": "20261107-01_aldabra_kaplumbagasi",
+  "group": "sürüngen",
   "hook_style": "sayı",
-  "views": 1333,
-  "likes": 31,
+  "views": 335,
+  "likes": 5,
   "comments": 0,
-  "a_views": 1331,
-  "a_averageViewPercentage": 59.27,
-  "a_averageViewDuration": 26,
-  "a_subscribersGained": 1,
-  "a_subscribersLost": 0,
-  "a_shares": 0,
-  "r_impressions": 626,
-  "r_ctr": 5.91
+  "r_impressions": 1,
+  "r_ctr": 0.0
  },
  "MWL8xV2wDkc": {
   "title": "Rengini Çabucak Değiştiren Hayvan: Adi Sübye #shorts",
@@ -5478,17 +5476,11 @@
   "source": "20261106-02_and_kondoru",
   "group": "kuş",
   "hook_style": "sayı",
-  "views": 603,
+  "views": 604,
   "likes": 14,
   "comments": 0,
-  "a_views": 601,
-  "a_averageViewPercentage": 73.67,
-  "a_averageViewDuration": 32,
-  "a_subscribersGained": 1,
-  "a_subscribersLost": 0,
-  "a_shares": 1,
-  "r_impressions": 166,
-  "r_ctr": 5.42
+  "r_impressions": 169,
+  "r_ctr": 5.33
  },
  "jubDqIysEOI": {
   "title": "Günlerce İnmeden Havada Kalan Kuş: Fregat #shorts",
@@ -5505,8 +5497,8 @@
   "views": 455,
   "likes": 7,
   "comments": 0,
-  "r_impressions": 32,
-  "r_ctr": 12.5
+  "r_impressions": 33,
+  "r_ctr": 12.12
  },
  "cDBFEu2mYNI": {
   "title": "Ötüşünün %70-80'i Taklit Olan Kuş: Lir Kuşu #shorts",
@@ -5529,8 +5521,8 @@
   "a_subscribersGained": 6,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 72,
-  "r_ctr": 1.39
+  "r_impressions": 75,
+  "r_ctr": 1.33
  },
  "eqvHoM8xERM": {
   "title": "9 Metreden Atlayıp Zarar Görmeyen Ağaç Kangurusu #shorts",
@@ -5601,7 +5593,7 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 27,
+  "r_impressions": 28,
   "r_ctr": 0.0
  },
  "udVYqQgMh2A": {
@@ -5617,8 +5609,8 @@
   "views": 409,
   "likes": 2,
   "comments": 0,
-  "r_impressions": 135,
-  "r_ctr": 2.22
+  "r_impressions": 145,
+  "r_ctr": 2.76
  },
  "dQQ4WLpumcA": {
   "title": "Yüz İfadesini Taklit Eden Ayı: Güneş Ayısı #shorts",
@@ -5641,8 +5633,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 95,
-  "r_ctr": 8.42
+  "r_impressions": 98,
+  "r_ctr": 9.18
  },
  "mzXEvwADriE": {
   "title": "On Metre Sıçrayan Dansçı Primat: Sifaka #shorts",
@@ -5680,17 +5672,17 @@
   "source": "20261029_kral_kobra",
   "group": "sürüngen",
   "hook_style": "sayı",
-  "views": 2514,
+  "views": 2521,
   "likes": 31,
   "comments": 1,
-  "a_views": 2508,
-  "a_averageViewPercentage": 70.81,
+  "a_views": 2510,
+  "a_averageViewPercentage": 70.77,
   "a_averageViewDuration": 34,
   "a_subscribersGained": 5,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 141,
-  "r_ctr": 4.26
+  "r_impressions": 144,
+  "r_ctr": 4.86
  },
  "X8vIb6pC_Kw": {
   "title": "Arka Ayaklarında Doğrulan Dev Kertenkele: Perentie #shorts",
@@ -5755,14 +5747,14 @@
   "views": 1427,
   "likes": 30,
   "comments": 2,
-  "a_views": 1426,
-  "a_averageViewPercentage": 44.92,
+  "a_views": 1427,
+  "a_averageViewPercentage": 44.86,
   "a_averageViewDuration": 20,
   "a_subscribersGained": 3,
   "a_subscribersLost": 0,
   "a_shares": 1,
-  "r_impressions": 261,
-  "r_ctr": 5.36
+  "r_impressions": 271,
+  "r_ctr": 5.17
  },
  "JKRDaW-hY6s": {
   "title": "Bu Kuşun Yuvası Bir İnsanı Taşıyabiliyor #shorts",
@@ -5776,7 +5768,7 @@
   "source": "20261027_hamerkop",
   "group": "kuş",
   "hook_style": "sayı",
-  "views": 1403,
+  "views": 1404,
   "likes": 24,
   "comments": 0,
   "a_views": 1403,
@@ -5785,8 +5777,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 58,
-  "r_ctr": 8.62
+  "r_impressions": 60,
+  "r_ctr": 10.0
  },
  "wUs86QFFNes": {
   "title": "1500 Kiloluk Yabani Sığır: Gaur #shorts",
@@ -5800,17 +5792,17 @@
   "source": "20261104_gaur",
   "group": "memeli",
   "hook_style": "sayı",
-  "views": 1917,
+  "views": 1918,
   "likes": 32,
   "comments": 0,
-  "a_views": 1915,
-  "a_averageViewPercentage": 55.02,
+  "a_views": 1916,
+  "a_averageViewPercentage": 54.98,
   "a_averageViewDuration": 24,
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 1,
-  "r_impressions": 242,
-  "r_ctr": 4.96
+  "r_impressions": 244,
+  "r_ctr": 4.92
  },
  "FvNwidYtRL8": {
   "title": "Tilki Gibi Islık Çalan Yabani Köpek: Dhole #shorts",
@@ -5824,7 +5816,7 @@
   "source": "20261104_dhole",
   "group": "memeli",
   "hook_style": "tuhaf yetenek",
-  "views": 1203,
+  "views": 1206,
   "likes": 13,
   "comments": 0,
   "a_views": 1203,
@@ -5857,7 +5849,7 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 49,
+  "r_impressions": 50,
   "r_ctr": 0.0
  },
  "Vqcgoa77QeA": {
@@ -5899,8 +5891,8 @@
   "a_subscribersGained": 3,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 69,
-  "r_ctr": 1.45
+  "r_impressions": 73,
+  "r_ctr": 1.37
  },
  "pVd83n1Oxlc": {
   "title": "Deniz Kızı Efsanesinin Arkasındaki Hayvan: Dugong #shorts",
@@ -5923,8 +5915,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 104,
-  "r_ctr": 11.54
+  "r_impressions": 106,
+  "r_ctr": 11.32
  },
  "hEv1UxTCbNk": {
   "title": "Kedilerin En Uzun Bacaklısı: Serval #shorts",
@@ -5947,8 +5939,8 @@
   "a_subscribersGained": 1,
   "a_subscribersLost": 0,
   "a_shares": 1,
-  "r_impressions": 43,
-  "r_ctr": 6.98
+  "r_impressions": 44,
+  "r_ctr": 6.82
  },
  "OKzN_RCq6wU": {
   "title": "Su Jaguarı Denilen Dev Samur #shorts",
@@ -5965,8 +5957,8 @@
   "views": 41,
   "likes": 1,
   "comments": 0,
-  "r_impressions": 22,
-  "r_ctr": 18.18
+  "r_impressions": 23,
+  "r_ctr": 17.39
  },
  "hBnr0Du7Vf0": {
   "title": "En Soğuğa Dayanan Maymun: Altın Burunlu Maymun #shorts",
@@ -5989,8 +5981,8 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 150,
-  "r_ctr": 4.0
+  "r_impressions": 153,
+  "r_ctr": 3.92
  },
  "k7mtullpu1Y": {
   "title": "350 Kiloluk Bu Hayvan İki Ayağı Üstünde Duruyor #shorts",
@@ -6007,13 +5999,13 @@
   "views": 2594,
   "likes": 40,
   "comments": 0,
-  "a_views": 2592,
+  "a_views": 2594,
   "a_averageViewPercentage": 77.54,
   "a_averageViewDuration": 34,
   "a_subscribersGained": 3,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 55,
+  "r_impressions": 56,
   "r_ctr": 0.0
  },
  "E54XYNxXWKo": {
@@ -6055,14 +6047,14 @@
   "views": 2400,
   "likes": 40,
   "comments": 0,
-  "a_views": 2397,
+  "a_views": 2398,
   "a_averageViewPercentage": 55.52,
   "a_averageViewDuration": 26,
   "a_subscribersGained": 4,
   "a_subscribersLost": 0,
   "a_shares": 0,
-  "r_impressions": 264,
-  "r_ctr": 2.65
+  "r_impressions": 269,
+  "r_ctr": 2.6
  },
  "lmp1aUv4dnk": {
   "title": "Dünyanın En Derin Noktasında Ne Var?",
@@ -6083,7 +6075,7 @@
   "a_subscribersGained": 0,
   "a_subscribersLost": 0,
   "a_shares": 1,
-  "r_impressions": 17,
-  "r_ctr": 5.88
+  "r_impressions": 19,
+  "r_ctr": 5.26
  }
 }
