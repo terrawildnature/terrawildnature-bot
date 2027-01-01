@@ -1129,3 +1129,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te gizem kancası (1,27, içerik 1,45) ve Feral_Chase müziği (1,84) güçlü; gönderide balık/amfibi/omurgasız ve "tuhaf görünüm" zayıf.
 - Bugün uygulanan: zz_ hariç Reels 8→9 (Kuzey Amerika nehir samuru, memeli/gizem, Feral_Chase); gönderi 13→15 (Avrupa arı kuşu kuş/tuhaf yetenek, ağ desenli varan sürüngen/sayı). Dev armadillo, desman, kirpi iNat'ta kamera tuzağı/yuva fotoğrafı doluydu, elendi.
 - Sonra kontrol et: nehir samuru Reels'inin "karada görüş" kancası; kapakta yatay fotoğrafta cx, hayvanın yerinden ters etki ediyor (cx'i hayvanın konumuna göre değil deneyerek ayarla). zz_ klasörleri hâlâ bekliyor.
+
+## 2027-01-01 (gece, 23:30 UTC çalışması)
+- Rapordan öğrenilen: Reels'te gizem kancası (1,27, içerik 1,45) ve Feral_Chase/Not_As_It_Seems müzikleri güçlü; gönderide balık/amfibi/omurgasız ve "tuhaf görünüm" zayıf.
+- Bugün uygulanan: zz_ hariç Reels 8→9 (uzun burunlu potoroo, memeli/gizem, Gone_Beyond: yeni mistery parça denemesi); gönderi 13→15 (şeker uçan keseli memeli/benzetme, boobook baykuşu kuş/tuhaf yetenek).
+- Sonra kontrol et: Gone_Beyond müziğinin skoru; potoroo kapağında yatay fotoğrafta cx ters etki ediyor (küçük değer hayvanı sağa kaydırıyor). Aday havuzu daralıyor; Commons'ta sungazer ve potoroo'da foto yok, iNat kullanıldı. zz_ klasörleri hâlâ bekliyor.

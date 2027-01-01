@@ -1,0 +1,108 @@
+{
+ "name": "boobook baykuşu",
+ "group": "kuş",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU BAYKUŞ ADINI",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KENDİ SESİNDEN",
+    "R"
+   ]
+  ],
+  [
+   [
+    "ALMIŞ",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "BOOBOOK BAYKUŞU",
+ "card_top": [
+  "Adı, çıkardığı iki tonlu",
+  "'bu-buk' çağrısından geliyor."
+ ],
+ "card_bottom": [
+  "Avustralya anakarasının en",
+  "küçük baykuşu. Avını dalda",
+  "bekleyip üzerine atılarak yakalar."
+ ],
+ "right": [
+  "Avustralya, Yeni Gine ve",
+  "Timor'da yaşar. Geceleri",
+  "böcek ve küçük omurgalı",
+  "avlar. Yuvasını ağaç",
+  "oyuklarına yapar."
+ ],
+ "loc": "Avustralya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.4,
+   "cy": 0.4,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.45,
+   "cy": 0.4,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.5,
+   "cy": 0.4,
+   "zoom": 1.8
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/30185389/original.jpg",
+   "author": "Cal Wood",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/30185406/original.jpg",
+   "author": "Cal Wood",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/337787408/original.jpeg",
+   "author": "James Eaton",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Avustralya'nın en küçük anakara baykuşu boobook, adını çıkardığı iki tonlu \"bu-buk\" çağrısından alıyor ve avını daldan atlayarak yakalıyor. 🦉🌙\n\n#terrawildnature #ilginçbilgiler #boobook\n\n📷 Cal Wood (CC BY) / iNaturalist",
+ "quiz": {
+  "yt_title": "Bu Küçük Baykuş Adını Kendi Sesinden Almış. Bildin mi?",
+  "facts": [
+   {
+    "title": "ADINI SESİNDEN ALDI",
+    "text": "Adı, çıkardığı iki tonlu çağrının ses taklidinden geliyor."
+   },
+   {
+    "title": "EN KÜÇÜK BAYKUŞ",
+    "text": "Avustralya anakarasında yaşayan en küçük baykuş türü olarak biliniyor."
+   },
+   {
+    "title": "DALDAN ATLIYOR",
+    "text": "Dalda sessizce bekliyor, sonra böcek ve küçük hayvanların üzerine atlıyor."
+   }
+  ],
+  "en": {
+   "title": "This Owl Is Named After Its Own Call. Know It?",
+   "description": "The Australian boobook is the smallest owl on the Australian mainland. Its name comes from its two-tone boo-book call, and it hunts insects and small animals by pouncing from tree perches."
+  }
+ }
+}
