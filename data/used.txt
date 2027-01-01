@@ -742,3 +742,4 @@ sungrebe | Heliornis fulica
 yalancı mercan yılanı (Reels) | Anilius scytale
 huemul (Reels) | Hippocamelus bisulcus
 Madagaskar kara boası | Acrantophis madagascariensis
+kuzey amerika nehir samuru (Reels) | Lontra canadensis

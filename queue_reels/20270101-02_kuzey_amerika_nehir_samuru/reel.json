@@ -1,0 +1,190 @@
+{
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "name": "Kuzey Amerika nehir samuru",
+  "group": "memeli",
+  "hook_style": "gizem",
+  "music": {
+    "file": "assets/music/Feral_Chase.mp3",
+    "start": 0,
+    "loudness": -27
+  },
+  "cover": {
+    "image": "p3.jpg",
+    "cx": 0.6,
+    "cy": 0.4,
+    "title": [
+      [
+        [
+          "BU SAMURUN",
+          "R"
+        ]
+      ],
+      [
+        [
+          "GÖZÜ SUDA",
+          "W"
+        ]
+      ],
+      [
+        [
+          "İYİ GÖRÜR",
+          "W"
+        ]
+      ],
+      [
+        [
+          "KARADA DEĞİL",
+          "R"
+        ]
+      ]
+    ]
+  },
+  "yt_title": "Gözü Karada Görmeyen Samur: Nehir Samuru",
+  "en": {
+    "title": "The Otter That Sees Better Underwater",
+    "description": "The North American river otter's eyes are adapted for underwater vision, so on land it is near-sighted and may approach within a few meters of a boat or a person."
+  },
+  "caption": "Kuzey Amerika nehir samurunun görüşü su altına göre uyum sağladığı için karada yalnızca yakını net görüyor ve insanlara birkaç metre kadar yaklaşabiliyor. 🦦💧\n\n#terrawildnature #nehirsamuru\n\n🎵 Kevin MacLeod (CC BY)",
+  "photos": {
+    "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/172440134/original.jpg",
+    "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/98248183/original.jpg",
+    "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/253974554/original.jpeg",
+    "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/183175125/original.jpg",
+    "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/152100412/original.jpeg",
+    "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/247031738/original.jpg",
+    "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/112399629/original.jpeg",
+    "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/111465391/original.jpg",
+    "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/458142841/original.jpeg"
+  },
+  "credits": [
+    {
+      "use": "p1",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/172440134/original.jpg",
+      "author": "Adam Jackson",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p2",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/98248183/original.jpg",
+      "author": "decaturjosh",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p3",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/253974554/original.jpeg",
+      "author": "Textile Ranger",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p4",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/183175125/original.jpg",
+      "author": "Vicki Miller",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p5",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/152100412/original.jpeg",
+      "author": "jeffcherry",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p6",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/247031738/original.jpg",
+      "author": "Sunny Zhang 张迎新",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p7",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/112399629/original.jpeg",
+      "author": "Steven Smethurst",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p8",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/111465391/original.jpg",
+      "author": "Dan Fitzgerald (Fitz)",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p9",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/458142841/original.jpeg",
+      "author": "funnieanimals",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "segments": [
+    {
+      "text": "Bu samurun gözleri karada, suda olduğu kadar iyi görmüyor.",
+      "image": "p1.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_right"
+    },
+    {
+      "text": "Kuzey Amerika nehir samurunun gözleri su altına göre uyum sağlamış.",
+      "image": "p2.jpg",
+      "cx": 0.5,
+      "cy": 0.55,
+      "motion": "zoom_in"
+    },
+    {
+      "text": "Karada ise yalnızca yakını net görüyor.",
+      "image": "p3.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_left"
+    },
+    {
+      "text": "Bu yüzden insanlara ve teknelere birkaç metre kadar yaklaşabiliyor.",
+      "image": "p4.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "zoom_out"
+    },
+    {
+      "text": "Yüzerken gözlerini korumak için şeffaf bir üçüncü göz kapağı kullanıyor.",
+      "image": "p5.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "motion": "pan_right"
+    },
+    {
+      "text": "Karanlık sularda avını uzun ve ince bıyıklarıyla buluyor.",
+      "image": "p6.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "zoom_in"
+    },
+    {
+      "text": "Büyük azı dişleri midye kabuklarını bile ezebiliyor.",
+      "image": "p7.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_left"
+    },
+    {
+      "text": "Dişiler yuva kazmaz, genellikle kunduz gibi hayvanların yuvalarını kullanır.",
+      "image": "p8.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_right"
+    },
+    {
+      "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+      "image": "p9.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "zoom_in"
+    }
+  ]
+}
