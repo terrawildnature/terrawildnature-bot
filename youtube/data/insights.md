@@ -1,8 +1,8 @@
-# YouTube büyüme raporu — 2027-01-02 05:02 (TR)
+# YouTube büyüme raporu — 2027-01-02 11:02 (TR)
 
 Hedef (sahibi): izlenme ve abone her gün artsın. Ölçü: Short'un **48. saatteki** izlenmesi.
 
-- Abone: **141**, toplam izlenme 240750, video 283
+- Abone: **141**, toplam izlenme 244879, video 283
 - Abone değişimi: son 1 gün 4, son 7 gün 15 (None = henüz yeterli ölçüm yok)
 
 Son 60 puanlanmış Short'un 48 saat medyanı: **991** (takılma eşiği 250).
@@ -105,7 +105,7 @@ Son 60 puanlanmış Short'un 48 saat medyanı: **991** (takılma eşiği 250).
 
 ## Belgeseller
 
-Son 7 günde tüm belgesellerin izlenmesi: **151** (önceki 7 gün 54).
+Son 7 günde tüm belgesellerin izlenmesi: **150** (önceki 7 gün 55).
 
 Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oranı (Reporting API, 1-2 gün gecikmeli). TO %3'ün altındaysa kapak/başlık zayıf; Ort. izlenen 4 dk'nın altındaysa içerik/açılış zayıf.
 
@@ -117,17 +117,17 @@ Gösterim/TO: YouTube'un küçük resmi kaç kez gösterdiği ve tıklanma oran�
 | 2026-11-14 | 48 | 333 | 0.5 | 28 |  | 162 | %4.32 |  | Dünyanın En Uzun Yaşayan Hayvanı 500 Yaşını Geçti [YTeiANlbeOM] |
 | 2026-11-18 | 44 | 135 | 0.0 | 29 |  | 114 | %0.0 |  | Basketbol Sahasından Uzun Bir Hayvan Var mı? [CZusJmHKDco] |
 | 2026-11-21 | 41 | 258 | 0.0 | 29 |  | 199 | %4.52 |  | Dünyanın En Soğuk ve En Sıcak Yerlerinde Yaşayan Hayvanlar [IzTJpvAgPt8] |
-| 2026-11-25 | 37 | 170 | 0.2 | 31 |  | 715 | %1.96 |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
+| 2026-11-25 | 37 | 170 | 0.2 | 31 |  | 717 | %1.95 |  | Gece Olunca Uyanan Hayvanlar: Karanlığın Gizli Dünyası [5C4jb_IE3tQ] |
 | 2026-11-28 | 34 | 161 | 0.0 | 29 |  | 4571 | %1.71 |  | Yağmur Ormanının Her Katında Başka Hayvanlar Yaşıyor [cz9BV7Cdaw4] |
-| 2026-12-02 | 30 | 282 | 0.2 | 27 |  | 12005 | %1.07 |  | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
-| 2026-12-05 | 27 | 361 | 1.5 | 29 |  | 10237 | %1.38 |  | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
-| 2026-12-09 | 23 | 18 | 0.0 | 30 |  | 824 | %0.61 |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
-| 2026-12-12 | 20 | 95 | 0.3 | 11 |  | 713 | %2.81 |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
-| 2026-12-16 | 16 | 28 | 0.3 | 11 |  | 905 | %1.66 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
-| 2026-12-19 | 13 | 9 | 0.2 | 11 |  | 315 | %0.95 |  | Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada? [a0qvy2sh8rc] |
-| 2026-12-23 | 9 | 44 | 5.0 | 11 |  | 1707 | %1.46 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
-| 2026-12-26 | 6 | 61 | 10.2 | 11 |  | 3078 | %1.4 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
-| 2026-12-30 | 2 | 38 | 19.0 | 11 |  | 9 | %0.0 |  | Türkiye'nin En Renkli Hayvanları: Bunları Hiç Gördünüz mü? [Qx84TjSo2l8] |
+| 2026-12-02 | 30 | 282 | 0.2 | 27 |  | 12010 | %1.07 |  | Everest'ten Daha Yükseğe Uçan Hayvanlar [OD0kAwgg9AI] |
+| 2026-12-05 | 27 | 361 | 1.3 | 29 |  | 10245 | %1.38 |  | Türkiye'de Yaşadığını Bilmediğiniz Vahşi Hayvanlar [d1-P_hpteEQ] |
+| 2026-12-09 | 23 | 18 | 0.0 | 30 |  | 825 | %0.61 |  | Dünyanın En Uzun Göçünü Yapan Hayvanlar [5C1vnaBjHs4] |
+| 2026-12-12 | 20 | 95 | 0.3 | 11 |  | 715 | %2.8 |  | Dünyanın En Garip Görünümlü Hayvanları: Bunlar Gerçek mi? [troNkjrFRkM] |
+| 2026-12-16 | 16 | 28 | 0.3 | 11 |  | 911 | %1.65 |  | Türkiye'de Karşılaşabileceğiniz En Tehlikeli 10 Hayvan [kRLuEEkkwrU] |
+| 2026-12-19 | 13 | 10 | 0.3 | 11 |  | 320 | %0.94 |  | Isırığı En Güçlü Hayvanlar: İnsan Kaçıncı Sırada? [a0qvy2sh8rc] |
+| 2026-12-23 | 9 | 44 | 5.0 | 11 |  | 1708 | %1.46 |  | Türkiye Denizlerinde Yaşayan En Tuhaf Canlılar [A3LpDw0LqrI] |
+| 2026-12-26 | 6 | 61 | 10.2 | 11 |  | 3079 | %1.4 |  | Dünyanın En Zeki Hayvanları: Bir Karga Telden Kanca Yaptı [5rQvpzDDlX4] |
+| 2026-12-30 | 2 | 38 | 19.0 | 11 |  | 472 | %1.06 |  | Türkiye'nin En Renkli Hayvanları: Bunları Hiç Gördünüz mü? [Qx84TjSo2l8] |
 
 ## Geçmiş kararlar
 
