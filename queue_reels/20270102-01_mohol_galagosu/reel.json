@@ -1,0 +1,205 @@
+{
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "name": "Mohol galagosu",
+  "group": "memeli",
+  "hook_style": "gizem",
+  "music": {
+    "file": "assets/music/Tempting_Secrets.mp3",
+    "start": 0,
+    "loudness": -27
+  },
+  "cover": {
+    "image": "p1.jpg",
+    "cx": 0.25,
+    "cy": 0.4,
+    "title": [
+      [
+        [
+          "SU İÇMEDEN",
+          "R"
+        ]
+      ],
+      [
+        [
+          "YAŞAYAN",
+          "W"
+        ]
+      ],
+      [
+        [
+          "GECE",
+          "W"
+        ]
+      ],
+      [
+        [
+          "PRİMATI",
+          "R"
+        ]
+      ]
+    ]
+  },
+  "yt_title": "Hiç Su İçmeden Yaşayan Primat: Mohol Galagosu",
+  "en": {
+    "title": "The Primate That Never Needs to Drink: Bushbaby",
+    "description": "The mohol bushbaby is a nocturnal primate of southern Africa that feeds on insects and acacia gum and gets most of its water from its solid food."
+  },
+  "caption": "Mohol galagosu, Afrika'nın güneyinde yaşayan gececil bir primat ve gereken suyun çoğunu böcek ve akasya sakızı gibi katı besinlerden alıyor. 🌙🐒\n\n#terrawildnature #moholgalagosu\n\n🎵 Kevin MacLeod (CC BY)",
+  "photos": {
+    "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396389/original.jpg",
+    "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396317/original.jpg",
+    "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396506/original.jpg",
+    "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396324/original.jpg",
+    "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396323/original.jpg",
+    "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396438/original.jpg",
+    "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/646738763/original.jpg",
+    "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/588691716/original.jpg",
+    "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396403/original.jpg",
+    "p10.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/387675241/original.jpeg"
+  },
+  "credits": [
+    {
+      "use": "p1",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396389/original.jpg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p2",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396317/original.jpg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p3",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396506/original.jpg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p4",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396324/original.jpg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p5",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396323/original.jpg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p6",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396438/original.jpg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p7",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/646738763/original.jpg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p8",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/588691716/original.jpg",
+      "author": "louiskameel",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p9",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/666396403/original.jpg",
+      "author": "Kelly Abram",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p10",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/387675241/original.jpeg",
+      "author": "Erwin Sieben",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "segments": [
+    {
+      "text": "Bu küçük primat hiç su içmeden yaşayabiliyor.",
+      "image": "p1.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_right"
+    },
+    {
+      "text": "Mohol galagosu, Afrika'nın güneyinde yaşayan gececil bir primat.",
+      "image": "p2.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_left"
+    },
+    {
+      "text": "Vücudu yalnızca 15 santim, kuyruğu ise 23 santim uzunluğunda.",
+      "image": "p3.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "zoom_in"
+    },
+    {
+      "text": "Turuncu gözleri ve iri kulaklarıyla geceleri yiyecek arıyor.",
+      "image": "p4.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_right"
+    },
+    {
+      "text": "Başlıca besini böcekler ve akasya sakızı.",
+      "image": "p5.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_left"
+    },
+    {
+      "text": "Gereken suyun çoğunu bu katı besinlerden alıyor.",
+      "image": "p6.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "zoom_out"
+    },
+    {
+      "text": "Kışın sakız ağaçları arasında yerde yürüyor, yazın ise dallarda geziyor.",
+      "image": "p7.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "zoom_in"
+    },
+    {
+      "text": "İki ila yedi bireylik gruplar halinde dikenli dallarda yaşıyor.",
+      "image": "p8.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_left"
+    },
+    {
+      "text": "Johannesburg ve Pretoria banliyölerinde bile topluluklar var.",
+      "image": "p9.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "pan_right"
+    },
+    {
+      "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+      "image": "p10.jpg",
+      "cx": 0.5,
+      "cy": 0.5,
+      "motion": "zoom_in"
+    }
+  ]
+}
