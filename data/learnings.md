@@ -1142,5 +1142,5 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 
 ## 2027-01-02 (öğleden sonra, 14:30 UTC çalışması)
 - Rapordan öğrenilen: Reels'te gizem kancası (1,27) ve Feral_Chase (1,85), Frozen_Star (1,52), Rites (1,49) müzikleri güçlü; gönderide amfibi/omurgasız zayıf, tuhaf görünüm 0,72.
-- Bugün uygulanan: gönderi 13→15 (göz kirpikli engerek sürüngen/benzetme, iNat CC BY; kılıçgaga kuş/tuhaf yetenek, CC0). Reels 8→9 bu çalıştırmada TAMAMLANAMADI: Grant altın köstebeği (fotoğrafların çoğu iz), woylie (karanlık/bulanık/ölü), Avustralya akciğerli balığı (uzak, suda), grison (zayıf) fotoğraf yüzünden elendi.
-- Sonra kontrol et: Wikipedia/Commons 429 verdi, doğrulama WebFetch ile yapıldı. Kontak sayfası aracı (tek bakışta 12 iNat fotoğrafı) adayları hızla eledi; Reels için 7+ iyi fotoğraflı, filigransız aday hâlâ gerekli.
+- Bugün uygulanan: gönderi 13→15 (göz kirpikli engerek sürüngen/benzetme, iNat CC BY; kılıçgaga kuş/tuhaf yetenek, CC0). Reels 8→9: kırmızı boyunlu phalarop (kuş/gizem, Frozen_Star, iNat CC0). Grant altın köstebeği (fotoğrafların çoğu iz), woylie (karanlık/bulanık/ölü), akciğerli balık (uzak), grison (zayıf) fotoğraf yüzünden elendi.
+- Sonra kontrol et: Wikipedia/Commons 429 verdi, doğrulama WebFetch ile yapıldı. Kontak sayfası aracı (tek bakışta 12 iNat fotoğrafı) adayları hızla eledi; Phalarop Reels'inin (erkek bakıyor kancası) performansına bak.

@@ -1,0 +1,205 @@
+{
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "name": "Kırmızı boyunlu phalarop",
+  "group": "kuş",
+  "hook_style": "gizem",
+  "music": {
+    "file": "assets/music/Frozen_Star.mp3",
+    "start": 0,
+    "loudness": -27
+  },
+  "cover": {
+    "image": "p1.jpg",
+    "cx": 0.4,
+    "cy": 0.4,
+    "title": [
+      [
+        [
+          "YAVRULARA",
+          "R"
+        ]
+      ],
+      [
+        [
+          "DİŞİ DEĞİL",
+          "W"
+        ]
+      ],
+      [
+        [
+          "ERKEK",
+          "W"
+        ]
+      ],
+      [
+        [
+          "BAKIYOR",
+          "R"
+        ]
+      ]
+    ]
+  },
+  "yt_title": "Yavrulara Erkeğin Baktığı Kuş: Kırmızı Boyunlu Phalarop",
+  "en": {
+    "title": "The Bird Where Dads Raise the Chicks: Phalarope",
+    "description": "In the red-necked phalarope, females are brighter and compete for males, while the male incubates the eggs and raises the chicks. It swims in fast circles to create a whirlpool that is thought to bring food up from the bottom."
+  },
+  "caption": "Kırmızı boyunlu phalaropta dişiler erkeklerden daha renkli ve yumurtalar tamamlanınca kuluçkaya yatıp yavruları büyüten erkek oluyor. 🐦🌊\n\n#terrawildnature #phalarop\n\n🎵 Kevin MacLeod (CC BY)",
+  "photos": {
+    "p1.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/550374406/original.jpg",
+    "p2.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/550374501/original.jpg",
+    "p3.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/334606558/original.jpg",
+    "p4.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/154059996/original.jpeg",
+    "p5.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/308156645/original.jpeg",
+    "p6.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/308156590/original.jpeg",
+    "p7.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/308156620/original.jpeg",
+    "p8.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/234570469/original.jpeg",
+    "p9.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/234570505/original.jpeg",
+    "p10.jpg": "https://inaturalist-open-data.s3.amazonaws.com/photos/550374501/original.jpg"
+  },
+  "credits": [
+    {
+      "use": "p1",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/550374406/original.jpg",
+      "author": "Hugo Hulsberg",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p2",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/550374501/original.jpg",
+      "author": "Hugo Hulsberg",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p3",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/334606558/original.jpg",
+      "author": "bobhunter2",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p4",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/154059996/original.jpeg",
+      "author": "Dario Taraborelli",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p5",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/308156645/original.jpeg",
+      "author": "Russ Namitz",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p6",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/308156590/original.jpeg",
+      "author": "Russ Namitz",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p7",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/308156620/original.jpeg",
+      "author": "Russ Namitz",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p8",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/234570469/original.jpeg",
+      "author": "Theo Summer",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p9",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/234570505/original.jpeg",
+      "author": "Theo Summer",
+      "license": "CC0",
+      "public_domain": true
+    },
+    {
+      "use": "p10",
+      "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/550374501/original.jpg",
+      "author": "Hugo Hulsberg",
+      "license": "CC0",
+      "public_domain": true
+    }
+  ],
+  "segments": [
+    {
+      "text": "Bu küçük kuşta yavrulara dişi değil, erkek bakıyor.",
+      "image": "p1.jpg",
+      "cx": 0.52,
+      "cy": 0.42,
+      "motion": "pan_right"
+    },
+    {
+      "text": "Kırmızı boyunlu phalarop, Kuzey Amerika ve Avrasya'nın kuzeyinde ürüyen küçük bir kuş.",
+      "image": "p2.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "motion": "pan_left"
+    },
+    {
+      "text": "Boyu yaklaşık 18 santim, ağırlığı ise yalnızca 35 gram.",
+      "image": "p3.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "motion": "pan_right"
+    },
+    {
+      "text": "Üreme mevsiminde dişiler erkeklerden daha renkli.",
+      "image": "p4.jpg",
+      "cx": 0.5,
+      "cy": 0.48,
+      "motion": "zoom_in"
+    },
+    {
+      "text": "Dişiler, erkekler için birbirleriyle yarışıyor.",
+      "image": "p5.jpg",
+      "cx": 0.43,
+      "cy": 0.56,
+      "motion": "zoom_in"
+    },
+    {
+      "text": "Yumurtalar tamamlanınca kuluçkaya erkek yatıyor ve yavruları o büyütüyor.",
+      "image": "p6.jpg",
+      "cx": 0.48,
+      "cy": 0.5,
+      "motion": "zoom_out"
+    },
+    {
+      "text": "Dişi ise başka bir eş arayabiliyor.",
+      "image": "p7.jpg",
+      "cx": 0.45,
+      "cy": 0.57,
+      "motion": "pan_right"
+    },
+    {
+      "text": "Parmaklarındaki yüzme loblarıyla suda rahatça yüzüyor.",
+      "image": "p8.jpg",
+      "cx": 0.4,
+      "cy": 0.48,
+      "motion": "zoom_in"
+    },
+    {
+      "text": "Küçük ve hızlı daireler çizerek girdap oluşturuyor; bunun dipteki besini yukarı çıkardığı düşünülüyor.",
+      "image": "p9.jpg",
+      "cx": 0.46,
+      "cy": 0.36,
+      "motion": "zoom_in"
+    },
+    {
+      "text": "Canlılar hakkında daha fazla bilgi alabilmek için bizi takip etmeyi unutmayın.",
+      "image": "p10.jpg",
+      "cx": 0.5,
+      "cy": 0.45,
+      "motion": "zoom_in"
+    }
+  ]
+}
