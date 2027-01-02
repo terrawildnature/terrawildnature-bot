@@ -1,0 +1,108 @@
+{
+ "name": "kılıçgaga",
+ "group": "kuş",
+ "hook_style": "tuhaf yetenek",
+ "title": [
+  [
+   [
+    "BU KUŞ GAGASINI",
+    "W"
+   ]
+  ],
+  [
+   [
+    "SUDA SÜPÜREREK",
+    "R"
+   ]
+  ],
+  [
+   [
+    "AVLANIYOR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "KILIÇGAGA",
+ "card_top": [
+  "Gagasını suda iki yana",
+  "süpürerek beslenir."
+ ],
+ "card_bottom": [
+  "Gagası uzun, yukarı kıvrık.",
+  "Çoğu kıyı kuşunun aksine",
+  "perdeli ayaklarıyla yüzer."
+ ],
+ "right": [
+  "Avrupa, Orta Asya, Hindistan",
+  "ve Afrika'da yaşar.",
+  "Boyu 42-46 cm'dir.",
+  "Kanat açıklığı 67-77 cm.",
+  "RSPB'nin logosu bu kuştur."
+ ],
+ "loc": "Avrasya, Afrika",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.62,
+   "cy": 0.45,
+   "zoom": 1.0
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.55,
+   "cy": 0.5,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.55,
+   "cy": 0.4,
+   "zoom": 1.6
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/759747608/original.jpg",
+   "author": "MadMagpie",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/102065911/original.jpeg",
+   "author": "Лариса Артемьева",
+   "license": "CC0",
+   "public_domain": true
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/60898454/original.jpg",
+   "author": "Leonard Wägele",
+   "license": "CC0",
+   "public_domain": true
+  }
+ ],
+ "caption": "Uzun ve yukarı kıvrık gagasını suda iki yana süpüren kılıçgaga, avosetlere özgü bu teknikle beslenirken çoğu kıyı kuşunun aksine perdeli ayaklarıyla yüzebiliyor da. 🐦💧\n\n#terrawildnature #ilginçbilgiler #kılıçgaga",
+ "quiz": {
+  "yt_title": "Gagasını Suda Yana Süpüren Kuş. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "YANA SÜPÜREN GAGA",
+    "text": "Gagasını suda iki yana sallayarak besin arıyor; bu teknik avosetlere özgü."
+   },
+   {
+    "title": "PERDELİ AYAKLAR",
+    "text": "Çoğu kıyı kuşunun aksine perdeli ayakları var ve iyi yüzüyor."
+   },
+   {
+    "title": "BİR LOGONUN KUŞU",
+    "text": "1947'de Minsmere'e dönmesi, RSPB'nin logosu olmasını sağladı."
+   }
+  ],
+  "en": {
+   "title": "This Bird Sweeps Its Bill Through Water. Know It?",
+   "description": "The pied avocet feeds by sweeping its upturned bill from side to side through the water, a technique unique to avocets. Unlike most waders it has webbed feet and swims well, and it is the logo of the RSPB."
+  }
+ }
+}

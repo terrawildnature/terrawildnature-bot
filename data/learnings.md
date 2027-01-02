@@ -1139,3 +1139,8 @@ Sabah görevi her gün buraya rapordan öğrendiklerini ve uyguladıklarını ya
 - Rapordan öğrenilen: Reels'te gizem kancası (1,27, içerik 1,45) güçlü; Feral_Chase (1,84), Not_As_It_Seems, Frozen_Star müzikleri güçlü; gönderide amfibi/omurgasız/balık zayıf.
 - Bugün uygulanan: zz_ hariç gönderi 14→15 (büyük adaçayı tavuğu, kuş/sayı, iNat CC0); Reels 8→9 (mohol galagosu, memeli/gizem, Tempting_Secrets; güçlü müzikler son 6 Reels'te kullanıldığı için kullanılmadı).
 - Sonra kontrol et: Aday havuzu çok daraldı (Hypsignathus, Platanista, Thyroptera fotoğrafları elle tutulan/ölü/uzak olduğu için elendi). Galago kapağında yatay fotoğrafta küçük cx hayvanı sağa kaydırıyor. zz_ klasörleri bekliyor.
+
+## 2027-01-02 (öğleden sonra, 14:30 UTC çalışması)
+- Rapordan öğrenilen: Reels'te gizem kancası (1,27) ve Feral_Chase (1,85), Frozen_Star (1,52), Rites (1,49) müzikleri güçlü; gönderide amfibi/omurgasız zayıf, tuhaf görünüm 0,72.
+- Bugün uygulanan: gönderi 13→15 (göz kirpikli engerek sürüngen/benzetme, iNat CC BY; kılıçgaga kuş/tuhaf yetenek, CC0). Reels 8→9 bu çalıştırmada TAMAMLANAMADI: Grant altın köstebeği (fotoğrafların çoğu iz), woylie (karanlık/bulanık/ölü), Avustralya akciğerli balığı (uzak, suda), grison (zayıf) fotoğraf yüzünden elendi.
+- Sonra kontrol et: Wikipedia/Commons 429 verdi, doğrulama WebFetch ile yapıldı. Kontak sayfası aracı (tek bakışta 12 iNat fotoğrafı) adayları hızla eledi; Reels için 7+ iyi fotoğraflı, filigransız aday hâlâ gerekli.

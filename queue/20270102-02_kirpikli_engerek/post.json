@@ -1,0 +1,108 @@
+{
+ "name": "göz kirpikli engerek",
+ "group": "sürüngen",
+ "hook_style": "benzetme",
+ "title": [
+  [
+   [
+    "BU ENGEREĞİN GÖZÜNDE",
+    "W"
+   ]
+  ],
+  [
+   [
+    "KİRPİK GİBİ",
+    "R"
+   ]
+  ],
+  [
+   [
+    "PULLAR VAR",
+    "R"
+   ]
+  ]
+ ],
+ "card_title": "GÖZ KİRPİKLİ ENGEREK",
+ "card_top": [
+  "Gözünün üstündeki pullar",
+  "kirpik gibi dikiliyor."
+ ],
+ "card_bottom": [
+  "Pulların gövde ana hattını",
+  "yapraklar arasında bozmasına",
+  "yardım ettiği düşünülüyor."
+ ],
+ "right": [
+  "Ağaçlarda yaşar, geceleri",
+  "avlanır; gündüz dallara",
+  "sıkıca sarılıp yumak olur.",
+  "Kurbağa, kuş, kolibri ve",
+  "küçük memelileri pusuyla yer."
+ ],
+ "loc": "Kolombiya",
+ "photos": {
+  "cover": {
+   "file": "photo_cover.jpg",
+   "cx": 0.6,
+   "cy": 0.4,
+   "zoom": 1.3
+  },
+  "top": {
+   "file": "photo_top.jpg",
+   "cx": 0.75,
+   "cy": 0.35,
+   "zoom": 1.3
+  },
+  "inner": {
+   "file": "photo_inner.jpg",
+   "cx": 0.75,
+   "cy": 0.45,
+   "zoom": 2.0
+  }
+ },
+ "credits": [
+  {
+   "use": "cover",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/84758579/original.jpeg",
+   "author": "Daniel Mesa",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "top",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/84758997/original.jpeg",
+   "author": "Daniel Mesa",
+   "license": "CC BY",
+   "public_domain": false
+  },
+  {
+   "use": "inner",
+   "title": "https://inaturalist-open-data.s3.amazonaws.com/photos/84759057/original.jpeg",
+   "author": "Daniel Mesa",
+   "license": "CC BY",
+   "public_domain": false
+  }
+ ],
+ "caption": "Gözlerinin üstündeki kirpik gibi pullarla adını alan göz kirpikli engerek, geceleri ağaçlarda pusu kurarak kurbağa, kuş ve küçük memelileri avlıyor. 🐍🌿\n\n#terrawildnature #ilginçbilgiler #kirpikliengerek\n\n📷 Daniel Mesa (CC BY) / iNaturalist",
+ "quiz": {
+  "yt_title": "Gözünde Kirpik Gibi Pullar Olan Yılan. Adını Biliyor musun?",
+  "facts": [
+   {
+    "title": "KİRPİK GİBİ PULLAR",
+    "text": "Gözlerinin üstündeki özel pullar, kirpik gibi dikilmiş görünüyor."
+   },
+   {
+    "title": "GECE AVCISI",
+    "text": "Geceleri avlanıyor, gündüz ise dallara sarılıp sıkı bir yumak oluyor."
+   },
+   {
+    "title": "KOLİBRİ BİLE YİYOR",
+    "text": "Besinleri arasında kurbağalar, kuşlar ve kolibriler de var."
+   }
+  ],
+  "en": {
+   "title": "This Snake Has Eyelashes. Can You Name It?",
+   "description": "The eyelash viper is named for the modified scales above its eyes. It is a nocturnal, tree-dwelling ambush predator that coils on branches by day and eats frogs, lizards, birds including hummingbirds, and small mammals."
+  }
+ }
+}
